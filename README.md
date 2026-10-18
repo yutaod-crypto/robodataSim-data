@@ -1,0 +1,40 @@
+# robodataSim-data
+
+Private robot-learning dataset collection. Organization:
+`data/<category>/<single_arm|dual_arm>/<task>/`.
+Each task directory is an independent, standard LeRobot v3 dataset root.
+Reserved folders contain no data until listed in `catalog.json`.
+
+## Download
+
+Install Git LFS, clone this private repository using your authorized GitHub account,
+then run `git lfs pull` inside the checkout. GitHub ZIP downloads are not the
+recommended way to obtain LFS payloads. Verify files using `sha256sum -c SHA256SUMS`.
+
+## Load the dishwasher
+
+Use Python3.12, LeRobot0.4.4, PyTorch2.10.0 and torchvision0.25.0.
+
+```python
+from pathlib import Path
+from lerobot.datasets.lerobot_dataset import LeRobotDataset
+
+dataset = LeRobotDataset(
+    "local/dishwasher_three_view",
+    root=Path("data/01_conditional/single_arm/dishwasher"),
+    video_backend="pyav",
+)
+sample = dataset[0]
+```
+
+Nine-dimensional robot observations contain seven arm joints and two finger joints;
+actions are seven-dimensional robosuite OSC pose deltas plus gripper control,
+not joint targets. Three RGB views are synchronized at20Hz,480×360.
+
+This repository contains training observations, actions and conversion provenance.
+It is not a self-contained MuJoCo scene/replay installation. Source recordings and
+matching simulator assets are maintained separately. Ten selected demonstrations
+do not establish a policy success rate or held-out generalization.
+
+See [data organization and benchmark references](docs/DATA_ORGANIZATION.md).
+No public redistribution license has been assigned by this packaging operation.
