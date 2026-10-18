@@ -37,4 +37,6 @@ matching simulator assets are maintained separately. Ten selected demonstrations
 do not establish a policy success rate or held-out generalization.
 
 See [data organization and benchmark references](docs/DATA_ORGANIZATION.md).
+For camera poses, sample views, rendering code and observation/action conventions,
+see [reproduce the three-camera data](docs/CAMERA_VIEW_SETUP.md).
 No public redistribution license has been assigned by this packaging operation.

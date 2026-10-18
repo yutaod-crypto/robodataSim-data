@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "resolution_wh": [
+    480,
+    360
+  ],
+  "fps": 20,
+  "color_order": "RGB",
+  "quaternion_order": "wxyz",
+  "camera_forward_axis": "-Z",
+  "camera_up_axis": "+Y",
+  "state_alignment": "pre-action",
+  "cameras": {
+    "robot0_eye_in_hand": {
+      "parent": "robot0_right_hand",
+      "source_camera_unchanged": true,
+      "source_attributes": {
+        "name": "robot0_eye_in_hand",
+        "pos": "0.05 0 0",
+        "quat": "0 0.707107 0.707107 0",
+        "fovy": "75"
+      },
+      "position": [
+        0.05,
+        0.0,
+        0.0
+      ],
+      "fovy": 75.0,
+      "resolution": [
+        480,
+        360
+      ],
+      "intrinsics": [
+        [
+          234.58056711141703,
+          0,
+          240.0
+        ],
+        [
+          0,
+          234.58056711141703,
+          180.0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "wrist_lower": {
+      "parent": "robot0_right_hand",
+      "position": [
+        -0.085,
+        0,
+        0.065
+      ],
+      "target": [
+        0,
+        0,
+        0.23
+      ],
+      "up": [
+        1,
+        0,
+        0
+      ],
+      "fovy": 85,
+      "resolution": [
+        480,
+        360
+      ],
+      "intrinsics": [
+        [
+          196.43553019246886,
+          0,
+          240.0
+        ],
+        [
+          0,
+          196.43553019246886,
+          180.0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "xyaxes": [
+        0.0,
+        1.0,
+        0.0,
+        0.8889745564266028,
+        0.0,
+        -0.4579565896743106
+      ]
+    },
+    "ego": {
+      "parent": "world",
+      "position": [
+        -0.76,
+        -0.6375,
+        1.7875
+      ],
+      "target": [
+        -0.04,
+        0,
+        1.0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "fovy": 66,
+      "resolution": [
+        480,
+        360
+      ],
+      "intrinsics": [
+        [
+          277.1756934866249,
+          0,
+          240.0
+        ],
+        [
+          0,
+          277.1756934866249,
+          180.0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "xyaxes": [
+        0.6629103673197868,
+        -0.7486987677964652,
+        0.0,
+        0.47434978664598415,
+        0.41999720692613174,
+        0.7736889724451017
+      ]
+    }
+  }
+}
