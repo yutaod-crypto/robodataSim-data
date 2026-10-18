@@ -27,9 +27,13 @@ dataset = LeRobotDataset(
 sample = dataset[0]
 ```
 
-Nine-dimensional robot observations contain seven arm joints and two finger joints;
-actions are seven-dimensional robosuite OSC pose deltas plus gripper control,
-not joint targets. Three RGB views are synchronized at20Hz,480×360.
+Nine-dimensional robot observations contain seven arm joints and two finger joints.
+Three RGB views are synchronized at20Hz,480×360. **Actions are task-specific:**
+battery, dishwasher and delivery use seven-dimensional OSC pose-delta/gripper
+commands; filter installation uses eight-dimensional absolute joint-target/gripper
+commands. Read each task's controller and feature metadata before combining data.
+
+See [category1 datasets and controller contracts](docs/CATEGORY_ONE.md).
 
 This repository contains training observations, actions and conversion provenance.
 It is not a self-contained MuJoCo scene/replay installation. Source recordings and
