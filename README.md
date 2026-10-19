@@ -5,6 +5,22 @@ Private robot-learning dataset collection. Organization:
 Each task directory is an independent, standard LeRobot v3 dataset root.
 Reserved folders contain no data until listed in `catalog.json`.
 
+## Three-camera views
+
+Left to right: **default wrist camera · lower wrist camera · ego camera**.
+All three RGB streams are synchronized at 20 Hz, with 480 × 360 pixels per view.
+
+Dishwasher scene at the start:
+
+![Dishwasher initial views: default wrist, lower wrist, and ego](docs/figures/dishwasher_initial.jpg)
+
+The same cameras during manipulation:
+
+![Dishwasher manipulation views: default wrist, lower wrist, and ego](docs/figures/dishwasher_middle.jpg)
+
+See the [camera setup guide](docs/CAMERA_VIEW_SETUP.md) for exact camera poses,
+calibration, and reproduction instructions.
+
 ## Download
 
 Install Git LFS, clone this private repository using your authorized GitHub account,
@@ -37,7 +53,7 @@ See [category1 datasets and controller contracts](docs/CATEGORY_ONE.md).
 
 This repository contains training observations, actions and conversion provenance.
 It is not a self-contained MuJoCo scene/replay installation. Source recordings and
-matching simulator assets are maintained separately. Ten selected demonstrations
+matching simulator assets are maintained separately. These selected demonstrations
 do not establish a policy success rate or held-out generalization.
 
 See [data organization and benchmark references](docs/DATA_ORGANIZATION.md).
