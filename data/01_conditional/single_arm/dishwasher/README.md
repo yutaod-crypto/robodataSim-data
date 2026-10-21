@@ -13,3 +13,6 @@ are audit metadata, not extra policy input or rows with invented actions.
 
 LeRobot0.4.4 / formatv3.0; PyAV video backend. This is a development collection,
 not a predeclared train/test split. Policy training/deployment has not been tested.
+<!-- demonstration-review -->
+
+[Review all examples in three camera views](review/watch.html). After cloning and running `git lfs pull`, open this HTML file in a browser. GitHub displays its source; it does not run the player. See [review guide](../../../../docs/REVIEW_GALLERIES.md).

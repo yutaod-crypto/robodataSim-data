@@ -60,3 +60,10 @@ See [data organization and benchmark references](docs/DATA_ORGANIZATION.md).
 For camera poses, sample views, rendering code and observation/action conventions,
 see [reproduce the three-camera data](docs/CAMERA_VIEW_SETUP.md).
 No public redistribution license has been assigned by this packaging operation.
+<!-- demonstration-review -->
+
+## Review demonstrations
+
+[Open the four-task review index](docs/review/index.html). Each gallery uses the dishwasher display format with numbered examples, starting-layout thumbnails, three camera views, seeking and 1×/2×/4× playback.
+
+GitHub displays HTML source. After cloning and `git lfs pull`, open `docs/review/index.html` in your browser. Keep the repository folders together. See the [template and generation guide](docs/REVIEW_GALLERIES.md).

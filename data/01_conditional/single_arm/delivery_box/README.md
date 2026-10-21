@@ -21,3 +21,6 @@ Video encoding is lossy. Source trajectories and simulator assets are maintained
 separately; this is not a complete simulation installation.
 
 Actions are six normalized base-frame OSC pose deltas plus gripper(-1 open,+1 close), not joint-position targets.
+<!-- demonstration-review -->
+
+[Review all examples in three camera views](review/watch.html). After cloning and running `git lfs pull`, open this HTML file in a browser. GitHub displays its source; it does not run the player. See [review guide](../../../../docs/REVIEW_GALLERIES.md).
