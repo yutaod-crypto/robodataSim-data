@@ -1,9 +1,52 @@
-"""Maintained category-one source collections and controller contracts."""
+"""Maintained source collections and controller contracts (legacy module name)."""
 from pathlib import Path
 import json
 
 ROOT = Path(__file__).resolve().parents[2]
 TASKS = {
+    'individual_packaging': {'source': 'custom_tasks/categories/05_ordering/individual_packaging/demonstrations/expansion_50/successes.hdf5',
+ 'output': 'exports/lerobot/05_ordering/single_arm/individual_packaging',
+ 'episodes': 50,
+ 'frames': 377974,
+ 'control': 'joint_position',
+ 'source_mujoco_version': '3.9.0',
+ 'instruction': 'Insert the loose foam pad into the long protective case first, then put the bottle on the '
+                'pad and the jar into the octagonal case. Close both cases, place them inside the delivery '
+                'box, then close its outer lid. Either case may be prepared first.',
+ 'notes': 'Fifty complete metric/action-replay passes, preserving the ten baseline examples. Seeded XY/yaw '
+          'and opening-angle variation, three pad gestures. Human visual review pending.'},
+    'shelf_assembly': {'source': 'custom_tasks/categories/05_ordering/shelf_assembly/demonstrations/expansion_50/successes.hdf5',
+ 'output': 'exports/lerobot/05_ordering/single_arm/shelf_assembly',
+ 'episodes': 50,
+ 'frames': 230872,
+ 'control': 'joint_position',
+ 'source_mujoco_version': '3.9.0',
+ 'instruction': 'Assemble both side walls on the base, insert the middle shelf from behind, slide in the '
+                'back panel, then fit the top.',
+ 'notes': 'Fifty complete metric/action-replay passes, preserving the ten baseline examples. Small pose '
+          'jitter within fixed staging slots; dimensions and broad layout fixed. Human visual review '
+          'pending.'},
+    'picture_frame_assembly': {'source': 'custom_tasks/categories/05_ordering/picture_frame_assembly/demonstrations/expansion_50/successes.hdf5',
+ 'output': 'exports/lerobot/05_ordering/single_arm/picture_frame_assembly',
+ 'episodes': 50,
+ 'frames': 328558,
+ 'control': 'joint_position',
+ 'source_mujoco_version': '3.9.0',
+ 'instruction': 'Place the clear panel, picture facing the front, and backing into the frame. Close both '
+                'retaining tabs, unfold the stand, then turn the frame upright.',
+ 'notes': 'Fifty complete metric/action-replay passes, preserving the ten baseline examples. Small pose '
+          'jitter within fixed staging slots; dimensions and broad layout fixed. Human visual review '
+          'pending.'},
+    'bench_assembly': {'source': 'custom_tasks/categories/05_ordering/bench_assembly/demonstrations/expansion_50/successes.hdf5',
+ 'output': 'exports/lerobot/05_ordering/single_arm/bench_assembly',
+ 'episodes': 50,
+ 'frames': 134580,
+ 'control': 'joint_position',
+ 'source_mujoco_version': '3.9.0',
+ 'instruction': 'Turn the tabletop over to expose its underside clips. Insert both black leg frames, then '
+                'turn the assembled table upright and place it in the green area.',
+ 'notes': 'Fifty complete metric/action-replay passes, preserving the ten baseline examples. Five left/right '
+          'layout families with continuous supported size variation. Human visual review pending.'},
     'battery_orientation': {
         'source': 'custom_tasks/battery_orientation/demonstrations/1790086006_6760588_scripted/demo.hdf5',
         'episodes': 10, 'frames': 16769, 'control': 'osc_pose',
@@ -24,9 +67,14 @@ TASKS = {
     },
 }
 
+# Publication helpers remain scoped to category one; the generic converter also
+# accepts later categories. Dishwasher retains its separate original exporter.
+CATEGORY_ONE_TASKS = {name: TASKS[name] for name in (
+    'battery_orientation', 'delivery_box', 'filter_installation')}
+
 
 def controller(task, env_info):
-    if task == 'filter_installation':
+    if TASKS[task]['control'] == 'joint_position':
         return dict(type='BASIC', body_parts=dict(right=dict(
             type='JOINT_POSITION', input_type='absolute', input_max=4., input_min=-4.,
             output_max=4., output_min=-4., kp=150, damping_ratio=1,
@@ -39,6 +87,9 @@ def controller(task, env_info):
 def replay_evidence(task, group):
     if 'replay_validation' in group.attrs:
         return json.loads(group.attrs['replay_validation'])
+    if task == 'individual_packaging':
+        folder = ROOT / 'custom_tasks/categories/05_ordering/individual_packaging/demonstrations/review' / str(group.attrs['source_attempt'])
+        return json.loads((folder / 'replay_check.json').read_text())
     if task == 'filter_installation':
         folder = ROOT / 'custom_tasks/filter_installation' / str(group.attrs['source_dataset']) / f"seed_{int(group.attrs['seed'])}"
         return json.loads((folder / 'replay_check.json').read_text())

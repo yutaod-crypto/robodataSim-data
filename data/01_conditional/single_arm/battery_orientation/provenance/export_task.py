@@ -24,6 +24,9 @@ import mujoco
 import numpy as np
 from cameras import CAMERAS, FPS, HEIGHT, WIDTH, augment_xml, calibration, set_state
 from category_one import TASKS, controller, replay_evidence
+from expansion_registry import TASKS as EXPANSION_TASKS, DYNAMIC
+for _name, _spec in EXPANSION_TASKS.items():
+    TASKS.setdefault(_name, _spec)
 
 OUTPUT = ROOT / 'exports/lerobot/01_conditional/dishwasher'
 JOINTS = [f'robot0_joint{i}' for i in range(1, 8)] + [
@@ -47,6 +50,15 @@ def digest(path):
     return h.hexdigest()
 
 
+def default_work_directory(output):
+    """Keep conversion caches outside the category's finished task folders."""
+    output = Path(output).resolve()
+    export_root = ROOT / 'exports/lerobot'
+    if output.is_relative_to(export_root):
+        return export_root / '_work' / output.relative_to(export_root)
+    return output.parent / '.lerobot_work' / output.name
+
+
 def features(task):
     action_names = JOINTS[:7] + ['gripper'] if TASKS[task]['control'] == 'joint_position' else ACTION_NAMES
     result = {
@@ -61,7 +73,8 @@ def features(task):
 
 
 def convert_episode(job):
-    source, key, destination, limit, signature, task = job
+    source, key, destination, limit, signature, task, expansion, visual_root = job
+    spec = EXPANSION_TASKS[task] if expansion else TASKS[task]
     destination = Path(destination)
     done = destination / 'conversion_complete.json'
     if done.exists():
@@ -78,17 +91,42 @@ def convert_episode(job):
     with h5py.File(source, 'r') as f:
         group = f['data'][key]
         states, actions = group['states'][()], group['actions'][()]
-        terminal = group['terminal_state'][()].tolist() if 'terminal_state' in group else None
-        xml = group.attrs['model_file']
+        terminal = group['terminal_state'][()].tolist() if 'terminal_state' in group else (states[-1].tolist() if len(states) == len(actions)+1 else None)
+        xml = group.attrs.get('model_file', group.attrs.get('model_xml'))
         seed = int(group.attrs['seed']) if 'seed' in group.attrs else None
-        replay = replay_evidence(task, group)
+        if expansion:
+            selection = json.loads((Path(source).parent / 'collection.json').read_text())['selected'][int(key.split('_')[-1])-1]
+            assert selection.get('metric_success', False)
+            assert str(group.attrs['source_path']) == selection['source']
+            evidence = ROOT / selection['replay_evidence']
+            replay = {'evidence_path': str(evidence.relative_to(ROOT)), 'report': json.loads(evidence.read_text())}
+            seed = selection.get('seed', seed)
+        else:
+            replay = replay_evidence(task, group)
         human_review = str(group.attrs.get('human_review', f['data'].attrs.get('review_status', 'not_stored_in_source')))
-    assert len(states) == len(actions)
+        source_attempt = str(group.attrs.get('source_attempt', key))
+        raw_variant = group.attrs.get('variant', 'null')
+        try:
+            variant = json.loads(raw_variant)
+        except json.JSONDecodeError:
+            variant = str(raw_variant)  # Older food recordings store a plain variant name.
+        metric_success = bool(group.attrs.get('metric_success', group.attrs.get('success', False)))
+        if expansion:
+            source_attempt = selection['source_attempt']
+            human_review = selection.get('human_review', human_review)
+            metric_success = True
+        instruction = spec['instruction']
+    assert len(states) in (len(actions), len(actions)+1)
+    states = states[:len(actions)]
     assert actions.shape[1] == features(task)['action']['shape'][0]
     np.testing.assert_allclose(np.diff(states[:, 0]), 1 / FPS, atol=1e-7, rtol=0)
     n = min(limit, len(actions)) if limit else len(actions)
     model = mujoco.MjModel.from_xml_string(augment_xml(xml))
     data = mujoco.MjData(model)
+    from frame_visuals import FrameVisuals, set_recorded_state
+    with h5py.File(source, 'r') as f:
+        visuals = FrameVisuals(task, f['data'][key], model,
+                              Path(visual_root) / (key + '.hdf5') if visual_root else None)
     qids = [int(model.joint(name).qposadr[0]) for name in JOINTS]
     vids = [int(model.joint(name).dofadr[0]) for name in JOINTS]
     option = mujoco.MjvOption()
@@ -104,11 +142,15 @@ def convert_episode(job):
             graphics_renderer = GL.glGetString(GL.GL_RENDERER).decode()
             print(f'{task}/{key}: renderer={graphics_renderer}', flush=True)
             for index in range(n):
-                set_state(model, data, states[index])
+                set_recorded_state(model, data, states[index])
+                mesh_changed = visuals.apply(model, data, index)
+                if mesh_changed:
+                    for mesh_id in range(model.nmesh):
+                        mujoco.mjr_uploadMesh(model, renderer._mjr_context, mesh_id)
                 frame = {
                     'observation.state': data.qpos[qids].astype(np.float32),
                     'observation.velocity': data.qvel[vids].astype(np.float32),
-                    'action': actions[index].astype(np.float32), 'task': TASKS[task]['instruction'],
+                    'action': actions[index].astype(np.float32), 'task': instruction,
                 }
                 for camera in CAMERAS:
                     renderer.update_scene(data, camera=camera, scene_option=option)
@@ -123,9 +165,11 @@ def convert_episode(job):
     finally:
         dataset.finalize()
     result = dict(signature=signature, source_demo=key, seed=seed, frames=n, human_review=human_review,
+                  source_attempt=source_attempt, variant=variant, source_metric_success=metric_success,
                   graphics_renderer=graphics_renderer,
                   source_frames=len(actions), complete_trajectory=n == len(actions),
                   source_replay_validation=replay, terminal_state=terminal,
+                  instruction=instruction, visual_context='full-rate trace' if task in DYNAMIC else 'recorded state/auxiliary arrays',
                   calibration=calibration(xml), qpos_indices=qids, qvel_indices=vids,
                   seconds=round(time.monotonic() - start, 2))
     write_json(done, result)
@@ -137,31 +181,41 @@ def main():
     parser.add_argument('--task', choices=TASKS, required=True)
     parser.add_argument('--source', type=Path)
     parser.add_argument('--output', type=Path)
+    parser.add_argument('--work-dir', type=Path, help='Conversion intermediates; defaults outside the finished task list')
+    parser.add_argument('--notes', help='Describe an explicitly supplied source collection in provenance')
+    parser.add_argument('--expansion', action='store_true', help='Use the selected 50-episode source and language contract')
+    parser.add_argument('--visual-root', type=Path, help='Full-rate baked visual context for resource-allocation tasks')
     parser.add_argument('--workers', type=int, default=6)
     parser.add_argument('--episodes', type=int)
     parser.add_argument('--limit-frames', type=int, default=0, help='Diagnostic only; never a complete demonstration')
     args = parser.parse_args()
-    spec = TASKS[args.task]
+    spec = EXPANSION_TASKS[args.task] if args.expansion else TASKS[args.task]
     args.source = args.source or ROOT / spec['source']
-    args.output = args.output or OUTPUT.parent / args.task
+    args.output = args.output or (ROOT / spec['output'] if 'output' in spec else OUTPUT.parent / args.task)
     args.episodes = args.episodes or spec['episodes']
     repo_id = 'local/' + args.task + '_three_view'
     if args.output.exists():
         parser.error('Output already exists; preserve it and choose a new output directory.')
-    work = args.output.with_name(args.output.name + '_work')
+    work = args.work_dir or default_work_directory(args.output)
     work.mkdir(parents=True, exist_ok=True)
     source_hash = digest(args.source)
     signature = hashlib.sha256(json.dumps({
         'source_sha256': source_hash, 'converter_sha256': digest(Path(__file__)),
         'cameras_sha256': digest(Path(__file__).with_name('cameras.py')),
         'registry_sha256': digest(Path(__file__).with_name('category_one.py')),
+        'expansion_registry_sha256': digest(Path(__file__).with_name('expansion_registry.py')),
+        'frame_visuals_sha256': digest(Path(__file__).with_name('frame_visuals.py')),
+        'expansion': args.expansion, 'instruction': spec['instruction'],
+        'visual_signatures': {p.name: digest(p) for p in sorted(args.visual_root.glob('demo_*.hdf5'))} if args.visual_root else None,
         'limit': args.limit_frames, 'features': features(args.task), 'fps': FPS,
     }, sort_keys=True).encode()).hexdigest()
     with h5py.File(args.source) as f:
         keys = sorted(f['data'], key=lambda k: int(k.split('_')[-1]))[:args.episodes]
         assert len(keys) == args.episodes
-        env_info = json.loads(f['data'].attrs['env_info'])
-    jobs = [(str(args.source), key, str(work / key), args.limit_frames, signature, args.task) for key in keys]
+        env_info_stored = 'env_info' in f['data'].attrs
+        env_info = json.loads(f['data'].attrs['env_info']) if env_info_stored else {}
+    jobs = [(str(args.source), key, str(work / key), args.limit_frames, signature, args.task,
+             args.expansion, str(args.visual_root) if args.visual_root else None) for key in keys]
     write_json(work / 'status.json', {'status': 'rendering', 'source': str(args.source), 'demos': keys})
     with ProcessPoolExecutor(max_workers=args.workers, mp_context=multiprocessing.get_context('spawn')) as pool:
         results = list(pool.map(convert_episode, jobs))
@@ -171,18 +225,22 @@ def main():
                        roots=[work / k for k in keys], aggr_root=args.output)
     provenance = args.output / 'provenance'
     provenance.mkdir()
-    for filename in ['export_task.py', 'category_one.py', 'cameras.py', 'validate_dishwasher.py']:
+    for filename in ['export_task.py', 'category_one.py', 'expansion_registry.py', 'frame_visuals.py', 'cameras.py', 'validate_dishwasher.py']:
         shutil.copy2(Path(__file__).with_name(filename), provenance / filename)
+    shutil.copy2(ROOT / 'custom_tasks/portable_tools/visual_trace.py', provenance / 'visual_trace.py')
     write_json(provenance / 'controller.json', controller(args.task, env_info))
     write_json(provenance / 'source_env_info.json', env_info)
     write_json(provenance / 'conversion.json', {
         'source': str(args.source.relative_to(ROOT)) if args.source.is_relative_to(ROOT) else str(args.source),
         'source_sha256': source_hash, 'signature': signature, 'fps': FPS,
-        'task': args.task, 'repo_id': repo_id, 'task_notes': spec['notes'],
+        'task': args.task, 'repo_id': repo_id, 'task_notes': args.notes or spec['notes'],
         'action_semantics': spec['control'],
+        'instruction': spec['instruction'], 'scene_descriptions_included': False,
+        'source_env_info_stored': env_info_stored,
         'lerobot_version': '0.4.4', 'mujoco_version': mujoco.__version__,
+        'source_mujoco_version': spec.get('source_mujoco_version', 'not_recorded'),
         'source_robosuite_version': '1.5.2', 'observation_alignment': 'pre-action',
-        'diagnostic': bool(args.limit_frames), 'episodes': results,
+        'diagnostic': bool(args.limit_frames or (args.expansion and args.episodes != 50)), 'episodes': results,
     })
     from validate_dishwasher import validate
     report = validate(args.source, args.output)

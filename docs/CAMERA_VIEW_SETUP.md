@@ -50,7 +50,8 @@ Use the [exact exported camera helper](../data/01_conditional/single_arm/dishwas
 instead of retyping these transforms. The standalone
 [camera_rig.json](camera_rig.json) contains intrinsics, parent frames and axes
 extracted from the export. These calibration values were checked to be identical
-across all10 episodes. Per-episode records remain in
+across the original 10-episode pilot. The expanded 50-episode export retains
+its per-episode calibration records in
 [conversion.json](../data/01_conditional/single_arm/dishwasher/provenance/conversion.json).
 
 The JSON intrinsics use the nominal image-center convention `cx=width/2`,

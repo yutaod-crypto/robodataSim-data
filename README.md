@@ -5,7 +5,16 @@ Private robot-learning dataset collection. Organization:
 Each task directory is an independent, standard LeRobot v3 dataset root.
 Reserved folders contain no data until listed in `catalog.json`.
 
-## Three-camera views
+## Category 1 single-arm datasets
+
+The four conditional tasks each contain **50 complete episodes**: **200 episodes,
+648,723 timesteps and 600 MP4s** in total. Each camera has a separate video for
+each episode. The full LeRobot v3.0 datasets include metadata, statistics,
+instructions, provenance, validation and training compatibility reports.
+These replace the earlier 10/10/10/12-episode versions at the same task paths.
+See [Category 1 details](docs/CATEGORY_ONE.md).
+
+## Three-camera views (single arm)
 
 Left to right: **default wrist camera · lower wrist camera · ego camera**.
 All three RGB streams are synchronized at 20 Hz, with 480 × 360 pixels per view.

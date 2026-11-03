@@ -1,8 +1,9 @@
 # Benchmark dataset organization and private publication
 
-18 October 2026 — requested private repository: **robodataSim-data**.
-The initial release contains only the validated dishwasher LeRobot conversion.
-Other categories have reserved folders, not claims of converted datasets.
+Updated 2 November 2026 — private repository: **robodataSim-data**.
+Category 1 contains four single-arm datasets with 50 episodes each (200 total).
+Twenty dual-arm task samples contain one episode each, documented separately.
+`catalog.json` is the authoritative inventory of published task roots.
 
 ## Repository layout
 
@@ -23,7 +24,7 @@ robodataSim-data/
           provenance/               # Conversion settings and source mapping
           validation.json
           README.md
-      dual_arm/                     # Reserved; no converted dual-arm data yet
+      dual_arm/                     # Published conditional dual-arm task samples
     02_memory/{single_arm,dual_arm}/
     03_branching/{single_arm,dual_arm}/
     04_resource_allocation/{single_arm,dual_arm}/
@@ -70,7 +71,7 @@ authorized extra upload in the current request.
 - Preserve the full per-task schema, camera calibration, controller convention,
   source hash and episode-to-source mapping. Add file checksums and a task catalog.
 - Keep task metrics, human review, technical validation and policy performance
-  as separate claims. Do not invent a held-out split for ten development episodes.
+  as separate claims. Do not invent a held-out split for development demonstrations.
 - Record license status rather than assigning third-party assets or source data
   a new license implicitly. The initial repository is private; redistribution
   terms require a separate review before a public release.
@@ -79,25 +80,12 @@ authorized extra upload in the current request.
 
 ## Local preparation and upload
 
-Preparation location: `exports/github/robodataSim-data/`.
-The following commands run in the original robosuite workspace, not the published
-data-only checkout. Verified GitHub CLI and Git LFS binaries are installed locally
-under `.tools/bin`; the publisher adds that directory to its process PATH.
+Publication checkout in the simulator workspace: `exports/github/robodataSim-data/`.
+Canonical single-arm sources: `exports/lerobot/<category>/single_arm/<task>/`.
 
-```bash
-# Prepare documentation and category folders now; add data when it validates.
-python3 custom_tasks/lerobot_pipeline/package_github.py --wait
-
-# After preparation, authenticate locally if needed. Do not paste tokens in chat.
-.tools/bin/gh auth login --hostname github.com --git-protocol https --web
-
-# Create the private repository in that account and push the prepared data.
-python3 custom_tasks/lerobot_pipeline/publish_github.py
-```
-
-The packaging watcher waits for `dishwasher/validation.json`, verifies it is a
-full ten-episode conversion and checks the current HDF5 hash before copying data.
-It does not upload anything. The publisher requires a completed package and an
-accessible GitHub login; publication is not complete until it reports the remote
-URL and matching commit. Connecting a GitHub app may expose repository tools,
-but it does not automatically establish local Git/LFS credentials.
+For updates, first incorporate the remote branch, copy complete validated task
+roots, verify source and copied-file hashes, update the matching catalog entries
+and `SHA256SUMS`, then verify official loading from the publication checkout.
+Preserve unrelated datasets, including their catalog records. Commit and push with
+Git LFS, then verify the remote commit. Historical pilot packaging scripts target
+the original ten-episode release and must not be used to regenerate this inventory.

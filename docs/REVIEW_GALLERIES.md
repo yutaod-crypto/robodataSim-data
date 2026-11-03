@@ -4,7 +4,7 @@
 
 The review pages follow the original dishwasher display: dark background, numbered
 example buttons, expandable starting-layout thumbnails, speed control and a next
-example button. Each published task now shows the **actual three-camera LeRobot
+example button. Each single-arm Category 1 task shows the **actual three-camera LeRobot
 videos**: default wrist, lower wrist and ego. The thumbnail strip uses recorded ego
 images, not an inferred layout diagram. It is a video review, not an interactive
 MuJoCo simulation. It does not assign new human-review or policy-success labels.
@@ -38,10 +38,11 @@ Files included in this repository:
 | `docs/review_template/serve_review.py` | Optional local server with MP4 seeking support |
 | `data/<category>/<arm>/<task>/review/watch.html` | Generated task page with episode metadata |
 | `data/<category>/<arm>/<task>/review/thumbnails/` | Actual first-frame previews for all three cameras |
-| `docs/review/index.html` | Entry point linking all published tasks |
+| `docs/review/index.html` | Entry point linking Category 1 and the dual-arm sample index |
 
-From the repository root, in a Python environment with `pyarrow`, `av` and
-`Pillow` installed:
+The legacy generator supports the three-camera single-arm schema only. Do not
+run it against the current mixed single-arm/dual-arm catalog. For a staging copy
+containing only compatible single-arm entries, use `pyarrow`, `av` and `Pillow`:
 
 ```bash
 python docs/review_template/build_review.py .
@@ -68,8 +69,8 @@ embedded JSON list with each episode's instruction, source, seed, duration, fps
 and three `views` entries (`src`, `start`, `end`, `poster`). `src` and `poster`
 are relative to the generated page. Adapt navigation links if changing hierarchy.
 
-The player seeks within existing concatenated MP4 shards rather than duplicating
-or trimming the training videos. It corrects secondary-camera drift over 120 ms;
+The current Category 1 galleries reference separate episode MP4s with zero start
+offsets. The player also supports offsets in older concatenated video shards. It corrects secondary-camera drift over 120 ms;
 browser playback is approximate, not a frame-accurate annotation tool. Original
 20 Hz training timestamps are unchanged. Use the LeRobot loader for aligned
 training samples. Review galleries require no new simulator execution.
@@ -79,7 +80,7 @@ shard transitions, time seeking, speed changes, next/restart controls, and that
 each video stops at its episode boundary. Confirm data checksums and review the
 Git diff before pushing. Keep private data in the private repository.
 
-## Published gallery checks (2026-10-21)
+## Historical pilot gallery checks (2026-10-21)
 
 All 42 episode selectors were exercised in Chromium across battery orientation
 (10), dishwasher (10), delivery box (10), and filter installation (12). All three
@@ -89,3 +90,9 @@ verified different shard files across cameras, 4× playback, seeking and stoppin
 at the episode end. The 64 previously published non-README files retained their
 original SHA-256 hashes. These are player and data-integrity checks, not a new
 visual assessment of demonstration success.
+
+## Category 1 replacement (2026-11-02)
+
+Each of the four galleries now contains 50 episodes with three separate camera
+files per episode. The earlier 42-selector browser check above describes the
+pilot release; it is not a new browser check of all 200 replacement episodes.

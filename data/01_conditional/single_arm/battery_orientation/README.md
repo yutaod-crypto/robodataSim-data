@@ -1,26 +1,65 @@
-# Battery Orientation
+# Battery Orientation — LeRobot training data
 
-Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.
+**50 complete episodes · 94,804 timesteps ·20 Hz · three480×360 RGB cameras.**
+Official LeRobot0.4.4, dataset formatv3.0. Source trajectories pass task metrics
+and exact action replay. Human visual review remains pending.
 
-10 complete episodes; 16,769 timesteps at20Hz.
-Three480×360 RGB cameras: robot0_eye_in_hand, wrist_lower and ego.
-Robot state/velocity each have9 values: seven Panda arm joints and two finger joints.
-Actions have7 values; controller type: **osc_pose**.
-Use provenance/controller.json and meta/info.json as the exact controller/schema.
+[Three-camera review](review/watch.html) · [Camera replication guide](docs/CAMERA_VIEW_SETUP.md) · [Validation](validation.json)
 
-Legacy maintained collection: source seeds and terminal states were not saved; absent fields remain null. No new demonstrations or seed labels are invented.
+| Default wrist | Lower wrist | Ego view |
+| --- | --- | --- |
+| ![](review/thumbnails/episode_000_robot0_eye_in_hand.jpg) | ![](review/thumbnails/episode_000_wrist_lower.jpg) | ![](review/thumbnails/episode_000_ego.jpg) |
 
-See validation.json for source-data agreement, video timing and official LeRobot
-loader checks. This verifies conversion, not trained-policy performance. No new
-train/test split is implied. Task-specific source replay evidence, review labels
-and missing metadata remain explicit in provenance/conversion.json.
+Instruction: “Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.”
 
-The default wrist is unchanged from each recorded XML; two optical cameras are
-added using the approved rig. All observations precede their corresponding action.
-Video encoding is lossy. Source trajectories and simulator assets are maintained
-separately; this is not a complete simulation installation.
+Fifty distinct metric-passing source episodes with replay evidence; human review status retained separately.
 
-Actions are six normalized base-frame OSC pose deltas plus gripper(-1 open,+1 close), not joint-position targets.
-<!-- demonstration-review -->
+| Feature | Meaning |
+| --- | --- |
+| observation.state | Float32[9]:7 arm joint angles(rad),2 finger positions(m) |
+| observation.velocity | Float32[9]: matching velocities(rad/s,m/s) |
+| action | Float32[7]:6 normalized end-effector pose deltas, then gripper command |
+| observation.images.robot0_eye_in_hand | Original wrist camera, unchanged |
+| observation.images.wrist_lower | Additional lower wrist camera |
+| observation.images.ego | Fixed above-arm side view |
+| task | Full instruction via LeRobot task index/table |
 
-[Review all examples in three camera views](review/watch.html). After cloning and running `git lfs pull`, open this HTML file in a browser. GitHub displays its source; it does not run the player. See [review guide](../../../../docs/REVIEW_GALLERIES.md).
+All observations precede their paired action. Controller:OSC_POSE with normalized delta input,20 Hz; use provenance/controller.json for scaling and reference frame.
+Gripper−1 opens,+1 closes;0 holds. Action semantics must match the controller.
+Object poses and hidden evaluator history are
+excluded from policy observations. Terminal simulator state stays in provenance.
+
+## Load on another computer
+
+Copy this whole folder, including`data/`,`meta/`,`videos/`. In Python3.12 install
+`lerobot==0.4.4`; no Hub login or original simulator checkout is required.
+
+```python
+from pathlib import Path
+from lerobot.datasets.lerobot_dataset import LeRobotDataset
+from torch.utils.data import DataLoader
+
+dataset = LeRobotDataset(
+    repo_id="local/battery_orientation_three_view",
+    root=Path("/path/to/battery_orientation"), video_backend="pyav",
+)
+batch = next(iter(DataLoader(dataset, batch_size=2, num_workers=0)))
+print(batch["action"].shape)                  # (2, 7)
+print(batch["observation.state"].shape)       # (2, 9)
+print(batch["observation.images.ego"].shape)  # (2, 3, 360, 480)
+```
+
+Each camera stores one video per episode with a zero start offset. This avoids
+float32 offset-rounding errors in the standard loader; no custom tolerance is needed.
+The included HTML gallery also handles those offsets and opens directly from disk.
+Numeric source fidelity, every video frame/timestamp and official loading are
+checked in`validation.json`; relocated loading is recorded in`portability_check.json`.
+H.264 is lossy. Source physics/replay evidence is retained per episode; conversion
+renders saved states using MuJoCo3.6.0 without stepping physics. A single-batch official ACT training compatibility check passed; see
+[training_compatibility.json](training_compatibility.json). Policy performance
+and physical robot deployment have not been evaluated. This is the Category 1 replacement export for the private robodataSim-data repository.
+
+Simulator scenes/assets are in the separate portable bundle:
+`exports/success_tasks/01_conditional/single_arm/battery_orientation/` (separate artifact;
+its inventory may be older than this conversion).
+Its5 fps preview is not the full-rate20 Hz training video used here.
