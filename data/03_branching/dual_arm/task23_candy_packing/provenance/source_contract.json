@@ -1,0 +1,3060 @@
+{
+  "source_manifest": {
+    "task_id": 23,
+    "task_name": "candy_boxing",
+    "task_name_en": "Continuous spatula holding and portioning candy into three boxes",
+    "arm_type": "Dual_Arm",
+    "demo_count": 50,
+    "dataset": "data/successes.hdf5",
+    "control_freq": 20,
+    "total_steps": 203197,
+    "status": "DELIVERY_READY",
+    "diagnostic_video_user_approved": true,
+    "individual_episodes_user_reviewed": 0,
+    "action_contract": "18 actuator position targets plus explicit contact-limit mode (19 total); privileged/substep_controls records actual 1kHz actuator targets",
+    "proprio_contract": "32D: robot0 then robot1; seven joints, EEF xyz, xyzw quaternion, two finger joints per arm",
+    "state_contract": "T pre-action [time,qpos,qvel,act] states plus separate terminal and initial integration state",
+    "review_video_contract": "1920x720,20fps,1x,no overlays; center960x720, four wrists480x360",
+    "image_contract": "Five separate 480x360 H.264 streams encoded from synchronized raw frames",
+    "policy_observation_whitelist": [
+      "obs/proprio",
+      "selected obs/images camera keys",
+      "language_instruction"
+    ],
+    "privileged_excluded": [
+      "privileged",
+      "conditions",
+      "provenance",
+      "oracle phases, object inventory and success truth"
+    ],
+    "asset_mode": "existing approved synthetic task CAD and robot meshes",
+    "mujoco_version": "3.9.0",
+    "episodes": [
+      {
+        "index": 1,
+        "demo_id": "demo_1",
+        "source_candidate": "candidate_231001r20",
+        "seed": 231001,
+        "scene": "scenes/demo_1.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_1.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_1.json",
+        "action_count": 4254,
+        "pre_action_state_count": 4254,
+        "terminal_state_count": 1,
+        "duration_s": 212.7,
+        "trajectory_hash": "4ba3178925384b02d53c805dc283b466ab26b3a7d1059055269a8dafbeb8ae57",
+        "source_action_trajectory_hash": "6c0016e99cecfa73725bc91efaeac2d1609425762d89476eb604750d1a8ff84b",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "demo_id": "demo_2",
+        "source_candidate": "candidate_2301006",
+        "seed": 2301006,
+        "scene": "scenes/demo_2.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_2.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_2/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_2/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_2/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_2/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_2/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_2.json",
+        "action_count": 3752,
+        "pre_action_state_count": 3752,
+        "terminal_state_count": 1,
+        "duration_s": 187.6,
+        "trajectory_hash": "0e11c8c0eba643bf5bb846876ad2d71fbf7a1134b5615173b912fd52a290130b",
+        "source_action_trajectory_hash": "e62a8def734657337b4d705d7d47e2c367d4dc30151443a3035077e5f968cde1",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              27,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "demo_id": "demo_3",
+        "source_candidate": "candidate_2301014",
+        "seed": 2301014,
+        "scene": "scenes/demo_3.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_3.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_3/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_3/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_3/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_3/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_3/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_3.json",
+        "action_count": 2771,
+        "pre_action_state_count": 2771,
+        "terminal_state_count": 1,
+        "duration_s": 138.55,
+        "trajectory_hash": "7a6199171aaba5608373270c4572b2d25e08a882d02752b8d8a4e451b085793b",
+        "source_action_trajectory_hash": "fd742e1b74d20240588dfb6495d9f21c7e781aa50e6dbb63746ed4c6c9ad142a",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              33,
+              -21
+            ]
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "demo_id": "demo_4",
+        "source_candidate": "candidate_2301030",
+        "seed": 2301030,
+        "scene": "scenes/demo_4.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_4.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_4/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_4/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_4/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_4/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_4/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_4.json",
+        "action_count": 4432,
+        "pre_action_state_count": 4432,
+        "terminal_state_count": 1,
+        "duration_s": 221.6,
+        "trajectory_hash": "6aab516081fbf64512b19c1a65551966639f8569b2f01e9a4623e620667ca596",
+        "source_action_trajectory_hash": "8d436790276f23b521d4763d7a95a6276742be4d51c5fdfa958b8d634799e051",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              32,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "demo_id": "demo_5",
+        "source_candidate": "candidate_2301061_dynamic_r6",
+        "seed": 2301061,
+        "scene": "scenes/demo_5.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_5.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_5/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_5/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_5/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_5/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_5/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_5.json",
+        "action_count": 5006,
+        "pre_action_state_count": 5006,
+        "terminal_state_count": 1,
+        "duration_s": 250.3,
+        "trajectory_hash": "e4d5e0e76d2a3f77245ba8f5173ec29be567b31e7a3713d56b3c845aa4856d78",
+        "source_action_trajectory_hash": "1a4167d11cfc62bfb3d42ccaf34890122c3285b0c6f5ff1c1207c2a85541ece4",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "demo_id": "demo_6",
+        "source_candidate": "candidate_2301067",
+        "seed": 2301067,
+        "scene": "scenes/demo_6.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_6.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_6/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_6/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_6/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_6/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_6/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_6.json",
+        "action_count": 3860,
+        "pre_action_state_count": 3860,
+        "terminal_state_count": 1,
+        "duration_s": 193.0,
+        "trajectory_hash": "df8d6cf3478c350c30ac24853b0bf2c295d9c92e147d922cc3c89a268ad4a294",
+        "source_action_trajectory_hash": "0a00cb67d29ac75dcc0de5a1cbbde2acda602715818d51a133a0d30f620ea67d",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "demo_id": "demo_7",
+        "source_candidate": "candidate_2301116",
+        "seed": 2301116,
+        "scene": "scenes/demo_7.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_7.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_7/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_7/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_7/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_7/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_7/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_7.json",
+        "action_count": 2746,
+        "pre_action_state_count": 2746,
+        "terminal_state_count": 1,
+        "duration_s": 137.3,
+        "trajectory_hash": "fc2a1922f8616bf0eda3f0a8104954411922d89f0bacd0c28289058942f87a63",
+        "source_action_trajectory_hash": "449d3bd8983fba9043a7c5cd45a0c19f333d53451ad4c42f2acbc0cfffcc58f0",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "demo_id": "demo_8",
+        "source_candidate": "candidate_2301118",
+        "seed": 2301118,
+        "scene": "scenes/demo_8.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_8.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_8/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_8/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_8/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_8/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_8/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_8.json",
+        "action_count": 4130,
+        "pre_action_state_count": 4130,
+        "terminal_state_count": 1,
+        "duration_s": 206.5,
+        "trajectory_hash": "729e26fdca92dce6b7633a3ef2e5d788a5007da038e0f8a35e003e2780bdc282",
+        "source_action_trajectory_hash": "10d0cfd4c86760abf6ccce6ab806189ab5679f701a651db9a8c6777e33b85844",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "demo_id": "demo_9",
+        "source_candidate": "candidate_2301147",
+        "seed": 2301147,
+        "scene": "scenes/demo_9.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_9.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_9/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_9/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_9/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_9/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_9/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_9.json",
+        "action_count": 3149,
+        "pre_action_state_count": 3149,
+        "terminal_state_count": 1,
+        "duration_s": 157.45,
+        "trajectory_hash": "01a488e49a65cf5c73946cf5cfaf27f84f9a2a3645216706ac4eb4c7ce2445bc",
+        "source_action_trajectory_hash": "b53342be4a5bd891bbcddd3910157649f45670ab96d84d96a2a758b359ef016c",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 10,
+        "demo_id": "demo_10",
+        "source_candidate": "candidate_2301150",
+        "seed": 2301150,
+        "scene": "scenes/demo_10.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_10.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_10/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_10/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_10/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_10/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_10/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_10.json",
+        "action_count": 2897,
+        "pre_action_state_count": 2897,
+        "terminal_state_count": 1,
+        "duration_s": 144.85,
+        "trajectory_hash": "d4499d24687db897eea5c3bcf5fb38b1f1de807d070dda560c4bd8f9d520650e",
+        "source_action_trajectory_hash": "aa60f19c29aab3b651f8b24d4c25b907784e055709522e143f0677856b75eb07",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              32,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 11,
+        "demo_id": "demo_11",
+        "source_candidate": "candidate_2301152",
+        "seed": 2301152,
+        "scene": "scenes/demo_11.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_11.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_11/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_11/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_11/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_11/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_11/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_11.json",
+        "action_count": 3594,
+        "pre_action_state_count": 3594,
+        "terminal_state_count": 1,
+        "duration_s": 179.7,
+        "trajectory_hash": "0221a5163efc20fe8ef5c391107e54b8bf3048543991d9cba67ffa607cfafff0",
+        "source_action_trajectory_hash": "78644a16419a84b071958e6735288a3c18e61dad5178d558c1a364cdb328a145",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              26,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 12,
+        "demo_id": "demo_12",
+        "source_candidate": "candidate_2301159",
+        "seed": 2301159,
+        "scene": "scenes/demo_12.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_12.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_12/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_12/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_12/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_12/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_12/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_12.json",
+        "action_count": 3110,
+        "pre_action_state_count": 3110,
+        "terminal_state_count": 1,
+        "duration_s": 155.5,
+        "trajectory_hash": "0bd99d41a8eb2c32af96193391c0141402eecb22a4b587ae2cc67600618bff08",
+        "source_action_trajectory_hash": "d4104a84d8c10d7d952ee6e94630cb0db6ca541552a6fa69e0c503069a568c2e",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 13,
+        "demo_id": "demo_13",
+        "source_candidate": "candidate_2301160",
+        "seed": 2301160,
+        "scene": "scenes/demo_13.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_13.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_13/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_13/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_13/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_13/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_13/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_13.json",
+        "action_count": 5537,
+        "pre_action_state_count": 5537,
+        "terminal_state_count": 1,
+        "duration_s": 276.85,
+        "trajectory_hash": "15631ec0d9af6eeba369e118bbf87d0b21fbf877bb11984c3c5c4350280a94c8",
+        "source_action_trajectory_hash": "6448c840a1d48ebd3b72c48a22422b4a64f673bf2d167e5df9b2a19ad17f4009",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              27,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 14,
+        "demo_id": "demo_14",
+        "source_candidate": "candidate_2301161",
+        "seed": 2301161,
+        "scene": "scenes/demo_14.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_14.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_14/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_14/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_14/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_14/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_14/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_14.json",
+        "action_count": 3938,
+        "pre_action_state_count": 3938,
+        "terminal_state_count": 1,
+        "duration_s": 196.9,
+        "trajectory_hash": "c1631f2214e47f3268e5bc3553ab85a27b986bf04cfe3d530de3c3bd5be92966",
+        "source_action_trajectory_hash": "edb4b7f7441855857776c2ba54ff4c6640bcf91f3dcfa312000dee2b505bd6fc",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 15,
+        "demo_id": "demo_15",
+        "source_candidate": "candidate_2301107_final_r14",
+        "seed": 2301107,
+        "scene": "scenes/demo_15.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_15.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_15/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_15/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_15/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_15/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_15/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_15.json",
+        "action_count": 3444,
+        "pre_action_state_count": 3444,
+        "terminal_state_count": 1,
+        "duration_s": 172.2,
+        "trajectory_hash": "ca0e925850ac50563c93fdfd791aa7ac2b94716badfdd359d78c649afd68dd2c",
+        "source_action_trajectory_hash": "b5b9d4782eecf85e5f060bcc823ffa49c68e7f8d6a0775a9edf4b3a7f494088d",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 16,
+        "demo_id": "demo_16",
+        "source_candidate": "candidate_2301112_final_r14",
+        "seed": 2301112,
+        "scene": "scenes/demo_16.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_16.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_16/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_16/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_16/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_16/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_16/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_16.json",
+        "action_count": 4846,
+        "pre_action_state_count": 4846,
+        "terminal_state_count": 1,
+        "duration_s": 242.3,
+        "trajectory_hash": "7b9395a52badbeaf168fa647c843c754d292993b7bcc2fec9b0ed34f188757e0",
+        "source_action_trajectory_hash": "f42cdc0f5f13bf624dd75c0dbe54fbe5914a3610f16dcd4306d7ba052c1fc0fb",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              32,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 17,
+        "demo_id": "demo_17",
+        "source_candidate": "candidate_2301194",
+        "seed": 2301194,
+        "scene": "scenes/demo_17.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_17.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_17/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_17/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_17/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_17/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_17/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_17.json",
+        "action_count": 4339,
+        "pre_action_state_count": 4339,
+        "terminal_state_count": 1,
+        "duration_s": 216.95,
+        "trajectory_hash": "3f5e55ffaf9165181ee528a73c497b9bebf18540d4f312528c9421111b10b82f",
+        "source_action_trajectory_hash": "37c26ea859e04ed9b4ef5c55aea95a725bc844592e9fb3f6061307166c7ddb3b",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              32,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 18,
+        "demo_id": "demo_18",
+        "source_candidate": "candidate_2301196",
+        "seed": 2301196,
+        "scene": "scenes/demo_18.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_18.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_18/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_18/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_18/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_18/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_18/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_18.json",
+        "action_count": 3791,
+        "pre_action_state_count": 3791,
+        "terminal_state_count": 1,
+        "duration_s": 189.55,
+        "trajectory_hash": "25444ffd81cc52c9b3de7c3cd5af263575a9c5c2945b7b5f78867901cee5bff2",
+        "source_action_trajectory_hash": "2eef053b17c2ea6dacd38e2d302a309984bc6a56d85a30a311aa242ed8a8dcb6",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 19,
+        "demo_id": "demo_19",
+        "source_candidate": "candidate_2301178",
+        "seed": 2301178,
+        "scene": "scenes/demo_19.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_19.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_19/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_19/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_19/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_19/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_19/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_19.json",
+        "action_count": 5572,
+        "pre_action_state_count": 5572,
+        "terminal_state_count": 1,
+        "duration_s": 278.6,
+        "trajectory_hash": "f5c08a80cb5c8219bbdc1fa059901def6edb05aec16bf8a17d35c424daff83a4",
+        "source_action_trajectory_hash": "931ddb287687940f4ce3bb8fa615157b5cc919edacfe2f709413e1c47aca8144",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 20,
+        "demo_id": "demo_20",
+        "source_candidate": "candidate_2301200",
+        "seed": 2301200,
+        "scene": "scenes/demo_20.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_20.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_20/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_20/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_20/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_20/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_20/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_20.json",
+        "action_count": 4598,
+        "pre_action_state_count": 4598,
+        "terminal_state_count": 1,
+        "duration_s": 229.9,
+        "trajectory_hash": "b7d2adbb1f45c4d2b38651dcd5641c3ce9c1227a33ad56944f00c1875cecd6d6",
+        "source_action_trajectory_hash": "df3df1cda061f3168155994c07483131bdc5e70a8560f39909794c4917be2224",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 21,
+        "demo_id": "demo_21",
+        "source_candidate": "candidate_2301221",
+        "seed": 2301221,
+        "scene": "scenes/demo_21.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_21.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_21/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_21/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_21/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_21/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_21/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_21.json",
+        "action_count": 3178,
+        "pre_action_state_count": 3178,
+        "terminal_state_count": 1,
+        "duration_s": 158.9,
+        "trajectory_hash": "83fc4f20cd679a4910eb035485ea5d0d1261180d77e5565dcb6efac5973f5aa0",
+        "source_action_trajectory_hash": "679157255853fea8541ff41ba7d5938644756c512b564cdf32b918209b0db651",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 22,
+        "demo_id": "demo_22",
+        "source_candidate": "candidate_2301247",
+        "seed": 2301247,
+        "scene": "scenes/demo_22.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_22.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_22/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_22/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_22/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_22/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_22/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_22.json",
+        "action_count": 4165,
+        "pre_action_state_count": 4165,
+        "terminal_state_count": 1,
+        "duration_s": 208.25,
+        "trajectory_hash": "7c087190e87431e68ec6a874e0826d94c50ea3ed89ec742f436e4abc7115368e",
+        "source_action_trajectory_hash": "a73debf9ac9e0ef25b6baca7000853117c78f66d53f9e5f0b4b80d526de2052a",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 23,
+        "demo_id": "demo_23",
+        "source_candidate": "candidate_2301258",
+        "seed": 2301258,
+        "scene": "scenes/demo_23.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_23.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_23/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_23/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_23/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_23/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_23/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_23.json",
+        "action_count": 4239,
+        "pre_action_state_count": 4239,
+        "terminal_state_count": 1,
+        "duration_s": 211.95,
+        "trajectory_hash": "071319d777e2a6dd33d7561cb98d97c403b40a790353bd5ee036bac1aa958454",
+        "source_action_trajectory_hash": "64a5b659f05327ad3439d14501f0fa062c7fe4052f16306c48b803bd0ac6f2d7",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              33,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 24,
+        "demo_id": "demo_24",
+        "source_candidate": "candidate_2301260",
+        "seed": 2301260,
+        "scene": "scenes/demo_24.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_24.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_24/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_24/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_24/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_24/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_24/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_24.json",
+        "action_count": 5536,
+        "pre_action_state_count": 5536,
+        "terminal_state_count": 1,
+        "duration_s": 276.8,
+        "trajectory_hash": "6c1e2f05a16ff4a73bf980a99b4132b13fd5157aae1381e51c647d8e09818c91",
+        "source_action_trajectory_hash": "e9283e2501f6bc2dd7ea4301bfe9c61650feb4d1dfc4b81d0bc40995a4e3b3fa",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 25,
+        "demo_id": "demo_25",
+        "source_candidate": "candidate_2301273",
+        "seed": 2301273,
+        "scene": "scenes/demo_25.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_25.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_25/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_25/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_25/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_25/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_25/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_25.json",
+        "action_count": 4044,
+        "pre_action_state_count": 4044,
+        "terminal_state_count": 1,
+        "duration_s": 202.2,
+        "trajectory_hash": "385c52b9a045da5e63fdec26b11b83dd0c6900fc8598c741a9853676e4841503",
+        "source_action_trajectory_hash": "530bef424a7f6ba82765908d63e193cfe9502c21253b300d5bbfad627ffa8bfd",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 26,
+        "demo_id": "demo_26",
+        "source_candidate": "candidate_2301315",
+        "seed": 2301315,
+        "scene": "scenes/demo_26.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_26.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_26/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_26/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_26/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_26/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_26/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_26.json",
+        "action_count": 2450,
+        "pre_action_state_count": 2450,
+        "terminal_state_count": 1,
+        "duration_s": 122.5,
+        "trajectory_hash": "3340ac16d2d933c02370d64b389c49e270e2043acb32f9404e556d00b175a8e2",
+        "source_action_trajectory_hash": "3caab22ee053a030e883b134fc82b9d1a7e9fea42dca3b8ab897696d54eab056",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 27,
+        "demo_id": "demo_27",
+        "source_candidate": "candidate_2301318",
+        "seed": 2301318,
+        "scene": "scenes/demo_27.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_27.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_27/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_27/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_27/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_27/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_27/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_27.json",
+        "action_count": 2836,
+        "pre_action_state_count": 2836,
+        "terminal_state_count": 1,
+        "duration_s": 141.8,
+        "trajectory_hash": "3c9ae17b792e3e6baee30dcddabacf32dc4431c01c5ff4c5de4d2aff773c0827",
+        "source_action_trajectory_hash": "47ed41a42857661813246318d687c7b3e823b8db5e9252eb26a63489a00b48a9",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 28,
+        "demo_id": "demo_28",
+        "source_candidate": "candidate_2301306",
+        "seed": 2301306,
+        "scene": "scenes/demo_28.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_28.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_28/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_28/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_28/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_28/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_28/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_28.json",
+        "action_count": 4920,
+        "pre_action_state_count": 4920,
+        "terminal_state_count": 1,
+        "duration_s": 246.0,
+        "trajectory_hash": "f4fd2370ce1135626ed54f282f1f70d8d1e8523fb2754f5e8287e2458cce8ec9",
+        "source_action_trajectory_hash": "4c07e8dc4b9deb658819cb9cad77389910278f02a7a6c8e4ea26dd37dcb2e82e",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 29,
+        "demo_id": "demo_29",
+        "source_candidate": "candidate_2301307",
+        "seed": 2301307,
+        "scene": "scenes/demo_29.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_29.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_29/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_29/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_29/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_29/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_29/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_29.json",
+        "action_count": 6095,
+        "pre_action_state_count": 6095,
+        "terminal_state_count": 1,
+        "duration_s": 304.75,
+        "trajectory_hash": "62861c2d6ef43f4fc4bada8420e24c5af987427a7c6379b50f460e38570c9a3a",
+        "source_action_trajectory_hash": "7ed2df034ba379f06f33e84397a9cab296aba98e7911eb3f41cfc2118803a58a",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -20
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 30,
+        "demo_id": "demo_30",
+        "source_candidate": "candidate_2301330",
+        "seed": 2301330,
+        "scene": "scenes/demo_30.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_30.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_30/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_30/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_30/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_30/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_30/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_30.json",
+        "action_count": 3751,
+        "pre_action_state_count": 3751,
+        "terminal_state_count": 1,
+        "duration_s": 187.55,
+        "trajectory_hash": "b4b9bb70341e8e109e1aff73eb52b844702e3e7c9e9acdb78864494628510841",
+        "source_action_trajectory_hash": "58430b1f4fd4a4248ed63b93545b9bb0c963d7c1514d24faf1c3f73fc9d6ab3f",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 31,
+        "demo_id": "demo_31",
+        "source_candidate": "candidate_2301339",
+        "seed": 2301339,
+        "scene": "scenes/demo_31.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_31.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_31/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_31/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_31/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_31/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_31/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_31.json",
+        "action_count": 3709,
+        "pre_action_state_count": 3709,
+        "terminal_state_count": 1,
+        "duration_s": 185.45,
+        "trajectory_hash": "f4f21d3404ca3f0cf9e24e158c09062048e64ec01ccb59c4f9c94fb561d50474",
+        "source_action_trajectory_hash": "1fe40daf9e4547b597e57a3d412b3db1bfb6aa15442881e637f239800f4d5935",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 32,
+        "demo_id": "demo_32",
+        "source_candidate": "candidate_2301366",
+        "seed": 2301366,
+        "scene": "scenes/demo_32.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_32.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_32/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_32/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_32/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_32/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_32/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_32.json",
+        "action_count": 3103,
+        "pre_action_state_count": 3103,
+        "terminal_state_count": 1,
+        "duration_s": 155.15,
+        "trajectory_hash": "3e1da1221c0fbf55b92c10672e8d866e2e495f9fead45adf34c7dc64c2adc045",
+        "source_action_trajectory_hash": "938e109528192b262b8c48ff2df91bc3351f8df49f0b1b6611321338f2cbf6dc",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 33,
+        "demo_id": "demo_33",
+        "source_candidate": "candidate_2301375",
+        "seed": 2301375,
+        "scene": "scenes/demo_33.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_33.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_33/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_33/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_33/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_33/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_33/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_33.json",
+        "action_count": 3681,
+        "pre_action_state_count": 3681,
+        "terminal_state_count": 1,
+        "duration_s": 184.05,
+        "trajectory_hash": "61575757efd40741a06e137efb61d31a32145157839a12edd309ebddf56371a6",
+        "source_action_trajectory_hash": "fe21927b7b0af6e20963cf57df6cb8c8375ca4c29aa7f3336a661e387dd93438",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              32,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 34,
+        "demo_id": "demo_34",
+        "source_candidate": "candidate_2301388",
+        "seed": 2301388,
+        "scene": "scenes/demo_34.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_34.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_34/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_34/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_34/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_34/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_34/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_34.json",
+        "action_count": 6057,
+        "pre_action_state_count": 6057,
+        "terminal_state_count": 1,
+        "duration_s": 302.85,
+        "trajectory_hash": "4ee257da0ca0a7a3d531ccd9cae5d305b85265f2d11c09418c7b44780446bc9d",
+        "source_action_trajectory_hash": "2e402f7b84a79ca693f05421f8b291eb61f9bdaaa7dea6e8a04ad80742745747",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              33,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 35,
+        "demo_id": "demo_35",
+        "source_candidate": "candidate_2301391",
+        "seed": 2301391,
+        "scene": "scenes/demo_35.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_35.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_35/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_35/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_35/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_35/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_35/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_35.json",
+        "action_count": 4566,
+        "pre_action_state_count": 4566,
+        "terminal_state_count": 1,
+        "duration_s": 228.3,
+        "trajectory_hash": "e5635cef2041925d5ddf57c248db834508d6c0a05bd170ca9708ce7560c358fc",
+        "source_action_trajectory_hash": "ed213bf31a81a07485877aadaf30a2bb3bf5fff1c8fe228ea54a3c0b8f1f82f7",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 36,
+        "demo_id": "demo_36",
+        "source_candidate": "candidate_2301440",
+        "seed": 2301440,
+        "scene": "scenes/demo_36.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_36.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_36/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_36/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_36/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_36/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_36/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_36.json",
+        "action_count": 3549,
+        "pre_action_state_count": 3549,
+        "terminal_state_count": 1,
+        "duration_s": 177.45,
+        "trajectory_hash": "23f6f13984485b330c8be16c759e50db5cff6bed1e75b4c0c742211f1e6bae6d",
+        "source_action_trajectory_hash": "7fe7f0f7d644436933531b4286e3e5ee191dd1093c53acd96dacf2d99df3c0b7",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              27,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 37,
+        "demo_id": "demo_37",
+        "source_candidate": "candidate_2301431",
+        "seed": 2301431,
+        "scene": "scenes/demo_37.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_37.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_37/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_37/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_37/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_37/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_37/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_37.json",
+        "action_count": 4776,
+        "pre_action_state_count": 4776,
+        "terminal_state_count": 1,
+        "duration_s": 238.8,
+        "trajectory_hash": "05185d7ffacd8df361953513c94a70b0f2a19f4e64355f0ecb47f2e434116d23",
+        "source_action_trajectory_hash": "044801847198bf27a3c750c849124b62155d0c3164c2726a4f1651a4b883c49a",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 38,
+        "demo_id": "demo_38",
+        "source_candidate": "candidate_2301448",
+        "seed": 2301448,
+        "scene": "scenes/demo_38.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_38.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_38/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_38/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_38/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_38/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_38/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_38.json",
+        "action_count": 5226,
+        "pre_action_state_count": 5226,
+        "terminal_state_count": 1,
+        "duration_s": 261.3,
+        "trajectory_hash": "51002093589addd92afdda956e2dbe079c1d2cf96d6a642d5266bd774e33b7ab",
+        "source_action_trajectory_hash": "7fd5f024e30f9d792e175d5f7716cd554fc608445e9afc417593d81415321b67",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              32,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 39,
+        "demo_id": "demo_39",
+        "source_candidate": "candidate_2301457",
+        "seed": 2301457,
+        "scene": "scenes/demo_39.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_39.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_39/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_39/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_39/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_39/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_39/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_39.json",
+        "action_count": 3240,
+        "pre_action_state_count": 3240,
+        "terminal_state_count": 1,
+        "duration_s": 162.0,
+        "trajectory_hash": "9aaab57bd99c4c59559a31adb2efec13c670850b1c805e29c4b6b6d109cefd57",
+        "source_action_trajectory_hash": "1e0eaa01be53b78de030134c5a56be39d50002f2a3e01480c5b6f7829b004abb",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 40,
+        "demo_id": "demo_40",
+        "source_candidate": "candidate_2301482",
+        "seed": 2301482,
+        "scene": "scenes/demo_40.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_40.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_40/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_40/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_40/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_40/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_40/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_40.json",
+        "action_count": 4604,
+        "pre_action_state_count": 4604,
+        "terminal_state_count": 1,
+        "duration_s": 230.2,
+        "trajectory_hash": "68c343f1c1b8438f2263e038e58d59f5e85f41fb15a0353a578f1c8f9b005aab",
+        "source_action_trajectory_hash": "b3e3e0b86b2b187fc3970c6ef17d0728b96fe0a9c405364f0d5b362d069d5994",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 41,
+        "demo_id": "demo_41",
+        "source_candidate": "candidate_2301533",
+        "seed": 2301533,
+        "scene": "scenes/demo_41.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_41.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_41/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_41/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_41/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_41/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_41/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_41.json",
+        "action_count": 5028,
+        "pre_action_state_count": 5028,
+        "terminal_state_count": 1,
+        "duration_s": 251.4,
+        "trajectory_hash": "9e1fdc5748f0606f338bacc22859d2220770c7b56bb066102850dbcab797c55d",
+        "source_action_trajectory_hash": "058eb3eca704b07af14b1076c76b103593e0c2a7201331e375641cf7bcf6682f",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 42,
+        "demo_id": "demo_42",
+        "source_candidate": "candidate_2301558",
+        "seed": 2301558,
+        "scene": "scenes/demo_42.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_42.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_42/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_42/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_42/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_42/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_42/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_42.json",
+        "action_count": 2962,
+        "pre_action_state_count": 2962,
+        "terminal_state_count": 1,
+        "duration_s": 148.1,
+        "trajectory_hash": "e9da10ac5ac4c95ee110e93055e26df916bde76fdd2b8ec692ac46fd8b6a178e",
+        "source_action_trajectory_hash": "f0cbd8e957ffe42420daadc8a72475619429ae885d5a9ed274aafa4311aeec2d",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 43,
+        "demo_id": "demo_43",
+        "source_candidate": "candidate_2301560",
+        "seed": 2301560,
+        "scene": "scenes/demo_43.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_43.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_43/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_43/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_43/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_43/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_43/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_43.json",
+        "action_count": 3559,
+        "pre_action_state_count": 3559,
+        "terminal_state_count": 1,
+        "duration_s": 177.95,
+        "trajectory_hash": "cdad87a148417601d3ae694c3f16fe1bc231c5d0b5021abcaba2a82caf232c19",
+        "source_action_trajectory_hash": "78db6491112c3d833304e904d5ae2c78db0967ffb164cff9c17d8950c044de5d",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 44,
+        "demo_id": "demo_44",
+        "source_candidate": "candidate_2301566",
+        "seed": 2301566,
+        "scene": "scenes/demo_44.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_44.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_44/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_44/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_44/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_44/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_44/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_44.json",
+        "action_count": 3291,
+        "pre_action_state_count": 3291,
+        "terminal_state_count": 1,
+        "duration_s": 164.55,
+        "trajectory_hash": "3bc15540687d876fbc1ac385a6f1a2d21324211a28c340ad1e4b98e70a726df9",
+        "source_action_trajectory_hash": "2bf20bb39e7b18bf3fd3c5bc31c91e9899a1ca0ff0b03a2b32c392aeebcd998c",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 45,
+        "demo_id": "demo_45",
+        "source_candidate": "candidate_2301564",
+        "seed": 2301564,
+        "scene": "scenes/demo_45.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_45.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_45/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_45/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_45/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_45/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_45/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_45.json",
+        "action_count": 3477,
+        "pre_action_state_count": 3477,
+        "terminal_state_count": 1,
+        "duration_s": 173.85,
+        "trajectory_hash": "609bf2c2616ccb4cf3455821054aa8e2d9bf5e635784eade7f82ed8c89b167c7",
+        "source_action_trajectory_hash": "f8bad0030069f1ab1ef153471e85e520161c514d3d94233121b780b56de23005",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ],
+            [
+              26,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 46,
+        "demo_id": "demo_46",
+        "source_candidate": "candidate_2301590",
+        "seed": 2301590,
+        "scene": "scenes/demo_46.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_46.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_46/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_46/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_46/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_46/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_46/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_46.json",
+        "action_count": 3171,
+        "pre_action_state_count": 3171,
+        "terminal_state_count": 1,
+        "duration_s": 158.55,
+        "trajectory_hash": "761445a9a55cac196fce482b0d2c61c80164c8a6b83557badf1e477d7ce0b4bf",
+        "source_action_trajectory_hash": "28390736bed4ff875e3b5227b5ace1bb14bbbd8d7b0486f7b41cad9255fc0c5b",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 47,
+        "demo_id": "demo_47",
+        "source_candidate": "candidate_2301594",
+        "seed": 2301594,
+        "scene": "scenes/demo_47.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_47.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_47/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_47/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_47/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_47/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_47/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_47.json",
+        "action_count": 4855,
+        "pre_action_state_count": 4855,
+        "terminal_state_count": 1,
+        "duration_s": 242.75,
+        "trajectory_hash": "54659109a2e9845755381795de9b857f48076d30552a76e2bf8e10b5c2d185e6",
+        "source_action_trajectory_hash": "494d53ce45d1e118f0f6cd1f40589c198499ba46f136f7dd57573b00169aabc7",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -21
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 48,
+        "demo_id": "demo_48",
+        "source_candidate": "candidate_2301608",
+        "seed": 2301608,
+        "scene": "scenes/demo_48.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_48.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_48/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_48/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_48/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_48/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_48/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_48.json",
+        "action_count": 4676,
+        "pre_action_state_count": 4676,
+        "terminal_state_count": 1,
+        "duration_s": 233.8,
+        "trajectory_hash": "43365bd5519858740a36dc8f70f873275d30c33ec7e7e2d0500eb82c4c029ca8",
+        "source_action_trajectory_hash": "5c13cc492493d18d9f78145aece2ff0771cd20c94c540c8b6b270651acd659d0",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 49,
+        "demo_id": "demo_49",
+        "source_candidate": "candidate_2301614",
+        "seed": 2301614,
+        "scene": "scenes/demo_49.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_49.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_49/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_49/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_49/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_49/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_49/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_49.json",
+        "action_count": 4534,
+        "pre_action_state_count": 4534,
+        "terminal_state_count": 1,
+        "duration_s": 226.7,
+        "trajectory_hash": "91b4c7f07274d01376b3bc58ffeade5db4e3165cf9a9b8298375fb19516e4473",
+        "source_action_trajectory_hash": "dc938ba8249469fdaa0c14c4f1836f371d1c6db882a297dca6a9ab20967fdb09",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              20,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              20,
+              -18
+            ]
+          ]
+        }
+      },
+      {
+        "index": 50,
+        "demo_id": "demo_50",
+        "source_candidate": "candidate_2301635",
+        "seed": 2301635,
+        "scene": "scenes/demo_50.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_50.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_50/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_50/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_50/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_50/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_50/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_50.json",
+        "action_count": 4153,
+        "pre_action_state_count": 4153,
+        "terminal_state_count": 1,
+        "duration_s": 207.65,
+        "trajectory_hash": "8c55b109531123b48ceea3ed46bf62a4d465d3dd7d9806f7e47841e6cfe817e4",
+        "source_action_trajectory_hash": "c53d9efed05d4429ba1c04cd5ee7e82abb353c85864cd0a241e80ab10070161c",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              27,
+              -18
+            ],
+            [
+              33,
+              -18
+            ]
+          ]
+        }
+      }
+    ],
+    "assets": {
+      "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5.png": {
+        "sha256": "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5",
+        "bytes": 73373,
+        "original_name": "light-gray-floor-tile.png"
+      },
+      "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402.png": {
+        "sha256": "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402",
+        "bytes": 1442030,
+        "original_name": "ceramic.png"
+      },
+      "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5.png": {
+        "sha256": "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5",
+        "bytes": 275192,
+        "original_name": "steel-brushed.png"
+      },
+      "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191.png": {
+        "sha256": "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191",
+        "bytes": 516639,
+        "original_name": "light-gray-plaster.png"
+      },
+      "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa.stl": {
+        "sha256": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+        "bytes": 10084,
+        "original_name": "link0.stl"
+      },
+      "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603.stl": {
+        "sha256": "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603",
+        "bytes": 625884,
+        "original_name": "link1.stl"
+      },
+      "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039.stl": {
+        "sha256": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+        "bytes": 15084,
+        "original_name": "link2.stl"
+      },
+      "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1.stl": {
+        "sha256": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+        "bytes": 15084,
+        "original_name": "link3.stl"
+      },
+      "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d.stl": {
+        "sha256": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+        "bytes": 15084,
+        "original_name": "link4.stl"
+      },
+      "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a.stl": {
+        "sha256": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a",
+        "bytes": 15084,
+        "original_name": "link5.stl"
+      },
+      "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77.stl": {
+        "sha256": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+        "bytes": 10084,
+        "original_name": "link6.stl"
+      },
+      "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c.stl": {
+        "sha256": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+        "bytes": 10084,
+        "original_name": "link7.stl"
+      },
+      "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c.obj": {
+        "sha256": "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c",
+        "bytes": 358725,
+        "original_name": "link0_vis_0.obj"
+      },
+      "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2.obj": {
+        "sha256": "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2",
+        "bytes": 122052,
+        "original_name": "link0_vis_1.obj"
+      },
+      "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766.obj": {
+        "sha256": "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766",
+        "bytes": 731627,
+        "original_name": "link0_vis_2.obj"
+      },
+      "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28.obj": {
+        "sha256": "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28",
+        "bytes": 58037,
+        "original_name": "link0_vis_3.obj"
+      },
+      "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d.obj": {
+        "sha256": "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d",
+        "bytes": 256094,
+        "original_name": "link0_vis_4.obj"
+      },
+      "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3.obj": {
+        "sha256": "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3",
+        "bytes": 21416,
+        "original_name": "link0_vis_5.obj"
+      },
+      "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e.obj": {
+        "sha256": "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e",
+        "bytes": 4495,
+        "original_name": "link0_vis_6.obj"
+      },
+      "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f.obj": {
+        "sha256": "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f",
+        "bytes": 34000,
+        "original_name": "link0_vis_7.obj"
+      },
+      "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d.obj": {
+        "sha256": "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d",
+        "bytes": 3621712,
+        "original_name": "link0_vis_8.obj"
+      },
+      "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2.obj": {
+        "sha256": "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2",
+        "bytes": 125294,
+        "original_name": "link0_vis_9.obj"
+      },
+      "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3.obj": {
+        "sha256": "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3",
+        "bytes": 407944,
+        "original_name": "link0_vis_10.obj"
+      },
+      "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5.obj": {
+        "sha256": "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5",
+        "bytes": 24799,
+        "original_name": "link0_vis_11.obj"
+      },
+      "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d.obj": {
+        "sha256": "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d",
+        "bytes": 3676668,
+        "original_name": "link1_vis.obj"
+      },
+      "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd.obj": {
+        "sha256": "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd",
+        "bytes": 3713545,
+        "original_name": "link2_vis.obj"
+      },
+      "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b.obj": {
+        "sha256": "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b",
+        "bytes": 3499294,
+        "original_name": "link3_vis_0.obj"
+      },
+      "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97.obj": {
+        "sha256": "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97",
+        "bytes": 81340,
+        "original_name": "link3_vis_1.obj"
+      },
+      "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9.obj": {
+        "sha256": "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9",
+        "bytes": 98021,
+        "original_name": "link3_vis_2.obj"
+      },
+      "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483.obj": {
+        "sha256": "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483",
+        "bytes": 571618,
+        "original_name": "link3_vis_3.obj"
+      },
+      "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9.obj": {
+        "sha256": "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9",
+        "bytes": 99644,
+        "original_name": "link4_vis_0.obj"
+      },
+      "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2.obj": {
+        "sha256": "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2",
+        "bytes": 3608854,
+        "original_name": "link4_vis_1.obj"
+      },
+      "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94.obj": {
+        "sha256": "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94",
+        "bytes": 566926,
+        "original_name": "link4_vis_2.obj"
+      },
+      "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992.obj": {
+        "sha256": "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992",
+        "bytes": 80397,
+        "original_name": "link4_vis_3.obj"
+      },
+      "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d.obj": {
+        "sha256": "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d",
+        "bytes": 907061,
+        "original_name": "link5_vis_0.obj"
+      },
+      "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876.obj": {
+        "sha256": "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876",
+        "bytes": 45788,
+        "original_name": "link5_vis_1.obj"
+      },
+      "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49.obj": {
+        "sha256": "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49",
+        "bytes": 4535777,
+        "original_name": "link5_vis_2.obj"
+      },
+      "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0.obj": {
+        "sha256": "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0",
+        "bytes": 181786,
+        "original_name": "link6_vis_0.obj"
+      },
+      "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590.obj": {
+        "sha256": "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590",
+        "bytes": 23299,
+        "original_name": "link6_vis_1.obj"
+      },
+      "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf.obj": {
+        "sha256": "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf",
+        "bytes": 10246,
+        "original_name": "link6_vis_2.obj"
+      },
+      "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211.obj": {
+        "sha256": "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211",
+        "bytes": 15976,
+        "original_name": "link6_vis_3.obj"
+      },
+      "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1.obj": {
+        "sha256": "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1",
+        "bytes": 18377,
+        "original_name": "link6_vis_4.obj"
+      },
+      "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de.obj": {
+        "sha256": "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de",
+        "bytes": 15690,
+        "original_name": "link6_vis_5.obj"
+      },
+      "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce.obj": {
+        "sha256": "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce",
+        "bytes": 16884,
+        "original_name": "link6_vis_6.obj"
+      },
+      "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51.obj": {
+        "sha256": "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51",
+        "bytes": 2464,
+        "original_name": "link6_vis_7.obj"
+      },
+      "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f.obj": {
+        "sha256": "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f",
+        "bytes": 6323,
+        "original_name": "link6_vis_8.obj"
+      },
+      "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc.obj": {
+        "sha256": "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc",
+        "bytes": 16367,
+        "original_name": "link6_vis_9.obj"
+      },
+      "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757.obj": {
+        "sha256": "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757",
+        "bytes": 462054,
+        "original_name": "link6_vis_10.obj"
+      },
+      "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb.obj": {
+        "sha256": "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb",
+        "bytes": 30999,
+        "original_name": "link6_vis_11.obj"
+      },
+      "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907.obj": {
+        "sha256": "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907",
+        "bytes": 4214,
+        "original_name": "link6_vis_12.obj"
+      },
+      "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554.obj": {
+        "sha256": "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554",
+        "bytes": 4327,
+        "original_name": "link6_vis_13.obj"
+      },
+      "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14.obj": {
+        "sha256": "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14",
+        "bytes": 533553,
+        "original_name": "link6_vis_14.obj"
+      },
+      "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc.obj": {
+        "sha256": "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc",
+        "bytes": 819438,
+        "original_name": "link6_vis_15.obj"
+      },
+      "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58.obj": {
+        "sha256": "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58",
+        "bytes": 4284801,
+        "original_name": "link6_vis_16.obj"
+      },
+      "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac.obj": {
+        "sha256": "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac",
+        "bytes": 1831721,
+        "original_name": "link7_vis_0.obj"
+      },
+      "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116.obj": {
+        "sha256": "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116",
+        "bytes": 162840,
+        "original_name": "link7_vis_1.obj"
+      },
+      "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671.obj": {
+        "sha256": "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671",
+        "bytes": 280928,
+        "original_name": "link7_vis_2.obj"
+      },
+      "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b.obj": {
+        "sha256": "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b",
+        "bytes": 164977,
+        "original_name": "link7_vis_3.obj"
+      },
+      "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59.obj": {
+        "sha256": "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59",
+        "bytes": 114146,
+        "original_name": "link7_vis_4.obj"
+      },
+      "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d.obj": {
+        "sha256": "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d",
+        "bytes": 304295,
+        "original_name": "link7_vis_5.obj"
+      },
+      "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b.obj": {
+        "sha256": "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b",
+        "bytes": 133885,
+        "original_name": "link7_vis_6.obj"
+      },
+      "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229.obj": {
+        "sha256": "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229",
+        "bytes": 1058189,
+        "original_name": "link7_vis_7.obj"
+      },
+      "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed.stl": {
+        "sha256": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed",
+        "bytes": 10084,
+        "original_name": "hand.stl"
+      },
+      "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1.stl": {
+        "sha256": "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1",
+        "bytes": 353984,
+        "original_name": "hand_vis.stl"
+      },
+      "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8.stl": {
+        "sha256": "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8",
+        "bytes": 1684,
+        "original_name": "finger.stl"
+      },
+      "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4.stl": {
+        "sha256": "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4",
+        "bytes": 31284,
+        "original_name": "finger_vis.stl"
+      },
+      "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27.stl": {
+        "sha256": "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27",
+        "bytes": 2884,
+        "original_name": "finger_longer.stl"
+      },
+      "9f860c053b15b8ce70eee7c64da369894eaaf2be872ab24a8f7c0d9014ea3358.png": {
+        "sha256": "9f860c053b15b8ce70eee7c64da369894eaaf2be872ab24a8f7c0d9014ea3358",
+        "bytes": 9667,
+        "original_name": "lid_mint.png"
+      },
+      "723b7bbf91c8a761d48d88eac7d478ca426329aa778990e580dd0790301bb9b3.png": {
+        "sha256": "723b7bbf91c8a761d48d88eac7d478ca426329aa778990e580dd0790301bb9b3",
+        "bytes": 9644,
+        "original_name": "lid_rose.png"
+      },
+      "c9bc148f46f12b0e770a7a70e4ef27f9cd93605b5fcec13383e28624d65c5c6a.png": {
+        "sha256": "c9bc148f46f12b0e770a7a70e4ef27f9cd93605b5fcec13383e28624d65c5c6a",
+        "bytes": 9679,
+        "original_name": "lid_blue.png"
+      }
+    },
+    "automatic_qa": "PASS",
+    "delivery_validation": "PASS",
+    "validated_at_epoch": 1793290831.1172855,
+    "upload_preview": {
+      "folder": "videos",
+      "count": 5,
+      "selection": "Five distinct episodes from the existing 50-episode accepted batch; combined camera views",
+      "videos": [
+        {
+          "demo_id": "demo_1",
+          "path": "videos/demo_1.mp4",
+          "sha256": "152cab3b9a22d22510cadb6118b770b3711df96b6c916409b69f075ab32e1d11"
+        },
+        {
+          "demo_id": "demo_13",
+          "path": "videos/demo_13.mp4",
+          "sha256": "a2498a9cd37a6688046a041887f9bc71809df1f27bfe79514e27be2ca7f15f81"
+        },
+        {
+          "demo_id": "demo_25",
+          "path": "videos/demo_25.mp4",
+          "sha256": "edf5b4c522ed19ef15002ce09fb0e6030edb473aa9b43ffdbec865393dc23b1e"
+        },
+        {
+          "demo_id": "demo_37",
+          "path": "videos/demo_37.mp4",
+          "sha256": "904970f10ade521bf5a1034876aca962fb9c3e095bc6053df66b191a88460ab0"
+        },
+        {
+          "demo_id": "demo_50",
+          "path": "videos/demo_50.mp4",
+          "sha256": "dfde97dce75ce404f125b31cd33a1b323b29bbd775661d249dd4f501fc6b0e9c"
+        }
+      ],
+      "evidence": "provenance/upload_video_selection_20261102.json",
+      "full_training_image_streams_included": false
+    }
+  },
+  "export_observation_state": "18 robot joint/finger positions; original policy proprio is preserved separately as observation.source_proprio",
+  "policy_permission": "Archival conversion does not expand benchmark policy permissions. Use the original whitelist/proprio/image sampling for the original benchmark. Five-camera joint-state training is a separately declared observation track.",
+  "source_hdf5": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/03_branch/task23_candy_packing/data/successes.hdf5",
+  "omitted_from_lerobot": "Full simulation state, particles, contacts, monitor internals and auxiliary grip requests remain in the original portable source package; this package is not a simulator replay replacement.",
+  "source_replay_entrypoint": "replay.py in original source package",
+  "original_package": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/03_branch/task23_candy_packing"
+}

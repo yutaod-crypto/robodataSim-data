@@ -1,0 +1,296 @@
+{
+  "format": "LeRobot v3.0; reference lerobot 0.4.4",
+  "reference_repository": "yutaod-crypto/robodataSim-data",
+  "reference_commit": "852444b2fb65cc7158a7f479c66f45c639dcc8de",
+  "source_hdf5": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/03_branch/task23_candy_packing/data/successes.hdf5",
+  "source_hdf5_sha256": "45def7c484e63a3439bec1b1ab7220c3ad34dbf61bd93c7c1693a6f5a4dd8330",
+  "source_manifest_sha256": "891ced18e748fa3740c19f1e20e51fa07cb41fbb22b7abb84e1ef2747125c4df",
+  "camera_mapping": {
+    "overview_five": "overview",
+    "robot0_eye_in_hand": "robot0_eye_in_hand",
+    "wrist_lower": "robot0_wrist_lower",
+    "robot0_wrist_lower": "robot0_wrist_lower",
+    "robot1_eye_in_hand": "robot1_eye_in_hand",
+    "robot1_wrist_lower": "robot1_wrist_lower"
+  },
+  "observation_alignment": "pre-action",
+  "numeric_conversion": "float32 cast, original order; timestamps normalized to episode origin",
+  "source_proprio_preserved": true,
+  "image_statistics": "16 uniformly spaced frames per episode/camera including boundaries; area resize to160x120; RGB normalized0..1; exact 256-bin quantiles of sampled pixels; count=sampled frames",
+  "numeric_statistics": "all exported rows; float64 population moments; exact numpy quantiles",
+  "video_conversion": "19 tasks byte-identical copies; cake15Hz held causally at60Hz, H264 CRF18",
+  "new_behavior_or_physics_generation": false,
+  "episodes": [
+    {
+      "episode_index": 0,
+      "source_demo": "demo_1",
+      "frames": 4254,
+      "source_state_key": "privileged/states",
+      "source_proprio_key": "obs/proprio",
+      "qpos_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "qvel_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "nq": 235,
+      "nv": 204,
+      "source_scene": "scenes/demo_1.xml",
+      "source_scene_sha256": "03083305f8b8e09b7304a4f37fd85515b7619a056583f905fdfc77570a179b97",
+      "source_timestamp_origin": 0.0,
+      "source_state_time_origin": 0.0,
+      "action_sha256_float32": "b6f754c69a83e7b897eb5445236de7831ee4fd9c2ff20c2b644b0002a6482a4f",
+      "source_episode": {
+        "index": 1,
+        "demo_id": "demo_1",
+        "source_candidate": "candidate_231001r20",
+        "seed": 231001,
+        "scene": "scenes/demo_1.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/videos/demo_1.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_1.json",
+        "action_count": 4254,
+        "pre_action_state_count": 4254,
+        "terminal_state_count": 1,
+        "duration_s": 212.7,
+        "trajectory_hash": "4ba3178925384b02d53c805dc283b466ab26b3a7d1059055269a8dafbeb8ae57",
+        "source_action_trajectory_hash": "6c0016e99cecfa73725bc91efaeac2d1609425762d89476eb604750d1a8ff84b",
+        "source_hash_contract": "18D requested joint targets",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "executed_scoop_lane_and_endpoint_sequence_cm",
+          "values": [
+            [
+              27,
+              -23
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              33,
+              -18
+            ],
+            [
+              26,
+              -18
+            ],
+            [
+              32,
+              -18
+            ],
+            [
+              21,
+              -18
+            ]
+          ]
+        }
+      },
+      "source_evidence": [
+        "conditions/demo_1.json",
+        "provenance/demo_1_video_qa.json",
+        "provenance/demo_1_acceptance_qa.json"
+      ],
+      "videos": {
+        "overview": {
+          "source": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/overview_five.mp4",
+          "source_sha256": "eacab21f666f1fee8193912a5b649c042cb4095c7dba6a0cb3ff99077584a9b2",
+          "sha256": "eacab21f666f1fee8193912a5b649c042cb4095c7dba6a0cb3ff99077584a9b2",
+          "bytes": 4651897,
+          "frames": 4254,
+          "capture_fps": 20.0,
+          "stored_fps": 20,
+          "codec": "h264",
+          "pix_fmt": "yuv420p",
+          "sampled_indices": [
+            0,
+            284,
+            567,
+            851,
+            1134,
+            1418,
+            1701,
+            1985,
+            2268,
+            2552,
+            2835,
+            3119,
+            3402,
+            3686,
+            3969,
+            4253
+          ],
+          "source_frames": 4254
+        },
+        "robot0_eye_in_hand": {
+          "source": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot0_eye_in_hand.mp4",
+          "source_sha256": "3deb60cdddf1f41b7ffb184170f5f272823a8f9662cbf94cac700e71064370d6",
+          "sha256": "3deb60cdddf1f41b7ffb184170f5f272823a8f9662cbf94cac700e71064370d6",
+          "bytes": 11555304,
+          "frames": 4254,
+          "capture_fps": 20.0,
+          "stored_fps": 20,
+          "codec": "h264",
+          "pix_fmt": "yuv420p",
+          "sampled_indices": [
+            0,
+            284,
+            567,
+            851,
+            1134,
+            1418,
+            1701,
+            1985,
+            2268,
+            2552,
+            2835,
+            3119,
+            3402,
+            3686,
+            3969,
+            4253
+          ],
+          "source_frames": 4254
+        },
+        "robot0_wrist_lower": {
+          "source": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/wrist_lower.mp4",
+          "source_sha256": "31886793c0357fd9fc3a7ae6ef4c71b655e8f74ff7b2a7e2042b9760b919f302",
+          "sha256": "31886793c0357fd9fc3a7ae6ef4c71b655e8f74ff7b2a7e2042b9760b919f302",
+          "bytes": 12745569,
+          "frames": 4254,
+          "capture_fps": 20.0,
+          "stored_fps": 20,
+          "codec": "h264",
+          "pix_fmt": "yuv420p",
+          "sampled_indices": [
+            0,
+            284,
+            567,
+            851,
+            1134,
+            1418,
+            1701,
+            1985,
+            2268,
+            2552,
+            2835,
+            3119,
+            3402,
+            3686,
+            3969,
+            4253
+          ],
+          "source_frames": 4254
+        },
+        "robot1_eye_in_hand": {
+          "source": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot1_eye_in_hand.mp4",
+          "source_sha256": "921f8401f2839f9a824b35e892d8002b60bdb8191dc042f964f7f0470fedde4f",
+          "sha256": "921f8401f2839f9a824b35e892d8002b60bdb8191dc042f964f7f0470fedde4f",
+          "bytes": 3790868,
+          "frames": 4254,
+          "capture_fps": 20.0,
+          "stored_fps": 20,
+          "codec": "h264",
+          "pix_fmt": "yuv420p",
+          "sampled_indices": [
+            0,
+            284,
+            567,
+            851,
+            1134,
+            1418,
+            1701,
+            1985,
+            2268,
+            2552,
+            2835,
+            3119,
+            3402,
+            3686,
+            3969,
+            4253
+          ],
+          "source_frames": 4254
+        },
+        "robot1_wrist_lower": {
+          "source": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030_videos/03_recovery/23.candy_boxing/data/images/demo_1/robot1_wrist_lower.mp4",
+          "source_sha256": "f14108a8a216424631c6d27cca6e54e959f56a1cc364498c545de7825b199905",
+          "sha256": "f14108a8a216424631c6d27cca6e54e959f56a1cc364498c545de7825b199905",
+          "bytes": 4818810,
+          "frames": 4254,
+          "capture_fps": 20.0,
+          "stored_fps": 20,
+          "codec": "h264",
+          "pix_fmt": "yuv420p",
+          "sampled_indices": [
+            0,
+            284,
+            567,
+            851,
+            1134,
+            1418,
+            1701,
+            1985,
+            2268,
+            2552,
+            2835,
+            3119,
+            3402,
+            3686,
+            3969,
+            4253
+          ],
+          "source_frames": 4254
+        }
+      }
+    }
+  ],
+  "source_collection_episodes": 50,
+  "selection": "One complete source episode selected for the initial GitHub upload; the full local 50-episode collection is retained separately.",
+  "exported_episodes": 1
+}

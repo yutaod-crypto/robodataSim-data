@@ -1,0 +1,1623 @@
+{
+  "source_manifest": {
+    "task_name": "picture_frame",
+    "task_name_en": "Dual-arm wooden picture-frame replacement and upright display",
+    "arm_type": "Dual_Arm",
+    "demo_count": 50,
+    "dataset": "data/successes.hdf5",
+    "status": "DELIVERY_READY",
+    "control_freq": 20,
+    "mujoco_version": "3.9.0",
+    "robosuite_version": "1.5.2",
+    "asset_mode": "procedural_rigid_household_CAD",
+    "total_steps": 188206,
+    "diagnostic_human_review_count": 1,
+    "human_review_count": 0,
+    "human_review_status": "User approved the category review and revised diagnostics on 2026-10-28. New episodes receive automatic QA and assistant representative-frame review; not individually user-reviewed.",
+    "diagnostic_baseline": "picture_frame_alternate_v3_20261023",
+    "action_contract": "18D absolute joint/finger position actuator targets; SI radians/metres; ordered exactly as action_actuators",
+    "action_actuators": [
+      "robot0_torq_j1",
+      "robot0_torq_j2",
+      "robot0_torq_j3",
+      "robot0_torq_j4",
+      "robot0_torq_j5",
+      "robot0_torq_j6",
+      "robot0_torq_j7",
+      "gripper0_right_gripper_finger_joint1",
+      "gripper0_right_gripper_finger_joint2",
+      "robot1_torq_j1",
+      "robot1_torq_j2",
+      "robot1_torq_j3",
+      "robot1_torq_j4",
+      "robot1_torq_j5",
+      "robot1_torq_j6",
+      "robot1_torq_j7",
+      "gripper1_right_gripper_finger_joint1",
+      "gripper1_right_gripper_finger_joint2"
+    ],
+    "proprio_contract": "32D: robot0 then robot1, each 7 joint positions, EEF xyz, xyzw quaternion, 2 finger positions",
+    "state_contract": "T pre-action [time,qpos,qvel,act], separate terminal state and full initial integration state for continuous replay",
+    "review_video_contract": "1920x720,20fps,1x,no overlays; central960x720,four wrist480x360",
+    "image_contract": "five independent480x360 20Hz H.264 streams from synchronized raw panels; central area-resized before encoding",
+    "policy_observation_whitelist": [
+      "obs/proprio",
+      "obs/images/robot1_eye_in_hand",
+      "obs/images/robot1_wrist_lower",
+      "obs/images/overview_five",
+      "obs/images/robot0_eye_in_hand",
+      "obs/images/wrist_lower"
+    ],
+    "privileged_data": [
+      "privileged",
+      "conditions",
+      "provenance"
+    ],
+    "variation": "four new-tile initial xy placements vary within 7 mm; approved phase/role sequence unchanged",
+    "local_motion_repairs": [
+      "Raised rear slot ribs retain rigid prints inside their assigned cavities; front mullions and photo layout unchanged.",
+      "First-row new-picture approach clears the arm bases inside the same operation; phase order and support roles unchanged."
+    ],
+    "limitations": [
+      "Synthetic household CAD; no real-object scans or hardware feasibility certification.",
+      "Rigid bodies, compliant MuJoCo contact and joint position control; all manipulated objects move through physics, no grasp welds.",
+      "Rigid wooden tiles with printed photograph textures; passive retaining tabs and leg; no fabric, paper or fluid.",
+      "Scripted reference trajectories, not a trained-policy success rate."
+    ],
+    "episodes": [
+      {
+        "index": 1,
+        "demo_id": "demo_1",
+        "seed": 1001,
+        "scene": "scenes/demo_1.xml",
+        "condition": "conditions/demo_1.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_1.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_1/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_1/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_1/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_1/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_1/wrist_lower.mp4"
+        },
+        "action_count": 3767,
+        "duration_s": 188.35,
+        "trajectory_hash": "74a501e3acb3bcb820eecec550e8782cd73250cee41bacbd599914a56ddf1146",
+        "initial_state_hash": "3696824069c19ce2fdd3a07cd957e44d6d14a27910080a9e30a70e2fc3431fcd",
+        "video_sha256": "cfaca0249363f5d5f027994126d6a5d1df24f3736e749e22b5328ddc0f2b51b6",
+        "human_reviewed": false,
+        "source_candidate": 1001,
+        "qa": "provenance/demo_1/acceptance_qa.json",
+        "video_qa": "provenance/demo_1/video_qa.json"
+      },
+      {
+        "index": 2,
+        "demo_id": "demo_2",
+        "seed": 1002,
+        "scene": "scenes/demo_2.xml",
+        "condition": "conditions/demo_2.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_2.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_2/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_2/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_2/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_2/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_2/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "3df85c60de4a3964ff926cc4cee5f5314fc1e3c06ca7385dec8c812cf63b05e4",
+        "initial_state_hash": "2c7d1432326bb9453712bbad00bd15b0ee1ae6b76438bebae84066ea344f113a",
+        "video_sha256": "be4530172a5197848296637067ac22e26f110d666b2a109a438b6c0e4919313b",
+        "human_reviewed": false,
+        "source_candidate": 1002,
+        "qa": "provenance/demo_2/acceptance_qa.json",
+        "video_qa": "provenance/demo_2/video_qa.json"
+      },
+      {
+        "index": 3,
+        "demo_id": "demo_3",
+        "seed": 1003,
+        "scene": "scenes/demo_3.xml",
+        "condition": "conditions/demo_3.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_3.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_3/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_3/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_3/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_3/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_3/wrist_lower.mp4"
+        },
+        "action_count": 3765,
+        "duration_s": 188.25,
+        "trajectory_hash": "dff31dba2c20f2e881da9ecfc1e4931ce11cf00fe1e487bab7020dfa189b3369",
+        "initial_state_hash": "b98140b6d113d4ba6b7bbaaac604f7619d0ff5edd0d070b08b0c72bd999959d8",
+        "video_sha256": "d27754e1f94671dd59e899fe12b33b47bbbcd03e9226fcb7578caa9eab95a08f",
+        "human_reviewed": false,
+        "source_candidate": 1003,
+        "qa": "provenance/demo_3/acceptance_qa.json",
+        "video_qa": "provenance/demo_3/video_qa.json"
+      },
+      {
+        "index": 4,
+        "demo_id": "demo_4",
+        "seed": 1005,
+        "scene": "scenes/demo_4.xml",
+        "condition": "conditions/demo_4.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_4.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_4/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_4/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_4/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_4/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_4/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "bb0c6c7323b853455a51c85ff11eb98b696be358c9e47d211393a05945025643",
+        "initial_state_hash": "c0e7002b637d1917ccb05582559c05a029e060ac59608f0631e536c80ab26d65",
+        "video_sha256": "c05a951cf0a0b38d891fbe813bdaf9192221a1ee320abcaebebd38463162fd39",
+        "human_reviewed": false,
+        "source_candidate": 1005,
+        "qa": "provenance/demo_4/acceptance_qa.json",
+        "video_qa": "provenance/demo_4/video_qa.json"
+      },
+      {
+        "index": 5,
+        "demo_id": "demo_5",
+        "seed": 1006,
+        "scene": "scenes/demo_5.xml",
+        "condition": "conditions/demo_5.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_5.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_5/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_5/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_5/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_5/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_5/wrist_lower.mp4"
+        },
+        "action_count": 3762,
+        "duration_s": 188.1,
+        "trajectory_hash": "1c4a39d1677cea58898ff8bc1b62d4791489745347729d4f446873651bb5b0c6",
+        "initial_state_hash": "fa073b5a5d0b4bd0be1bc552f3926aa0e3bdc5181275c33caf21436da27cf0ab",
+        "video_sha256": "b2ae9dcfdcf2a5bf75e3c2ef3347655197ae8e1ab790eb5ec0376f67eefc5479",
+        "human_reviewed": false,
+        "source_candidate": 1006,
+        "qa": "provenance/demo_5/acceptance_qa.json",
+        "video_qa": "provenance/demo_5/video_qa.json"
+      },
+      {
+        "index": 6,
+        "demo_id": "demo_6",
+        "seed": 1007,
+        "scene": "scenes/demo_6.xml",
+        "condition": "conditions/demo_6.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_6.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_6/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_6/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_6/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_6/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_6/wrist_lower.mp4"
+        },
+        "action_count": 3766,
+        "duration_s": 188.3,
+        "trajectory_hash": "d1f877615e17e23ddddfcc9704f3e591e745b499627a258ce2be1b466a84beae",
+        "initial_state_hash": "8ccbf9801190477f63a082f247a546979422b76ebe18ee29985a76e7f9c812b1",
+        "video_sha256": "0f98c939cfe15a21b4c70f78ac093cbb7b786cfebb5dbf29dafb0e7f34e84f57",
+        "human_reviewed": false,
+        "source_candidate": 1007,
+        "qa": "provenance/demo_6/acceptance_qa.json",
+        "video_qa": "provenance/demo_6/video_qa.json"
+      },
+      {
+        "index": 7,
+        "demo_id": "demo_7",
+        "seed": 1008,
+        "scene": "scenes/demo_7.xml",
+        "condition": "conditions/demo_7.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_7.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_7/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_7/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_7/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_7/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_7/wrist_lower.mp4"
+        },
+        "action_count": 3765,
+        "duration_s": 188.25,
+        "trajectory_hash": "4d20fc845278ce4784994dd895bc89c50a13620dd1b4964b4ffa9d94d225d7a7",
+        "initial_state_hash": "81896b813c33faa660772449af8d06de4f03cba11677be7b7eee07a27b46addc",
+        "video_sha256": "ff79dec46f4ca292f9c4d8aefa8a80ef824840700dc58995b4f4dd16a184973b",
+        "human_reviewed": false,
+        "source_candidate": 1008,
+        "qa": "provenance/demo_7/acceptance_qa.json",
+        "video_qa": "provenance/demo_7/video_qa.json"
+      },
+      {
+        "index": 8,
+        "demo_id": "demo_8",
+        "seed": 1009,
+        "scene": "scenes/demo_8.xml",
+        "condition": "conditions/demo_8.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_8.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_8/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_8/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_8/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_8/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_8/wrist_lower.mp4"
+        },
+        "action_count": 3765,
+        "duration_s": 188.25,
+        "trajectory_hash": "ed626fb7f5480c5ca5b2a3af5a312062fcd4119ec43aac460c17584d36571b62",
+        "initial_state_hash": "5f9bcfb56704450682c1665f353e45a05cde00f4fa849944f0c1e6c9b82bbd8b",
+        "video_sha256": "703d3a0e15f98a905c86cf8f32955deb25af4508d796f04faaaa08412154e25e",
+        "human_reviewed": false,
+        "source_candidate": 1009,
+        "qa": "provenance/demo_8/acceptance_qa.json",
+        "video_qa": "provenance/demo_8/video_qa.json"
+      },
+      {
+        "index": 9,
+        "demo_id": "demo_9",
+        "seed": 1011,
+        "scene": "scenes/demo_9.xml",
+        "condition": "conditions/demo_9.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_9.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_9/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_9/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_9/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_9/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_9/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "df303cf3d4b1c69e4c1b2ac19b370db9e62e78e2e4ebe40b3d4fbf8dd1af58b1",
+        "initial_state_hash": "6d70f56c696c0ca7924279b5176543d97a20c50e6ae82ba52291184eda0e76a4",
+        "video_sha256": "164088985ecb89f17e8342a67f96f14b4f79e81ecd22b8c844a09cb07a9c2ae5",
+        "human_reviewed": false,
+        "source_candidate": 1011,
+        "qa": "provenance/demo_9/acceptance_qa.json",
+        "video_qa": "provenance/demo_9/video_qa.json"
+      },
+      {
+        "index": 10,
+        "demo_id": "demo_10",
+        "seed": 1012,
+        "scene": "scenes/demo_10.xml",
+        "condition": "conditions/demo_10.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_10.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_10/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_10/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_10/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_10/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_10/wrist_lower.mp4"
+        },
+        "action_count": 3767,
+        "duration_s": 188.35,
+        "trajectory_hash": "6f310763fb19af4d19e3533bae5bb6f9b88b6c27bb3b72b2f054788d08f771e4",
+        "initial_state_hash": "b09213359351dfae27dbbe6c7611dd346c80f2edc9fc31075e279fca7ab8d58c",
+        "video_sha256": "02b757fe1a8ba7a2f7fa0ba0f9fa1e07ffbdc4907da8001f67b07fcb709f5071",
+        "human_reviewed": false,
+        "source_candidate": 1012,
+        "qa": "provenance/demo_10/acceptance_qa.json",
+        "video_qa": "provenance/demo_10/video_qa.json"
+      },
+      {
+        "index": 11,
+        "demo_id": "demo_11",
+        "seed": 1013,
+        "scene": "scenes/demo_11.xml",
+        "condition": "conditions/demo_11.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_11.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_11/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_11/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_11/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_11/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_11/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "da463692a38cb94d5aac0dee23a424a7aea9012c32a387c5960869d3fcaaa00c",
+        "initial_state_hash": "ddf57013fea23f31c29f5df4128c141bb31b61b97dca214a1a21690a8ff660bf",
+        "video_sha256": "dc76fff632d975c5b21b45f908fce4f9c1de4fa73a41e895ba50416d6f62c2dc",
+        "human_reviewed": false,
+        "source_candidate": 1013,
+        "qa": "provenance/demo_11/acceptance_qa.json",
+        "video_qa": "provenance/demo_11/video_qa.json"
+      },
+      {
+        "index": 12,
+        "demo_id": "demo_12",
+        "seed": 1014,
+        "scene": "scenes/demo_12.xml",
+        "condition": "conditions/demo_12.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_12.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_12/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_12/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_12/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_12/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_12/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "8fa5715aa1d5cfa0c4fee869644f85f116de614581d741ccd5b2ff2186cda4dc",
+        "initial_state_hash": "6f74a3cc4bc9609f98c8c188b5577859f8439c90ed05879e64abb818e5825d78",
+        "video_sha256": "e3718f107d29ef81f6d7ab077f914417999ae3ba996fcccaee02c558f11c8cbc",
+        "human_reviewed": false,
+        "source_candidate": 1014,
+        "qa": "provenance/demo_12/acceptance_qa.json",
+        "video_qa": "provenance/demo_12/video_qa.json"
+      },
+      {
+        "index": 13,
+        "demo_id": "demo_13",
+        "seed": 1015,
+        "scene": "scenes/demo_13.xml",
+        "condition": "conditions/demo_13.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_13.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_13/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_13/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_13/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_13/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_13/wrist_lower.mp4"
+        },
+        "action_count": 3761,
+        "duration_s": 188.05,
+        "trajectory_hash": "2b76f27f257d892356ae436e78885a85cea7bc5bfefb2e223d9bc296860536d1",
+        "initial_state_hash": "7e0a40a27aa56038034065750f5b73018f9afe607bb4ed32115fa83e2efdd3b1",
+        "video_sha256": "9d7d4b6e2ca39e0d3f4a066134b7ba2f68603be10665ee35e68bcadd2a7fd2ab",
+        "human_reviewed": false,
+        "source_candidate": 1015,
+        "qa": "provenance/demo_13/acceptance_qa.json",
+        "video_qa": "provenance/demo_13/video_qa.json"
+      },
+      {
+        "index": 14,
+        "demo_id": "demo_14",
+        "seed": 1016,
+        "scene": "scenes/demo_14.xml",
+        "condition": "conditions/demo_14.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_14.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_14/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_14/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_14/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_14/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_14/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "a694375e1519a3664b4f033446c0322cbe3fc81747d31a037ca059c1094ac713",
+        "initial_state_hash": "0055f63929316d3bd73e6f361ffe6c8629505cdba84c355248c994eaadf91475",
+        "video_sha256": "90f208b77de8bde9ed1c8c3f68af8021fbede6a50ce3effcc642d218640cdd18",
+        "human_reviewed": false,
+        "source_candidate": 1016,
+        "qa": "provenance/demo_14/acceptance_qa.json",
+        "video_qa": "provenance/demo_14/video_qa.json"
+      },
+      {
+        "index": 15,
+        "demo_id": "demo_15",
+        "seed": 1017,
+        "scene": "scenes/demo_15.xml",
+        "condition": "conditions/demo_15.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_15.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_15/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_15/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_15/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_15/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_15/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "efc9acaf76bf23037ada29a1ff19f020ab97ca2593e475fdcd8f45596c6d9017",
+        "initial_state_hash": "a67cebaa674ddb09135c79f1ad6d9aebfc060cbd898329ad39ef4fe70ce66bd9",
+        "video_sha256": "486f3c4229a5608dd7070bad3bc6ff4508ebd7db842f12bc4392821bf3b0fa5d",
+        "human_reviewed": false,
+        "source_candidate": 1017,
+        "qa": "provenance/demo_15/acceptance_qa.json",
+        "video_qa": "provenance/demo_15/video_qa.json"
+      },
+      {
+        "index": 16,
+        "demo_id": "demo_16",
+        "seed": 1018,
+        "scene": "scenes/demo_16.xml",
+        "condition": "conditions/demo_16.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_16.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_16/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_16/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_16/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_16/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_16/wrist_lower.mp4"
+        },
+        "action_count": 3765,
+        "duration_s": 188.25,
+        "trajectory_hash": "f959668ee941c71fa460de711cfd8af7089e20fefdad152c3ba9838be80c4d09",
+        "initial_state_hash": "8f4a465293afaf02843889bc55dd0f9b2f641016903709224bfa411f3f284d3c",
+        "video_sha256": "dba8ad7bb445b229451906bcf7917ccc87ee71bd79694096a2fc95f94056f25e",
+        "human_reviewed": false,
+        "source_candidate": 1018,
+        "qa": "provenance/demo_16/acceptance_qa.json",
+        "video_qa": "provenance/demo_16/video_qa.json"
+      },
+      {
+        "index": 17,
+        "demo_id": "demo_17",
+        "seed": 1019,
+        "scene": "scenes/demo_17.xml",
+        "condition": "conditions/demo_17.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_17.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_17/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_17/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_17/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_17/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_17/wrist_lower.mp4"
+        },
+        "action_count": 3765,
+        "duration_s": 188.25,
+        "trajectory_hash": "d1bb4644a6a65a9faef5f5b0deee97cd649ace44656ca6c9abe0f2b757e98e3f",
+        "initial_state_hash": "58c011075bf20375cc1af5eb4fb6e0ef35065d72e079a604b7f54ca97ba71b5f",
+        "video_sha256": "f34b80462e273fecbd5e907f76b29e43ffd9b065c56dba5e26346cddbe9c9e45",
+        "human_reviewed": false,
+        "source_candidate": 1019,
+        "qa": "provenance/demo_17/acceptance_qa.json",
+        "video_qa": "provenance/demo_17/video_qa.json"
+      },
+      {
+        "index": 18,
+        "demo_id": "demo_18",
+        "seed": 1020,
+        "scene": "scenes/demo_18.xml",
+        "condition": "conditions/demo_18.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_18.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_18/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_18/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_18/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_18/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_18/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "5db7ab3fd108645ef3c5863779a9d2880e2c1b089aa2d4c2e8481cf85a4e169c",
+        "initial_state_hash": "b447950c5fcd91520044347ab047fcb01bcee03c612692a8444564b0ea3f51f6",
+        "video_sha256": "28decca755d1927072e36ef38fec06dfa6c480a423cb99ae25b1f064225b853e",
+        "human_reviewed": false,
+        "source_candidate": 1020,
+        "qa": "provenance/demo_18/acceptance_qa.json",
+        "video_qa": "provenance/demo_18/video_qa.json"
+      },
+      {
+        "index": 19,
+        "demo_id": "demo_19",
+        "seed": 1021,
+        "scene": "scenes/demo_19.xml",
+        "condition": "conditions/demo_19.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_19.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_19/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_19/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_19/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_19/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_19/wrist_lower.mp4"
+        },
+        "action_count": 3767,
+        "duration_s": 188.35,
+        "trajectory_hash": "e890048e56381ba8508c69697d9c9834a5048533b0ac092fbfd2cb98a536a9ea",
+        "initial_state_hash": "46282e28b1e9a14521afe1b7e2c417c1e6355a97260975cced236c944709a49b",
+        "video_sha256": "a98d08c533509bdfa732d1154bbd17f8f05f39b4e65fdf08cb731abbdd981885",
+        "human_reviewed": false,
+        "source_candidate": 1021,
+        "qa": "provenance/demo_19/acceptance_qa.json",
+        "video_qa": "provenance/demo_19/video_qa.json"
+      },
+      {
+        "index": 20,
+        "demo_id": "demo_20",
+        "seed": 1022,
+        "scene": "scenes/demo_20.xml",
+        "condition": "conditions/demo_20.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_20.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_20/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_20/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_20/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_20/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_20/wrist_lower.mp4"
+        },
+        "action_count": 3762,
+        "duration_s": 188.1,
+        "trajectory_hash": "02012e931112a6feb49f7c22e57303d5e38f40ae5e34699d2c5a793f10c17df4",
+        "initial_state_hash": "7f0dc51bef9bf191b1d21f2dc54cd2ab92d347c6a0f27f5aabf7b99c3df55f23",
+        "video_sha256": "c11f63f5fefb780327b5631495d7c2b8fb954c96512e6238e1fd07d81834599a",
+        "human_reviewed": false,
+        "source_candidate": 1022,
+        "qa": "provenance/demo_20/acceptance_qa.json",
+        "video_qa": "provenance/demo_20/video_qa.json"
+      },
+      {
+        "index": 21,
+        "demo_id": "demo_21",
+        "seed": 1023,
+        "scene": "scenes/demo_21.xml",
+        "condition": "conditions/demo_21.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_21.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_21/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_21/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_21/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_21/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_21/wrist_lower.mp4"
+        },
+        "action_count": 3761,
+        "duration_s": 188.05,
+        "trajectory_hash": "87092bbb43ba5bd6f2b0cc9847b842e430ca558f24a752583757b0f558ef273e",
+        "initial_state_hash": "47859e4a421299dea44d8140bb145fa6e97e49f05e77b41f811644a5d6c0be74",
+        "video_sha256": "2c6c8c8030a5d1a1dacf02d16d124fb81a2b56230a12bf764b5f248681d8f905",
+        "human_reviewed": false,
+        "source_candidate": 1023,
+        "qa": "provenance/demo_21/acceptance_qa.json",
+        "video_qa": "provenance/demo_21/video_qa.json"
+      },
+      {
+        "index": 22,
+        "demo_id": "demo_22",
+        "seed": 1024,
+        "scene": "scenes/demo_22.xml",
+        "condition": "conditions/demo_22.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_22.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_22/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_22/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_22/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_22/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_22/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "1eb7e1a7192ec88804179a3d5d25eb949376bdaff5827b0b49ca5c31edb69ed3",
+        "initial_state_hash": "51b276e9b28eb5461e26a7e9233f11ee8a699b0e182cec9cb82703d72ea5a4ee",
+        "video_sha256": "1318e307a1b447c7de71d088409e8d8abf4b447d25c07e393f240c7ab7910508",
+        "human_reviewed": false,
+        "source_candidate": 1024,
+        "qa": "provenance/demo_22/acceptance_qa.json",
+        "video_qa": "provenance/demo_22/video_qa.json"
+      },
+      {
+        "index": 23,
+        "demo_id": "demo_23",
+        "seed": 1025,
+        "scene": "scenes/demo_23.xml",
+        "condition": "conditions/demo_23.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_23.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_23/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_23/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_23/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_23/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_23/wrist_lower.mp4"
+        },
+        "action_count": 3762,
+        "duration_s": 188.1,
+        "trajectory_hash": "dc7b89779e530bba22b895d13bde92cf07409190339f3d74b12eb9fb238621b8",
+        "initial_state_hash": "0e84e5e47b3f63fefdfa3b8715e92cb0496e0170befaee72f5c41221f6c413cb",
+        "video_sha256": "d8ae8e5a4361813eb98ee051a360ed8cc5dfe51933e9294b9830c7a156809b95",
+        "human_reviewed": false,
+        "source_candidate": 1025,
+        "qa": "provenance/demo_23/acceptance_qa.json",
+        "video_qa": "provenance/demo_23/video_qa.json"
+      },
+      {
+        "index": 24,
+        "demo_id": "demo_24",
+        "seed": 1026,
+        "scene": "scenes/demo_24.xml",
+        "condition": "conditions/demo_24.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_24.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_24/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_24/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_24/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_24/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_24/wrist_lower.mp4"
+        },
+        "action_count": 3762,
+        "duration_s": 188.1,
+        "trajectory_hash": "9f6c16c1567b7ac99bf444c9c8d462c890c329ed964df472c5a8dfc89c1e955b",
+        "initial_state_hash": "281e43f21209494a9d313239c12184503271a57167832b9789c6b235fe755135",
+        "video_sha256": "77a070d2b0ee19215499e713be6648437f0253135f68147dc939390b0551af7b",
+        "human_reviewed": false,
+        "source_candidate": 1026,
+        "qa": "provenance/demo_24/acceptance_qa.json",
+        "video_qa": "provenance/demo_24/video_qa.json"
+      },
+      {
+        "index": 25,
+        "demo_id": "demo_25",
+        "seed": 1027,
+        "scene": "scenes/demo_25.xml",
+        "condition": "conditions/demo_25.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_25.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_25/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_25/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_25/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_25/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_25/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "eb779f2a6b062482c91d2085517c164820199de9161abbfe20f380f5fdedfc1c",
+        "initial_state_hash": "4e50db9f1ed67d9d2e6744b4bc2c0a3abb94178c98cfda1a4ad8b3d00e8468af",
+        "video_sha256": "d8debc9e3548c07576e3354f79973e5dfc81130a422ed60ce91be4d7f048d144",
+        "human_reviewed": false,
+        "source_candidate": 1027,
+        "qa": "provenance/demo_25/acceptance_qa.json",
+        "video_qa": "provenance/demo_25/video_qa.json"
+      },
+      {
+        "index": 26,
+        "demo_id": "demo_26",
+        "seed": 1028,
+        "scene": "scenes/demo_26.xml",
+        "condition": "conditions/demo_26.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_26.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_26/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_26/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_26/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_26/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_26/wrist_lower.mp4"
+        },
+        "action_count": 3766,
+        "duration_s": 188.3,
+        "trajectory_hash": "389f6e671cbaa7953c45cda4319a0f51562e449664593b288ddc2cdbac824719",
+        "initial_state_hash": "682af347d6eb84db75dc73f3c41af96db62ba92302fadf3c8bc4addfae8935a5",
+        "video_sha256": "eb480e785fb2ef54376f9046e057e8df8adb2dcc4c74705797ff94f13e8e66c5",
+        "human_reviewed": false,
+        "source_candidate": 1028,
+        "qa": "provenance/demo_26/acceptance_qa.json",
+        "video_qa": "provenance/demo_26/video_qa.json"
+      },
+      {
+        "index": 27,
+        "demo_id": "demo_27",
+        "seed": 1029,
+        "scene": "scenes/demo_27.xml",
+        "condition": "conditions/demo_27.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_27.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_27/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_27/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_27/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_27/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_27/wrist_lower.mp4"
+        },
+        "action_count": 3762,
+        "duration_s": 188.1,
+        "trajectory_hash": "2e57a17e85b2667670f337feb31ecddb49fad5904f09b42be689bbfabb15a2e7",
+        "initial_state_hash": "f6b18b0ff8855d637b6d8ce20a2f6714d7085f34c3a11fbf37d3526a28bf848c",
+        "video_sha256": "60c088ba581077bed9766e928182ff0546af2b3dca8f017975ef45ec8e54afea",
+        "human_reviewed": false,
+        "source_candidate": 1029,
+        "qa": "provenance/demo_27/acceptance_qa.json",
+        "video_qa": "provenance/demo_27/video_qa.json"
+      },
+      {
+        "index": 28,
+        "demo_id": "demo_28",
+        "seed": 1032,
+        "scene": "scenes/demo_28.xml",
+        "condition": "conditions/demo_28.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_28.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_28/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_28/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_28/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_28/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_28/wrist_lower.mp4"
+        },
+        "action_count": 3761,
+        "duration_s": 188.05,
+        "trajectory_hash": "af2d954452049920b896d0d471b7085988eb410d406d9758aaf7205eaca3bd37",
+        "initial_state_hash": "712d997d6a49099832b634d659e7044f8c160d9f8706e717e8a689a8208a16bc",
+        "video_sha256": "3844ed880564f2acf4f0ea3a184cb46dcd5db72f876d5bbb03e77bc32bc0d0ab",
+        "human_reviewed": false,
+        "source_candidate": 1032,
+        "qa": "provenance/demo_28/acceptance_qa.json",
+        "video_qa": "provenance/demo_28/video_qa.json"
+      },
+      {
+        "index": 29,
+        "demo_id": "demo_29",
+        "seed": 1033,
+        "scene": "scenes/demo_29.xml",
+        "condition": "conditions/demo_29.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_29.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_29/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_29/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_29/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_29/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_29/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "46908c8fa9c91e4f11daaf84b1c348d54b88c97f245b46b308465cacb832b8b3",
+        "initial_state_hash": "1c4ed8182db525d57e72f708561fb694ab404274a1fe497b665b20d5944d03c9",
+        "video_sha256": "5e4abb64289e456ec6a1963996342cfa5c9e679600a19bc08a0363e6de5efa5c",
+        "human_reviewed": false,
+        "source_candidate": 1033,
+        "qa": "provenance/demo_29/acceptance_qa.json",
+        "video_qa": "provenance/demo_29/video_qa.json"
+      },
+      {
+        "index": 30,
+        "demo_id": "demo_30",
+        "seed": 1034,
+        "scene": "scenes/demo_30.xml",
+        "condition": "conditions/demo_30.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_30.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_30/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_30/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_30/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_30/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_30/wrist_lower.mp4"
+        },
+        "action_count": 3774,
+        "duration_s": 188.7,
+        "trajectory_hash": "6556804b84c6073fb98b5df69f3be60c7d5d04708ce32f9cd501102ebbd008ba",
+        "initial_state_hash": "45fba8dd23b53adf8ebe1b39bc23cecaa763de7dc7e7f641ee872544ebfd1213",
+        "video_sha256": "e68f0eb186b675bba13d9b4efa5933d35f0ad8e55bde92fe24fdca12f40e2603",
+        "human_reviewed": false,
+        "source_candidate": 1034,
+        "qa": "provenance/demo_30/acceptance_qa.json",
+        "video_qa": "provenance/demo_30/video_qa.json"
+      },
+      {
+        "index": 31,
+        "demo_id": "demo_31",
+        "seed": 1035,
+        "scene": "scenes/demo_31.xml",
+        "condition": "conditions/demo_31.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_31.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_31/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_31/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_31/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_31/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_31/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "8d2f782aab18f4830433442aa93dfda2be7d57de331184c66a941bd4710da80d",
+        "initial_state_hash": "4acbc828701925c3e5b5cd8c3861db6d7c39498e6b4dc714ede7bc537bc39667",
+        "video_sha256": "e8effe8c5bce44c10f09bed5e66ece8a8f096a625afa0d2ae19d11115185d706",
+        "human_reviewed": false,
+        "source_candidate": 1035,
+        "qa": "provenance/demo_31/acceptance_qa.json",
+        "video_qa": "provenance/demo_31/video_qa.json"
+      },
+      {
+        "index": 32,
+        "demo_id": "demo_32",
+        "seed": 1036,
+        "scene": "scenes/demo_32.xml",
+        "condition": "conditions/demo_32.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_32.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_32/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_32/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_32/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_32/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_32/wrist_lower.mp4"
+        },
+        "action_count": 3766,
+        "duration_s": 188.3,
+        "trajectory_hash": "5eddbfab45b57b8311ed5bf630d1de4a1b75b1b2c3d28f24bc80e44268fa40b7",
+        "initial_state_hash": "038d175a5a576dadc6580c3021c2ea23b02eee4cb517c3a82b0fcd04a7b6827a",
+        "video_sha256": "f69270da55c8674bb7f1020ee7f8dc5d0535cc1b6f79552970e43a60e3979190",
+        "human_reviewed": false,
+        "source_candidate": 1036,
+        "qa": "provenance/demo_32/acceptance_qa.json",
+        "video_qa": "provenance/demo_32/video_qa.json"
+      },
+      {
+        "index": 33,
+        "demo_id": "demo_33",
+        "seed": 1037,
+        "scene": "scenes/demo_33.xml",
+        "condition": "conditions/demo_33.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_33.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_33/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_33/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_33/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_33/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_33/wrist_lower.mp4"
+        },
+        "action_count": 3762,
+        "duration_s": 188.1,
+        "trajectory_hash": "0980d5ffe719dfc2cd64ad2f1c0b662961bae0ff1ee76a61a57b144aaaa66d5d",
+        "initial_state_hash": "7b6e27c387f6b435fd7d1615a6a215efb7fe3d234e83e4c44fc5b6ff30a6949d",
+        "video_sha256": "f4f2bc0ffbc69d5bbbd0680ef9169f80a2c22042814069d8b1ae31f68aa3dfda",
+        "human_reviewed": false,
+        "source_candidate": 1037,
+        "qa": "provenance/demo_33/acceptance_qa.json",
+        "video_qa": "provenance/demo_33/video_qa.json"
+      },
+      {
+        "index": 34,
+        "demo_id": "demo_34",
+        "seed": 1038,
+        "scene": "scenes/demo_34.xml",
+        "condition": "conditions/demo_34.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_34.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_34/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_34/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_34/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_34/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_34/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "e46c293ac3a44772b1699d0db961f71b670e8d2edb636b6cc5502fa6c6865987",
+        "initial_state_hash": "ddc7a35d3e19bbce1360e7d59cbc8daf293c87eaf028060e89f4ada657f10726",
+        "video_sha256": "860e00d222690383c6d9b716e98f0d7e19a8d8fc740f34fbe30f3da0bec16e09",
+        "human_reviewed": false,
+        "source_candidate": 1038,
+        "qa": "provenance/demo_34/acceptance_qa.json",
+        "video_qa": "provenance/demo_34/video_qa.json"
+      },
+      {
+        "index": 35,
+        "demo_id": "demo_35",
+        "seed": 1040,
+        "scene": "scenes/demo_35.xml",
+        "condition": "conditions/demo_35.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_35.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_35/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_35/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_35/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_35/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_35/wrist_lower.mp4"
+        },
+        "action_count": 3762,
+        "duration_s": 188.1,
+        "trajectory_hash": "d22eb0358ce2a00fc08a2438860ed7335abb3f55b8d47bca4db0dc542608a645",
+        "initial_state_hash": "36cfa00f9d993b9617c7588a2a8d1800ffb9bd227839cdb6f298e0731d3e57c7",
+        "video_sha256": "82849d218a078e8f785e940fa9cc6108bec6480d37eaf5ab87810a5082a96538",
+        "human_reviewed": false,
+        "source_candidate": 1040,
+        "qa": "provenance/demo_35/acceptance_qa.json",
+        "video_qa": "provenance/demo_35/video_qa.json"
+      },
+      {
+        "index": 36,
+        "demo_id": "demo_36",
+        "seed": 1041,
+        "scene": "scenes/demo_36.xml",
+        "condition": "conditions/demo_36.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_36.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_36/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_36/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_36/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_36/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_36/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "5a017fc5843cd91d906f20d1f2dda659553f477abae04744775a6d42d6a35a58",
+        "initial_state_hash": "9d6b80c8e47ecabb760f74597af3b66df71d2d50b1ec48dbc81a5dd5f8ac9b04",
+        "video_sha256": "914a22ed2e9902bc56dcbdeeeead6afa935bca928447737fd5a745ae0f8d672d",
+        "human_reviewed": false,
+        "source_candidate": 1041,
+        "qa": "provenance/demo_36/acceptance_qa.json",
+        "video_qa": "provenance/demo_36/video_qa.json"
+      },
+      {
+        "index": 37,
+        "demo_id": "demo_37",
+        "seed": 1042,
+        "scene": "scenes/demo_37.xml",
+        "condition": "conditions/demo_37.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_37.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_37/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_37/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_37/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_37/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_37/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "8cb7acfd12da684b183615c3b0f68c953574bca573726d9713b60fc36d6a9afc",
+        "initial_state_hash": "81fedf43f5c0636daa53c213a57aa3304171219c304f61f6f62a5f681afa479d",
+        "video_sha256": "9a65facedd735139e0187b4145fcd8618e1351a1b0b9e175d499fdb1da65a466",
+        "human_reviewed": false,
+        "source_candidate": 1042,
+        "qa": "provenance/demo_37/acceptance_qa.json",
+        "video_qa": "provenance/demo_37/video_qa.json"
+      },
+      {
+        "index": 38,
+        "demo_id": "demo_38",
+        "seed": 1044,
+        "scene": "scenes/demo_38.xml",
+        "condition": "conditions/demo_38.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_38.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_38/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_38/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_38/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_38/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_38/wrist_lower.mp4"
+        },
+        "action_count": 3766,
+        "duration_s": 188.3,
+        "trajectory_hash": "19df246bedf6c0e2ffd9393bc1d5bffa033f9c0d459b111849f6336106e2ce2a",
+        "initial_state_hash": "c29093d40893c9ddf30e00553b5ac35642c7d033f68ee3eb797e11b64e16e87d",
+        "video_sha256": "a436890e5a54467a9dc19db24e274f76b191ae4a32e57c277236f7d9f1035dfe",
+        "human_reviewed": false,
+        "source_candidate": 1044,
+        "qa": "provenance/demo_38/acceptance_qa.json",
+        "video_qa": "provenance/demo_38/video_qa.json"
+      },
+      {
+        "index": 39,
+        "demo_id": "demo_39",
+        "seed": 1045,
+        "scene": "scenes/demo_39.xml",
+        "condition": "conditions/demo_39.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_39.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_39/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_39/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_39/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_39/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_39/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "621e11fc1ac5abfad2cda3b5cf7099c026a6c297f3658c261e6e5f1b48077c3e",
+        "initial_state_hash": "5dabcb04c48a83785f64dfa6549673e83599ee005b1417b36f00dc21502e1ad2",
+        "video_sha256": "94666357cb898d376db07d7ab143866b2559f32eb558db01f7800b50aba8c257",
+        "human_reviewed": false,
+        "source_candidate": 1045,
+        "qa": "provenance/demo_39/acceptance_qa.json",
+        "video_qa": "provenance/demo_39/video_qa.json"
+      },
+      {
+        "index": 40,
+        "demo_id": "demo_40",
+        "seed": 1046,
+        "scene": "scenes/demo_40.xml",
+        "condition": "conditions/demo_40.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_40.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_40/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_40/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_40/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_40/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_40/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "404ca8442cc02b87c6de1a43e5d9b0ab983388637f59daa4c3f2e0bfeb9e267d",
+        "initial_state_hash": "b23c1138cf09a70a4c0d4177aba414a0c2a2646d18a6b84e2ee3cb6e4ed904f0",
+        "video_sha256": "e8083bfb577ed3cffbb6e0aa48b31df738856ff735d5bacbd68c4f366f71a6b4",
+        "human_reviewed": false,
+        "source_candidate": 1046,
+        "qa": "provenance/demo_40/acceptance_qa.json",
+        "video_qa": "provenance/demo_40/video_qa.json"
+      },
+      {
+        "index": 41,
+        "demo_id": "demo_41",
+        "seed": 1047,
+        "scene": "scenes/demo_41.xml",
+        "condition": "conditions/demo_41.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_41.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_41/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_41/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_41/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_41/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_41/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "91518a177412bcfe68d6277fbc7292bb49d26ee2f81313753798f317b4c77f9c",
+        "initial_state_hash": "f62fc4a361ca59c6459913d72c17def3b5a82cecec80a58fc5d485e15ab94e4c",
+        "video_sha256": "3ca11940f8de351fed9ed8be2a2956c3872efcf5563a69114b0050bb8bf1350c",
+        "human_reviewed": false,
+        "source_candidate": 1047,
+        "qa": "provenance/demo_41/acceptance_qa.json",
+        "video_qa": "provenance/demo_41/video_qa.json"
+      },
+      {
+        "index": 42,
+        "demo_id": "demo_42",
+        "seed": 1049,
+        "scene": "scenes/demo_42.xml",
+        "condition": "conditions/demo_42.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_42.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_42/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_42/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_42/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_42/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_42/wrist_lower.mp4"
+        },
+        "action_count": 3765,
+        "duration_s": 188.25,
+        "trajectory_hash": "d480c9788ce3158013c942fc5d02c330ce1d104fe59ef4bf7559cb3b0cae2c38",
+        "initial_state_hash": "f77e6694b9e454ed43264a6668b91aca19011872046fa85520ba7828ec3c64ae",
+        "video_sha256": "ad156c8d5a714ce370020f44975246421442d9e95260c2954317e2f6e0d2e9a6",
+        "human_reviewed": false,
+        "source_candidate": 1049,
+        "qa": "provenance/demo_42/acceptance_qa.json",
+        "video_qa": "provenance/demo_42/video_qa.json"
+      },
+      {
+        "index": 43,
+        "demo_id": "demo_43",
+        "seed": 1050,
+        "scene": "scenes/demo_43.xml",
+        "condition": "conditions/demo_43.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_43.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_43/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_43/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_43/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_43/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_43/wrist_lower.mp4"
+        },
+        "action_count": 3765,
+        "duration_s": 188.25,
+        "trajectory_hash": "eb401595e98e24ac1359945357f507bd7349f45b59c394fd97a468898b88546e",
+        "initial_state_hash": "c2a6de2e8c0479ac1c24115ca26a13be64ddad738f21799ddc4317f965cd70ef",
+        "video_sha256": "e4009cf0c75aacdfd35d36242cd522dbe449687bcb85c10c39cf8cde182ef853",
+        "human_reviewed": false,
+        "source_candidate": 1050,
+        "qa": "provenance/demo_43/acceptance_qa.json",
+        "video_qa": "provenance/demo_43/video_qa.json"
+      },
+      {
+        "index": 44,
+        "demo_id": "demo_44",
+        "seed": 1051,
+        "scene": "scenes/demo_44.xml",
+        "condition": "conditions/demo_44.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_44.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_44/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_44/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_44/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_44/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_44/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "dcf5ce5e7ecb10361255739560d7a267ac5a7452265c19df85db1b953964012b",
+        "initial_state_hash": "59fd815fc30b49c463b233729c173a59d8d440a5755145530d2225c7d7e4598e",
+        "video_sha256": "12b59e8b2e11a0a170ba960e38cf79968a8d567ec9acb2b152795c8a2f210985",
+        "human_reviewed": false,
+        "source_candidate": 1051,
+        "qa": "provenance/demo_44/acceptance_qa.json",
+        "video_qa": "provenance/demo_44/video_qa.json"
+      },
+      {
+        "index": 45,
+        "demo_id": "demo_45",
+        "seed": 1052,
+        "scene": "scenes/demo_45.xml",
+        "condition": "conditions/demo_45.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_45.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_45/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_45/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_45/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_45/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_45/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "bce6b8b4008197f6a2f80698f710983e2a890185a8fc426ab91c233b3a3bf65c",
+        "initial_state_hash": "345e8c5c3dec0fabce2fd1089872f18c331074dd50ddc5cf23cb303278978b38",
+        "video_sha256": "3b34c52641729d60cc253ec15e37208c0b323be41f5f0d2fc108e896bb47ecaf",
+        "human_reviewed": false,
+        "source_candidate": 1052,
+        "qa": "provenance/demo_45/acceptance_qa.json",
+        "video_qa": "provenance/demo_45/video_qa.json"
+      },
+      {
+        "index": 46,
+        "demo_id": "demo_46",
+        "seed": 1053,
+        "scene": "scenes/demo_46.xml",
+        "condition": "conditions/demo_46.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_46.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_46/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_46/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_46/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_46/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_46/wrist_lower.mp4"
+        },
+        "action_count": 3768,
+        "duration_s": 188.4,
+        "trajectory_hash": "cb069ad5ae247f0dd820c430159ea05b61b0ada6cb858b18cd372301c13e0061",
+        "initial_state_hash": "e5ee8bf00f32a032b75ad71d16b34982260fe0d34b5233605a9dfc37e4621981",
+        "video_sha256": "da09e6e0220a6567b00e47242c9a075386ca8c6a609a6c82778bc11c727beaaa",
+        "human_reviewed": false,
+        "source_candidate": 1053,
+        "qa": "provenance/demo_46/acceptance_qa.json",
+        "video_qa": "provenance/demo_46/video_qa.json"
+      },
+      {
+        "index": 47,
+        "demo_id": "demo_47",
+        "seed": 1056,
+        "scene": "scenes/demo_47.xml",
+        "condition": "conditions/demo_47.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_47.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_47/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_47/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_47/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_47/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_47/wrist_lower.mp4"
+        },
+        "action_count": 3767,
+        "duration_s": 188.35,
+        "trajectory_hash": "a9f03d61883ac92613538ed99c156e7e9d14a939d917a22ac91d0666aabdd0c1",
+        "initial_state_hash": "9d12826b440b111443801f61d922b940063c4489c202f6bef31f5000401e4b2d",
+        "video_sha256": "f0faceccd73845db9c0231c9440f3312e4ff55734294a579523763346364d856",
+        "human_reviewed": false,
+        "source_candidate": 1056,
+        "qa": "provenance/demo_47/acceptance_qa.json",
+        "video_qa": "provenance/demo_47/video_qa.json"
+      },
+      {
+        "index": 48,
+        "demo_id": "demo_48",
+        "seed": 1058,
+        "scene": "scenes/demo_48.xml",
+        "condition": "conditions/demo_48.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_48.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_48/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_48/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_48/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_48/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_48/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "a51e791a7197387e952d782cf3b2c8250837872408c0c012678109e3ca8f1893",
+        "initial_state_hash": "13aff0100a2e98fa57895b2d03c9ceedff9c24acfa5de95d5ccdacf9f5cb13cd",
+        "video_sha256": "894b341e7411a334190876a26a8a85741ceaa7b5d9b64dbde5cfb39a0dacfd7e",
+        "human_reviewed": false,
+        "source_candidate": 1058,
+        "qa": "provenance/demo_48/acceptance_qa.json",
+        "video_qa": "provenance/demo_48/video_qa.json"
+      },
+      {
+        "index": 49,
+        "demo_id": "demo_49",
+        "seed": 1059,
+        "scene": "scenes/demo_49.xml",
+        "condition": "conditions/demo_49.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_49.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_49/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_49/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_49/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_49/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_49/wrist_lower.mp4"
+        },
+        "action_count": 3764,
+        "duration_s": 188.2,
+        "trajectory_hash": "fc1248df5f927f15a120155de23b5ad55aa9c7e7dae70a058c65d2e11f554a4f",
+        "initial_state_hash": "5c783375787e499d3f11fc7e8fd16223dead3739525b2f5c707f14f7bc66dd4d",
+        "video_sha256": "9e0ed1583f2f07d8958aef49fd25163c7254854b5897a59932531628a965a405",
+        "human_reviewed": false,
+        "source_candidate": 1059,
+        "qa": "provenance/demo_49/acceptance_qa.json",
+        "video_qa": "provenance/demo_49/video_qa.json"
+      },
+      {
+        "index": 50,
+        "demo_id": "demo_50",
+        "seed": 1060,
+        "scene": "scenes/demo_50.xml",
+        "condition": "conditions/demo_50.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/videos/demo_50.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_50/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_50/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_50/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_50/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/39.picture_frame/data/images/demo_50/wrist_lower.mp4"
+        },
+        "action_count": 3763,
+        "duration_s": 188.15,
+        "trajectory_hash": "b522ef768f1d6e44becf6b3a23059ef85d6a751a8916946868f531fc65e116d1",
+        "initial_state_hash": "dac62d85015b386b80dc527a520011fd38c5f8b433d3822d28229da058139a3c",
+        "video_sha256": "66e32d1a93f5a8b1fd9a4da73916e092e8e1202c372446fe09ce1ace227cffd0",
+        "human_reviewed": false,
+        "source_candidate": 1060,
+        "qa": "provenance/demo_50/acceptance_qa.json",
+        "video_qa": "provenance/demo_50/video_qa.json"
+      }
+    ],
+    "assets": {
+      "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5.png": {
+        "sha256": "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5",
+        "source_name": "light-gray-floor-tile.png"
+      },
+      "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402.png": {
+        "sha256": "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402",
+        "source_name": "ceramic.png"
+      },
+      "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5.png": {
+        "sha256": "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5",
+        "source_name": "steel-brushed.png"
+      },
+      "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191.png": {
+        "sha256": "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191",
+        "source_name": "light-gray-plaster.png"
+      },
+      "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa.stl": {
+        "sha256": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+        "source_name": "link0.stl"
+      },
+      "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603.stl": {
+        "sha256": "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603",
+        "source_name": "link1.stl"
+      },
+      "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039.stl": {
+        "sha256": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+        "source_name": "link2.stl"
+      },
+      "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1.stl": {
+        "sha256": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+        "source_name": "link3.stl"
+      },
+      "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d.stl": {
+        "sha256": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+        "source_name": "link4.stl"
+      },
+      "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a.stl": {
+        "sha256": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a",
+        "source_name": "link5.stl"
+      },
+      "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77.stl": {
+        "sha256": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+        "source_name": "link6.stl"
+      },
+      "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c.stl": {
+        "sha256": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+        "source_name": "link7.stl"
+      },
+      "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c.obj": {
+        "sha256": "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c",
+        "source_name": "link0_vis_0.obj"
+      },
+      "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2.obj": {
+        "sha256": "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2",
+        "source_name": "link0_vis_1.obj"
+      },
+      "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766.obj": {
+        "sha256": "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766",
+        "source_name": "link0_vis_2.obj"
+      },
+      "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28.obj": {
+        "sha256": "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28",
+        "source_name": "link0_vis_3.obj"
+      },
+      "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d.obj": {
+        "sha256": "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d",
+        "source_name": "link0_vis_4.obj"
+      },
+      "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3.obj": {
+        "sha256": "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3",
+        "source_name": "link0_vis_5.obj"
+      },
+      "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e.obj": {
+        "sha256": "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e",
+        "source_name": "link0_vis_6.obj"
+      },
+      "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f.obj": {
+        "sha256": "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f",
+        "source_name": "link0_vis_7.obj"
+      },
+      "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d.obj": {
+        "sha256": "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d",
+        "source_name": "link0_vis_8.obj"
+      },
+      "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2.obj": {
+        "sha256": "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2",
+        "source_name": "link0_vis_9.obj"
+      },
+      "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3.obj": {
+        "sha256": "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3",
+        "source_name": "link0_vis_10.obj"
+      },
+      "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5.obj": {
+        "sha256": "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5",
+        "source_name": "link0_vis_11.obj"
+      },
+      "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d.obj": {
+        "sha256": "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d",
+        "source_name": "link1_vis.obj"
+      },
+      "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd.obj": {
+        "sha256": "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd",
+        "source_name": "link2_vis.obj"
+      },
+      "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b.obj": {
+        "sha256": "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b",
+        "source_name": "link3_vis_0.obj"
+      },
+      "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97.obj": {
+        "sha256": "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97",
+        "source_name": "link3_vis_1.obj"
+      },
+      "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9.obj": {
+        "sha256": "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9",
+        "source_name": "link3_vis_2.obj"
+      },
+      "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483.obj": {
+        "sha256": "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483",
+        "source_name": "link3_vis_3.obj"
+      },
+      "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9.obj": {
+        "sha256": "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9",
+        "source_name": "link4_vis_0.obj"
+      },
+      "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2.obj": {
+        "sha256": "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2",
+        "source_name": "link4_vis_1.obj"
+      },
+      "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94.obj": {
+        "sha256": "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94",
+        "source_name": "link4_vis_2.obj"
+      },
+      "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992.obj": {
+        "sha256": "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992",
+        "source_name": "link4_vis_3.obj"
+      },
+      "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d.obj": {
+        "sha256": "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d",
+        "source_name": "link5_vis_0.obj"
+      },
+      "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876.obj": {
+        "sha256": "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876",
+        "source_name": "link5_vis_1.obj"
+      },
+      "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49.obj": {
+        "sha256": "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49",
+        "source_name": "link5_vis_2.obj"
+      },
+      "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0.obj": {
+        "sha256": "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0",
+        "source_name": "link6_vis_0.obj"
+      },
+      "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590.obj": {
+        "sha256": "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590",
+        "source_name": "link6_vis_1.obj"
+      },
+      "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf.obj": {
+        "sha256": "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf",
+        "source_name": "link6_vis_2.obj"
+      },
+      "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211.obj": {
+        "sha256": "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211",
+        "source_name": "link6_vis_3.obj"
+      },
+      "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1.obj": {
+        "sha256": "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1",
+        "source_name": "link6_vis_4.obj"
+      },
+      "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de.obj": {
+        "sha256": "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de",
+        "source_name": "link6_vis_5.obj"
+      },
+      "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce.obj": {
+        "sha256": "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce",
+        "source_name": "link6_vis_6.obj"
+      },
+      "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51.obj": {
+        "sha256": "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51",
+        "source_name": "link6_vis_7.obj"
+      },
+      "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f.obj": {
+        "sha256": "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f",
+        "source_name": "link6_vis_8.obj"
+      },
+      "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc.obj": {
+        "sha256": "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc",
+        "source_name": "link6_vis_9.obj"
+      },
+      "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757.obj": {
+        "sha256": "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757",
+        "source_name": "link6_vis_10.obj"
+      },
+      "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb.obj": {
+        "sha256": "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb",
+        "source_name": "link6_vis_11.obj"
+      },
+      "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907.obj": {
+        "sha256": "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907",
+        "source_name": "link6_vis_12.obj"
+      },
+      "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554.obj": {
+        "sha256": "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554",
+        "source_name": "link6_vis_13.obj"
+      },
+      "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14.obj": {
+        "sha256": "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14",
+        "source_name": "link6_vis_14.obj"
+      },
+      "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc.obj": {
+        "sha256": "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc",
+        "source_name": "link6_vis_15.obj"
+      },
+      "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58.obj": {
+        "sha256": "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58",
+        "source_name": "link6_vis_16.obj"
+      },
+      "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac.obj": {
+        "sha256": "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac",
+        "source_name": "link7_vis_0.obj"
+      },
+      "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116.obj": {
+        "sha256": "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116",
+        "source_name": "link7_vis_1.obj"
+      },
+      "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671.obj": {
+        "sha256": "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671",
+        "source_name": "link7_vis_2.obj"
+      },
+      "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b.obj": {
+        "sha256": "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b",
+        "source_name": "link7_vis_3.obj"
+      },
+      "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59.obj": {
+        "sha256": "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59",
+        "source_name": "link7_vis_4.obj"
+      },
+      "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d.obj": {
+        "sha256": "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d",
+        "source_name": "link7_vis_5.obj"
+      },
+      "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b.obj": {
+        "sha256": "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b",
+        "source_name": "link7_vis_6.obj"
+      },
+      "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229.obj": {
+        "sha256": "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229",
+        "source_name": "link7_vis_7.obj"
+      },
+      "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed.stl": {
+        "sha256": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed",
+        "source_name": "hand.stl"
+      },
+      "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1.stl": {
+        "sha256": "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1",
+        "source_name": "hand_vis.stl"
+      },
+      "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8.stl": {
+        "sha256": "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8",
+        "source_name": "finger.stl"
+      },
+      "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4.stl": {
+        "sha256": "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4",
+        "source_name": "finger_vis.stl"
+      },
+      "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27.stl": {
+        "sha256": "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27",
+        "source_name": "finger_longer.stl"
+      },
+      "65e1b93dc87f2acd561ad7cd6e638f4cd23ec5149702f5f9f8a51104dfa3ba27.png": {
+        "sha256": "65e1b93dc87f2acd561ad7cd6e638f4cd23ec5149702f5f9f8a51104dfa3ba27",
+        "source_name": "oak.png"
+      },
+      "366ae82364d593d35517191768f226fd39e2659ea590be39bec085d2b33bdee2.png": {
+        "sha256": "366ae82364d593d35517191768f226fd39e2659ea590be39bec085d2b33bdee2",
+        "source_name": "walnut.png"
+      },
+      "da5cf2c0c867ebeda121c90c54015853b537efb8a8c369af570089406489f4af.png": {
+        "sha256": "da5cf2c0c867ebeda121c90c54015853b537efb8a8c369af570089406489f4af",
+        "source_name": "photo_old0.png"
+      },
+      "2913c5a4e6e90c2ae6117f0ddfc742f84094d72e7e7f04741bd8e70e5de4fff2.png": {
+        "sha256": "2913c5a4e6e90c2ae6117f0ddfc742f84094d72e7e7f04741bd8e70e5de4fff2",
+        "source_name": "photo_old1.png"
+      },
+      "0c945ceb1e45e3ad58831ad0a0b66d790b099aac56bcd4692ed81c6000bdf24b.png": {
+        "sha256": "0c945ceb1e45e3ad58831ad0a0b66d790b099aac56bcd4692ed81c6000bdf24b",
+        "source_name": "photo_old2.png"
+      },
+      "28012e54af3c2708f1f7ca46f5a8fae2cce3b6dc6ae1089b13dc8e3e428a317a.png": {
+        "sha256": "28012e54af3c2708f1f7ca46f5a8fae2cce3b6dc6ae1089b13dc8e3e428a317a",
+        "source_name": "photo_old3.png"
+      },
+      "7b067b85c647b9f97afb32e6b7b85d5e3d184579d194b36d0c3904935c573549.png": {
+        "sha256": "7b067b85c647b9f97afb32e6b7b85d5e3d184579d194b36d0c3904935c573549",
+        "source_name": "photo_new0.png"
+      },
+      "f0b7f052309519dcfda064251f0a10781ffaba17dbecd8243a2a1f1fdadc0bda.png": {
+        "sha256": "f0b7f052309519dcfda064251f0a10781ffaba17dbecd8243a2a1f1fdadc0bda",
+        "source_name": "photo_new1.png"
+      },
+      "bf021c837394679f7e22f5230ced29735a5a5bd641cf76b13afb7804122febe9.png": {
+        "sha256": "bf021c837394679f7e22f5230ced29735a5a5bd641cf76b13afb7804122febe9",
+        "source_name": "photo_new2.png"
+      },
+      "cb8cd926cabb066b2e9539c87f5cd78fb03a8161d018f646e98b89d224178bc2.png": {
+        "sha256": "cb8cd926cabb066b2e9539c87f5cd78fb03a8161d018f646e98b89d224178bc2",
+        "source_name": "photo_new3.png"
+      }
+    },
+    "automatic_qa": "PASS",
+    "new_episodes_per_task": 50,
+    "source_portable_preserved": true,
+    "upload_preview": {
+      "folder": "videos",
+      "count": 5,
+      "selection": "Five distinct episodes from the existing 50-episode accepted batch; combined camera views",
+      "videos": [
+        {
+          "demo_id": "demo_1",
+          "path": "videos/demo_1.mp4",
+          "sha256": "cfaca0249363f5d5f027994126d6a5d1df24f3736e749e22b5328ddc0f2b51b6"
+        },
+        {
+          "demo_id": "demo_13",
+          "path": "videos/demo_13.mp4",
+          "sha256": "9d7d4b6e2ca39e0d3f4a066134b7ba2f68603be10665ee35e68bcadd2a7fd2ab"
+        },
+        {
+          "demo_id": "demo_25",
+          "path": "videos/demo_25.mp4",
+          "sha256": "d8debc9e3548c07576e3354f79973e5dfc81130a422ed60ce91be4d7f048d144"
+        },
+        {
+          "demo_id": "demo_37",
+          "path": "videos/demo_37.mp4",
+          "sha256": "9a65facedd735139e0187b4145fcd8618e1351a1b0b9e175d499fdb1da65a466"
+        },
+        {
+          "demo_id": "demo_50",
+          "path": "videos/demo_50.mp4",
+          "sha256": "66e32d1a93f5a8b1fd9a4da73916e092e8e1202c372446fe09ce1ace227cffd0"
+        }
+      ],
+      "evidence": "provenance/upload_video_selection_20261102.json",
+      "full_training_image_streams_included": false
+    }
+  },
+  "export_observation_state": "18 robot joint/finger positions; original policy proprio is preserved separately as observation.source_proprio",
+  "policy_permission": "Archival conversion does not expand benchmark policy permissions. Use the original whitelist/proprio/image sampling for the original benchmark. Five-camera joint-state training is a separately declared observation track.",
+  "source_hdf5": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/05_sequence/task39_picture_frame/data/successes.hdf5",
+  "omitted_from_lerobot": "Full simulation state, particles, contacts, monitor internals and auxiliary grip requests remain in the original portable source package; this package is not a simulator replay replacement.",
+  "source_replay_entrypoint": "replay.py in original source package",
+  "original_package": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/05_sequence/task39_picture_frame"
+}

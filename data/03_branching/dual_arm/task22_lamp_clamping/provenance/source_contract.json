@@ -1,0 +1,1955 @@
+{
+  "source_manifest": {
+    "task_id": 22,
+    "task_name": "table_edge_lamp_direct",
+    "task_name_en": "Table-edge lamp clamping with feedback-guided tightening",
+    "arm_type": "Dual_Arm",
+    "demo_count": 50,
+    "dataset": "data/successes.hdf5",
+    "control_freq": 20,
+    "total_steps": 141022,
+    "status": "DELIVERY_READY",
+    "diagnostic_video_user_approved": true,
+    "individual_episodes_user_reviewed": 0,
+    "action_contract": "18 actuator position targets plus 18 explicit Cartesian force-test parameters (36 total)",
+    "proprio_contract": "32D: robot0 then robot1; seven joints, EEF xyz, xyzw quaternion, two finger joints per arm",
+    "state_contract": "T pre-action [time,qpos,qvel,act] states plus separate terminal and initial integration state",
+    "review_video_contract": "1920x720,20fps,1x,no overlays; center960x720, four wrists480x360",
+    "image_contract": "Five separate 480x360 H.264 streams encoded from synchronized raw frames",
+    "policy_observation_whitelist": [
+      "obs/proprio",
+      "selected obs/images camera keys",
+      "language_instruction"
+    ],
+    "privileged_excluded": [
+      "privileged",
+      "conditions",
+      "provenance",
+      "oracle phases, object inventory and success truth"
+    ],
+    "asset_mode": "existing approved synthetic task CAD and robot meshes",
+    "mujoco_version": "3.9.0",
+    "episodes": [
+      {
+        "index": 1,
+        "demo_id": "demo_1",
+        "source_candidate": "candidate_2200101r1",
+        "seed": 2200101,
+        "scene": "scenes/demo_1.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_1.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_1/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_1/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_1/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_1/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_1/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_1.json",
+        "action_count": 2624,
+        "pre_action_state_count": 2624,
+        "terminal_state_count": 1,
+        "duration_s": 131.2,
+        "trajectory_hash": "8c3a470f43caf344f0ee536805b0a7b835a64fd10fb9e30a4f0d77b6ff0965c5",
+        "source_action_trajectory_hash": "8c3a470f43caf344f0ee536805b0a7b835a64fd10fb9e30a4f0d77b6ff0965c5",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.019763283924604
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "demo_id": "demo_2",
+        "source_candidate": "candidate_2201006",
+        "seed": 2201006,
+        "scene": "scenes/demo_2.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_2.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_2/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_2/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_2/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_2/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_2/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_2.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "6a2c7720cdeb32f732085a2736d88d6dca8db28044334c0064c04e63e5f1326f",
+        "source_action_trajectory_hash": "6a2c7720cdeb32f732085a2736d88d6dca8db28044334c0064c04e63e5f1326f",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.004246887938672
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "demo_id": "demo_3",
+        "source_candidate": "candidate_2201008",
+        "seed": 2201008,
+        "scene": "scenes/demo_3.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_3.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_3/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_3/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_3/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_3/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_3/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_3.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "492a13284347d9a3bf36c7635be231f154dfa5665bb624d638076f0ce2dc2c85",
+        "source_action_trajectory_hash": "492a13284347d9a3bf36c7635be231f154dfa5665bb624d638076f0ce2dc2c85",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.989200594896754
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "demo_id": "demo_4",
+        "source_candidate": "candidate_2201009",
+        "seed": 2201009,
+        "scene": "scenes/demo_4.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_4.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_4/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_4/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_4/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_4/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_4/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_4.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "01ac78a6f6090b2b5ef738e4401782e876b498be25bf09b9153c84e0463cb6ac",
+        "source_action_trajectory_hash": "01ac78a6f6090b2b5ef738e4401782e876b498be25bf09b9153c84e0463cb6ac",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.516976807267573
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "demo_id": "demo_5",
+        "source_candidate": "candidate_2201010",
+        "seed": 2201010,
+        "scene": "scenes/demo_5.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_5.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_5/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_5/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_5/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_5/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_5/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_5.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "e351d9510024d7f4691fd445cea4f2a3a7b5f630356c7b71254f86272a42796a",
+        "source_action_trajectory_hash": "e351d9510024d7f4691fd445cea4f2a3a7b5f630356c7b71254f86272a42796a",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            11.006196316397483
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "demo_id": "demo_6",
+        "source_candidate": "candidate_2201011",
+        "seed": 2201011,
+        "scene": "scenes/demo_6.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_6.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_6/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_6/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_6/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_6/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_6/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_6.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "9917a76e1eb50362943a783531e93e3ffdeab1a4429a8a809bdf91614d9db804",
+        "source_action_trajectory_hash": "9917a76e1eb50362943a783531e93e3ffdeab1a4429a8a809bdf91614d9db804",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            11.982451991601442
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "demo_id": "demo_7",
+        "source_candidate": "candidate_2201013",
+        "seed": 2201013,
+        "scene": "scenes/demo_7.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_7.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_7/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_7/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_7/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_7/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_7/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_7.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "c7306578ea0351ce97bbaf062134bdd230569b036b3acc4b4abf86edf8a06fcf",
+        "source_action_trajectory_hash": "c7306578ea0351ce97bbaf062134bdd230569b036b3acc4b4abf86edf8a06fcf",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.992415770078729
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "demo_id": "demo_8",
+        "source_candidate": "candidate_2201012",
+        "seed": 2201012,
+        "scene": "scenes/demo_8.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_8.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_8/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_8/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_8/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_8/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_8/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_8.json",
+        "action_count": 2624,
+        "pre_action_state_count": 2624,
+        "terminal_state_count": 1,
+        "duration_s": 131.2,
+        "trajectory_hash": "8dbbe74d3947decda3b65b4984fab918e4773054e788e1d779a3a6013b0c023f",
+        "source_action_trajectory_hash": "8dbbe74d3947decda3b65b4984fab918e4773054e788e1d779a3a6013b0c023f",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.008469448293042
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "demo_id": "demo_9",
+        "source_candidate": "candidate_2201015",
+        "seed": 2201015,
+        "scene": "scenes/demo_9.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_9.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_9/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_9/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_9/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_9/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_9/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_9.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "a8fc267ac1f912cb9b8bce3f38a303434a5388432d8f4cf5646163d6ae775df8",
+        "source_action_trajectory_hash": "a8fc267ac1f912cb9b8bce3f38a303434a5388432d8f4cf5646163d6ae775df8",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.493522657196653
+          ]
+        }
+      },
+      {
+        "index": 10,
+        "demo_id": "demo_10",
+        "source_candidate": "candidate_2201016",
+        "seed": 2201016,
+        "scene": "scenes/demo_10.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_10.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_10/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_10/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_10/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_10/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_10/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_10.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "deea7b19e1425b7f6925a1f3ae3df959d6932b70f084ebadd1d5a504a2cd5c2b",
+        "source_action_trajectory_hash": "deea7b19e1425b7f6925a1f3ae3df959d6932b70f084ebadd1d5a504a2cd5c2b",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.49624686538912
+          ]
+        }
+      },
+      {
+        "index": 11,
+        "demo_id": "demo_11",
+        "source_candidate": "candidate_2201018",
+        "seed": 2201018,
+        "scene": "scenes/demo_11.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_11.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_11/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_11/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_11/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_11/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_11/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_11.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "150bd196f695db730ce762a086732f204ce45600598ff7e98e89f0d58927294e",
+        "source_action_trajectory_hash": "150bd196f695db730ce762a086732f204ce45600598ff7e98e89f0d58927294e",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            11.988763910473303
+          ]
+        }
+      },
+      {
+        "index": 12,
+        "demo_id": "demo_12",
+        "source_candidate": "candidate_2201021",
+        "seed": 2201021,
+        "scene": "scenes/demo_12.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_12.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_12/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_12/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_12/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_12/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_12/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_12.json",
+        "action_count": 2624,
+        "pre_action_state_count": 2624,
+        "terminal_state_count": 1,
+        "duration_s": 131.2,
+        "trajectory_hash": "644d5693ce7afd1275aef6036937082f27ab72aaebf00aa3eb6367bac65f3dd5",
+        "source_action_trajectory_hash": "644d5693ce7afd1275aef6036937082f27ab72aaebf00aa3eb6367bac65f3dd5",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.012667031477214
+          ]
+        }
+      },
+      {
+        "index": 13,
+        "demo_id": "demo_13",
+        "source_candidate": "candidate_2201020",
+        "seed": 2201020,
+        "scene": "scenes/demo_13.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_13.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_13/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_13/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_13/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_13/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_13/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_13.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "54b69548cedee5770c3a932eb3b6e050c33b8ddb55de4e4617b3fd6cade69533",
+        "source_action_trajectory_hash": "54b69548cedee5770c3a932eb3b6e050c33b8ddb55de4e4617b3fd6cade69533",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            11.992606616715321
+          ]
+        }
+      },
+      {
+        "index": 14,
+        "demo_id": "demo_14",
+        "source_candidate": "candidate_2201024",
+        "seed": 2201024,
+        "scene": "scenes/demo_14.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_14.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_14/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_14/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_14/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_14/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_14/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_14.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "65fee7f6c134697e3c8d558a0b37719bd7fcb80000815531c5451b5052fa2a01",
+        "source_action_trajectory_hash": "65fee7f6c134697e3c8d558a0b37719bd7fcb80000815531c5451b5052fa2a01",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.986882688935633
+          ]
+        }
+      },
+      {
+        "index": 15,
+        "demo_id": "demo_15",
+        "source_candidate": "candidate_2201025",
+        "seed": 2201025,
+        "scene": "scenes/demo_15.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_15.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_15/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_15/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_15/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_15/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_15/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_15.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "19ce22e2a66ad29c7694efcdc19d68d5b80d4db1535e12f81dabbf41e802b3e3",
+        "source_action_trajectory_hash": "19ce22e2a66ad29c7694efcdc19d68d5b80d4db1535e12f81dabbf41e802b3e3",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.995316858975235
+          ]
+        }
+      },
+      {
+        "index": 16,
+        "demo_id": "demo_16",
+        "source_candidate": "candidate_2201026",
+        "seed": 2201026,
+        "scene": "scenes/demo_16.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_16.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_16/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_16/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_16/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_16/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_16/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_16.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "188f09938256758166fec6b8663271d8f5ee0180ae20d0bac668306455cf5297",
+        "source_action_trajectory_hash": "188f09938256758166fec6b8663271d8f5ee0180ae20d0bac668306455cf5297",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.48777899031854
+          ]
+        }
+      },
+      {
+        "index": 17,
+        "demo_id": "demo_17",
+        "source_candidate": "candidate_2201027",
+        "seed": 2201027,
+        "scene": "scenes/demo_17.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_17.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_17/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_17/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_17/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_17/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_17/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_17.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "77dd92e1e49666978d53d09d89acea69d363e22add15b0539048c222a6519f5e",
+        "source_action_trajectory_hash": "77dd92e1e49666978d53d09d89acea69d363e22add15b0539048c222a6519f5e",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.991605215007068
+          ]
+        }
+      },
+      {
+        "index": 18,
+        "demo_id": "demo_18",
+        "source_candidate": "candidate_2201030",
+        "seed": 2201030,
+        "scene": "scenes/demo_18.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_18.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_18/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_18/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_18/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_18/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_18/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_18.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "aa93ebda3292ed6d72c748f3b2cdc66574b4130e0c507351415977d0658aa20c",
+        "source_action_trajectory_hash": "aa93ebda3292ed6d72c748f3b2cdc66574b4130e0c507351415977d0658aa20c",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.996105882428099
+          ]
+        }
+      },
+      {
+        "index": 19,
+        "demo_id": "demo_19",
+        "source_candidate": "candidate_2201032",
+        "seed": 2201032,
+        "scene": "scenes/demo_19.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_19.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_19/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_19/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_19/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_19/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_19/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_19.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "0cd61d973da8f7216b348cb080fe72f63e40611d06f4e4701459a1436da1d41d",
+        "source_action_trajectory_hash": "0cd61d973da8f7216b348cb080fe72f63e40611d06f4e4701459a1436da1d41d",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.509243461447552
+          ]
+        }
+      },
+      {
+        "index": 20,
+        "demo_id": "demo_20",
+        "source_candidate": "candidate_2201037",
+        "seed": 2201037,
+        "scene": "scenes/demo_20.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_20.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_20/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_20/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_20/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_20/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_20/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_20.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "00012d27808b8a886a8fe417fd055c5bd877f50ea1af8e1a476dd822b5497ff2",
+        "source_action_trajectory_hash": "00012d27808b8a886a8fe417fd055c5bd877f50ea1af8e1a476dd822b5497ff2",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.983778186208273
+          ]
+        }
+      },
+      {
+        "index": 21,
+        "demo_id": "demo_21",
+        "source_candidate": "candidate_2201038",
+        "seed": 2201038,
+        "scene": "scenes/demo_21.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_21.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_21/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_21/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_21/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_21/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_21/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_21.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "04c2c0044eb05bbe139c502668bebd0461ea9d90acc5a3a1a928569c05793746",
+        "source_action_trajectory_hash": "04c2c0044eb05bbe139c502668bebd0461ea9d90acc5a3a1a928569c05793746",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.50564208990202
+          ]
+        }
+      },
+      {
+        "index": 22,
+        "demo_id": "demo_22",
+        "source_candidate": "candidate_2201042",
+        "seed": 2201042,
+        "scene": "scenes/demo_22.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_22.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_22/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_22/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_22/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_22/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_22/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_22.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "76e450948f9a0ebc19512b4f305cdf74dea38a1f24001de814cd452756048902",
+        "source_action_trajectory_hash": "76e450948f9a0ebc19512b4f305cdf74dea38a1f24001de814cd452756048902",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.01403487523451
+          ]
+        }
+      },
+      {
+        "index": 23,
+        "demo_id": "demo_23",
+        "source_candidate": "candidate_2201044",
+        "seed": 2201044,
+        "scene": "scenes/demo_23.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_23.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_23/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_23/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_23/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_23/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_23/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_23.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "6b491cc1469ccdd1e7256cd1b8f6d42c0bde653783f958a1792e4c0f2f361cea",
+        "source_action_trajectory_hash": "6b491cc1469ccdd1e7256cd1b8f6d42c0bde653783f958a1792e4c0f2f361cea",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.51222503607429
+          ]
+        }
+      },
+      {
+        "index": 24,
+        "demo_id": "demo_24",
+        "source_candidate": "candidate_2201048",
+        "seed": 2201048,
+        "scene": "scenes/demo_24.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_24.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_24/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_24/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_24/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_24/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_24/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_24.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "f29f33d5faeaa88af2bd62cdb739972830ea86437c7fb72a2404d2558f98e296",
+        "source_action_trajectory_hash": "f29f33d5faeaa88af2bd62cdb739972830ea86437c7fb72a2404d2558f98e296",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.018044826869117
+          ]
+        }
+      },
+      {
+        "index": 25,
+        "demo_id": "demo_25",
+        "source_candidate": "candidate_2201057",
+        "seed": 2201057,
+        "scene": "scenes/demo_25.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_25.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_25/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_25/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_25/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_25/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_25/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_25.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "d38c34bf3771c4ed8398ba411bd780d24e79c7755c67029dacefbcc4b6bc25ff",
+        "source_action_trajectory_hash": "d38c34bf3771c4ed8398ba411bd780d24e79c7755c67029dacefbcc4b6bc25ff",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.994845967065952
+          ]
+        }
+      },
+      {
+        "index": 26,
+        "demo_id": "demo_26",
+        "source_candidate": "candidate_2201060",
+        "seed": 2201060,
+        "scene": "scenes/demo_26.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_26.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_26/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_26/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_26/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_26/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_26/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_26.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "24159080844a171391ee52c48fb16b1fab21e8474d18380f187945bee0132320",
+        "source_action_trajectory_hash": "24159080844a171391ee52c48fb16b1fab21e8474d18380f187945bee0132320",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.980551721848963
+          ]
+        }
+      },
+      {
+        "index": 27,
+        "demo_id": "demo_27",
+        "source_candidate": "candidate_2201061",
+        "seed": 2201061,
+        "scene": "scenes/demo_27.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_27.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_27/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_27/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_27/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_27/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_27/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_27.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "f60a389d81a27dceea76841065c77668924e0c00b1713e28b1024a5654a63e40",
+        "source_action_trajectory_hash": "f60a389d81a27dceea76841065c77668924e0c00b1713e28b1024a5654a63e40",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.986652764740368
+          ]
+        }
+      },
+      {
+        "index": 28,
+        "demo_id": "demo_28",
+        "source_candidate": "candidate_2201072",
+        "seed": 2201072,
+        "scene": "scenes/demo_28.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_28.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_28/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_28/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_28/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_28/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_28/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_28.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "f6c1b6652eee095c7368cc47a7a89c70cac657b5716a88b5f5aec983d1c55e1f",
+        "source_action_trajectory_hash": "f6c1b6652eee095c7368cc47a7a89c70cac657b5716a88b5f5aec983d1c55e1f",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.007591756491543
+          ]
+        }
+      },
+      {
+        "index": 29,
+        "demo_id": "demo_29",
+        "source_candidate": "candidate_2201075",
+        "seed": 2201075,
+        "scene": "scenes/demo_29.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_29.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_29/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_29/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_29/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_29/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_29/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_29.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "44729b90efba397785e528be0c5cc0b1e4f8fcf8a599b1277e8a52c8f6bab277",
+        "source_action_trajectory_hash": "44729b90efba397785e528be0c5cc0b1e4f8fcf8a599b1277e8a52c8f6bab277",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            11.000914789285844
+          ]
+        }
+      },
+      {
+        "index": 30,
+        "demo_id": "demo_30",
+        "source_candidate": "candidate_2201081",
+        "seed": 2201081,
+        "scene": "scenes/demo_30.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_30.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_30/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_30/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_30/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_30/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_30/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_30.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "5d03000623065ca55bc60c7a72be9f4a422a5ec4045708575d75d26e5e534cfd",
+        "source_action_trajectory_hash": "5d03000623065ca55bc60c7a72be9f4a422a5ec4045708575d75d26e5e534cfd",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.980925783285887
+          ]
+        }
+      },
+      {
+        "index": 31,
+        "demo_id": "demo_31",
+        "source_candidate": "candidate_2201093",
+        "seed": 2201093,
+        "scene": "scenes/demo_31.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_31.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_31/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_31/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_31/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_31/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_31/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_31.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "be627e15e67ef4ceced8f00667f043a695054522db077dd3d72af1d76fd5c357",
+        "source_action_trajectory_hash": "be627e15e67ef4ceced8f00667f043a695054522db077dd3d72af1d76fd5c357",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.998065968097267
+          ]
+        }
+      },
+      {
+        "index": 32,
+        "demo_id": "demo_32",
+        "source_candidate": "candidate_2201094",
+        "seed": 2201094,
+        "scene": "scenes/demo_32.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_32.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_32/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_32/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_32/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_32/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_32/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_32.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "1a276e062931d90ff753ec67efc3e691a5c9a49baa0e6c02aa5a7052bb7d08e2",
+        "source_action_trajectory_hash": "1a276e062931d90ff753ec67efc3e691a5c9a49baa0e6c02aa5a7052bb7d08e2",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            11.996531599970643
+          ]
+        }
+      },
+      {
+        "index": 33,
+        "demo_id": "demo_33",
+        "source_candidate": "candidate_2201098",
+        "seed": 2201098,
+        "scene": "scenes/demo_33.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_33.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_33/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_33/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_33/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_33/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_33/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_33.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "0d54443682a361ab6af609e0af805d349c7f9ebd7c48e642076b977a2a3f2bda",
+        "source_action_trajectory_hash": "0d54443682a361ab6af609e0af805d349c7f9ebd7c48e642076b977a2a3f2bda",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.482112552956606
+          ]
+        }
+      },
+      {
+        "index": 34,
+        "demo_id": "demo_34",
+        "source_candidate": "candidate_2201103",
+        "seed": 2201103,
+        "scene": "scenes/demo_34.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_34.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_34/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_34/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_34/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_34/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_34/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_34.json",
+        "action_count": 3014,
+        "pre_action_state_count": 3014,
+        "terminal_state_count": 1,
+        "duration_s": 150.7,
+        "trajectory_hash": "6cea83df3ddfad07b2e1f14db2b7cd07467de37bd6cbe122a40800771219a815",
+        "source_action_trajectory_hash": "6cea83df3ddfad07b2e1f14db2b7cd07467de37bd6cbe122a40800771219a815",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.0090696058436
+          ]
+        }
+      },
+      {
+        "index": 35,
+        "demo_id": "demo_35",
+        "source_candidate": "candidate_2201109",
+        "seed": 2201109,
+        "scene": "scenes/demo_35.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_35.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_35/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_35/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_35/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_35/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_35/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_35.json",
+        "action_count": 3014,
+        "pre_action_state_count": 3014,
+        "terminal_state_count": 1,
+        "duration_s": 150.7,
+        "trajectory_hash": "4d9d6e790426c8f40b924192d578b3c16b8497c4fa7d004b2610f2eebb56eed2",
+        "source_action_trajectory_hash": "4d9d6e790426c8f40b924192d578b3c16b8497c4fa7d004b2610f2eebb56eed2",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.013022217819818
+          ]
+        }
+      },
+      {
+        "index": 36,
+        "demo_id": "demo_36",
+        "source_candidate": "candidate_2201907",
+        "seed": 2201907,
+        "scene": "scenes/demo_36.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_36.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_36/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_36/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_36/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_36/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_36/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_36.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "09ab681ccfb1c9755b6cb7c886d2819456934cf25628503acef7c4a0e567da2b",
+        "source_action_trajectory_hash": "09ab681ccfb1c9755b6cb7c886d2819456934cf25628503acef7c4a0e567da2b",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.99994767577274
+          ]
+        }
+      },
+      {
+        "index": 37,
+        "demo_id": "demo_37",
+        "source_candidate": "candidate_2202407",
+        "seed": 2202407,
+        "scene": "scenes/demo_37.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_37.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_37/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_37/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_37/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_37/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_37/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_37.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "02a7c85b4c523f83d021aaba3cb61ae21b8149c9916b74c571c79e5d6e93a83e",
+        "source_action_trajectory_hash": "02a7c85b4c523f83d021aaba3cb61ae21b8149c9916b74c571c79e5d6e93a83e",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.986279382945858
+          ]
+        }
+      },
+      {
+        "index": 38,
+        "demo_id": "demo_38",
+        "source_candidate": "candidate_2202388",
+        "seed": 2202388,
+        "scene": "scenes/demo_38.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_38.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_38/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_38/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_38/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_38/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_38/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_38.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "d96d8ec991ba7e8fdb577af53511ebeb54efc8a62d28f8beace1e8d2b9dffc0f",
+        "source_action_trajectory_hash": "d96d8ec991ba7e8fdb577af53511ebeb54efc8a62d28f8beace1e8d2b9dffc0f",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.500843355554377
+          ]
+        }
+      },
+      {
+        "index": 39,
+        "demo_id": "demo_39",
+        "source_candidate": "candidate_2201318",
+        "seed": 2201318,
+        "scene": "scenes/demo_39.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_39.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_39/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_39/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_39/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_39/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_39/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_39.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "23d5977cb45d3145de771afd9cae7b31eee00dd29c2ec61e8dd92cc5fc1353db",
+        "source_action_trajectory_hash": "23d5977cb45d3145de771afd9cae7b31eee00dd29c2ec61e8dd92cc5fc1353db",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.000367418537138
+          ]
+        }
+      },
+      {
+        "index": 40,
+        "demo_id": "demo_40",
+        "source_candidate": "candidate_2202135",
+        "seed": 2202135,
+        "scene": "scenes/demo_40.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_40.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_40/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_40/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_40/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_40/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_40/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_40.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "08155df6e986f0b72fd86c4732d387689898fd4f87e041216ff7347ef33401d5",
+        "source_action_trajectory_hash": "08155df6e986f0b72fd86c4732d387689898fd4f87e041216ff7347ef33401d5",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.98013617127679
+          ]
+        }
+      },
+      {
+        "index": 41,
+        "demo_id": "demo_41",
+        "source_candidate": "candidate_2202426",
+        "seed": 2202426,
+        "scene": "scenes/demo_41.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_41.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_41/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_41/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_41/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_41/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_41/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_41.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "8ca488a6e21c41caa3e2a081e854d38deeb3f73e7185063d0b799cbd5ba0f106",
+        "source_action_trajectory_hash": "8ca488a6e21c41caa3e2a081e854d38deeb3f73e7185063d0b799cbd5ba0f106",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            11.999990498434242
+          ]
+        }
+      },
+      {
+        "index": 42,
+        "demo_id": "demo_42",
+        "source_candidate": "candidate_2202049",
+        "seed": 2202049,
+        "scene": "scenes/demo_42.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_42.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_42/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_42/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_42/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_42/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_42/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_42.json",
+        "action_count": 2624,
+        "pre_action_state_count": 2624,
+        "terminal_state_count": 1,
+        "duration_s": 131.2,
+        "trajectory_hash": "7c452050fcad42c538b0dedd1ae5bac65958754913277eeb4bb087ad102a98f9",
+        "source_action_trajectory_hash": "7c452050fcad42c538b0dedd1ae5bac65958754913277eeb4bb087ad102a98f9",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.016313578816824
+          ]
+        }
+      },
+      {
+        "index": 43,
+        "demo_id": "demo_43",
+        "source_candidate": "candidate_2202620",
+        "seed": 2202620,
+        "scene": "scenes/demo_43.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_43.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_43/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_43/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_43/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_43/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_43/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_43.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "9a357f518ba03b206c9280a7c4021e309841f8e80b01f84db0c86c1b6c0a49bc",
+        "source_action_trajectory_hash": "9a357f518ba03b206c9280a7c4021e309841f8e80b01f84db0c86c1b6c0a49bc",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.98376482608794
+          ]
+        }
+      },
+      {
+        "index": 44,
+        "demo_id": "demo_44",
+        "source_candidate": "candidate_2202572",
+        "seed": 2202572,
+        "scene": "scenes/demo_44.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_44.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_44/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_44/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_44/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_44/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_44/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_44.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "0b6e628cd7a0ccb8e93335cc07a57e82d9d0740bea774ea8e478ca8a77dbe18a",
+        "source_action_trajectory_hash": "0b6e628cd7a0ccb8e93335cc07a57e82d9d0740bea774ea8e478ca8a77dbe18a",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.010982832745226
+          ]
+        }
+      },
+      {
+        "index": 45,
+        "demo_id": "demo_45",
+        "source_candidate": "candidate_2201199",
+        "seed": 2201199,
+        "scene": "scenes/demo_45.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_45.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_45/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_45/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_45/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_45/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_45/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_45.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "de2d2b0526f82637e4a7e4a9460c941dabd836fe09feea6c3197265c1ff9b659",
+        "source_action_trajectory_hash": "de2d2b0526f82637e4a7e4a9460c941dabd836fe09feea6c3197265c1ff9b659",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            9.99224796392489
+          ]
+        }
+      },
+      {
+        "index": 46,
+        "demo_id": "demo_46",
+        "source_candidate": "candidate_2201202",
+        "seed": 2201202,
+        "scene": "scenes/demo_46.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_46.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_46/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_46/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_46/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_46/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_46/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_46.json",
+        "action_count": 3011,
+        "pre_action_state_count": 3011,
+        "terminal_state_count": 1,
+        "duration_s": 150.55,
+        "trajectory_hash": "4e564e52eafdaba7876bb53134f93da52a91e6b9db1b405b5fbfea3baeb93e33",
+        "source_action_trajectory_hash": "4e564e52eafdaba7876bb53134f93da52a91e6b9db1b405b5fbfea3baeb93e33",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            11.985728365088828
+          ]
+        }
+      },
+      {
+        "index": 47,
+        "demo_id": "demo_47",
+        "source_candidate": "candidate_2201506",
+        "seed": 2201506,
+        "scene": "scenes/demo_47.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_47.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_47/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_47/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_47/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_47/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_47/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_47.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "d77e8be3062bf0f5438f6ec97b7c296ea15ea9a641edfe78e95726ae6593fc76",
+        "source_action_trajectory_hash": "d77e8be3062bf0f5438f6ec97b7c296ea15ea9a641edfe78e95726ae6593fc76",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.519956606280616
+          ]
+        }
+      },
+      {
+        "index": 48,
+        "demo_id": "demo_48",
+        "source_candidate": "candidate_2202850",
+        "seed": 2202850,
+        "scene": "scenes/demo_48.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_48.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_48/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_48/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_48/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_48/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_48/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_48.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "070ba5f9eaa9c4989162d9e5df42fdb2bb1baeb901fd10e44c7428d28abc96a6",
+        "source_action_trajectory_hash": "070ba5f9eaa9c4989162d9e5df42fdb2bb1baeb901fd10e44c7428d28abc96a6",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.49063834358456
+          ]
+        }
+      },
+      {
+        "index": 49,
+        "demo_id": "demo_49",
+        "source_candidate": "candidate_2202442",
+        "seed": 2202442,
+        "scene": "scenes/demo_49.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_49.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_49/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_49/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_49/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_49/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_49/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_49.json",
+        "action_count": 2963,
+        "pre_action_state_count": 2963,
+        "terminal_state_count": 1,
+        "duration_s": 148.15,
+        "trajectory_hash": "5ec6ce4a9977d7dc120fc4a3ab57af9c47d083cfebf297df5f2d3fdbff3bb07e",
+        "source_action_trajectory_hash": "5ec6ce4a9977d7dc120fc4a3ab57af9c47d083cfebf297df5f2d3fdbff3bb07e",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            10.48491217111809
+          ]
+        }
+      },
+      {
+        "index": 50,
+        "demo_id": "demo_50",
+        "source_candidate": "candidate_2202974",
+        "seed": 2202974,
+        "scene": "scenes/demo_50.xml",
+        "video": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/videos/demo_50.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_50/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_50/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_50/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_50/robot0_eye_in_hand.mp4",
+          "robot0_wrist_lower": "../../../delivery_50_per_task_20261030_videos/03_recovery/22.table_edge_lamp_direct/data/images/demo_50/robot0_wrist_lower.mp4"
+        },
+        "condition": "conditions/demo_50.json",
+        "action_count": 2621,
+        "pre_action_state_count": 2621,
+        "terminal_state_count": 1,
+        "duration_s": 131.05,
+        "trajectory_hash": "cf8c5a784762c46232dfedaea7f9cd219f72ad7dea1ef98c5a875492af5d35b8",
+        "source_action_trajectory_hash": "cf8c5a784762c46232dfedaea7f9cd219f72ad7dea1ef98c5a875492af5d35b8",
+        "source_hash_contract": "36D joint targets and force-test controls",
+        "human_reviewed": false,
+        "meaningful_variation_features": {
+          "kind": "physical_initial_screw_opening_turns",
+          "values": [
+            8.989655323335262
+          ]
+        }
+      }
+    ],
+    "assets": {
+      "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5.png": {
+        "sha256": "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5",
+        "bytes": 73373,
+        "original_name": "light-gray-floor-tile.png"
+      },
+      "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402.png": {
+        "sha256": "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402",
+        "bytes": 1442030,
+        "original_name": "ceramic.png"
+      },
+      "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5.png": {
+        "sha256": "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5",
+        "bytes": 275192,
+        "original_name": "steel-brushed.png"
+      },
+      "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191.png": {
+        "sha256": "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191",
+        "bytes": 516639,
+        "original_name": "light-gray-plaster.png"
+      },
+      "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa.stl": {
+        "sha256": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+        "bytes": 10084,
+        "original_name": "link0.stl"
+      },
+      "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603.stl": {
+        "sha256": "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603",
+        "bytes": 625884,
+        "original_name": "link1.stl"
+      },
+      "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039.stl": {
+        "sha256": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+        "bytes": 15084,
+        "original_name": "link2.stl"
+      },
+      "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1.stl": {
+        "sha256": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+        "bytes": 15084,
+        "original_name": "link3.stl"
+      },
+      "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d.stl": {
+        "sha256": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+        "bytes": 15084,
+        "original_name": "link4.stl"
+      },
+      "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a.stl": {
+        "sha256": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a",
+        "bytes": 15084,
+        "original_name": "link5.stl"
+      },
+      "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77.stl": {
+        "sha256": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+        "bytes": 10084,
+        "original_name": "link6.stl"
+      },
+      "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c.stl": {
+        "sha256": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+        "bytes": 10084,
+        "original_name": "link7.stl"
+      },
+      "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c.obj": {
+        "sha256": "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c",
+        "bytes": 358725,
+        "original_name": "link0_vis_0.obj"
+      },
+      "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2.obj": {
+        "sha256": "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2",
+        "bytes": 122052,
+        "original_name": "link0_vis_1.obj"
+      },
+      "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766.obj": {
+        "sha256": "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766",
+        "bytes": 731627,
+        "original_name": "link0_vis_2.obj"
+      },
+      "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28.obj": {
+        "sha256": "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28",
+        "bytes": 58037,
+        "original_name": "link0_vis_3.obj"
+      },
+      "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d.obj": {
+        "sha256": "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d",
+        "bytes": 256094,
+        "original_name": "link0_vis_4.obj"
+      },
+      "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3.obj": {
+        "sha256": "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3",
+        "bytes": 21416,
+        "original_name": "link0_vis_5.obj"
+      },
+      "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e.obj": {
+        "sha256": "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e",
+        "bytes": 4495,
+        "original_name": "link0_vis_6.obj"
+      },
+      "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f.obj": {
+        "sha256": "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f",
+        "bytes": 34000,
+        "original_name": "link0_vis_7.obj"
+      },
+      "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d.obj": {
+        "sha256": "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d",
+        "bytes": 3621712,
+        "original_name": "link0_vis_8.obj"
+      },
+      "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2.obj": {
+        "sha256": "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2",
+        "bytes": 125294,
+        "original_name": "link0_vis_9.obj"
+      },
+      "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3.obj": {
+        "sha256": "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3",
+        "bytes": 407944,
+        "original_name": "link0_vis_10.obj"
+      },
+      "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5.obj": {
+        "sha256": "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5",
+        "bytes": 24799,
+        "original_name": "link0_vis_11.obj"
+      },
+      "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d.obj": {
+        "sha256": "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d",
+        "bytes": 3676668,
+        "original_name": "link1_vis.obj"
+      },
+      "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd.obj": {
+        "sha256": "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd",
+        "bytes": 3713545,
+        "original_name": "link2_vis.obj"
+      },
+      "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b.obj": {
+        "sha256": "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b",
+        "bytes": 3499294,
+        "original_name": "link3_vis_0.obj"
+      },
+      "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97.obj": {
+        "sha256": "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97",
+        "bytes": 81340,
+        "original_name": "link3_vis_1.obj"
+      },
+      "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9.obj": {
+        "sha256": "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9",
+        "bytes": 98021,
+        "original_name": "link3_vis_2.obj"
+      },
+      "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483.obj": {
+        "sha256": "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483",
+        "bytes": 571618,
+        "original_name": "link3_vis_3.obj"
+      },
+      "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9.obj": {
+        "sha256": "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9",
+        "bytes": 99644,
+        "original_name": "link4_vis_0.obj"
+      },
+      "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2.obj": {
+        "sha256": "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2",
+        "bytes": 3608854,
+        "original_name": "link4_vis_1.obj"
+      },
+      "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94.obj": {
+        "sha256": "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94",
+        "bytes": 566926,
+        "original_name": "link4_vis_2.obj"
+      },
+      "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992.obj": {
+        "sha256": "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992",
+        "bytes": 80397,
+        "original_name": "link4_vis_3.obj"
+      },
+      "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d.obj": {
+        "sha256": "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d",
+        "bytes": 907061,
+        "original_name": "link5_vis_0.obj"
+      },
+      "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876.obj": {
+        "sha256": "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876",
+        "bytes": 45788,
+        "original_name": "link5_vis_1.obj"
+      },
+      "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49.obj": {
+        "sha256": "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49",
+        "bytes": 4535777,
+        "original_name": "link5_vis_2.obj"
+      },
+      "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0.obj": {
+        "sha256": "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0",
+        "bytes": 181786,
+        "original_name": "link6_vis_0.obj"
+      },
+      "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590.obj": {
+        "sha256": "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590",
+        "bytes": 23299,
+        "original_name": "link6_vis_1.obj"
+      },
+      "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf.obj": {
+        "sha256": "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf",
+        "bytes": 10246,
+        "original_name": "link6_vis_2.obj"
+      },
+      "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211.obj": {
+        "sha256": "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211",
+        "bytes": 15976,
+        "original_name": "link6_vis_3.obj"
+      },
+      "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1.obj": {
+        "sha256": "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1",
+        "bytes": 18377,
+        "original_name": "link6_vis_4.obj"
+      },
+      "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de.obj": {
+        "sha256": "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de",
+        "bytes": 15690,
+        "original_name": "link6_vis_5.obj"
+      },
+      "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce.obj": {
+        "sha256": "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce",
+        "bytes": 16884,
+        "original_name": "link6_vis_6.obj"
+      },
+      "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51.obj": {
+        "sha256": "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51",
+        "bytes": 2464,
+        "original_name": "link6_vis_7.obj"
+      },
+      "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f.obj": {
+        "sha256": "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f",
+        "bytes": 6323,
+        "original_name": "link6_vis_8.obj"
+      },
+      "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc.obj": {
+        "sha256": "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc",
+        "bytes": 16367,
+        "original_name": "link6_vis_9.obj"
+      },
+      "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757.obj": {
+        "sha256": "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757",
+        "bytes": 462054,
+        "original_name": "link6_vis_10.obj"
+      },
+      "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb.obj": {
+        "sha256": "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb",
+        "bytes": 30999,
+        "original_name": "link6_vis_11.obj"
+      },
+      "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907.obj": {
+        "sha256": "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907",
+        "bytes": 4214,
+        "original_name": "link6_vis_12.obj"
+      },
+      "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554.obj": {
+        "sha256": "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554",
+        "bytes": 4327,
+        "original_name": "link6_vis_13.obj"
+      },
+      "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14.obj": {
+        "sha256": "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14",
+        "bytes": 533553,
+        "original_name": "link6_vis_14.obj"
+      },
+      "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc.obj": {
+        "sha256": "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc",
+        "bytes": 819438,
+        "original_name": "link6_vis_15.obj"
+      },
+      "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58.obj": {
+        "sha256": "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58",
+        "bytes": 4284801,
+        "original_name": "link6_vis_16.obj"
+      },
+      "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac.obj": {
+        "sha256": "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac",
+        "bytes": 1831721,
+        "original_name": "link7_vis_0.obj"
+      },
+      "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116.obj": {
+        "sha256": "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116",
+        "bytes": 162840,
+        "original_name": "link7_vis_1.obj"
+      },
+      "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671.obj": {
+        "sha256": "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671",
+        "bytes": 280928,
+        "original_name": "link7_vis_2.obj"
+      },
+      "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b.obj": {
+        "sha256": "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b",
+        "bytes": 164977,
+        "original_name": "link7_vis_3.obj"
+      },
+      "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59.obj": {
+        "sha256": "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59",
+        "bytes": 114146,
+        "original_name": "link7_vis_4.obj"
+      },
+      "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d.obj": {
+        "sha256": "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d",
+        "bytes": 304295,
+        "original_name": "link7_vis_5.obj"
+      },
+      "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b.obj": {
+        "sha256": "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b",
+        "bytes": 133885,
+        "original_name": "link7_vis_6.obj"
+      },
+      "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229.obj": {
+        "sha256": "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229",
+        "bytes": 1058189,
+        "original_name": "link7_vis_7.obj"
+      },
+      "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed.stl": {
+        "sha256": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed",
+        "bytes": 10084,
+        "original_name": "hand.stl"
+      },
+      "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1.stl": {
+        "sha256": "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1",
+        "bytes": 353984,
+        "original_name": "hand_vis.stl"
+      },
+      "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8.stl": {
+        "sha256": "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8",
+        "bytes": 1684,
+        "original_name": "finger.stl"
+      },
+      "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4.stl": {
+        "sha256": "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4",
+        "bytes": 31284,
+        "original_name": "finger_vis.stl"
+      },
+      "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27.stl": {
+        "sha256": "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27",
+        "bytes": 2884,
+        "original_name": "finger_longer.stl"
+      },
+      "c41a2065b64afdac0a79a86375f950d7081bc704e34ce1b802175a76f7655413.obj": {
+        "sha256": "c41a2065b64afdac0a79a86375f950d7081bc704e34ce1b802175a76f7655413",
+        "bytes": 1234165,
+        "original_name": "screw_thread.obj"
+      },
+      "305489d06531690e23f13167458886d0915b8aac3c6817115f488c006f1e2eda.obj": {
+        "sha256": "305489d06531690e23f13167458886d0915b8aac3c6817115f488c006f1e2eda",
+        "bytes": 5548,
+        "original_name": "c_frame.obj"
+      },
+      "dc0d4d691ad445f2a5e8f82d58b48826b0973b6d1fff554793e78b27d0fdc71e.obj": {
+        "sha256": "dc0d4d691ad445f2a5e8f82d58b48826b0973b6d1fff554793e78b27d0fdc71e",
+        "bytes": 23959,
+        "original_name": "socket.obj"
+      },
+      "af533336e5d73a57b50ee09332ad897c2b0cf8136273969cb1e76955d52913ef.obj": {
+        "sha256": "af533336e5d73a57b50ee09332ad897c2b0cf8136273969cb1e76955d52913ef",
+        "bytes": 6983,
+        "original_name": "shade_inner.obj"
+      },
+      "5d85fd1b69b9521a93a88fd743262e5851535b77ba58d7f7ea14430deec06647.obj": {
+        "sha256": "5d85fd1b69b9521a93a88fd743262e5851535b77ba58d7f7ea14430deec06647",
+        "bytes": 34601,
+        "original_name": "shade_outer.obj"
+      },
+      "2ba2a3fb5a572f45bb4b1876ea2ab5b00d38c03b980e8f4972a9c24c3d85ee2b.obj": {
+        "sha256": "2ba2a3fb5a572f45bb4b1876ea2ab5b00d38c03b980e8f4972a9c24c3d85ee2b",
+        "bytes": 113133,
+        "original_name": "lamp_neck.obj"
+      },
+      "df6f8cf1903cd861c35f9e0e1360e94013585802be642c1501236c0b9ce0558f.obj": {
+        "sha256": "df6f8cf1903cd861c35f9e0e1360e94013585802be642c1501236c0b9ce0558f",
+        "bytes": 15769,
+        "original_name": "socket_lip.obj"
+      },
+      "8c0c30b45dfc642f5ef5d31a95fdd74a83dec4ed59794d37b3642e7799809d19.obj": {
+        "sha256": "8c0c30b45dfc642f5ef5d31a95fdd74a83dec4ed59794d37b3642e7799809d19",
+        "bytes": 9692,
+        "original_name": "crank_grip.obj"
+      }
+    },
+    "automatic_qa": "PASS",
+    "delivery_validation": "PASS",
+    "validated_at_epoch": 1793272082.476705,
+    "upload_preview": {
+      "folder": "videos",
+      "count": 5,
+      "selection": "Five distinct episodes from the existing 50-episode accepted batch; combined camera views",
+      "videos": [
+        {
+          "demo_id": "demo_1",
+          "path": "videos/demo_1.mp4",
+          "sha256": "b170b0b462eee2bbfdde4f282b81d1d175a411014deeb82f467d30beaec90f51"
+        },
+        {
+          "demo_id": "demo_13",
+          "path": "videos/demo_13.mp4",
+          "sha256": "abefced06ff0ffb47f742f33da2408cabe9f91bfd707c7b04844b5dc1bf5c173"
+        },
+        {
+          "demo_id": "demo_25",
+          "path": "videos/demo_25.mp4",
+          "sha256": "84efc46b613caa693e7ff185e05807abd374c9da7dd1298d579376081ab7db85"
+        },
+        {
+          "demo_id": "demo_37",
+          "path": "videos/demo_37.mp4",
+          "sha256": "b470cf012da0578f7a2b0d2aafd4f73c615f3ad6683f26244e91a1825707ccef"
+        },
+        {
+          "demo_id": "demo_50",
+          "path": "videos/demo_50.mp4",
+          "sha256": "d6688358400a50a1a3135d372b9fd5ab1f161c3d2ca3fe85cd1dd0707acc08b8"
+        }
+      ],
+      "evidence": "provenance/upload_video_selection_20261102.json",
+      "full_training_image_streams_included": false
+    }
+  },
+  "export_observation_state": "18 robot joint/finger positions; original policy proprio is preserved separately as observation.source_proprio",
+  "policy_permission": "Archival conversion does not expand benchmark policy permissions. Use the original whitelist/proprio/image sampling for the original benchmark. Five-camera joint-state training is a separately declared observation track.",
+  "source_hdf5": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/03_branch/task22_lamp_clamping/data/successes.hdf5",
+  "omitted_from_lerobot": "Full simulation state, particles, contacts, monitor internals and auxiliary grip requests remain in the original portable source package; this package is not a simulator replay replacement.",
+  "source_replay_entrypoint": "replay.py in original source package",
+  "original_package": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/03_branch/task22_lamp_clamping"
+}

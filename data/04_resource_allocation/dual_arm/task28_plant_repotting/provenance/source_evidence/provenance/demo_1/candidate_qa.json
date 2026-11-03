@@ -1,0 +1,331 @@
+{
+  "pots": [
+    {
+      "pot": 0,
+      "particles": 1013,
+      "profile_sample_particles": 1013,
+      "height_p10_median_p95_m": [
+        0.03466153210072711,
+        0.03728472256484124,
+        0.04768415058560467
+      ],
+      "root_position": [
+        2.4952476976778242e-05,
+        -0.0005474210695845884,
+        0.010065145596505797
+      ],
+      "tilt_deg": 0.12810124292070982,
+      "pass_": true
+    },
+    {
+      "pot": 1,
+      "particles": 1810,
+      "profile_sample_particles": 1810,
+      "height_p10_median_p95_m": [
+        0.04452143481231627,
+        0.046870188812127234,
+        0.05765144760603244
+      ],
+      "root_position": [
+        0.00013747734818155325,
+        -0.0004300224075828969,
+        0.01000307495173346
+      ],
+      "tilt_deg": 0.4267200008230151,
+      "pass_": true
+    },
+    {
+      "pot": 2,
+      "particles": 2407,
+      "profile_sample_particles": 2407,
+      "height_p10_median_p95_m": [
+        0.03924179902463903,
+        0.04146975911360537,
+        0.044589742449079865
+      ],
+      "root_position": [
+        -4.7802637311695964e-05,
+        0.00029060656909332965,
+        0.010149908648086277
+      ],
+      "tilt_deg": 0.4445049671456154,
+      "pass_": true
+    }
+  ],
+  "stock_particles": 0,
+  "scoop_particles": 0,
+  "tool": "soil_cup",
+  "tool_particles": 334,
+  "total_particles": 5600,
+  "outside_count_estimate": 36,
+  "task_success": true,
+  "scope": "Finite soil allocation and transplantation without watering",
+  "backend": "two-way coupled position-based grains; MuJoCo articulated rigid bodies",
+  "grasp_model": "proximity-gated compliant grasp support; 18 mm capture while closing",
+  "soil_root_support": "planning approximation: adequately buried roots receive restoring torque, angular damping and lateral spring support",
+  "limitations": [
+    "6 mm diameter (3 mm radius) aggregate collisions; no grain angular dynamics or cohesion",
+    "decorative noncolliding leaves; no plant-damage assessment",
+    "finite-volume outlet-based watering, visual droplets; no full fluid or wet-soil solver"
+  ],
+  "failure": null,
+  "sim_seconds": 208.95000000063365,
+  "events": [
+    {
+      "time": 6.419000000000478,
+      "event": "proximity_supported_grasp",
+      "object": "soil_cup",
+      "arm": 1,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 31.61900000001566,
+      "event": "proximity_supported_grasp",
+      "object": "plant_0",
+      "arm": 0,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 59.74999999995145,
+      "event": "release",
+      "object": "plant_0"
+    },
+    {
+      "time": 85.61900000004476,
+      "event": "proximity_supported_grasp",
+      "object": "plant_1",
+      "arm": 0,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 93.80000000008383,
+      "event": "release",
+      "object": "soil_cup"
+    },
+    {
+      "time": 99.61900000011161,
+      "event": "proximity_supported_grasp",
+      "object": "soil_cup",
+      "arm": 1,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 127.55000000024498,
+      "event": "release",
+      "object": "plant_1"
+    },
+    {
+      "time": 158.76900000039404,
+      "event": "proximity_supported_grasp",
+      "object": "plant_2",
+      "arm": 0,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 197.1500000005773,
+      "event": "release",
+      "object": "plant_2"
+    },
+    {
+      "time": 204.95000000061455,
+      "event": "release",
+      "object": "soil_cup"
+    }
+  ],
+  "role_violations": [],
+  "physics_sha256": "278483d77b00b63b970c89a461818a05b475c27fbbc5ecd7c9e2c49d0b5c4df2",
+  "dependency_success": true,
+  "contact_penetrations_over_tolerance": {},
+  "contact_tolerance_m": 0.003,
+  "planning_tolerances": {
+    "soil_p10_min": 0.025,
+    "soil_median_min": 0.033,
+    "soil_median_max": 0.053,
+    "soil_p95_max": 0.065,
+    "root_xy_max": 0.02,
+    "root_bottom_min": 0.002,
+    "root_bottom_max": 0.028,
+    "plant_tilt_max_deg": 12.0,
+    "pot_tilt_max_deg": 1.0,
+    "pot_displacement_max": 0.002,
+    "root_excursion_max": 0.008,
+    "contact_penetration_max": 0.003,
+    "grasp_capture_distance": 0.018
+  },
+  "base_quotas": [
+    250,
+    400,
+    600
+  ],
+  "control_tolerances": {
+    "waypoint_position_m": 0.06,
+    "waypoint_angle_rad": 0.35,
+    "pour_position_m": 0.08,
+    "pour_angle_rad": 0.6
+  },
+  "contact_assistance_observations": {
+    "pot_0": {
+      "active_steps": 0,
+      "bilateral_steps": 0
+    },
+    "pot_1": {
+      "active_steps": 0,
+      "bilateral_steps": 0
+    },
+    "pot_2": {
+      "active_steps": 0,
+      "bilateral_steps": 0
+    },
+    "plant_0": {
+      "active_steps": 28130,
+      "bilateral_steps": 27529
+    },
+    "plant_1": {
+      "active_steps": 41930,
+      "bilateral_steps": 41309
+    },
+    "plant_2": {
+      "active_steps": 38380,
+      "bilateral_steps": 37647
+    },
+    "soil_cup": {
+      "active_steps": 192710,
+      "bilateral_steps": 190070
+    }
+  },
+  "action_finite": true,
+  "all_finite": true,
+  "particle_count_conserved": true,
+  "scoop_cycles": 0,
+  "pour_visits": 6,
+  "initial_inventory": "All grains preloaded in one spouted dosing cup; no replenishment",
+  "expected_outcome": "success",
+  "dose_log": [
+    {
+      "pot": 0,
+      "kind": "BASE_0",
+      "pour_seconds": 2.5500000000000003,
+      "before": 0,
+      "target": 250,
+      "reason": "measured_quota",
+      "after": 432,
+      "remaining": 5168
+    },
+    {
+      "pot": 0,
+      "kind": "FILL_0",
+      "pour_seconds": 3.7,
+      "before": 432,
+      "target": 0,
+      "reason": "measured_quota",
+      "after": 1021,
+      "remaining": 4570
+    },
+    {
+      "pot": 1,
+      "kind": "BASE_0",
+      "pour_seconds": 3.25,
+      "before": 0,
+      "target": 400,
+      "reason": "measured_quota",
+      "after": 792,
+      "remaining": 3769
+    },
+    {
+      "pot": 1,
+      "kind": "FILL_0",
+      "pour_seconds": 4.05,
+      "before": 796,
+      "target": 0,
+      "reason": "measured_quota",
+      "after": 1813,
+      "remaining": 2740
+    },
+    {
+      "pot": 2,
+      "kind": "BASE_0",
+      "pour_seconds": 4.55,
+      "before": 0,
+      "target": 600,
+      "reason": "measured_quota",
+      "after": 1011,
+      "remaining": 1729
+    },
+    {
+      "pot": 2,
+      "kind": "FILL_0",
+      "pour_seconds": 10.9,
+      "before": 1014,
+      "target": 0,
+      "reason": "measured_quota",
+      "after": 2409,
+      "remaining": 334
+    }
+  ],
+  "water_ml": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "water_stock_ml": 180.0,
+  "water_spilled_ml": 0.0,
+  "water_errors": [],
+  "watering_enabled": false,
+  "trajectory_variant": 0,
+  "trajectory_parameters": {
+    "seed": 23061028,
+    "plant_xy_m": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "plant_yaw_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_arc_m": [
+      0.0011823613627410358,
+      -0.0006767417676107406,
+      0.0006064887894882533
+    ],
+    "left_arc_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "transit_time_scale": 1.0,
+    "large_transfer_time_scale": 1.0,
+    "large_transfer_arc_scale": 0.0,
+    "large_tilt_increment_deg": 0.15,
+    "large_pre_support_cap_deg": 87.0,
+    "held_plant_orientation_gain": 0.25
+  },
+  "continuation": null,
+  "review_revision": {
+    "enabled": true,
+    "full_qa": false,
+    "initial_contact_audit": {},
+    "table_monitor": true,
+    "watering_can_present": false,
+    "approval": "2026-10-28 C28-1/C28-2/C28-3 and R-N1; resulting video pending"
+  },
+  "soil_task_success": true,
+  "watering_success": false,
+  "no_watering_success": true,
+  "pass_": true
+}

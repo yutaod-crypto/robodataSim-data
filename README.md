@@ -67,3 +67,10 @@ No public redistribution license has been assigned by this packaging operation.
 [Open the four-task review index](docs/review/index.html). Each gallery uses the dishwasher display format with numbered examples, starting-layout thumbnails, three camera views, seeking and 1×/2×/4× playback.
 
 GitHub displays HTML source. After cloning and `git lfs pull`, open `docs/review/index.html` in your browser. Keep the repository folders together. See the [template and generation guide](docs/REVIEW_GALLERIES.md).
+
+
+## Dual-arm sample datasets
+
+Twenty dual-arm tasks are available under `data/<category>/dual_arm/<task>/`. This initial upload contains one complete LeRobot episode per task (20 episodes total), with five separate 480x360 camera videos per episode. Source actions and timing are preserved. Each task README documents its action and observation contract.
+
+Open the [dual-arm sample review](docs/review/dual_arm/index.html) after cloning and running `git lfs pull`. See the [dual-arm dataset guide](docs/DUAL_ARM_DATASETS.md) for format, loading and source-provenance details. The full local source collections retain 50 episodes per task.

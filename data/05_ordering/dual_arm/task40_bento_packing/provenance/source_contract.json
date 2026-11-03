@@ -1,0 +1,1579 @@
+{
+  "source_manifest": {
+    "task_name": "bento_packing",
+    "task_name_en": "Dual-arm assembly and packing of a two-tier bento box",
+    "arm_type": "Dual_Arm",
+    "demo_count": 50,
+    "dataset": "data/successes.hdf5",
+    "status": "DELIVERY_READY",
+    "control_freq": 20,
+    "mujoco_version": "3.9.0",
+    "robosuite_version": "1.5.2",
+    "asset_mode": "synthetic_parametric_rigid_food_and_containers",
+    "total_steps": 132900,
+    "diagnostic_human_review_count": 1,
+    "human_review_count": 0,
+    "human_review_status": "User approved the category review and revised diagnostics on 2026-10-28. New episodes receive automatic QA and assistant representative-frame review; not individually user-reviewed.",
+    "diagnostic_baseline": "bento_packing_diagnostic_20261023_v3",
+    "approved_change": "Lower box starts at assembly; omit initial dual-arm lower-box relocation. All later choreography preserved.",
+    "action_contract": "18D absolute joint/finger position actuator targets; SI radians/metres; ordered as action_actuators",
+    "action_actuators": [
+      "robot0_torq_j1",
+      "robot0_torq_j2",
+      "robot0_torq_j3",
+      "robot0_torq_j4",
+      "robot0_torq_j5",
+      "robot0_torq_j6",
+      "robot0_torq_j7",
+      "gripper0_right_gripper_finger_joint1",
+      "gripper0_right_gripper_finger_joint2",
+      "robot1_torq_j1",
+      "robot1_torq_j2",
+      "robot1_torq_j3",
+      "robot1_torq_j4",
+      "robot1_torq_j5",
+      "robot1_torq_j6",
+      "robot1_torq_j7",
+      "gripper1_right_gripper_finger_joint1",
+      "gripper1_right_gripper_finger_joint2"
+    ],
+    "proprio_contract": "32D: robot0 then robot1, each 7 joint positions, EEF xyz, xyzw quaternion, 2 finger positions",
+    "state_contract": "T pre-action [time,qpos,qvel,act], separate terminal state and full initial integration state for continuous replay",
+    "review_video_contract": "1920x720,20fps,1x,no overlays; central960x720,four wrist480x360",
+    "image_contract": "five independent480x360 20Hz H.264 streams; centre area resized from native960x720 before encoding",
+    "policy_observation_whitelist": [
+      "obs/proprio",
+      "obs/images/robot1_eye_in_hand",
+      "obs/images/robot1_wrist_lower",
+      "obs/images/overview_five",
+      "obs/images/robot0_eye_in_hand",
+      "obs/images/wrist_lower"
+    ],
+    "privileged_data": [
+      "privileged",
+      "conditions",
+      "provenance"
+    ],
+    "variation": "Food initial xy positions vary by at most 2 mm per axis; lower box, other fixtures, geometry and operation order fixed",
+    "limitations": [
+      "Parameterized rigid foods and containers; no real-object scans or hardware certification.",
+      "Supported bag, passive collars/flap and drawer are articulated rigid approximations, not cloth simulation.",
+      "Contact-driven privileged scripted controller, no grasp welds or mid-episode object teleportation; not learned-policy performance."
+    ],
+    "episodes": [
+      {
+        "index": 1,
+        "demo_id": "demo_1",
+        "seed": 1002,
+        "scene": "scenes/demo_1.xml",
+        "condition": "conditions/demo_1.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_1.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_1/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_1/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_1/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_1/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_1/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "cbe69b81815ae0c514e9bbd8e306cbddfdc7a423c0eda9dbc74afab87ac2a780",
+        "initial_state_hash": "061e228d92d785f15499ff713787a76d8de280ad6af0ffdd41267857456cd25b",
+        "video_sha256": "937aa18be1122eb08724b3a059c2225765e811c017013c6858df815ff65814fb",
+        "human_reviewed": false,
+        "source_candidate": 1002,
+        "qa": "provenance/demo_1/acceptance_qa.json",
+        "video_qa": "provenance/demo_1/video_qa.json"
+      },
+      {
+        "index": 2,
+        "demo_id": "demo_2",
+        "seed": 1003,
+        "scene": "scenes/demo_2.xml",
+        "condition": "conditions/demo_2.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_2.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_2/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_2/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_2/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_2/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_2/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "f1c2314fc79d8260a32ba7892dcffc5c2f44ba04a5a23393b166526b36520ae9",
+        "initial_state_hash": "9ae1bcf95455c51e288dc7fbaee083db59384b27438d86c4635bf1149feb0362",
+        "video_sha256": "b76d636920b9a624f864a7609fb8d97985619dd3e6352cd2d21626c058cfbb94",
+        "human_reviewed": false,
+        "source_candidate": 1003,
+        "qa": "provenance/demo_2/acceptance_qa.json",
+        "video_qa": "provenance/demo_2/video_qa.json"
+      },
+      {
+        "index": 3,
+        "demo_id": "demo_3",
+        "seed": 1004,
+        "scene": "scenes/demo_3.xml",
+        "condition": "conditions/demo_3.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_3.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_3/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_3/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_3/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_3/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_3/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "3e5bfe6edc532b1bde741e8133e59ffc99b9d35b1a46f35c818617d273ba9b5c",
+        "initial_state_hash": "25d1bcdf09796d129295c9fa2f138c56a70c2d336666c76346653b9253ccab96",
+        "video_sha256": "a2ebe6f2f44bcd353317c06148323054b5591183960598e753b6c40c901764e8",
+        "human_reviewed": false,
+        "source_candidate": 1004,
+        "qa": "provenance/demo_3/acceptance_qa.json",
+        "video_qa": "provenance/demo_3/video_qa.json"
+      },
+      {
+        "index": 4,
+        "demo_id": "demo_4",
+        "seed": 1005,
+        "scene": "scenes/demo_4.xml",
+        "condition": "conditions/demo_4.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_4.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_4/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_4/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_4/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_4/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_4/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "93c41d1670ad740b1e1d3701f2444d365370983e238c943ae210ed361199e184",
+        "initial_state_hash": "3d6f692e006cd6b511c51714348c8950cab17a598b4ac60a96d035c0e5dd0698",
+        "video_sha256": "fe40f2fe52976682e379437e020cf58e4e4de6cca3ee173a2c5986f0959d0edf",
+        "human_reviewed": false,
+        "source_candidate": 1005,
+        "qa": "provenance/demo_4/acceptance_qa.json",
+        "video_qa": "provenance/demo_4/video_qa.json"
+      },
+      {
+        "index": 5,
+        "demo_id": "demo_5",
+        "seed": 1006,
+        "scene": "scenes/demo_5.xml",
+        "condition": "conditions/demo_5.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_5.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_5/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_5/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_5/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_5/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_5/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "2867b19aa54bfe40354e87592d0f9c7dc6d3236dfd653de51c08134bb3bb1385",
+        "initial_state_hash": "5124db2bf6e5a4bd4c93f11d15a7ff8b7dab59d86f33c73384a75ffeb6b21db7",
+        "video_sha256": "3a4f682390d0fac9ce643b265a849dafbf165bbd06b4fe45bc7e4003918cd976",
+        "human_reviewed": false,
+        "source_candidate": 1006,
+        "qa": "provenance/demo_5/acceptance_qa.json",
+        "video_qa": "provenance/demo_5/video_qa.json"
+      },
+      {
+        "index": 6,
+        "demo_id": "demo_6",
+        "seed": 1008,
+        "scene": "scenes/demo_6.xml",
+        "condition": "conditions/demo_6.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_6.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_6/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_6/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_6/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_6/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_6/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "52c6b63588693ada7c38a2b950fd75494b16d483c7fa64a6ade89561699b335a",
+        "initial_state_hash": "751dffa5abd5afbb23af23e8eab6a5eaa203577377fbae31fabfab423c66a36b",
+        "video_sha256": "f68538ba9ae3184d2fefcbaa45ce17a31134bab4f1abc7665b69e20e82cafb48",
+        "human_reviewed": false,
+        "source_candidate": 1008,
+        "qa": "provenance/demo_6/acceptance_qa.json",
+        "video_qa": "provenance/demo_6/video_qa.json"
+      },
+      {
+        "index": 7,
+        "demo_id": "demo_7",
+        "seed": 1009,
+        "scene": "scenes/demo_7.xml",
+        "condition": "conditions/demo_7.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_7.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_7/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_7/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_7/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_7/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_7/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "3849b83e83b7df1ed81aa61c1823763859b9a66d0a629a2f3728ec95babcaef4",
+        "initial_state_hash": "b194527904b4dd1ee17ac53c090d1ead97989886e7635db074698454664c9d08",
+        "video_sha256": "5a78f5f88136e29ac0f4f001143f0709b2976e68333198571127193c79634990",
+        "human_reviewed": false,
+        "source_candidate": 1009,
+        "qa": "provenance/demo_7/acceptance_qa.json",
+        "video_qa": "provenance/demo_7/video_qa.json"
+      },
+      {
+        "index": 8,
+        "demo_id": "demo_8",
+        "seed": 1010,
+        "scene": "scenes/demo_8.xml",
+        "condition": "conditions/demo_8.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_8.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_8/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_8/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_8/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_8/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_8/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "6d9e508c2754f0b2218afefe8cb0a5f3a0774c94becbef463bec9faf6fec5a0a",
+        "initial_state_hash": "be0505ff8bd6ca67155913e8c1fc6b42aa4c30966d649309b32e35c85a46f5af",
+        "video_sha256": "679283bb0d859f573f1ae24485daca0f773b21d5a3992dbff2714e48a9ecaa04",
+        "human_reviewed": false,
+        "source_candidate": 1010,
+        "qa": "provenance/demo_8/acceptance_qa.json",
+        "video_qa": "provenance/demo_8/video_qa.json"
+      },
+      {
+        "index": 9,
+        "demo_id": "demo_9",
+        "seed": 1011,
+        "scene": "scenes/demo_9.xml",
+        "condition": "conditions/demo_9.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_9.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_9/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_9/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_9/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_9/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_9/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "b941ef384b0116092dba401bc3681fe91008aa96138e7dbf45f90dc1066c8f80",
+        "initial_state_hash": "3cc7bcf9ed7b84db0f2232d02f3595c1f5c6420d9aa6bdf954f8c15a49796967",
+        "video_sha256": "f443424cbdf26603e3c1f398b439a396909862b7d0957bd006d6072e4bae1ed8",
+        "human_reviewed": false,
+        "source_candidate": 1011,
+        "qa": "provenance/demo_9/acceptance_qa.json",
+        "video_qa": "provenance/demo_9/video_qa.json"
+      },
+      {
+        "index": 10,
+        "demo_id": "demo_10",
+        "seed": 1012,
+        "scene": "scenes/demo_10.xml",
+        "condition": "conditions/demo_10.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_10.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_10/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_10/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_10/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_10/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_10/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "5cf87b231e29f28aeb989a6bdde63897708114542e992020ce00101e7d3455e7",
+        "initial_state_hash": "171213e83837117fae811fec1df5d4d4c6955d59ab0253560c864d2f61d383be",
+        "video_sha256": "9af27a76bd1c5fa7a85f7a4378a4fae5e0e402f9577f14d621609e3315a86634",
+        "human_reviewed": false,
+        "source_candidate": 1012,
+        "qa": "provenance/demo_10/acceptance_qa.json",
+        "video_qa": "provenance/demo_10/video_qa.json"
+      },
+      {
+        "index": 11,
+        "demo_id": "demo_11",
+        "seed": 1013,
+        "scene": "scenes/demo_11.xml",
+        "condition": "conditions/demo_11.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_11.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_11/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_11/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_11/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_11/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_11/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "073f99f91b73bf3ca0763e7846743844df7cf5ec21fb95cef4d40ef243ccee8f",
+        "initial_state_hash": "bd43fc99c020160a27cd37feb856b3110d994cd305b3bc453b160045c99037c5",
+        "video_sha256": "919af495abf87844449f4c90abc002e4af9051233d2f5b12e2c93f7ab62c10e3",
+        "human_reviewed": false,
+        "source_candidate": 1013,
+        "qa": "provenance/demo_11/acceptance_qa.json",
+        "video_qa": "provenance/demo_11/video_qa.json"
+      },
+      {
+        "index": 12,
+        "demo_id": "demo_12",
+        "seed": 1014,
+        "scene": "scenes/demo_12.xml",
+        "condition": "conditions/demo_12.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_12.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_12/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_12/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_12/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_12/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_12/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "c7ba4443d76162f38f88e4e26bae5013e602174e8fcff6b86ef63a776cfc6a87",
+        "initial_state_hash": "4732dcfe3a292e42ab674b951c36a3d0bae379c7667438f7936bb7231eea254f",
+        "video_sha256": "44c7534af55a57b123edcfd9b65556fc0bb66b02f297086ebf631e2490945cd2",
+        "human_reviewed": false,
+        "source_candidate": 1014,
+        "qa": "provenance/demo_12/acceptance_qa.json",
+        "video_qa": "provenance/demo_12/video_qa.json"
+      },
+      {
+        "index": 13,
+        "demo_id": "demo_13",
+        "seed": 1015,
+        "scene": "scenes/demo_13.xml",
+        "condition": "conditions/demo_13.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_13.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_13/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_13/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_13/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_13/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_13/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "360caba93ab7f715994e00aa3485629ede7bb355ed1cf1549e9b1d022c60a720",
+        "initial_state_hash": "c13115ce8f13bcd0244dcf0eaa8cbbb8bfe50fc2c23500ae290ce7d64af08224",
+        "video_sha256": "48c485f752178de1986e40e43c250ab06e4cdd79fd7b6ab14d06f9ea7771ea57",
+        "human_reviewed": false,
+        "source_candidate": 1015,
+        "qa": "provenance/demo_13/acceptance_qa.json",
+        "video_qa": "provenance/demo_13/video_qa.json"
+      },
+      {
+        "index": 14,
+        "demo_id": "demo_14",
+        "seed": 1017,
+        "scene": "scenes/demo_14.xml",
+        "condition": "conditions/demo_14.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_14.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_14/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_14/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_14/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_14/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_14/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "6ec3a4a8127c7bab64359b7d39dc08d47babd52b69a8d9730319eaa35ab8345e",
+        "initial_state_hash": "5cf7ed77bceabf1c2884b942aeae0754a73d0a3fd4c0eda113dfa41c6a1fb23e",
+        "video_sha256": "3a0c4ffda0b71d4929a7c215119487b503c11bd09496a59532a5bbbfafe55b56",
+        "human_reviewed": false,
+        "source_candidate": 1017,
+        "qa": "provenance/demo_14/acceptance_qa.json",
+        "video_qa": "provenance/demo_14/video_qa.json"
+      },
+      {
+        "index": 15,
+        "demo_id": "demo_15",
+        "seed": 1018,
+        "scene": "scenes/demo_15.xml",
+        "condition": "conditions/demo_15.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_15.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_15/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_15/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_15/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_15/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_15/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "1ced533eea4c51be9bc857a1c2bcc27838ab4b0809ea06c6fc1b7aae48df3061",
+        "initial_state_hash": "2e367cf695c70eec9ad6cc180f9ec0cef9db72406402ad5a67fd5540320c0e90",
+        "video_sha256": "ab7651a56a3312722957a6993d14b9b0da767ad0b562ee593057e5b6aee2ff5c",
+        "human_reviewed": false,
+        "source_candidate": 1018,
+        "qa": "provenance/demo_15/acceptance_qa.json",
+        "video_qa": "provenance/demo_15/video_qa.json"
+      },
+      {
+        "index": 16,
+        "demo_id": "demo_16",
+        "seed": 1019,
+        "scene": "scenes/demo_16.xml",
+        "condition": "conditions/demo_16.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_16.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_16/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_16/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_16/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_16/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_16/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "8ce4675408f83e222982dca1600e290549f3220c3c412dd80937a0e673a12cd3",
+        "initial_state_hash": "6b83d6bf6b004b2b72383bc83a48de26dc02496a9539f4c65675acf04ce09b1d",
+        "video_sha256": "0f0488baa617c2e5f388ead1730bf9f4fb502243db591cca19714ccba5ddb968",
+        "human_reviewed": false,
+        "source_candidate": 1019,
+        "qa": "provenance/demo_16/acceptance_qa.json",
+        "video_qa": "provenance/demo_16/video_qa.json"
+      },
+      {
+        "index": 17,
+        "demo_id": "demo_17",
+        "seed": 1020,
+        "scene": "scenes/demo_17.xml",
+        "condition": "conditions/demo_17.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_17.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_17/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_17/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_17/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_17/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_17/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "83518b544b382abd01d1e2b425c36184e036ebd02d3c775313162da54eb3f468",
+        "initial_state_hash": "2acfe6a582bfbda55e02b9c105b26121979fccbfefbb5f56ec63a024969e5d75",
+        "video_sha256": "71f21f523ac609f1409d2790e094de444225411907b8adaa3ecba7ad24fbffc5",
+        "human_reviewed": false,
+        "source_candidate": 1020,
+        "qa": "provenance/demo_17/acceptance_qa.json",
+        "video_qa": "provenance/demo_17/video_qa.json"
+      },
+      {
+        "index": 18,
+        "demo_id": "demo_18",
+        "seed": 1021,
+        "scene": "scenes/demo_18.xml",
+        "condition": "conditions/demo_18.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_18.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_18/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_18/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_18/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_18/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_18/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "b34df5cab1a4eec35077b60701d302b5345770a98a5eaddcade178bcc8527287",
+        "initial_state_hash": "5cd962698e5ba457264c0912c7e6ca0d56f3f9ec125599eeaf06781720d72514",
+        "video_sha256": "f396a870e2d3b2c2a8f97ee924e5014b2bba6348fe69c62408da58f22bf6dbfd",
+        "human_reviewed": false,
+        "source_candidate": 1021,
+        "qa": "provenance/demo_18/acceptance_qa.json",
+        "video_qa": "provenance/demo_18/video_qa.json"
+      },
+      {
+        "index": 19,
+        "demo_id": "demo_19",
+        "seed": 1022,
+        "scene": "scenes/demo_19.xml",
+        "condition": "conditions/demo_19.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_19.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_19/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_19/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_19/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_19/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_19/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "7d0669263c8b35dd93830c4072123d7651a406efd15c608a89e06471dbadd984",
+        "initial_state_hash": "825b747098b8295aa226e9236c0fde7d01b5958887b9483c168fc7d703310751",
+        "video_sha256": "bce5e48d879f4fc01f26951d85f021a1cd3a0d1728801cbcf2707e8a1c1bdc5b",
+        "human_reviewed": false,
+        "source_candidate": 1022,
+        "qa": "provenance/demo_19/acceptance_qa.json",
+        "video_qa": "provenance/demo_19/video_qa.json"
+      },
+      {
+        "index": 20,
+        "demo_id": "demo_20",
+        "seed": 1024,
+        "scene": "scenes/demo_20.xml",
+        "condition": "conditions/demo_20.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_20.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_20/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_20/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_20/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_20/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_20/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "302919d9231e8b8f1fe6cf84edb51cbe39e229bcd44a6ddfb4e366f5f50f2e96",
+        "initial_state_hash": "3899ee9c891b6fe38f81598d83336c8cf80f066c39ea13835ba9d02d2351dabc",
+        "video_sha256": "e7d4ee5f848f253265d9742d374d90fb878f8aea5974288dca4697a58c4dc707",
+        "human_reviewed": false,
+        "source_candidate": 1024,
+        "qa": "provenance/demo_20/acceptance_qa.json",
+        "video_qa": "provenance/demo_20/video_qa.json"
+      },
+      {
+        "index": 21,
+        "demo_id": "demo_21",
+        "seed": 1026,
+        "scene": "scenes/demo_21.xml",
+        "condition": "conditions/demo_21.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_21.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_21/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_21/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_21/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_21/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_21/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "8756d47884b5e043f5f581fc715f780a24b3410e062cbd0ba6acd3d66496bbf6",
+        "initial_state_hash": "2947aba8c89769c46b3e3c593fd93df5da3da3b7ad8dd08e7af1d46ff26c7313",
+        "video_sha256": "ab7cf509059e77a63ce30748cfcd6a0ffa14cd8992fe9f42cdf29a3b7c654f89",
+        "human_reviewed": false,
+        "source_candidate": 1026,
+        "qa": "provenance/demo_21/acceptance_qa.json",
+        "video_qa": "provenance/demo_21/video_qa.json"
+      },
+      {
+        "index": 22,
+        "demo_id": "demo_22",
+        "seed": 1027,
+        "scene": "scenes/demo_22.xml",
+        "condition": "conditions/demo_22.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_22.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_22/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_22/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_22/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_22/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_22/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "afbe17dd95b34563841af3c7016510c39b3fb133d9e96a206fe911535c76dc5e",
+        "initial_state_hash": "3edef4655775b9d216cf367a56eb28480c569a43540238b1b96aa3f24d39455e",
+        "video_sha256": "2d2e4dcf333d7e388227620de7ff2b007aa5d1c91c1dbd913fa6bc074bc1ef3a",
+        "human_reviewed": false,
+        "source_candidate": 1027,
+        "qa": "provenance/demo_22/acceptance_qa.json",
+        "video_qa": "provenance/demo_22/video_qa.json"
+      },
+      {
+        "index": 23,
+        "demo_id": "demo_23",
+        "seed": 1028,
+        "scene": "scenes/demo_23.xml",
+        "condition": "conditions/demo_23.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_23.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_23/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_23/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_23/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_23/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_23/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "9510cfee6562bd4a29deaa9e7402449a7c4535c0c6db71006e19d20d37ba2141",
+        "initial_state_hash": "eb540c50b02475e8674d4018c4eac7bbec82adbfbaa1ca1de08a4dd72d7b2e42",
+        "video_sha256": "4f1fc6335887d57c32dbd81bccbe0be210e473840152c485bbb0aa162066f972",
+        "human_reviewed": false,
+        "source_candidate": 1028,
+        "qa": "provenance/demo_23/acceptance_qa.json",
+        "video_qa": "provenance/demo_23/video_qa.json"
+      },
+      {
+        "index": 24,
+        "demo_id": "demo_24",
+        "seed": 1029,
+        "scene": "scenes/demo_24.xml",
+        "condition": "conditions/demo_24.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_24.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_24/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_24/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_24/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_24/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_24/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "2be7fe8b5302c87e7bfe1d3eacbfe1d3380903122cc60fd1435ec5b96610127f",
+        "initial_state_hash": "923e9be7fd89a2f579bb95222d7d7dd1ca1bf4dbca785f6b3d9b846df9c6bfd8",
+        "video_sha256": "098482c9a60f6b4f64b0b8884538176b3c84c187649125dba5dd12466a30acda",
+        "human_reviewed": false,
+        "source_candidate": 1029,
+        "qa": "provenance/demo_24/acceptance_qa.json",
+        "video_qa": "provenance/demo_24/video_qa.json"
+      },
+      {
+        "index": 25,
+        "demo_id": "demo_25",
+        "seed": 1030,
+        "scene": "scenes/demo_25.xml",
+        "condition": "conditions/demo_25.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_25.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_25/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_25/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_25/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_25/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_25/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "33b98c65b35e16c98110c6d0e2f610a02583e182489d1b9f055a2106a5193435",
+        "initial_state_hash": "206147310cd1f91a385fb0a043c5c5d0cee5cef6afcf74a9effc1b78cae0ac14",
+        "video_sha256": "cee16fa7406bf537ee024c28ccd3b5ef0632c892fe67998ec3a90f5f17b9a41f",
+        "human_reviewed": false,
+        "source_candidate": 1030,
+        "qa": "provenance/demo_25/acceptance_qa.json",
+        "video_qa": "provenance/demo_25/video_qa.json"
+      },
+      {
+        "index": 26,
+        "demo_id": "demo_26",
+        "seed": 1031,
+        "scene": "scenes/demo_26.xml",
+        "condition": "conditions/demo_26.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_26.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_26/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_26/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_26/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_26/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_26/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "532aaf3c0ff2f0f5434d24676218e8c97d3aae3c967b274e0afaa2dc3a3f38f6",
+        "initial_state_hash": "ac1a0df456b600b11edbc5dfc3fe8c0cf58fed1869d58b6d79103fc1e56a2b72",
+        "video_sha256": "a15939548d8c44aaf101d4b5cf9a55f9e0a02f3a71e5f8275409fec6a7c04537",
+        "human_reviewed": false,
+        "source_candidate": 1031,
+        "qa": "provenance/demo_26/acceptance_qa.json",
+        "video_qa": "provenance/demo_26/video_qa.json"
+      },
+      {
+        "index": 27,
+        "demo_id": "demo_27",
+        "seed": 1033,
+        "scene": "scenes/demo_27.xml",
+        "condition": "conditions/demo_27.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_27.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_27/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_27/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_27/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_27/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_27/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "eba958974af0e9b68be76af0fd486302e33f053a105c77590d97692fafdc071b",
+        "initial_state_hash": "541239cc1525b2651cb423bd442277e7ec5f09562080e047283c7ac78d1ede3c",
+        "video_sha256": "cff7786b123d09b2c83ef809fb0b5e89e2da013a1bfeca2ce5c92993087b2c6e",
+        "human_reviewed": false,
+        "source_candidate": 1033,
+        "qa": "provenance/demo_27/acceptance_qa.json",
+        "video_qa": "provenance/demo_27/video_qa.json"
+      },
+      {
+        "index": 28,
+        "demo_id": "demo_28",
+        "seed": 1034,
+        "scene": "scenes/demo_28.xml",
+        "condition": "conditions/demo_28.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_28.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_28/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_28/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_28/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_28/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_28/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "b6f61bf661875a5686c11fb7454a9f1b40a59d2d9d7e358525f29362fe356186",
+        "initial_state_hash": "3c39e563e1a9394ecaf1100d5888d8dca51e91d72c2fc0fd8b556ec0870bc643",
+        "video_sha256": "f2e1a5dae08d69dd1643485f826f4c927d02e2f1b72b5cd845a247cefd3d4382",
+        "human_reviewed": false,
+        "source_candidate": 1034,
+        "qa": "provenance/demo_28/acceptance_qa.json",
+        "video_qa": "provenance/demo_28/video_qa.json"
+      },
+      {
+        "index": 29,
+        "demo_id": "demo_29",
+        "seed": 1035,
+        "scene": "scenes/demo_29.xml",
+        "condition": "conditions/demo_29.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_29.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_29/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_29/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_29/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_29/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_29/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "f340416b349bd7947f10c31d14d861588a1d7aac70a30083c4a482ef516dece1",
+        "initial_state_hash": "212b284e421ab9e20178ac3008bd4285c92e1eb022c43aa152626ed0c9e6d0a8",
+        "video_sha256": "5bbad089f7cee240d2d84c288ebf014544f28a603fd4d1697f3335dfe015029c",
+        "human_reviewed": false,
+        "source_candidate": 1035,
+        "qa": "provenance/demo_29/acceptance_qa.json",
+        "video_qa": "provenance/demo_29/video_qa.json"
+      },
+      {
+        "index": 30,
+        "demo_id": "demo_30",
+        "seed": 1037,
+        "scene": "scenes/demo_30.xml",
+        "condition": "conditions/demo_30.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_30.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_30/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_30/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_30/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_30/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_30/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "b11ecf03d3b44bd061faea2604d591f1324b8264ffc67d6866fe2275480cb729",
+        "initial_state_hash": "7742dc9b428482d20f4ff44457ae316e414e6bc8b60ec5a72f0f18ed632513fc",
+        "video_sha256": "aa39c45fecc8c55c95e625a6f7b52233d4a3a24ae35aa3dcdc0bd7d8f5e17751",
+        "human_reviewed": false,
+        "source_candidate": 1037,
+        "qa": "provenance/demo_30/acceptance_qa.json",
+        "video_qa": "provenance/demo_30/video_qa.json"
+      },
+      {
+        "index": 31,
+        "demo_id": "demo_31",
+        "seed": 1038,
+        "scene": "scenes/demo_31.xml",
+        "condition": "conditions/demo_31.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_31.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_31/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_31/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_31/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_31/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_31/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "31169844035b564b3cd5646f98ce128f4caf741350a03ef2f356776da1c78fdb",
+        "initial_state_hash": "8e02d367c4d071b24319e98493a2a664307a6adc4c27dd19bdc57e364d42fa99",
+        "video_sha256": "9382d60b48f53ffec667db0e5f3767b892c855e2131f3879afd0a45510fd181b",
+        "human_reviewed": false,
+        "source_candidate": 1038,
+        "qa": "provenance/demo_31/acceptance_qa.json",
+        "video_qa": "provenance/demo_31/video_qa.json"
+      },
+      {
+        "index": 32,
+        "demo_id": "demo_32",
+        "seed": 1039,
+        "scene": "scenes/demo_32.xml",
+        "condition": "conditions/demo_32.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_32.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_32/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_32/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_32/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_32/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_32/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "1e2491c97773ed910e46b211eb98ed5e05e524adf7eeeb32c37563fecaff4af5",
+        "initial_state_hash": "29560274c8069c43ea02aff80b34cc74c1e5c5702e82c679b79ed8cb8f9aff80",
+        "video_sha256": "9ad467b1cfb670205d987f9530f0c8575ba2b3bed11ff5fe9723e74a8d2714c9",
+        "human_reviewed": false,
+        "source_candidate": 1039,
+        "qa": "provenance/demo_32/acceptance_qa.json",
+        "video_qa": "provenance/demo_32/video_qa.json"
+      },
+      {
+        "index": 33,
+        "demo_id": "demo_33",
+        "seed": 1041,
+        "scene": "scenes/demo_33.xml",
+        "condition": "conditions/demo_33.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_33.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_33/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_33/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_33/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_33/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_33/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "beee52c4c5b0788f51d77ae344857cff7af36ffa274d1f692516fb8d46c2d842",
+        "initial_state_hash": "4e8282385496d27d54ceae103a23ae672dc2c58c50bf9b977b03371812e592e1",
+        "video_sha256": "28014d7ca43b23ecb96d4b4d4055b856f38c132c18fea15bb9aaea5ebfe9d3ad",
+        "human_reviewed": false,
+        "source_candidate": 1041,
+        "qa": "provenance/demo_33/acceptance_qa.json",
+        "video_qa": "provenance/demo_33/video_qa.json"
+      },
+      {
+        "index": 34,
+        "demo_id": "demo_34",
+        "seed": 1042,
+        "scene": "scenes/demo_34.xml",
+        "condition": "conditions/demo_34.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_34.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_34/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_34/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_34/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_34/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_34/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "d83bdfbfefeb055fee27091ecdfbc9540256fb234be719da04bb961f58384877",
+        "initial_state_hash": "f86b424e2e008dc02bcd97cf696bcfb0036b326e9f5e780429b90c45a07b48d0",
+        "video_sha256": "761a65b2c957babbf4ab07d9e21fa63d394825960c7ddd1eb714e973b955374c",
+        "human_reviewed": false,
+        "source_candidate": 1042,
+        "qa": "provenance/demo_34/acceptance_qa.json",
+        "video_qa": "provenance/demo_34/video_qa.json"
+      },
+      {
+        "index": 35,
+        "demo_id": "demo_35",
+        "seed": 1043,
+        "scene": "scenes/demo_35.xml",
+        "condition": "conditions/demo_35.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_35.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_35/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_35/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_35/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_35/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_35/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "0a252c1858c2d0f5e1a67429fecafec4a5f30e56523109a2cd9d19a88435907f",
+        "initial_state_hash": "fed5db09f6da8e73dd6f9d0d49a20adb21e2f282bbb9cf3021f2c55cf7884b83",
+        "video_sha256": "f402601e8e565f3bc4cb001d45ced0012b30566ec2f9b04dc1fd7b82691cde0f",
+        "human_reviewed": false,
+        "source_candidate": 1043,
+        "qa": "provenance/demo_35/acceptance_qa.json",
+        "video_qa": "provenance/demo_35/video_qa.json"
+      },
+      {
+        "index": 36,
+        "demo_id": "demo_36",
+        "seed": 1044,
+        "scene": "scenes/demo_36.xml",
+        "condition": "conditions/demo_36.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_36.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_36/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_36/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_36/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_36/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_36/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "03d53eb1c8e64665c6f271633992776fadd484b5e5d44eb7676e0df2cbc88912",
+        "initial_state_hash": "360278251cda1a6b2e5324c27032208054a453cf3073c13f452471587ed4a723",
+        "video_sha256": "5e7783a9b16b4f931f99a715e687f386325585e4a1c243daca97b5e4a2c0eb01",
+        "human_reviewed": false,
+        "source_candidate": 1044,
+        "qa": "provenance/demo_36/acceptance_qa.json",
+        "video_qa": "provenance/demo_36/video_qa.json"
+      },
+      {
+        "index": 37,
+        "demo_id": "demo_37",
+        "seed": 1045,
+        "scene": "scenes/demo_37.xml",
+        "condition": "conditions/demo_37.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_37.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_37/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_37/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_37/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_37/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_37/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "eb9cef8d899bf91282bffd4e354bb6b451157624b5eb0818bf765d00f23d436c",
+        "initial_state_hash": "b200a8390fffe7be09c7431d6a267c864c0f9af2477cff5b60d67a76b5585642",
+        "video_sha256": "d27b9dab6c8adb8f7e3a097d38dab162ae2b956d363cfd0f0e2cbdd10bd5d7ba",
+        "human_reviewed": false,
+        "source_candidate": 1045,
+        "qa": "provenance/demo_37/acceptance_qa.json",
+        "video_qa": "provenance/demo_37/video_qa.json"
+      },
+      {
+        "index": 38,
+        "demo_id": "demo_38",
+        "seed": 1046,
+        "scene": "scenes/demo_38.xml",
+        "condition": "conditions/demo_38.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_38.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_38/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_38/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_38/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_38/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_38/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "737d50e07ee719e559769eadb0ff8d5b1b6dd8aa2e01efbde6954b53f137b3eb",
+        "initial_state_hash": "9407f1bfaea3503599e3af2b37049fb986f01d3c11921eabd54e02c248fa3f40",
+        "video_sha256": "9367408f8c07a1240ed2e01e09b71b0b034e870609a605eb1145eed80cbc30d8",
+        "human_reviewed": false,
+        "source_candidate": 1046,
+        "qa": "provenance/demo_38/acceptance_qa.json",
+        "video_qa": "provenance/demo_38/video_qa.json"
+      },
+      {
+        "index": 39,
+        "demo_id": "demo_39",
+        "seed": 1047,
+        "scene": "scenes/demo_39.xml",
+        "condition": "conditions/demo_39.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_39.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_39/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_39/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_39/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_39/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_39/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "5b39a27366bb7050af126edb68b5f307772c7c33ea804aa001644ff0764e7602",
+        "initial_state_hash": "d6eabaf129e52b8a52be2f4f33a7d3168fa44b4255aad8871e5b3f220e375f73",
+        "video_sha256": "77f56dc698e6dd2589f8d96457e2bcaa6ddeef37fbca612436d2743142374574",
+        "human_reviewed": false,
+        "source_candidate": 1047,
+        "qa": "provenance/demo_39/acceptance_qa.json",
+        "video_qa": "provenance/demo_39/video_qa.json"
+      },
+      {
+        "index": 40,
+        "demo_id": "demo_40",
+        "seed": 1048,
+        "scene": "scenes/demo_40.xml",
+        "condition": "conditions/demo_40.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_40.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_40/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_40/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_40/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_40/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_40/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "8ddff435cbc8ab446e08424824d8cfc5925e590196eed187250cabebb350d6e6",
+        "initial_state_hash": "e657dcd5079495043f6f5e2522c0947288b6f0110d282c32a7810dce3ef5ee0e",
+        "video_sha256": "8be25184fe443e3bb4e55884ea1dd4138419932b678d03f0b98e148827d50a5f",
+        "human_reviewed": false,
+        "source_candidate": 1048,
+        "qa": "provenance/demo_40/acceptance_qa.json",
+        "video_qa": "provenance/demo_40/video_qa.json"
+      },
+      {
+        "index": 41,
+        "demo_id": "demo_41",
+        "seed": 1049,
+        "scene": "scenes/demo_41.xml",
+        "condition": "conditions/demo_41.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_41.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_41/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_41/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_41/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_41/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_41/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "46a2fc9196fb4cc6ba61f28666808ad1e656bd3daa7ed053de5d9e2266caf11f",
+        "initial_state_hash": "2c06b4731d5d53af8a243fc5a6dfe7be273d41219993ca0aa410a6078226ef24",
+        "video_sha256": "e2dcfca73705caebfc60bf5531848dcd43317fb8eee097d15d15e9dbff45c355",
+        "human_reviewed": false,
+        "source_candidate": 1049,
+        "qa": "provenance/demo_41/acceptance_qa.json",
+        "video_qa": "provenance/demo_41/video_qa.json"
+      },
+      {
+        "index": 42,
+        "demo_id": "demo_42",
+        "seed": 1050,
+        "scene": "scenes/demo_42.xml",
+        "condition": "conditions/demo_42.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_42.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_42/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_42/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_42/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_42/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_42/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "900dfa37dac40d1bdb0615d1c28465fa01023c2a441ecc2a4adfe94beffa6943",
+        "initial_state_hash": "b6bb60a079e78135c381e703e0b90832262144cab2ee75395b04211964c6c51a",
+        "video_sha256": "3bca6014de14678143c173dacb362de90a83a5f53c94da707470ee0408fba41c",
+        "human_reviewed": false,
+        "source_candidate": 1050,
+        "qa": "provenance/demo_42/acceptance_qa.json",
+        "video_qa": "provenance/demo_42/video_qa.json"
+      },
+      {
+        "index": 43,
+        "demo_id": "demo_43",
+        "seed": 1051,
+        "scene": "scenes/demo_43.xml",
+        "condition": "conditions/demo_43.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_43.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_43/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_43/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_43/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_43/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_43/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "d314d15b00b0112a79b188d6f50a39f7ca306776e6693f3833c3bd0e4966a3a0",
+        "initial_state_hash": "c5d30cd0c9f052af4cad9f69580d18195d8ad00e33b32f926d7181df02afbdee",
+        "video_sha256": "4c9ecccc6d25fa6dd18bd9150156bca2fc6f192723d8ea11654a4972d2bb8a04",
+        "human_reviewed": false,
+        "source_candidate": 1051,
+        "qa": "provenance/demo_43/acceptance_qa.json",
+        "video_qa": "provenance/demo_43/video_qa.json"
+      },
+      {
+        "index": 44,
+        "demo_id": "demo_44",
+        "seed": 1052,
+        "scene": "scenes/demo_44.xml",
+        "condition": "conditions/demo_44.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_44.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_44/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_44/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_44/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_44/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_44/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "c501ca5527ba97cd6aea15659fef8c9c54836f596a8a4747934a7b170460d1db",
+        "initial_state_hash": "fccb7a54116d004ca8f7f470b619bf156671d0c084a1353f2c352428c99b7643",
+        "video_sha256": "a5c76e829472088d4378ceaa54c5820860a9c052e715cc36f30c26316bcb58bd",
+        "human_reviewed": false,
+        "source_candidate": 1052,
+        "qa": "provenance/demo_44/acceptance_qa.json",
+        "video_qa": "provenance/demo_44/video_qa.json"
+      },
+      {
+        "index": 45,
+        "demo_id": "demo_45",
+        "seed": 1053,
+        "scene": "scenes/demo_45.xml",
+        "condition": "conditions/demo_45.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_45.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_45/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_45/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_45/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_45/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_45/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "6b1c1b5d1c0bb39c0bb2dfa215f1bf3b8aec492e3ade0a1fa8487a8d68057592",
+        "initial_state_hash": "ec606e5585d89a7c707444caf90ac3688553a936b9f229e8168c9dd7b260e341",
+        "video_sha256": "0db27f042a28f8f5161a89914a35d44b98e0919b11bc91b9a37e894e128c1d84",
+        "human_reviewed": false,
+        "source_candidate": 1053,
+        "qa": "provenance/demo_45/acceptance_qa.json",
+        "video_qa": "provenance/demo_45/video_qa.json"
+      },
+      {
+        "index": 46,
+        "demo_id": "demo_46",
+        "seed": 1054,
+        "scene": "scenes/demo_46.xml",
+        "condition": "conditions/demo_46.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_46.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_46/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_46/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_46/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_46/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_46/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "8e734d5282707d350986db0791bdeb76e896d0722d1a53095075eb83b419b11f",
+        "initial_state_hash": "fc6db7c2484263b43fdd78df6749f4a53d334730af417ce14341e6541222a063",
+        "video_sha256": "7d689cdbe26d498705d7cd3d05da92f3dbe26fd181d6d6f07e6ab1a256bb03d1",
+        "human_reviewed": false,
+        "source_candidate": 1054,
+        "qa": "provenance/demo_46/acceptance_qa.json",
+        "video_qa": "provenance/demo_46/video_qa.json"
+      },
+      {
+        "index": 47,
+        "demo_id": "demo_47",
+        "seed": 1055,
+        "scene": "scenes/demo_47.xml",
+        "condition": "conditions/demo_47.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_47.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_47/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_47/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_47/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_47/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_47/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "f766e9c0c3ba45502d29dbccd1460e28533cabd15c999497145e5f5945396dfa",
+        "initial_state_hash": "119460e4b96e39cbbc31885bb09e06926180f6cb56af15af8e4526289bf64cbe",
+        "video_sha256": "f3451276337430516c684e46161976af92225e36fd30fab2c228b6ae745bb367",
+        "human_reviewed": false,
+        "source_candidate": 1055,
+        "qa": "provenance/demo_47/acceptance_qa.json",
+        "video_qa": "provenance/demo_47/video_qa.json"
+      },
+      {
+        "index": 48,
+        "demo_id": "demo_48",
+        "seed": 1056,
+        "scene": "scenes/demo_48.xml",
+        "condition": "conditions/demo_48.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_48.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_48/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_48/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_48/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_48/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_48/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "6955ac4e7b87675026706a3e421437e399d0b454211d745c017d21bab530da88",
+        "initial_state_hash": "863ce83222d789af8ed546c2f75630c09289b2233145601c4707ecdc8d688ca2",
+        "video_sha256": "554e5149a9845c9e1d87746d5115f0a1490845f6b328f2b9f913663c21524c5b",
+        "human_reviewed": false,
+        "source_candidate": 1056,
+        "qa": "provenance/demo_48/acceptance_qa.json",
+        "video_qa": "provenance/demo_48/video_qa.json"
+      },
+      {
+        "index": 49,
+        "demo_id": "demo_49",
+        "seed": 1058,
+        "scene": "scenes/demo_49.xml",
+        "condition": "conditions/demo_49.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_49.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_49/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_49/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_49/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_49/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_49/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "323e6ca7466c311c4a456db8f48bcfe35384398173a7cd421272157f682d6814",
+        "initial_state_hash": "334d96892947b802d24811e4b4737782f973aee6c849d7310f4fc21cefefafc3",
+        "video_sha256": "c4a330a9c3580a5e66bc880eed9786156d9e05577d6ffec6d390d41503d57b2d",
+        "human_reviewed": false,
+        "source_candidate": 1058,
+        "qa": "provenance/demo_49/acceptance_qa.json",
+        "video_qa": "provenance/demo_49/video_qa.json"
+      },
+      {
+        "index": 50,
+        "demo_id": "demo_50",
+        "seed": 1059,
+        "scene": "scenes/demo_50.xml",
+        "condition": "conditions/demo_50.json",
+        "video": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/videos/demo_50.mp4",
+        "image_streams": {
+          "robot1_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_50/robot1_eye_in_hand.mp4",
+          "robot1_wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_50/robot1_wrist_lower.mp4",
+          "overview_five": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_50/overview_five.mp4",
+          "robot0_eye_in_hand": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_50/robot0_eye_in_hand.mp4",
+          "wrist_lower": "../../../delivery_50_per_task_20261030_videos/05_sequence/40.bento_packing/data/images/demo_50/wrist_lower.mp4"
+        },
+        "action_count": 2658,
+        "duration_s": 132.9,
+        "trajectory_hash": "dc9960deeab1c0d5acfd225d414f0821c592e493db15a53a7c94ac842b94d76f",
+        "initial_state_hash": "f4ff4bbdf05fe9307d206786e751f49ca221655de6410670f1a2c62ead9d64d8",
+        "video_sha256": "8c992d50785d9ba1287d06f44bdd51e5cc51df58b9ac67ec8f9225503fe7b052",
+        "human_reviewed": false,
+        "source_candidate": 1059,
+        "qa": "provenance/demo_50/acceptance_qa.json",
+        "video_qa": "provenance/demo_50/video_qa.json"
+      }
+    ],
+    "assets": {
+      "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5.png": {
+        "sha256": "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5",
+        "source_name": "light-gray-floor-tile.png"
+      },
+      "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402.png": {
+        "sha256": "beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402",
+        "source_name": "ceramic.png"
+      },
+      "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5.png": {
+        "sha256": "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5",
+        "source_name": "steel-brushed.png"
+      },
+      "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191.png": {
+        "sha256": "d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191",
+        "source_name": "light-gray-plaster.png"
+      },
+      "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa.stl": {
+        "sha256": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+        "source_name": "link0.stl"
+      },
+      "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603.stl": {
+        "sha256": "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603",
+        "source_name": "link1.stl"
+      },
+      "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039.stl": {
+        "sha256": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+        "source_name": "link2.stl"
+      },
+      "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1.stl": {
+        "sha256": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+        "source_name": "link3.stl"
+      },
+      "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d.stl": {
+        "sha256": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+        "source_name": "link4.stl"
+      },
+      "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a.stl": {
+        "sha256": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a",
+        "source_name": "link5.stl"
+      },
+      "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77.stl": {
+        "sha256": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+        "source_name": "link6.stl"
+      },
+      "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c.stl": {
+        "sha256": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+        "source_name": "link7.stl"
+      },
+      "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c.obj": {
+        "sha256": "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c",
+        "source_name": "link0_vis_0.obj"
+      },
+      "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2.obj": {
+        "sha256": "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2",
+        "source_name": "link0_vis_1.obj"
+      },
+      "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766.obj": {
+        "sha256": "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766",
+        "source_name": "link0_vis_2.obj"
+      },
+      "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28.obj": {
+        "sha256": "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28",
+        "source_name": "link0_vis_3.obj"
+      },
+      "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d.obj": {
+        "sha256": "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d",
+        "source_name": "link0_vis_4.obj"
+      },
+      "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3.obj": {
+        "sha256": "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3",
+        "source_name": "link0_vis_5.obj"
+      },
+      "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e.obj": {
+        "sha256": "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e",
+        "source_name": "link0_vis_6.obj"
+      },
+      "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f.obj": {
+        "sha256": "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f",
+        "source_name": "link0_vis_7.obj"
+      },
+      "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d.obj": {
+        "sha256": "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d",
+        "source_name": "link0_vis_8.obj"
+      },
+      "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2.obj": {
+        "sha256": "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2",
+        "source_name": "link0_vis_9.obj"
+      },
+      "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3.obj": {
+        "sha256": "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3",
+        "source_name": "link0_vis_10.obj"
+      },
+      "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5.obj": {
+        "sha256": "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5",
+        "source_name": "link0_vis_11.obj"
+      },
+      "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d.obj": {
+        "sha256": "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d",
+        "source_name": "link1_vis.obj"
+      },
+      "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd.obj": {
+        "sha256": "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd",
+        "source_name": "link2_vis.obj"
+      },
+      "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b.obj": {
+        "sha256": "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b",
+        "source_name": "link3_vis_0.obj"
+      },
+      "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97.obj": {
+        "sha256": "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97",
+        "source_name": "link3_vis_1.obj"
+      },
+      "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9.obj": {
+        "sha256": "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9",
+        "source_name": "link3_vis_2.obj"
+      },
+      "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483.obj": {
+        "sha256": "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483",
+        "source_name": "link3_vis_3.obj"
+      },
+      "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9.obj": {
+        "sha256": "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9",
+        "source_name": "link4_vis_0.obj"
+      },
+      "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2.obj": {
+        "sha256": "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2",
+        "source_name": "link4_vis_1.obj"
+      },
+      "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94.obj": {
+        "sha256": "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94",
+        "source_name": "link4_vis_2.obj"
+      },
+      "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992.obj": {
+        "sha256": "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992",
+        "source_name": "link4_vis_3.obj"
+      },
+      "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d.obj": {
+        "sha256": "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d",
+        "source_name": "link5_vis_0.obj"
+      },
+      "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876.obj": {
+        "sha256": "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876",
+        "source_name": "link5_vis_1.obj"
+      },
+      "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49.obj": {
+        "sha256": "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49",
+        "source_name": "link5_vis_2.obj"
+      },
+      "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0.obj": {
+        "sha256": "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0",
+        "source_name": "link6_vis_0.obj"
+      },
+      "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590.obj": {
+        "sha256": "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590",
+        "source_name": "link6_vis_1.obj"
+      },
+      "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf.obj": {
+        "sha256": "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf",
+        "source_name": "link6_vis_2.obj"
+      },
+      "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211.obj": {
+        "sha256": "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211",
+        "source_name": "link6_vis_3.obj"
+      },
+      "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1.obj": {
+        "sha256": "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1",
+        "source_name": "link6_vis_4.obj"
+      },
+      "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de.obj": {
+        "sha256": "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de",
+        "source_name": "link6_vis_5.obj"
+      },
+      "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce.obj": {
+        "sha256": "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce",
+        "source_name": "link6_vis_6.obj"
+      },
+      "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51.obj": {
+        "sha256": "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51",
+        "source_name": "link6_vis_7.obj"
+      },
+      "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f.obj": {
+        "sha256": "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f",
+        "source_name": "link6_vis_8.obj"
+      },
+      "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc.obj": {
+        "sha256": "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc",
+        "source_name": "link6_vis_9.obj"
+      },
+      "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757.obj": {
+        "sha256": "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757",
+        "source_name": "link6_vis_10.obj"
+      },
+      "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb.obj": {
+        "sha256": "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb",
+        "source_name": "link6_vis_11.obj"
+      },
+      "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907.obj": {
+        "sha256": "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907",
+        "source_name": "link6_vis_12.obj"
+      },
+      "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554.obj": {
+        "sha256": "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554",
+        "source_name": "link6_vis_13.obj"
+      },
+      "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14.obj": {
+        "sha256": "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14",
+        "source_name": "link6_vis_14.obj"
+      },
+      "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc.obj": {
+        "sha256": "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc",
+        "source_name": "link6_vis_15.obj"
+      },
+      "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58.obj": {
+        "sha256": "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58",
+        "source_name": "link6_vis_16.obj"
+      },
+      "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac.obj": {
+        "sha256": "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac",
+        "source_name": "link7_vis_0.obj"
+      },
+      "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116.obj": {
+        "sha256": "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116",
+        "source_name": "link7_vis_1.obj"
+      },
+      "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671.obj": {
+        "sha256": "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671",
+        "source_name": "link7_vis_2.obj"
+      },
+      "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b.obj": {
+        "sha256": "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b",
+        "source_name": "link7_vis_3.obj"
+      },
+      "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59.obj": {
+        "sha256": "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59",
+        "source_name": "link7_vis_4.obj"
+      },
+      "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d.obj": {
+        "sha256": "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d",
+        "source_name": "link7_vis_5.obj"
+      },
+      "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b.obj": {
+        "sha256": "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b",
+        "source_name": "link7_vis_6.obj"
+      },
+      "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229.obj": {
+        "sha256": "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229",
+        "source_name": "link7_vis_7.obj"
+      },
+      "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed.stl": {
+        "sha256": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed",
+        "source_name": "hand.stl"
+      },
+      "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1.stl": {
+        "sha256": "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1",
+        "source_name": "hand_vis.stl"
+      },
+      "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8.stl": {
+        "sha256": "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8",
+        "source_name": "finger.stl"
+      },
+      "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4.stl": {
+        "sha256": "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4",
+        "source_name": "finger_vis.stl"
+      },
+      "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27.stl": {
+        "sha256": "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27",
+        "source_name": "finger_longer.stl"
+      }
+    },
+    "automatic_qa": "PASS",
+    "new_episodes_per_task": 50,
+    "source_portable_preserved": true,
+    "upload_preview": {
+      "folder": "videos",
+      "count": 5,
+      "selection": "Five distinct episodes from the existing 50-episode accepted batch; combined camera views",
+      "videos": [
+        {
+          "demo_id": "demo_1",
+          "path": "videos/demo_1.mp4",
+          "sha256": "937aa18be1122eb08724b3a059c2225765e811c017013c6858df815ff65814fb"
+        },
+        {
+          "demo_id": "demo_13",
+          "path": "videos/demo_13.mp4",
+          "sha256": "48c485f752178de1986e40e43c250ab06e4cdd79fd7b6ab14d06f9ea7771ea57"
+        },
+        {
+          "demo_id": "demo_25",
+          "path": "videos/demo_25.mp4",
+          "sha256": "cee16fa7406bf537ee024c28ccd3b5ef0632c892fe67998ec3a90f5f17b9a41f"
+        },
+        {
+          "demo_id": "demo_37",
+          "path": "videos/demo_37.mp4",
+          "sha256": "d27b9dab6c8adb8f7e3a097d38dab162ae2b956d363cfd0f0e2cbdd10bd5d7ba"
+        },
+        {
+          "demo_id": "demo_50",
+          "path": "videos/demo_50.mp4",
+          "sha256": "8c992d50785d9ba1287d06f44bdd51e5cc51df58b9ac67ec8f9225503fe7b052"
+        }
+      ],
+      "evidence": "provenance/upload_video_selection_20261102.json",
+      "full_training_image_streams_included": false
+    }
+  },
+  "export_observation_state": "18 robot joint/finger positions; original policy proprio is preserved separately as observation.source_proprio",
+  "policy_permission": "Archival conversion does not expand benchmark policy permissions. Use the original whitelist/proprio/image sampling for the original benchmark. Five-camera joint-state training is a separately declared observation track.",
+  "source_hdf5": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/05_sequence/task40_bento_packing/data/successes.hdf5",
+  "omitted_from_lerobot": "Full simulation state, particles, contacts, monitor internals and auxiliary grip requests remain in the original portable source package; this package is not a simulator replay replacement.",
+  "source_replay_entrypoint": "replay.py in original source package",
+  "original_package": "/home/adminzw/dependency_vla_benchmark/outputs/delivery_50_per_task_20261030/05_sequence/task40_bento_packing"
+}

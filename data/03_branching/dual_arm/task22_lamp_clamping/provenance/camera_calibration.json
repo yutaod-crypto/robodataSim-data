@@ -1,0 +1,307 @@
+{
+  "mapping": {
+    "overview_five": "overview",
+    "robot0_eye_in_hand": "robot0_eye_in_hand",
+    "wrist_lower": "robot0_wrist_lower",
+    "robot0_wrist_lower": "robot0_wrist_lower",
+    "robot1_eye_in_hand": "robot1_eye_in_hand",
+    "robot1_wrist_lower": "robot1_wrist_lower"
+  },
+  "output_resolution": [
+    480,
+    360
+  ],
+  "source_records": {
+    "camera_rig.json": {
+      "review": {
+        "cameras": [
+          "robot1_eye_in_hand",
+          "robot1_wrist_lower",
+          "overview_five",
+          "robot0_eye_in_hand",
+          "robot0_wrist_lower"
+        ],
+        "fps": 20,
+        "panel_xywh": {
+          "robot1_eye_in_hand": [
+            0,
+            0,
+            480,
+            360
+          ],
+          "robot1_wrist_lower": [
+            0,
+            360,
+            480,
+            360
+          ],
+          "overview_five": [
+            480,
+            0,
+            960,
+            720
+          ],
+          "robot0_eye_in_hand": [
+            1440,
+            0,
+            480,
+            360
+          ],
+          "robot0_wrist_lower": [
+            1440,
+            360,
+            480,
+            360
+          ]
+        },
+        "combined_resolution": [
+          1920,
+          720
+        ],
+        "screen_left_arm": "robot1, world +y",
+        "screen_right_arm": "robot0, world -y",
+        "overlays": false,
+        "speed": 1,
+        "poses": {
+          "overview_five": {
+            "parent": "world",
+            "name": "overview_five",
+            "pos": "-1.42 0.35 1.43",
+            "xyaxes": "-0.282166324 -0.959365502 0 0.346227387 -0.101831584 0.932607594",
+            "fovy": "50",
+            "intrinsics": {
+              "fx": 772.0224913834411,
+              "fy": 772.0224913834411,
+              "cx": 480.0,
+              "cy": 360.0,
+              "width": 960,
+              "height": 720
+            }
+          },
+          "robot0_eye_in_hand": {
+            "parent": "robot0_right_hand",
+            "mode": "fixed",
+            "name": "robot0_eye_in_hand",
+            "pos": "0.05 0 0",
+            "quat": "0 0.707108 0.707108 0",
+            "fovy": "75",
+            "intrinsics": {
+              "fx": 234.58056711141703,
+              "fy": 234.58056711141703,
+              "cx": 240.0,
+              "cy": 180.0,
+              "width": 480,
+              "height": 360
+            }
+          },
+          "robot0_wrist_lower": {
+            "parent": "robot0_right_hand",
+            "name": "robot0_wrist_lower",
+            "pos": "-0.085 0 0.065",
+            "xyaxes": "0 1 0 0.888974556 0 -0.45795659",
+            "fovy": "85",
+            "intrinsics": {
+              "fx": 196.43553019246886,
+              "fy": 196.43553019246886,
+              "cx": 240.0,
+              "cy": 180.0,
+              "width": 480,
+              "height": 360
+            }
+          },
+          "robot1_eye_in_hand": {
+            "parent": "robot1_right_hand",
+            "mode": "fixed",
+            "name": "robot1_eye_in_hand",
+            "pos": "0.05 0 0",
+            "quat": "0 0.707108 0.707108 0",
+            "fovy": "75",
+            "intrinsics": {
+              "fx": 234.58056711141703,
+              "fy": 234.58056711141703,
+              "cx": 240.0,
+              "cy": 180.0,
+              "width": 480,
+              "height": 360
+            }
+          },
+          "robot1_wrist_lower": {
+            "parent": "robot1_right_hand",
+            "name": "robot1_wrist_lower",
+            "pos": "-0.085 0 0.065",
+            "xyaxes": "0 1 0 0.888974556 0 -0.45795659",
+            "fovy": "85",
+            "intrinsics": {
+              "fx": 196.43553019246886,
+              "fy": 196.43553019246886,
+              "cx": 240.0,
+              "cy": 180.0,
+              "width": 480,
+              "height": 360
+            }
+          }
+        }
+      },
+      "image_features": {
+        "overview_five": {
+          "pose": {
+            "parent": "world",
+            "name": "overview_five",
+            "pos": "-1.42 0.35 1.43",
+            "xyaxes": "-0.282166324 -0.959365502 0 0.346227387 -0.101831584 0.932607594",
+            "fovy": "50",
+            "intrinsics": {
+              "fx": 772.0224913834411,
+              "fy": 772.0224913834411,
+              "cx": 480.0,
+              "cy": 360.0,
+              "width": 960,
+              "height": 720
+            }
+          },
+          "width": 480,
+          "height": 360,
+          "fx": 386.01124569172055,
+          "fy": 386.01124569172055,
+          "cx": 240,
+          "cy": 180,
+          "distortion": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "resampling": "area from native 960x720 before encoding"
+        },
+        "robot0_eye_in_hand": {
+          "pose": {
+            "parent": "robot0_right_hand",
+            "mode": "fixed",
+            "name": "robot0_eye_in_hand",
+            "pos": "0.05 0 0",
+            "quat": "0 0.707108 0.707108 0",
+            "fovy": "75",
+            "intrinsics": {
+              "fx": 234.58056711141703,
+              "fy": 234.58056711141703,
+              "cx": 240.0,
+              "cy": 180.0,
+              "width": 480,
+              "height": 360
+            }
+          },
+          "width": 480,
+          "height": 360,
+          "fx": 234.58056711141703,
+          "fy": 234.58056711141703,
+          "cx": 240,
+          "cy": 180,
+          "distortion": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "resampling": "none"
+        },
+        "robot0_wrist_lower": {
+          "pose": {
+            "parent": "robot0_right_hand",
+            "name": "robot0_wrist_lower",
+            "pos": "-0.085 0 0.065",
+            "xyaxes": "0 1 0 0.888974556 0 -0.45795659",
+            "fovy": "85",
+            "intrinsics": {
+              "fx": 196.43553019246886,
+              "fy": 196.43553019246886,
+              "cx": 240.0,
+              "cy": 180.0,
+              "width": 480,
+              "height": 360
+            }
+          },
+          "width": 480,
+          "height": 360,
+          "fx": 196.43553019246886,
+          "fy": 196.43553019246886,
+          "cx": 240,
+          "cy": 180,
+          "distortion": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "resampling": "none"
+        },
+        "robot1_eye_in_hand": {
+          "pose": {
+            "parent": "robot1_right_hand",
+            "mode": "fixed",
+            "name": "robot1_eye_in_hand",
+            "pos": "0.05 0 0",
+            "quat": "0 0.707108 0.707108 0",
+            "fovy": "75",
+            "intrinsics": {
+              "fx": 234.58056711141703,
+              "fy": 234.58056711141703,
+              "cx": 240.0,
+              "cy": 180.0,
+              "width": 480,
+              "height": 360
+            }
+          },
+          "width": 480,
+          "height": 360,
+          "fx": 234.58056711141703,
+          "fy": 234.58056711141703,
+          "cx": 240,
+          "cy": 180,
+          "distortion": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "resampling": "none"
+        },
+        "robot1_wrist_lower": {
+          "pose": {
+            "parent": "robot1_right_hand",
+            "name": "robot1_wrist_lower",
+            "pos": "-0.085 0 0.065",
+            "xyaxes": "0 1 0 0.888974556 0 -0.45795659",
+            "fovy": "85",
+            "intrinsics": {
+              "fx": 196.43553019246886,
+              "fy": 196.43553019246886,
+              "cx": 240.0,
+              "cy": 180.0,
+              "width": 480,
+              "height": 360
+            }
+          },
+          "width": 480,
+          "height": 360,
+          "fx": 196.43553019246886,
+          "fy": 196.43553019246886,
+          "cx": 240,
+          "cy": 180,
+          "distortion": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "resampling": "none"
+        }
+      }
+    }
+  },
+  "note": "Use matching source camera and episode record. Intrinsics recorded at 960x720 for overview must be scaled by 0.5 to 480x360. Missing parameters are unknown; not inferred from unrelated cameras."
+}
