@@ -1,0 +1,396 @@
+{
+  "seed": 202611040109,
+  "scale": 1.0,
+  "vacuum_xy_shift_m": [
+    0.009234016534116901,
+    -0.020697858951078174
+  ],
+  "vacuum_yaw_deg": -0.38933784005150107,
+  "bin_xy_shift_m": [
+    0.023735792541966592,
+    -0.012730769854627576
+  ],
+  "approach_offsets_m": [
+    [
+      0.014177748619068979,
+      -0.008136571001717961,
+      0.014459314846870432
+    ],
+    [
+      0.013685506465229827,
+      0.007670806170499094,
+      0.0007053353603805471
+    ]
+  ],
+  "return_curve_offset_m": [
+    -0.01357790900063342,
+    -0.018003304299520004,
+    0.028074248803878092
+  ],
+  "dump_xy_offset_m": [
+    0.004778948266044908,
+    0.0036046228187093738
+  ],
+  "sampler": "validated spatial neighborhood; independent geometry and path sampling",
+  "approach_ik_seeds": {
+    "left_closes_bottom_cover_wrist_clearance_route": [
+      1.5815985373463604,
+      0.7267709436817145,
+      -1.4365859298180457,
+      -2.5292262440969426,
+      -1.542944393272058,
+      2.363034036255913,
+      0.37867512598485376
+    ],
+    "arm0_clears_complete_vacuum": [
+      0.5203215458314316,
+      -1.1979298887788592,
+      -0.29773343562978516,
+      -2.6640391766098888,
+      -0.2777663188073025,
+      1.4849718350084802,
+      1.1704808468637697
+    ],
+    "left_releases_bottom_catch_over_bin_wrist_clearance_route": [
+      1.178470679363504,
+      1.5083135856235073,
+      -1.665632380172928,
+      -1.6656534265606127,
+      -0.022678874216504274,
+      2.049417738426489,
+      2.244922649277045
+    ],
+    "right_closes_mount_retaining_clip_wrist_clearance_route": [
+      2.061494459174105,
+      -1.1139249565145626,
+      -2.5621343130920127,
+      -1.0878661451554825,
+      0.7613278306046187,
+      1.15692542258761,
+      2.3988703632267607
+    ],
+    "right_releases_mount_clip_wrist_clearance_route": [
+      -1.1283180451898716,
+      1.1493995853347718,
+      0.6120029206550345,
+      -1.1210983605084892,
+      0.6704366289713266,
+      1.1569461868956241,
+      1.7860182114930119
+    ],
+    "left_supports_vacuum_handle_wrist_clearance_route": [
+      2.1737528364093914,
+      -1.7608,
+      -1.1429567574658248,
+      -2.1361731482219057,
+      -1.5055175856382386,
+      1.1090022107357262,
+      -2.7748391628094113
+    ],
+    "arm1_clears_complete_vacuum": [
+      1.4642287060992025,
+      -1.6472504640123824,
+      -0.5571211036153575,
+      -2.574126595590138,
+      -0.6646607218761207,
+      1.0247156189693283,
+      -1.2302914763736832
+    ],
+    "left_regrips_motor_handle_wrist_clearance_route": [
+      2.1666085709140663,
+      -1.7608,
+      -1.1432318962389039,
+      -2.1436497421209926,
+      -1.5020761883866576,
+      1.10980608205523,
+      -2.743217183067898
+    ],
+    "right_grasps_dustcup_shell_clearance_route": [
+      -1.2023827010741064,
+      0.23289395108515057,
+      0.531601537589852,
+      -2.810711695671911,
+      2.446049169524062,
+      1.7208539236435443,
+      0.7780797666740376
+    ]
+  },
+  "initial_arm_offsets_rad": [
+    [
+      0.01255316370743123,
+      0.007497880615369434,
+      -0.005819583898417236,
+      -0.0063195504875831615,
+      0.003915550831390897,
+      -0.02130898984798347,
+      -0.0028784592877420558
+    ],
+    [
+      -0.008996412214355914,
+      -0.0093629710348224,
+      -0.011612328682008868,
+      0.017817375887809107,
+      -0.006085778207441911,
+      0.019382085837487954,
+      -0.01763713769299969
+    ]
+  ],
+  "feedback": [
+    {
+      "phase": "left_supports_vacuum_handle_close",
+      "steps": 21,
+      "complete": true,
+      "condition": "bilateral physical finger contact for four consecutive observations"
+    },
+    {
+      "phase": "right_releases_mount_clip_close",
+      "steps": 20,
+      "complete": true,
+      "condition": "bilateral physical finger contact for four consecutive observations"
+    },
+    {
+      "phase": "right_grasps_dustcup_shell_close",
+      "steps": 16,
+      "complete": true,
+      "condition": "bilateral physical finger contact for four consecutive observations"
+    },
+    {
+      "phase": "left_releases_supported_motor_body_open",
+      "steps": 19,
+      "complete": true,
+      "condition": "measured finger opening exceeds 39 mm"
+    },
+    {
+      "phase": "left_releases_bottom_catch_over_bin_close",
+      "steps": 16,
+      "complete": true,
+      "condition": "bilateral physical finger contact for four consecutive observations"
+    },
+    {
+      "phase": "gravity_discharge_observation",
+      "steps": 4,
+      "complete": true,
+      "condition": "all 16 debris pieces inside bin for four consecutive observations"
+    },
+    {
+      "phase": "left_closes_bottom_cover_close",
+      "steps": 20,
+      "complete": true,
+      "condition": "bilateral physical finger contact for four consecutive observations"
+    },
+    {
+      "phase": "left_closes_bottom_cover_open",
+      "steps": 19,
+      "complete": true,
+      "condition": "measured finger opening exceeds 39 mm"
+    },
+    {
+      "phase": "left_regrips_motor_handle_close",
+      "steps": 21,
+      "complete": true,
+      "condition": "bilateral physical finger contact for four consecutive observations"
+    },
+    {
+      "phase": "right_settles_lower_tongue_on_seat",
+      "steps": 14,
+      "complete": true,
+      "condition": "fresh-state tongue-seat contact for four consecutive observations"
+    },
+    {
+      "phase": "right_releases_mechanically_supported_cup_open",
+      "steps": 19,
+      "complete": true,
+      "condition": "measured finger opening exceeds 39 mm"
+    },
+    {
+      "phase": "right_closes_mount_retaining_clip_close",
+      "steps": 20,
+      "complete": true,
+      "condition": "bilateral physical finger contact for four consecutive observations"
+    },
+    {
+      "phase": "left_releases_completed_vacuum_open",
+      "steps": 19,
+      "complete": true,
+      "condition": "measured finger opening exceeds 39 mm"
+    }
+  ],
+  "motion_timing": [
+    {
+      "phase": "left_supports_vacuum_handle_contact",
+      "translation_distance_m": 0.08215010284763684,
+      "rotation_angle_rad": 0.00029478974583824484,
+      "commanded_seconds": 1.4424808151595971,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_releases_mount_clip_contact",
+      "translation_distance_m": 0.061374233420394546,
+      "rotation_angle_rad": 0.00023825692569142364,
+      "commanded_seconds": 1.9092297052103242,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_releases_mount_clip_withdraw",
+      "translation_distance_m": 0.1,
+      "rotation_angle_rad": 0.0003284266565218716,
+      "commanded_seconds": 0.9897747556007672,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_grasps_dustcup_shell_align_with_supported_shell",
+      "translation_distance_m": 0.021877994670954436,
+      "rotation_angle_rad": 0.00040581994650267205,
+      "commanded_seconds": 0.39778172129008066,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_grasps_dustcup_shell_contact",
+      "translation_distance_m": 0.08067811645291055,
+      "rotation_angle_rad": 0.0041309804769619155,
+      "commanded_seconds": 1.4117594425696387,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_aligns_tongue_with_mount_channel",
+      "translation_distance_m": 0.0017432699514451852,
+      "rotation_angle_rad": 0.026163251662874146,
+      "commanded_seconds": 0.25,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_withdraws_lower_tongue",
+      "translation_distance_m": 0.09000000000000002,
+      "rotation_angle_rad": 0.00876365319989782,
+      "commanded_seconds": 1.987499385556901,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_lifts_detached_dustcup",
+      "translation_distance_m": 0.27539023791209233,
+      "rotation_angle_rad": 0.002470611784417354,
+      "commanded_seconds": 2.022071760850987,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "left_releases_supported_motor_body_withdraw",
+      "translation_distance_m": 0.19723082923316027,
+      "rotation_angle_rad": 0.0005843169228637147,
+      "commanded_seconds": 0.9064980789034668,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_positions_cup_above_bin",
+      "translation_distance_m": 0.39374850973556724,
+      "rotation_angle_rad": 0.013922393336609913,
+      "commanded_seconds": 2.924563575485823,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "left_releases_bottom_catch_over_bin_contact",
+      "translation_distance_m": 0.09677721094134963,
+      "rotation_angle_rad": 0.0005370425559688024,
+      "commanded_seconds": 1.8562655128818148,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "left_releases_bottom_catch_over_bin_withdraw",
+      "translation_distance_m": 0.10000000000000003,
+      "rotation_angle_rad": 0.008897200954877678,
+      "commanded_seconds": 0.2957803638847873,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_clears_motor_for_bottom_cover_closure",
+      "translation_distance_m": 0.04291482173198354,
+      "rotation_angle_rad": 0.09781259832196114,
+      "commanded_seconds": 2.2671665733513304,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "left_closes_bottom_cover_contact",
+      "translation_distance_m": 0.09609376223901499,
+      "rotation_angle_rad": 0.0001679047071057891,
+      "commanded_seconds": 1.587985141027161,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "left_regrips_motor_handle_contact",
+      "translation_distance_m": 0.08223248800518596,
+      "rotation_angle_rad": 0.0008793546796560798,
+      "commanded_seconds": 1.444184657307799,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_returns_cup_in_one_continuous_curve",
+      "curve_points_m": [
+        [
+          -0.36593886462919034,
+          0.0044825465580097335,
+          1.1985171524877816
+        ],
+        [
+          -0.2962410004509316,
+          -0.21706385677969925,
+          1.208074248803878
+        ],
+        [
+          -0.05584178285740765,
+          -0.2042249606625634,
+          0.9436408259641348
+        ],
+        [
+          -0.05217543773778029,
+          -0.17465666024504023,
+          0.8466414445962869
+        ]
+      ],
+      "path_length_m": 0.7239139012281912,
+      "steps": 195,
+      "source": "measured continuous curve length / fixed reference cruise speed"
+    },
+    {
+      "phase": "right_approaches_mount_channel_entry",
+      "translation_distance_m": 0.06806991769322458,
+      "rotation_angle_rad": 0.04740962968383733,
+      "commanded_seconds": 3.0300338324317164,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_releases_mechanically_supported_cup_withdraw",
+      "translation_distance_m": 0.12,
+      "rotation_angle_rad": 0.001067352402262635,
+      "commanded_seconds": 0.8966675614818741,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_raises_empty_hand_for_clip",
+      "translation_distance_m": 0.09999999999999998,
+      "rotation_angle_rad": 0.0038365246954698493,
+      "commanded_seconds": 0.9373706443878721,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_closes_mount_retaining_clip_contact",
+      "translation_distance_m": 0.06111632203615999,
+      "rotation_angle_rad": 0.0002297130665642146,
+      "commanded_seconds": 1.9288410394797806,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "right_closes_mount_retaining_clip_withdraw",
+      "translation_distance_m": 0.09999999999999973,
+      "rotation_angle_rad": 0.00017567697148063207,
+      "commanded_seconds": 0.91568070105215,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    },
+    {
+      "phase": "left_releases_completed_vacuum_withdraw",
+      "translation_distance_m": 0.11999999999999988,
+      "rotation_angle_rad": 0.0002727442469709595,
+      "commanded_seconds": 0.9063836132793179,
+      "source": "measured current start-to-target distance / phase cruise speed"
+    }
+  ],
+  "collection_mode": "geometry-conditioned online IK, collision planning, actuator simulation and contact feedback"
+}

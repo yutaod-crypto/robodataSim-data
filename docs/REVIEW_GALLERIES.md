@@ -38,7 +38,7 @@ Files included in this repository:
 | `docs/review_template/serve_review.py` | Optional local server with MP4 seeking support |
 | `data/<category>/<arm>/<task>/review/watch.html` | Generated task page with episode metadata |
 | `data/<category>/<arm>/<task>/review/thumbnails/` | Actual first-frame previews for all three cameras |
-| `docs/review/index.html` | Entry point linking Category 1 and the dual-arm sample index |
+| `docs/review/index.html` | Entry point linking Category 1 and the dual-arm dataset index |
 
 The legacy generator supports the three-camera single-arm schema only. Do not
 run it against the current mixed single-arm/dual-arm catalog. For a staging copy

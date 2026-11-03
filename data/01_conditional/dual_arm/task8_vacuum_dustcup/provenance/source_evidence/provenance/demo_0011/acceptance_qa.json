@@ -1,0 +1,208 @@
+{
+  "object_names": [
+    "vacuum",
+    "cup",
+    "bin",
+    "top",
+    "bottom",
+    "mount_clip",
+    "debris0",
+    "debris1",
+    "debris2",
+    "debris3",
+    "debris4",
+    "debris5",
+    "debris6",
+    "debris7",
+    "debris8",
+    "debris9",
+    "debris10",
+    "debris11",
+    "debris12",
+    "debris13",
+    "debris14",
+    "debris15"
+  ],
+  "support_columns": [
+    "mount_seat",
+    "cup_table"
+  ],
+  "pass_all": true,
+  "failed_checks": [],
+  "full_qa": true,
+  "task_success": true,
+  "task_predicates": {
+    "all_debris_collected": true,
+    "top_closed": true,
+    "bottom_closed": true,
+    "mount_seated": true,
+    "mount_clip_closed": true,
+    "hands_released": true,
+    "whole_sequence_present": true,
+    "no_debris_spill": true,
+    "no_objects_dropped": true,
+    "final_stable": true,
+    "motor_stays_supported": true,
+    "motor_fixed_during_insertion": true,
+    "no_hidden_attachments": true,
+    "robot_actuators_only": true
+  },
+  "dependency_success": true,
+  "dependency_checks": {
+    "physical_service_order": true,
+    "top_cover_stays_closed": true,
+    "restored_covers_before_mount": true,
+    "lower_tongue_supported_before_right_release": true,
+    "left_holds_motor_during_final_install": true,
+    "right_holds_cup_during_lid_work": true,
+    "right_holds_cup_during_insertion": true,
+    "same_right_grasp_throughout_emptying_and_return": true
+  },
+  "role_violations": 0,
+  "role_checks": {
+    "left_never_grasps_mount_clip": true,
+    "left_never_carries_cup": true,
+    "right_never_grasps_motor_handle": true,
+    "single_cup_grasp": true,
+    "single_continuous_return": true,
+    "no_filter_model_or_handling": true,
+    "single_final_insertion": true,
+    "single_mount_clip_closure": true,
+    "no_rejected_tilt_or_retry_phases": true
+  },
+  "shared_resource_conflicts": 0,
+  "contact_checks": {
+    "all": true,
+    "inter_arm": true,
+    "self_collision": true,
+    "robot_fixture": true,
+    "arm_object": true,
+    "unintended_gripper": true,
+    "grasp_contact": true,
+    "mechanism": true
+  },
+  "contact_tolerances_m": {
+    "all": 0.003,
+    "inter_arm": 0.0005,
+    "self_collision": 0.0005,
+    "robot_fixture": 0.0005,
+    "arm_object": 0.0005,
+    "unintended_gripper": 0.0005,
+    "grasp_contact": 0.0015,
+    "mechanism": 0.003
+  },
+  "contact_minima_m": {
+    "all": -0.002565612748025912,
+    "inter_arm": -5.3577237413223655e-05,
+    "self_collision": -0.00024239668542180853,
+    "robot_fixture": 0.0,
+    "arm_object": 0.0,
+    "unintended_gripper": 0.0,
+    "grasp_contact": -0.0014200521582039465,
+    "mechanism": -0.0023420952321528262
+  },
+  "contact_substeps": 171851,
+  "worst_contacts": {
+    "all": {
+      "minimum_m": -0.002565612748025912,
+      "frame": 831,
+      "time_s": 41.55599999999385,
+      "phase": "left_releases_supported_motor_body_withdraw",
+      "geoms": [
+        "table_collision",
+        "battery_foot_collision"
+      ]
+    },
+    "mechanism": {
+      "minimum_m": -0.0023420952321528262,
+      "frame": 873,
+      "time_s": 43.68999999998888,
+      "phase": "right_positions_cup_above_bin",
+      "geoms": [
+        "debris14_collision",
+        "cup_side0.032_collision"
+      ]
+    },
+    "grasp_contact": {
+      "minimum_m": -0.0014200521582039465,
+      "frame": 3194,
+      "time_s": 159.73900000039868,
+      "phase": "right_closes_mount_retaining_clip_withdraw",
+      "geoms": [
+        "handle_bar_collision",
+        "gripper1_right_hand_collision"
+      ]
+    },
+    "inter_arm": {
+      "minimum_m": -5.3577237413223655e-05,
+      "frame": 1685,
+      "time_s": 84.27500000003835,
+      "phase": "left_closes_bottom_cover_open",
+      "geoms": [
+        "gripper0_right_hand_collision",
+        "gripper1_right_hand_collision"
+      ]
+    },
+    "self_collision": {
+      "minimum_m": -0.00024239668542180853,
+      "frame": 2063,
+      "time_s": 103.1570000001285,
+      "phase": "right_returns_cup_in_one_continuous_curve",
+      "geoms": [
+        "robot0_link1_collision",
+        "robot0_link5_collision"
+      ]
+    }
+  },
+  "endpoint_observations": {
+    "checks": {
+      "all_debris_collected": true,
+      "top_closed": true,
+      "bottom_closed": true,
+      "mount_seated": true,
+      "mount_clip_closed": true,
+      "hands_released": true
+    },
+    "endpoint_pass": true,
+    "mount_position_error_m": 0.004378814758115885,
+    "mount_angle_error_rad": 0.02543552192659779,
+    "collected_debris": 16
+  },
+  "maximum_motor_tilt_deg": 8.109483054523304,
+  "mount_motor_drift_m": 0.0007077266826137263,
+  "final_motion_m": 5.485884674836852e-07,
+  "spill_frames": 0,
+  "actions_finite": true,
+  "pre_action_alignment": true,
+  "replay": {
+    "pass_all": true,
+    "simulation_warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "maximum_error_time_qpos_qvel_act": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "first_position_error_frame": null,
+    "mode": "continuous 1 ms dynamics from one full integration-state restore; no intermediate resets"
+  },
+  "trajectory_hash": "3ae0ef5a73d524a933518ac7290223bca6811ba589a5a2b022b47916d93df6a0",
+  "initial_state_hash": "b43fc12a43f6230e34a713ecc7a5e38c5dd7d1d64e2acd22c47ab16e7235bdf0",
+  "coordination": {
+    "total_steps": 3437,
+    "both_arms_moving_steps": 348,
+    "both_idle_steps": 608,
+    "right_only_steps": 1514,
+    "left_only_steps": 967,
+    "parallel_motion_ratio": 0.10125109106779168
+  },
+  "video_qa": "separate full decode required",
+  "human_reviewed": false
+}

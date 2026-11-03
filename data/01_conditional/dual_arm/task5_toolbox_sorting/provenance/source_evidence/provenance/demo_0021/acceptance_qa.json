@@ -1,0 +1,1319 @@
+{
+  "pass_": true,
+  "failure": null,
+  "max_state_error": 0.0,
+  "max_action_error": 0.0,
+  "both_plier_handles_contact_samples": 198,
+  "checks": {
+    "task": {
+      "task_success": true,
+      "dependency_success": true,
+      "role_success": true,
+      "shared_resource_success": true,
+      "all_correct": true,
+      "all_correct_step": 1255,
+      "correct_placement_step": {
+        "hammer": 1197,
+        "wrench": 1255,
+        "screwdriver": 832,
+        "pliers": 773
+      },
+      "wrong_match_count": 0,
+      "premature_close_count": 0,
+      "shared_resource_conflicts": 0,
+      "role_violations": 0,
+      "left_tool_participation": true,
+      "right_tool_participation": true,
+      "cooperative_open": true,
+      "cooperative_close": true,
+      "lid_closed_streak": 80,
+      "events": [
+        {
+          "type": "placement",
+          "step": 561,
+          "tool": "pliers",
+          "location": "in_transit",
+          "seated": false
+        },
+        {
+          "type": "placement",
+          "step": 563,
+          "tool": "screwdriver",
+          "location": "in_transit",
+          "seated": false
+        },
+        {
+          "type": "placement",
+          "step": 773,
+          "tool": "pliers",
+          "location": "pliers_slot",
+          "seated": true
+        },
+        {
+          "type": "placement",
+          "step": 832,
+          "tool": "screwdriver",
+          "location": "screwdriver_slot",
+          "seated": true
+        },
+        {
+          "type": "placement",
+          "step": 1023,
+          "tool": "wrench",
+          "location": "in_transit",
+          "seated": false
+        },
+        {
+          "type": "placement",
+          "step": 1025,
+          "tool": "hammer",
+          "location": "in_transit",
+          "seated": false
+        },
+        {
+          "type": "placement",
+          "step": 1197,
+          "tool": "hammer",
+          "location": "hammer_slot",
+          "seated": true
+        },
+        {
+          "type": "placement",
+          "step": 1255,
+          "tool": "wrench",
+          "location": "wrench_slot",
+          "seated": true
+        },
+        {
+          "type": "all_correct_gate_unlocked",
+          "step": 1255
+        }
+      ]
+    },
+    "grasp": {
+      "grasps": {
+        "lid_remove": {
+          "first_left_finger_contact_step": 74,
+          "first_right_finger_contact_step": 74,
+          "first_bilateral_contact_step": 74,
+          "first_contact_step": 74,
+          "gripper_close_start_step": 64,
+          "gripper_closed_step": 76,
+          "gripper_close_step": 76,
+          "constraint_attach_step": null,
+          "object_lift_step": 90,
+          "constraint_release_step": null,
+          "gripper_open_step": 281,
+          "object_release_step": 284,
+          "object": "lid",
+          "arms": [
+            0,
+            1
+          ],
+          "grasp_mode": "pure_friction",
+          "approach_start_step": 45,
+          "pregrasp_distance": 0.0003467573236747981,
+          "pregrasp_distance_valid": true,
+          "initial_z": 0.8929759812284351,
+          "open_aperture_at_approach_m": {
+            "0": 0.0794896014541657,
+            "1": 0.07948944493195886
+          },
+          "stable_contact_steps": 0,
+          "max_pose_jump": 0.006256594792952228,
+          "no_object_teleport": true,
+          "no_large_pose_jump": true,
+          "no_remote_attach": true,
+          "no_open_gripper_hold": true,
+          "no_suction_style_follow": true,
+          "snapshots": {
+            "bilateral_contact": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.17832840715869938,
+                "left_normal_force_n": 9.043845282892875,
+                "right_normal_force_n": 8.820086247409797,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.01902042339892563,
+                "left_finger_distance_m": -1.4580235238263951e-05,
+                "right_finger_distance_m": -1.5480438932218406e-05,
+                "gripper_center_distance_m": 0.0050589063898833575,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.1399840725503818,
+                  -0.17199272922987416,
+                  0.9351719627568644
+                ],
+                "finger_span_m": 0.026016995653906087
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.17835443487759906,
+                "left_normal_force_n": 9.120469475732392,
+                "right_normal_force_n": 8.875690938083366,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.01901595290773702,
+                "left_finger_distance_m": -7.4373112514132066e-06,
+                "right_finger_distance_m": -1.0489377803896761e-05,
+                "gripper_center_distance_m": 0.00517078429913977,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.1398834849104199,
+                  0.17200725313856288,
+                  0.9351271002776076
+                ],
+                "finger_span_m": 0.026014812841842885
+              }
+            },
+            "closed": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.17832847428835222,
+                "left_normal_force_n": 9.373863595771432,
+                "right_normal_force_n": 9.473473998316447,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.0190055270264654,
+                "left_finger_distance_m": -6.6232134034339045e-06,
+                "right_finger_distance_m": -5.14149876200491e-06,
+                "gripper_center_distance_m": 0.005075533842539055,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.14011987704580392,
+                  -0.17199333040529044,
+                  0.9350218868213763
+                ],
+                "finger_span_m": 0.02600588200104709
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.1783552290843962,
+                "left_normal_force_n": 9.395178316036283,
+                "right_normal_force_n": 9.417689084657953,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.01899846906261323,
+                "left_finger_distance_m": -6.832116202643912e-06,
+                "right_finger_distance_m": -5.68485184469392e-06,
+                "gripper_center_distance_m": 0.00518318145446606,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.1398424791308248,
+                  0.1720065557903436,
+                  0.9349851745889335
+                ],
+                "finger_span_m": 0.025998736500710176
+              }
+            },
+            "stable_grasp": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.17832847428835222,
+                "left_normal_force_n": 9.373863595771432,
+                "right_normal_force_n": 9.473473998316447,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.0190055270264654,
+                "left_finger_distance_m": -6.6232134034339045e-06,
+                "right_finger_distance_m": -5.14149876200491e-06,
+                "gripper_center_distance_m": 0.005075533842539055,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.14011987704580392,
+                  -0.17199333040529044,
+                  0.9350218868213763
+                ],
+                "finger_span_m": 0.02600588200104709
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.1783552290843962,
+                "left_normal_force_n": 9.395178316036283,
+                "right_normal_force_n": 9.417689084657953,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.01899846906261323,
+                "left_finger_distance_m": -6.832116202643912e-06,
+                "right_finger_distance_m": -5.68485184469392e-06,
+                "gripper_center_distance_m": 0.00518318145446606,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.1398424791308248,
+                  0.1720065557903436,
+                  0.9349851745889335
+                ],
+                "finger_span_m": 0.025998736500710176
+              }
+            },
+            "lift": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.1783449956070931,
+                "left_normal_force_n": 12.64311536780756,
+                "right_normal_force_n": 6.563045680023047,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.019100700414996015,
+                "left_finger_distance_m": -1.617373335285763e-05,
+                "right_finger_distance_m": -3.5944915532759598e-06,
+                "gripper_center_distance_m": 0.005056795092848888,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.1395649513996477,
+                  -0.17207719667369314,
+                  0.9474939376317635
+                ],
+                "finger_span_m": 0.02609977714878756
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.17837117679887607,
+                "left_normal_force_n": 12.64569987980065,
+                "right_normal_force_n": 6.5650142168160235,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.019099436143125842,
+                "left_finger_distance_m": -1.6174708758644983e-05,
+                "right_finger_distance_m": -2.4426714304807592e-06,
+                "gripper_center_distance_m": 0.0051565934175140426,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.14067746011909255,
+                  0.17192100096671836,
+                  0.9475423576477959
+                ],
+                "finger_span_m": 0.02609837374412406
+              }
+            },
+            "release": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.17826143195852165,
+                "left_normal_force_n": 0.0,
+                "right_normal_force_n": 0.0,
+                "left_contact": false,
+                "right_contact": false,
+                "aperture_m": 0.020080450486506397,
+                "left_finger_distance_m": 0.0007123027800548674,
+                "right_finger_distance_m": 0.0002964625054374743,
+                "gripper_center_distance_m": 0.005621686401532564,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.738126562669029,
+                  -0.17206405175592512,
+                  0.8568499704690096
+                ],
+                "finger_span_m": 0.027037233094793743
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.1783246680355766,
+                "left_normal_force_n": 0.0,
+                "right_normal_force_n": 0.0,
+                "left_contact": false,
+                "right_contact": false,
+                "aperture_m": 0.020042411636991792,
+                "left_finger_distance_m": 0.0006495713252789953,
+                "right_finger_distance_m": 0.00031966442260823134,
+                "gripper_center_distance_m": 0.005754353244444492,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.7382997029060057,
+                  0.17193590453787846,
+                  0.8568403621569416
+                ],
+                "finger_span_m": 0.026998434508682122
+              }
+            }
+          },
+          "per_arm": {
+            "0": {
+              "first_left_finger_contact_step": 74,
+              "first_right_finger_contact_step": 74,
+              "first_bilateral_contact_step": 74,
+              "max_aperture_during_hold_m": 0.019141542720566118,
+              "hold_steps": 205,
+              "bilateral_hold_steps": 205
+            },
+            "1": {
+              "first_left_finger_contact_step": 74,
+              "first_right_finger_contact_step": 74,
+              "first_bilateral_contact_step": 74,
+              "max_aperture_during_hold_m": 0.019148397467255808,
+              "hold_steps": 205,
+              "bilateral_hold_steps": 205
+            }
+          },
+          "close_command_step": 64,
+          "stable_grasp_step": 76,
+          "release_requested": true,
+          "checks": {
+            "FULLY_OPEN_APPROACH": true,
+            "BILATERAL_CONTACT_BEFORE_LIFT": true,
+            "GRIPPER_CLOSED_BEFORE_LIFT": true,
+            "NO_REMOTE_ATTACH": true,
+            "NO_OPEN_GRIPPER_HOLD": true,
+            "NO_SUCTION_STYLE_FOLLOW": true,
+            "NO_OBJECT_TELEPORT": true,
+            "NO_LARGE_POSE_JUMP": true,
+            "RELEASE_AFTER_GRIPPER_OPEN": true
+          },
+          "pass": true
+        },
+        "screwdriver": {
+          "first_left_finger_contact_step": 559,
+          "first_right_finger_contact_step": 559,
+          "first_bilateral_contact_step": 559,
+          "first_contact_step": 559,
+          "gripper_close_start_step": 552,
+          "gripper_closed_step": 562,
+          "gripper_close_step": 562,
+          "constraint_attach_step": 563,
+          "object_lift_step": 588,
+          "constraint_release_step": 822,
+          "gripper_open_step": 822,
+          "object_release_step": 827,
+          "object": "screwdriver",
+          "arms": [
+            0
+          ],
+          "grasp_mode": "contact_stabilized_friction",
+          "approach_start_step": 530,
+          "pregrasp_distance": 0.00034231657581107445,
+          "pregrasp_distance_valid": true,
+          "initial_z": 0.8142306823928067,
+          "open_aperture_at_approach_m": {
+            "0": 0.07998710505047658
+          },
+          "stable_contact_steps": 0,
+          "max_pose_jump": 0.0076511780924097515,
+          "no_object_teleport": true,
+          "no_large_pose_jump": true,
+          "no_remote_attach": true,
+          "no_open_gripper_hold": true,
+          "no_suction_style_follow": true,
+          "snapshots": {
+            "bilateral_contact": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.05720662538089792,
+                "left_normal_force_n": 7.583913378815008,
+                "right_normal_force_n": 6.979686705192875,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.04142730001350509,
+                "left_finger_distance_m": -5.840434154467713e-05,
+                "right_finger_distance_m": -2.071184049087265e-05,
+                "gripper_center_distance_m": 0.003317783117156222,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.2613688409080006,
+                  -0.2516922512800537,
+                  0.8155297874781658
+                ],
+                "finger_span_m": 0.04842161306638328
+              }
+            },
+            "closed": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.05720585988386546,
+                "left_normal_force_n": 19.898916337473505,
+                "right_normal_force_n": 18.41762356434745,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.0413337009614003,
+                "left_finger_distance_m": -0.00010004070095429225,
+                "right_finger_distance_m": -4.64802197974844e-05,
+                "gripper_center_distance_m": 0.0033185355097354037,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.2610503303186005,
+                  -0.25102179615331194,
+                  0.8154629661496594
+                ],
+                "finger_span_m": 0.048334035381625284
+              }
+            },
+            "constraint_attach": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.057205435474699404,
+                "left_normal_force_n": 19.956915706757073,
+                "right_normal_force_n": 18.473609137210996,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.04132890975389862,
+                "left_finger_distance_m": -0.0001002718685914402,
+                "right_finger_distance_m": -4.7514588956922693e-05,
+                "gripper_center_distance_m": 0.0033196739552988014,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.2609359551905255,
+                  -0.25079420210492187,
+                  0.815451235851887
+                ],
+                "finger_span_m": 0.048329055709148784
+              }
+            },
+            "stable_grasp": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.057205435474699404,
+                "left_normal_force_n": 19.956915706757073,
+                "right_normal_force_n": 18.473609137210996,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.04132890975389862,
+                "left_finger_distance_m": -0.0001002718685914402,
+                "right_finger_distance_m": -4.7514588956922693e-05,
+                "gripper_center_distance_m": 0.0033196739552988014,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.2609359551905255,
+                  -0.25079420210492187,
+                  0.815451235851887
+                ],
+                "finger_span_m": 0.048329055709148784
+              }
+            },
+            "lift": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.05717846145060054,
+                "left_normal_force_n": 19.682983773293863,
+                "right_normal_force_n": 20.418216902604204,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.041181580315341984,
+                "left_finger_distance_m": -9.885748432251797e-05,
+                "right_finger_distance_m": -5.1876289852933216e-05,
+                "gripper_center_distance_m": 0.0032068956308592762,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.24291455170471632,
+                  -0.25323995668568505,
+                  0.8321231392745126
+                ],
+                "finger_span_m": 0.0481816290163159
+              }
+            },
+            "release": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.05806265886277981,
+                "left_normal_force_n": 0.0,
+                "right_normal_force_n": 0.0,
+                "left_contact": false,
+                "right_contact": false,
+                "aperture_m": 0.041255500941933886,
+                "left_finger_distance_m": 0.00010182214969507188,
+                "right_finger_distance_m": 0.0021467211138999575,
+                "gripper_center_distance_m": 0.009770014013839666,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.33086882099793,
+                  -0.08963845196747552,
+                  0.8747892026709132
+                ],
+                "finger_span_m": 0.04825680176727269
+              }
+            }
+          },
+          "per_arm": {
+            "0": {
+              "first_left_finger_contact_step": 559,
+              "first_right_finger_contact_step": 559,
+              "first_bilateral_contact_step": 559,
+              "max_aperture_during_hold_m": 0.04132079098086029,
+              "hold_steps": 259,
+              "bilateral_hold_steps": 259
+            }
+          },
+          "close_command_step": 552,
+          "stable_grasp_step": 563,
+          "release_requested": true,
+          "checks": {
+            "FULLY_OPEN_APPROACH": true,
+            "BILATERAL_CONTACT_BEFORE_LIFT": true,
+            "GRIPPER_CLOSED_BEFORE_LIFT": true,
+            "NO_REMOTE_ATTACH": true,
+            "NO_OPEN_GRIPPER_HOLD": true,
+            "NO_SUCTION_STYLE_FOLLOW": true,
+            "NO_OBJECT_TELEPORT": true,
+            "NO_LARGE_POSE_JUMP": true,
+            "RELEASE_AFTER_GRIPPER_OPEN": true,
+            "STRICT_CONTACT_CLOSE_ATTACH_LIFT_ORDER": true,
+            "CONSTRAINT_RELEASES_ON_OPEN": true
+          },
+          "pass": true
+        },
+        "pliers": {
+          "first_left_finger_contact_step": 557,
+          "first_right_finger_contact_step": 557,
+          "first_bilateral_contact_step": 557,
+          "first_contact_step": 557,
+          "gripper_close_start_step": 552,
+          "gripper_closed_step": 559,
+          "gripper_close_step": 559,
+          "constraint_attach_step": 562,
+          "object_lift_step": 588,
+          "constraint_release_step": 760,
+          "gripper_open_step": 760,
+          "object_release_step": 768,
+          "object": "pliers",
+          "arms": [
+            1
+          ],
+          "grasp_mode": "contact_stabilized_friction",
+          "approach_start_step": 530,
+          "pregrasp_distance": 0.0015641439965314546,
+          "pregrasp_distance_valid": true,
+          "initial_z": 0.8136103527449771,
+          "open_aperture_at_approach_m": {
+            "1": 0.07998157209242163
+          },
+          "stable_contact_steps": 0,
+          "max_pose_jump": 0.011707485117237008,
+          "no_object_teleport": true,
+          "no_large_pose_jump": true,
+          "no_remote_attach": true,
+          "no_open_gripper_hold": true,
+          "no_suction_style_follow": true,
+          "snapshots": {
+            "bilateral_contact": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.0071246268286624635,
+                "left_normal_force_n": 7.808272024335038,
+                "right_normal_force_n": 9.659553570727446,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.059111908021993446,
+                "left_finger_distance_m": -2.4885014174895513e-05,
+                "right_finger_distance_m": -3.2506456492389045e-05,
+                "gripper_center_distance_m": 0.0037644690182747492,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.256471729374024,
+                  0.10550013993408099,
+                  0.8162662054838491
+                ],
+                "finger_span_m": 0.06611151346881008
+              }
+            },
+            "closed": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.007126154922209227,
+                "left_normal_force_n": 16.45382829929197,
+                "right_normal_force_n": 18.765140989736764,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.05907583034150412,
+                "left_finger_distance_m": -3.140841482089992e-05,
+                "right_finger_distance_m": -5.556233151877394e-05,
+                "gripper_center_distance_m": 0.003769947805182726,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.2564690004406284,
+                  0.10551263859903437,
+                  0.8162343086571092
+                ],
+                "finger_span_m": 0.06607615646454329
+              }
+            },
+            "constraint_attach": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.007132741180514489,
+                "left_normal_force_n": 20.38944317205359,
+                "right_normal_force_n": 23.369767223516668,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.059058972946865185,
+                "left_finger_distance_m": -3.439849256151912e-05,
+                "right_finger_distance_m": -5.843377483678152e-05,
+                "gripper_center_distance_m": 0.003765624941566584,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.2564708403222398,
+                  0.10550305054368492,
+                  0.8162285096503046
+                ],
+                "finger_span_m": 0.06605900657052248
+              }
+            },
+            "stable_grasp": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.007132741180514489,
+                "left_normal_force_n": 20.38944317205359,
+                "right_normal_force_n": 23.369767223516668,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.059058972946865185,
+                "left_finger_distance_m": -3.439849256151912e-05,
+                "right_finger_distance_m": -5.843377483678152e-05,
+                "gripper_center_distance_m": 0.003765624941566584,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.2564708403222398,
+                  0.10550305054368492,
+                  0.8162285096503046
+                ],
+                "finger_span_m": 0.06605900657052248
+              }
+            },
+            "lift": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.007166762741274194,
+                "left_normal_force_n": 22.57630331373443,
+                "right_normal_force_n": 22.703951320038847,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.059046374670189646,
+                "left_finger_distance_m": -3.7865868930407395e-05,
+                "right_finger_distance_m": -4.1594931742416527e-05,
+                "gripper_center_distance_m": 0.0037598705734474317,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.2550140258723048,
+                  0.10631657467086775,
+                  0.8318455499923179
+                ],
+                "finger_span_m": 0.06604637018564803
+              }
+            },
+            "release": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.016543690029674932,
+                "left_normal_force_n": 0.0,
+                "right_normal_force_n": 0.0,
+                "left_contact": false,
+                "right_contact": false,
+                "aperture_m": 0.060139203630782984,
+                "left_finger_distance_m": 0.002841589375209684,
+                "right_finger_distance_m": 0.0029854099517638844,
+                "gripper_center_distance_m": 0.013367387895445795,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.277715724562731,
+                  0.09129006062806275,
+                  0.8704301779591744
+                ],
+                "finger_span_m": 0.06709707610503347
+              }
+            }
+          },
+          "per_arm": {
+            "1": {
+              "first_left_finger_contact_step": 557,
+              "first_right_finger_contact_step": 557,
+              "first_bilateral_contact_step": 557,
+              "max_aperture_during_hold_m": 0.059058691971031876,
+              "hold_steps": 198,
+              "bilateral_hold_steps": 198
+            }
+          },
+          "close_command_step": 552,
+          "stable_grasp_step": 562,
+          "release_requested": true,
+          "checks": {
+            "FULLY_OPEN_APPROACH": true,
+            "BILATERAL_CONTACT_BEFORE_LIFT": true,
+            "GRIPPER_CLOSED_BEFORE_LIFT": true,
+            "NO_REMOTE_ATTACH": true,
+            "NO_OPEN_GRIPPER_HOLD": true,
+            "NO_SUCTION_STYLE_FOLLOW": true,
+            "NO_OBJECT_TELEPORT": true,
+            "NO_LARGE_POSE_JUMP": true,
+            "RELEASE_AFTER_GRIPPER_OPEN": true,
+            "STRICT_CONTACT_CLOSE_ATTACH_LIFT_ORDER": true,
+            "CONSTRAINT_RELEASES_ON_OPEN": true
+          },
+          "pass": true
+        },
+        "hammer": {
+          "first_left_finger_contact_step": 1021,
+          "first_right_finger_contact_step": 1021,
+          "first_bilateral_contact_step": 1021,
+          "first_contact_step": 1021,
+          "gripper_close_start_step": 1012,
+          "gripper_closed_step": 1023,
+          "gripper_close_step": 1023,
+          "constraint_attach_step": null,
+          "object_lift_step": 1048,
+          "constraint_release_step": null,
+          "gripper_open_step": 1189,
+          "object_release_step": 1192,
+          "object": "hammer",
+          "arms": [
+            0
+          ],
+          "grasp_mode": "pure_friction",
+          "approach_start_step": 991,
+          "pregrasp_distance": 0.0017121539928135901,
+          "pregrasp_distance_valid": true,
+          "initial_z": 0.8109857654350964,
+          "open_aperture_at_approach_m": {
+            "0": 0.07997991213687272
+          },
+          "stable_contact_steps": 0,
+          "max_pose_jump": 0.0070829273048388765,
+          "no_object_teleport": true,
+          "no_large_pose_jump": true,
+          "no_remote_attach": true,
+          "no_open_gripper_hold": true,
+          "no_suction_style_follow": true,
+          "snapshots": {
+            "bilateral_contact": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.040360216576714354,
+                "left_normal_force_n": 8.508846345492607,
+                "right_normal_force_n": 9.267143090485687,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.02594647695401081,
+                "left_finger_distance_m": -2.4884612524066998e-05,
+                "right_finger_distance_m": -5.070864044401366e-05,
+                "gripper_center_distance_m": 0.004234657936671777,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.3708536084612936,
+                  -0.17966303461303412,
+                  0.8126866805522713
+                ],
+                "finger_span_m": 0.03293796528174924
+              }
+            },
+            "closed": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.04036049045758099,
+                "left_normal_force_n": 13.107940603019426,
+                "right_normal_force_n": 12.798954320464475,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.02595207316725357,
+                "left_finger_distance_m": -3.084798123694423e-05,
+                "right_finger_distance_m": -3.0101973554530817e-05,
+                "gripper_center_distance_m": 0.004235787106344722,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.37083517996535825,
+                  -0.17966632380209915,
+                  0.8127050947875061
+                ],
+                "finger_span_m": 0.03295208929440839
+              }
+            },
+            "stable_grasp": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.04036049045758099,
+                "left_normal_force_n": 13.107940603019426,
+                "right_normal_force_n": 12.798954320464475,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.02595207316725357,
+                "left_finger_distance_m": -3.084798123694423e-05,
+                "right_finger_distance_m": -3.0101973554530817e-05,
+                "gripper_center_distance_m": 0.004235787106344722,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.37083517996535825,
+                  -0.17966632380209915,
+                  0.8127050947875061
+                ],
+                "finger_span_m": 0.03295208929440839
+              }
+            },
+            "lift": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.04009316959300041,
+                "left_normal_force_n": 17.144009560178127,
+                "right_normal_force_n": 15.430809694241432,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.02760287476390725,
+                "left_finger_distance_m": -0.00010001852625573695,
+                "right_finger_distance_m": -4.1365703200423544e-05,
+                "gripper_center_distance_m": 0.004842877630743573,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.3700008557558053,
+                  -0.1800898875101195,
+                  0.8294227219306773
+                ],
+                "finger_span_m": 0.03458242725992555
+              }
+            },
+            "release": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.03904188356622022,
+                "left_normal_force_n": 0.0,
+                "right_normal_force_n": 0.0,
+                "left_contact": false,
+                "right_contact": false,
+                "aperture_m": 0.02577546579440907,
+                "left_finger_distance_m": 0.0004917574795900175,
+                "right_finger_distance_m": 0.000681608932797725,
+                "gripper_center_distance_m": 0.012928043551133713,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.04603795146390109,
+                  -0.09234759510321812,
+                  0.8855278185842019
+                ],
+                "finger_span_m": 0.03276792119100304
+              }
+            }
+          },
+          "per_arm": {
+            "0": {
+              "first_left_finger_contact_step": 1021,
+              "first_right_finger_contact_step": 1021,
+              "first_bilateral_contact_step": 1021,
+              "max_aperture_during_hold_m": 0.028685597164604282,
+              "hold_steps": 166,
+              "bilateral_hold_steps": 159
+            }
+          },
+          "close_command_step": 1012,
+          "stable_grasp_step": 1023,
+          "release_requested": true,
+          "checks": {
+            "FULLY_OPEN_APPROACH": true,
+            "BILATERAL_CONTACT_BEFORE_LIFT": true,
+            "GRIPPER_CLOSED_BEFORE_LIFT": true,
+            "NO_REMOTE_ATTACH": true,
+            "NO_OPEN_GRIPPER_HOLD": true,
+            "NO_SUCTION_STYLE_FOLLOW": true,
+            "NO_OBJECT_TELEPORT": true,
+            "NO_LARGE_POSE_JUMP": true,
+            "RELEASE_AFTER_GRIPPER_OPEN": true
+          },
+          "pass": true
+        },
+        "wrench": {
+          "first_left_finger_contact_step": 1019,
+          "first_right_finger_contact_step": 1018,
+          "first_bilateral_contact_step": 1019,
+          "first_contact_step": 1018,
+          "gripper_close_start_step": 1012,
+          "gripper_closed_step": 1022,
+          "gripper_close_step": 1022,
+          "constraint_attach_step": null,
+          "object_lift_step": 1048,
+          "constraint_release_step": null,
+          "gripper_open_step": 1244,
+          "object_release_step": 1250,
+          "object": "wrench",
+          "arms": [
+            1
+          ],
+          "grasp_mode": "pure_friction",
+          "approach_start_step": 991,
+          "pregrasp_distance": 0.0016881131020270222,
+          "pregrasp_distance_valid": true,
+          "initial_z": 0.8082074252958078,
+          "open_aperture_at_approach_m": {
+            "1": 0.07997615733024052
+          },
+          "stable_contact_steps": 0,
+          "max_pose_jump": 0.009261550502209248,
+          "no_object_teleport": true,
+          "no_large_pose_jump": true,
+          "no_remote_attach": true,
+          "no_open_gripper_hold": true,
+          "no_suction_style_follow": true,
+          "snapshots": {
+            "bilateral_contact": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.03599609793817408,
+                "left_normal_force_n": 137.06291943565847,
+                "right_normal_force_n": 25.540486713125752,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.043106010702079874,
+                "left_finger_distance_m": -0.00011674276023350533,
+                "right_finger_distance_m": -4.768411307844754e-05,
+                "gripper_center_distance_m": 0.005526536256081995,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.31918018720446295,
+                  0.21853948271883117,
+                  0.8074026609125662
+                ],
+                "finger_span_m": 0.05020246241709272
+              }
+            },
+            "closed": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.03601483143381459,
+                "left_normal_force_n": 21.891871916804895,
+                "right_normal_force_n": 17.88956240715062,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.04310641920151084,
+                "left_finger_distance_m": -3.0505941607797e-05,
+                "right_finger_distance_m": -5.985077335991097e-05,
+                "gripper_center_distance_m": 0.005494718191701872,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.31957455685201763,
+                  0.21884068714675303,
+                  0.8074792814319797
+                ],
+                "finger_span_m": 0.050100232284700036
+              }
+            },
+            "stable_grasp": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.03605918193125514,
+                "left_normal_force_n": 21.793656863023706,
+                "right_normal_force_n": 17.47620473535001,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.0430445072674636,
+                "left_finger_distance_m": -4.537096884164424e-05,
+                "right_finger_distance_m": -5.544964403404693e-05,
+                "gripper_center_distance_m": 0.005500109359317939,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.3198461021083221,
+                  0.21893478348642484,
+                  0.8074750604219424
+                ],
+                "finger_span_m": 0.050035197726478305
+              }
+            },
+            "lift": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.03619921337496898,
+                "left_normal_force_n": 18.51268597275036,
+                "right_normal_force_n": 18.394940396263983,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.043189257328479565,
+                "left_finger_distance_m": -2.9034026051726755e-05,
+                "right_finger_distance_m": -2.8521028502392385e-05,
+                "gripper_center_distance_m": 0.005461164156390785,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  -0.31518778515776735,
+                  0.22620601183470707,
+                  0.8242729435561119
+                ],
+                "finger_span_m": 0.05018924321825524
+              }
+            },
+            "release": {
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.039959192892536015,
+                "left_normal_force_n": 0.0,
+                "right_normal_force_n": 0.0,
+                "left_contact": false,
+                "right_contact": false,
+                "aperture_m": 0.04417261433999625,
+                "left_finger_distance_m": 0.0015197754694774575,
+                "right_finger_distance_m": 0.00016107806431591925,
+                "gripper_center_distance_m": 0.017228290329200195,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.04113400330175896,
+                  0.09663093476344464,
+                  0.8833565810019033
+                ],
+                "finger_span_m": 0.05113090464346521
+              }
+            }
+          },
+          "per_arm": {
+            "1": {
+              "first_left_finger_contact_step": 1019,
+              "first_right_finger_contact_step": 1018,
+              "first_bilateral_contact_step": 1019,
+              "max_aperture_during_hold_m": 0.04322410047922397,
+              "hold_steps": 221,
+              "bilateral_hold_steps": 221
+            }
+          },
+          "close_command_step": 1012,
+          "stable_grasp_step": 1023,
+          "release_requested": true,
+          "checks": {
+            "FULLY_OPEN_APPROACH": true,
+            "BILATERAL_CONTACT_BEFORE_LIFT": true,
+            "GRIPPER_CLOSED_BEFORE_LIFT": true,
+            "NO_REMOTE_ATTACH": true,
+            "NO_OPEN_GRIPPER_HOLD": true,
+            "NO_SUCTION_STYLE_FOLLOW": true,
+            "NO_OBJECT_TELEPORT": true,
+            "NO_LARGE_POSE_JUMP": true,
+            "RELEASE_AFTER_GRIPPER_OPEN": true
+          },
+          "pass": true
+        },
+        "lid_return": {
+          "first_left_finger_contact_step": 1465,
+          "first_right_finger_contact_step": 1465,
+          "first_bilateral_contact_step": 1465,
+          "first_contact_step": 1465,
+          "gripper_close_start_step": 1455,
+          "gripper_closed_step": 1467,
+          "gripper_close_step": 1467,
+          "constraint_attach_step": null,
+          "object_lift_step": 1482,
+          "constraint_release_step": null,
+          "gripper_open_step": 1672,
+          "object_release_step": 1675,
+          "object": "lid",
+          "arms": [
+            0,
+            1
+          ],
+          "grasp_mode": "pure_friction",
+          "approach_start_step": 1437,
+          "pregrasp_distance": 0.0013315017432651418,
+          "pregrasp_distance_valid": true,
+          "initial_z": 0.814872996382167,
+          "open_aperture_at_approach_m": {
+            "0": 0.07999560809274095,
+            "1": 0.07999738720709523
+          },
+          "stable_contact_steps": 0,
+          "max_pose_jump": 0.005929763529916424,
+          "no_object_teleport": true,
+          "no_large_pose_jump": true,
+          "no_remote_attach": true,
+          "no_open_gripper_hold": true,
+          "no_suction_style_follow": true,
+          "snapshots": {
+            "bilateral_contact": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.17840686403111167,
+                "left_normal_force_n": 9.400957158739772,
+                "right_normal_force_n": 9.292101791560235,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.019033816084373857,
+                "left_finger_distance_m": -1.6425645308188808e-05,
+                "right_finger_distance_m": -1.3872015872167096e-05,
+                "gripper_center_distance_m": 0.0058417464134824385,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.7381480690196864,
+                  -0.17203368169389144,
+                  0.8569115460175454
+                ],
+                "finger_span_m": 0.026030880957757022
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.17835120939535168,
+                "left_normal_force_n": 9.550835541159651,
+                "right_normal_force_n": 9.257397885458747,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.019030486879484047,
+                "left_finger_distance_m": -1.3489184753924002e-05,
+                "right_finger_distance_m": -1.0582607476545837e-05,
+                "gripper_center_distance_m": 0.005542103171616246,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.7383248536710214,
+                  0.17196627284827448,
+                  0.8569162550512273
+                ],
+                "finger_span_m": 0.026029662044636206
+              }
+            },
+            "closed": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.17840746112620903,
+                "left_normal_force_n": 9.582320971183739,
+                "right_normal_force_n": 9.462639866819314,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.01903484762194732,
+                "left_finger_distance_m": -7.416233458284318e-06,
+                "right_finger_distance_m": -7.307747178619104e-06,
+                "gripper_center_distance_m": 0.005840445615707746,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.7380854913157451,
+                  -0.17203409260267705,
+                  0.8569224516555007
+                ],
+                "finger_span_m": 0.026034992452246657
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.17835154017992833,
+                "left_normal_force_n": 9.45556781907733,
+                "right_normal_force_n": 9.576306327055738,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.019025997912487193,
+                "left_finger_distance_m": -1.023975601443837e-05,
+                "right_finger_distance_m": -9.9858193804852e-06,
+                "gripper_center_distance_m": 0.005541819210273425,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.7382585392681669,
+                  0.17196586370168238,
+                  0.8569332685456786
+                ],
+                "finger_span_m": 0.0260261018194138
+              }
+            },
+            "stable_grasp": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.17840746112620903,
+                "left_normal_force_n": 9.582320971183739,
+                "right_normal_force_n": 9.462639866819314,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.01903484762194732,
+                "left_finger_distance_m": -7.416233458284318e-06,
+                "right_finger_distance_m": -7.307747178619104e-06,
+                "gripper_center_distance_m": 0.005840445615707746,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.7380854913157451,
+                  -0.17203409260267705,
+                  0.8569224516555007
+                ],
+                "finger_span_m": 0.026034992452246657
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.17835154017992833,
+                "left_normal_force_n": 9.45556781907733,
+                "right_normal_force_n": 9.576306327055738,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.019025997912487193,
+                "left_finger_distance_m": -1.023975601443837e-05,
+                "right_finger_distance_m": -9.9858193804852e-06,
+                "gripper_center_distance_m": 0.005541819210273425,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.7382585392681669,
+                  0.17196586370168238,
+                  0.8569332685456786
+                ],
+                "finger_span_m": 0.0260261018194138
+              }
+            },
+            "lift": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.1784081482686985,
+                "left_normal_force_n": 9.192727571692448,
+                "right_normal_force_n": 9.969636999265088,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.019064416458530437,
+                "left_finger_distance_m": -7.936741386060137e-06,
+                "right_finger_distance_m": -7.037361903222613e-06,
+                "gripper_center_distance_m": 0.005864881519250394,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.739302248522926,
+                  -0.17204099745819795,
+                  0.8736524383755745
+                ],
+                "finger_span_m": 0.026064284252098585
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.17835084920270886,
+                "left_normal_force_n": 9.191436480326269,
+                "right_normal_force_n": 9.980253621822621,
+                "left_contact": true,
+                "right_contact": true,
+                "aperture_m": 0.019056537510298413,
+                "left_finger_distance_m": -1.0247914360200126e-05,
+                "right_finger_distance_m": -9.785380718348856e-06,
+                "gripper_center_distance_m": 0.005561761296124077,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.7394017052494022,
+                  0.17195898790684244,
+                  0.8736391263017624
+                ],
+                "finger_span_m": 0.02605637414893805
+              }
+            },
+            "release": {
+              "0": {
+                "object_origin_to_gripper_center_distance_m": 0.17947339627949088,
+                "left_normal_force_n": 0.0,
+                "right_normal_force_n": 0.0,
+                "left_contact": false,
+                "right_contact": false,
+                "aperture_m": 0.020648488316766293,
+                "left_finger_distance_m": 0.0,
+                "right_finger_distance_m": 0.0002770096662650207,
+                "gripper_center_distance_m": 0.009881427643473054,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.14045900267404512,
+                  -0.17183426009654792,
+                  0.9347921717067423
+                ],
+                "finger_span_m": 0.02760364734037065
+              },
+              "1": {
+                "object_origin_to_gripper_center_distance_m": 0.17960373581798525,
+                "left_normal_force_n": 0.0,
+                "right_normal_force_n": 0.0,
+                "left_contact": false,
+                "right_contact": false,
+                "aperture_m": 0.02042151081664942,
+                "left_finger_distance_m": 0.000239746810734139,
+                "right_finger_distance_m": 0.00029127409924707497,
+                "gripper_center_distance_m": 0.009833483261818267,
+                "between_fingers": true,
+                "grasp_point_world": [
+                  0.13881022532170398,
+                  0.17216149509440823,
+                  0.934342790080166
+                ],
+                "finger_span_m": 0.027385035830342165
+              }
+            }
+          },
+          "per_arm": {
+            "0": {
+              "first_left_finger_contact_step": 1465,
+              "first_right_finger_contact_step": 1465,
+              "first_bilateral_contact_step": 1465,
+              "max_aperture_during_hold_m": 0.01915183742433994,
+              "hold_steps": 205,
+              "bilateral_hold_steps": 205
+            },
+            "1": {
+              "first_left_finger_contact_step": 1465,
+              "first_right_finger_contact_step": 1465,
+              "first_bilateral_contact_step": 1465,
+              "max_aperture_during_hold_m": 0.01913856080101739,
+              "hold_steps": 205,
+              "bilateral_hold_steps": 205
+            }
+          },
+          "close_command_step": 1455,
+          "stable_grasp_step": 1467,
+          "release_requested": true,
+          "checks": {
+            "FULLY_OPEN_APPROACH": true,
+            "BILATERAL_CONTACT_BEFORE_LIFT": true,
+            "GRIPPER_CLOSED_BEFORE_LIFT": true,
+            "NO_REMOTE_ATTACH": true,
+            "NO_OPEN_GRIPPER_HOLD": true,
+            "NO_SUCTION_STYLE_FOLLOW": true,
+            "NO_OBJECT_TELEPORT": true,
+            "NO_LARGE_POSE_JUMP": true,
+            "RELEASE_AFTER_GRIPPER_OPEN": true
+          },
+          "pass": true
+        }
+      },
+      "pure_friction": false,
+      "auxiliary_constraints": true,
+      "failures": [],
+      "pass": true
+    },
+    "penetration": {
+      "initial_penetration_count": 0,
+      "robot_object_penetration_count": 0,
+      "lid_object_penetration_count": 0,
+      "max_penetration_m": {
+        "initial": 0.0,
+        "robot_object": 0.00024614020888444376,
+        "lid_object": 0.0
+      },
+      "pass": true
+    }
+  },
+  "actions": 1752,
+  "video_and_diversity_pending": true
+}

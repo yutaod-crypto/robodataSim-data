@@ -19,7 +19,7 @@ Parquet data, task instructions, episode metadata, statistics, controller config
 provenance, validation reports and 50-example galleries are included.
 
 These exports replace the earlier 10/10/10/12-episode single-arm release.
-Dual-arm samples are documented separately in [DUAL_ARM_DATASETS.md](DUAL_ARM_DATASETS.md).
+Dual-arm datasets are documented separately in [DUAL_ARM_DATASETS.md](DUAL_ARM_DATASETS.md).
 
 ## Camera samples
 
