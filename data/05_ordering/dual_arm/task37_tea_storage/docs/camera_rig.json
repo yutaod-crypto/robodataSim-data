@@ -1,0 +1,122 @@
+{
+  "source_record": "camera_rig.json",
+  "resolution": [
+    480,
+    360
+  ],
+  "fps": 20,
+  "source_capture_fps": 20,
+  "poses_are_relative_to_parent": true,
+  "quaternion_order": "wxyz",
+  "orientation_note": "Preserve the source quaternion or xyaxes representation. MuJoCo xyaxes specifies local X and Y axes in the parent frame.",
+  "full_episode_records": "../provenance/camera_calibration.json",
+  "cameras": {
+    "robot1_eye_in_hand": {
+      "parent": "robot1_right_hand",
+      "mode": "fixed",
+      "name": "robot1_eye_in_hand",
+      "pos": "0.05 0 0",
+      "quat": "0 0.707108 0.707108 0",
+      "fovy": "75",
+      "width": 480,
+      "height": 360,
+      "fx": 234.58056711141703,
+      "fy": 234.58056711141703,
+      "cx": 240,
+      "cy": 180,
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resampling": "none"
+    },
+    "robot1_wrist_lower": {
+      "parent": "robot1_right_hand",
+      "name": "robot1_wrist_lower",
+      "pos": "-0.085 0 0.065",
+      "xyaxes": "0 1 0 0.888974556 0 -0.45795659",
+      "fovy": "85",
+      "width": 480,
+      "height": 360,
+      "fx": 196.43553019246886,
+      "fy": 196.43553019246886,
+      "cx": 240,
+      "cy": 180,
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resampling": "none"
+    },
+    "overview": {
+      "parent": "world",
+      "name": "overview_five",
+      "pos": "-1.52 -0.1 2.12",
+      "xyaxes": "0.0669634516 -0.997755429 0 0.584698589 0.039241516 0.810300971",
+      "fovy": "57",
+      "width": 480,
+      "height": 360,
+      "fx": 331.5187594860224,
+      "fy": 331.5187594860224,
+      "cx": 240,
+      "cy": 180,
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resampling": "area from native 960x720 before encoding"
+    },
+    "robot0_eye_in_hand": {
+      "parent": "robot0_right_hand",
+      "mode": "fixed",
+      "name": "robot0_eye_in_hand",
+      "pos": "0.05 0 0",
+      "quat": "0 0.707108 0.707108 0",
+      "fovy": "75",
+      "width": 480,
+      "height": 360,
+      "fx": 234.58056711141703,
+      "fy": 234.58056711141703,
+      "cx": 240,
+      "cy": 180,
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resampling": "none"
+    },
+    "robot0_wrist_lower": {
+      "parent": "robot0_right_hand",
+      "name": "wrist_lower",
+      "pos": "-0.085 0 0.065",
+      "xyaxes": "0 1 0 0.888974556 0 -0.45795659",
+      "fovy": "85",
+      "width": 480,
+      "height": 360,
+      "fx": 196.43553019246886,
+      "fy": 196.43553019246886,
+      "cx": 240,
+      "cy": 180,
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resampling": "none"
+    }
+  }
+}

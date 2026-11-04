@@ -80,10 +80,10 @@ GitHub displays HTML source. After cloning and `git lfs pull`, open `docs/review
 
 ## Dual-arm datasets
 
-Categories 1-3 contain twelve complete dual-arm tasks with **50 episodes each**:
-**600 episodes and 3,000 separate camera videos**. Each view uses 480 x 360 at 20 Hz.
-Categories 4-5 retain 8 one-episode samples. Total dual-arm inventory: **608 episodes
-and 3,040 videos across 20 tasks**.
+Categories 1-5 contain twenty complete dual-arm tasks with **50 episodes each**:
+**1,000 episodes and 5,000 separate camera videos**. Each view uses 480 x 360.
+Control timing is 20 Hz except for cake decoration, which retains 60 Hz controls
+and causal holds of its original 15 Hz imagery.
 
 Every task README documents its action and observation contract. The complete datasets
 include camera guides, conversion validation, relocated loading, and one-step ACT

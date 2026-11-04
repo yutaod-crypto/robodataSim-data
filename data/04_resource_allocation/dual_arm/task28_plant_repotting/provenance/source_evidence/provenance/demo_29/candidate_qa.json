@@ -1,0 +1,332 @@
+{
+  "pots": [
+    {
+      "pot": 0,
+      "particles": 1045,
+      "profile_sample_particles": 1045,
+      "height_p10_median_p95_m": [
+        0.03445723913843863,
+        0.03927465443089477,
+        0.04788430370983189
+      ],
+      "root_position": [
+        -0.0005434754747774924,
+        0.00011181149017796613,
+        0.010165570683100636
+      ],
+      "tilt_deg": 0.5695853745719026,
+      "pass_": true
+    },
+    {
+      "pot": 1,
+      "particles": 1845,
+      "profile_sample_particles": 1845,
+      "height_p10_median_p95_m": [
+        0.044425861321712695,
+        0.047091123421727166,
+        0.05643181336620377
+      ],
+      "root_position": [
+        -0.0005677883004538756,
+        -0.0006025658794055195,
+        0.01000036405550406
+      ],
+      "tilt_deg": 0.4298676931373887,
+      "pass_": true
+    },
+    {
+      "pot": 2,
+      "particles": 2443,
+      "profile_sample_particles": 2443,
+      "height_p10_median_p95_m": [
+        0.040310390205199595,
+        0.04207436920305632,
+        0.045871456266175455
+      ],
+      "root_position": [
+        -0.00014489468621122173,
+        0.0002341121152166362,
+        0.0101481288185562
+      ],
+      "tilt_deg": 0.3422579493877897,
+      "pass_": true
+    }
+  ],
+  "stock_particles": 0,
+  "scoop_particles": 0,
+  "tool": "soil_cup",
+  "tool_particles": 235,
+  "total_particles": 5600,
+  "outside_count_estimate": 32,
+  "task_success": true,
+  "scope": "Finite soil allocation and transplantation without watering",
+  "backend": "two-way coupled position-based grains; MuJoCo articulated rigid bodies",
+  "grasp_model": "proximity-gated compliant grasp support; 18 mm capture while closing",
+  "soil_root_support": "planning approximation: adequately buried roots receive restoring torque, angular damping and lateral spring support",
+  "limitations": [
+    "6 mm diameter (3 mm radius) aggregate collisions; no grain angular dynamics or cohesion",
+    "decorative noncolliding leaves; no plant-damage assessment",
+    "finite-volume outlet-based watering, visual droplets; no full fluid or wet-soil solver"
+  ],
+  "failure": null,
+  "sim_seconds": 211.15000000064416,
+  "events": [
+    {
+      "time": 6.419000000000478,
+      "event": "proximity_supported_grasp",
+      "object": "soil_cup",
+      "arm": 1,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 31.719000000015782,
+      "event": "proximity_supported_grasp",
+      "object": "plant_0",
+      "arm": 0,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 59.74999999995145,
+      "event": "release",
+      "object": "plant_0"
+    },
+    {
+      "time": 85.71900000004524,
+      "event": "proximity_supported_grasp",
+      "object": "plant_1",
+      "arm": 0,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 93.9000000000843,
+      "event": "release",
+      "object": "soil_cup"
+    },
+    {
+      "time": 99.71900000011209,
+      "event": "proximity_supported_grasp",
+      "object": "soil_cup",
+      "arm": 1,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 127.75000000024593,
+      "event": "release",
+      "object": "plant_1"
+    },
+    {
+      "time": 158.86900000039452,
+      "event": "proximity_supported_grasp",
+      "object": "plant_2",
+      "arm": 0,
+      "bilateral": false,
+      "planning_capture": true
+    },
+    {
+      "time": 199.3500000005878,
+      "event": "release",
+      "object": "plant_2"
+    },
+    {
+      "time": 207.15000000062506,
+      "event": "release",
+      "object": "soil_cup"
+    }
+  ],
+  "role_violations": [],
+  "physics_sha256": "278483d77b00b63b970c89a461818a05b475c27fbbc5ecd7c9e2c49d0b5c4df2",
+  "dependency_success": true,
+  "contact_penetrations_over_tolerance": {},
+  "contact_tolerance_m": 0.003,
+  "planning_tolerances": {
+    "soil_p10_min": 0.025,
+    "soil_median_min": 0.033,
+    "soil_median_max": 0.053,
+    "soil_p95_max": 0.065,
+    "root_xy_max": 0.02,
+    "root_bottom_min": 0.002,
+    "root_bottom_max": 0.028,
+    "plant_tilt_max_deg": 12.0,
+    "pot_tilt_max_deg": 1.0,
+    "pot_displacement_max": 0.002,
+    "root_excursion_max": 0.008,
+    "contact_penetration_max": 0.003,
+    "grasp_capture_distance": 0.018
+  },
+  "base_quotas": [
+    250,
+    400,
+    600
+  ],
+  "control_tolerances": {
+    "waypoint_position_m": 0.06,
+    "waypoint_angle_rad": 0.35,
+    "pour_position_m": 0.08,
+    "pour_angle_rad": 0.6
+  },
+  "contact_assistance_observations": {
+    "pot_0": {
+      "active_steps": 0,
+      "bilateral_steps": 0
+    },
+    "pot_1": {
+      "active_steps": 0,
+      "bilateral_steps": 0
+    },
+    "pot_2": {
+      "active_steps": 0,
+      "bilateral_steps": 0
+    },
+    "plant_0": {
+      "active_steps": 28030,
+      "bilateral_steps": 27429
+    },
+    "plant_1": {
+      "active_steps": 42030,
+      "bilateral_steps": 41408
+    },
+    "plant_2": {
+      "active_steps": 40480,
+      "bilateral_steps": 39837
+    },
+    "soil_cup": {
+      "active_steps": 194910,
+      "bilateral_steps": 192342
+    }
+  },
+  "action_finite": true,
+  "all_finite": true,
+  "particle_count_conserved": true,
+  "scoop_cycles": 0,
+  "pour_visits": 6,
+  "initial_inventory": "All grains preloaded in one spouted dosing cup; no replenishment",
+  "expected_outcome": "success",
+  "dose_log": [
+    {
+      "pot": 0,
+      "kind": "BASE_0",
+      "pour_seconds": 2.6500000000000004,
+      "before": 0,
+      "target": 250,
+      "reason": "measured_quota",
+      "after": 501,
+      "remaining": 5111
+    },
+    {
+      "pot": 0,
+      "kind": "FILL_0",
+      "pour_seconds": 3.6500000000000004,
+      "before": 489,
+      "target": 0,
+      "reason": "measured_quota",
+      "after": 1055,
+      "remaining": 4542
+    },
+    {
+      "pot": 1,
+      "kind": "BASE_0",
+      "pour_seconds": 3.35,
+      "before": 0,
+      "target": 400,
+      "reason": "measured_quota",
+      "after": 707,
+      "remaining": 3825
+    },
+    {
+      "pot": 1,
+      "kind": "FILL_0",
+      "pour_seconds": 4.1000000000000005,
+      "before": 710,
+      "target": 0,
+      "reason": "measured_quota",
+      "after": 1848,
+      "remaining": 2678
+    },
+    {
+      "pot": 2,
+      "kind": "BASE_0",
+      "pour_seconds": 4.55,
+      "before": 0,
+      "target": 600,
+      "reason": "measured_quota",
+      "after": 997,
+      "remaining": 1681
+    },
+    {
+      "pot": 2,
+      "kind": "FILL_0",
+      "pour_seconds": 13.0,
+      "before": 1000,
+      "target": 0,
+      "reason": "measured_quota",
+      "after": 2446,
+      "remaining": 235
+    }
+  ],
+  "water_ml": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "water_stock_ml": 180.0,
+  "water_spilled_ml": 0.0,
+  "water_errors": [],
+  "watering_enabled": false,
+  "trajectory_variant": 0,
+  "trajectory_parameters": {
+    "seed": 23063829,
+    "plant_xy_m": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "plant_yaw_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_arc_m": [
+      -7.180606618161921e-06,
+      -0.0007803366638746192,
+      0.0007877713486721394
+    ],
+    "left_arc_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "transit_time_scale": 1.0,
+    "large_transfer_time_scale": 1.0,
+    "large_transfer_arc_scale": 0.0,
+    "large_tilt_increment_deg": 0.15,
+    "large_pre_support_cap_deg": 87.0,
+    "held_plant_orientation_gain": 0.25,
+    "sampling_revision": "cup_arc_v2_bounded_by_accepted_runs"
+  },
+  "continuation": null,
+  "review_revision": {
+    "enabled": true,
+    "full_qa": false,
+    "initial_contact_audit": {},
+    "table_monitor": true,
+    "watering_can_present": false,
+    "approval": "2026-10-28 C28-1/C28-2/C28-3 and R-N1; resulting video pending"
+  },
+  "soil_task_success": true,
+  "watering_success": false,
+  "no_watering_success": true,
+  "pass_": true
+}

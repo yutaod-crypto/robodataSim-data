@@ -1,0 +1,137 @@
+{
+  "pass_all": true,
+  "failed_checks": [],
+  "full_qa": true,
+  "task_success": true,
+  "task_predicates": {
+    "complete_sequence": true,
+    "tray_in_cabinet": true,
+    "two_cups_on_two_saucers": true,
+    "saucers_on_tray": true,
+    "teapot_on_tray": true,
+    "lid_on_teapot": true,
+    "door_closed": true,
+    "prop_returned": true,
+    "hands_released": true,
+    "final_stable": true,
+    "tea_upright_throughout": true,
+    "tray_level_throughout": true,
+    "no_objects_dropped": true,
+    "no_hidden_attachment": true,
+    "no_simulation_warning": true
+  },
+  "dependency_success": true,
+  "dependency_checks": {
+    "load_before_lift": true,
+    "prop_contact_before_left_release": true,
+    "prop_support_while_both_hands_carry": true,
+    "left_holds_door_during_prop_placement": true,
+    "left_reholds_before_prop_removal": true,
+    "both_hands_grasp_during_carry": true,
+    "shelf_support_before_release": true,
+    "wrists_outside_cabinet_at_delivery": true
+  },
+  "role_violations": 0,
+  "role_checks": {
+    "right_never_grasps_door": true,
+    "left_never_grasps_prop": true,
+    "correct_cup_and_saucer_ownership": true,
+    "lid_by_right": true
+  },
+  "shared_resource_conflicts": 0,
+  "physical_safety_pass": true,
+  "contact_checks": {
+    "all": true,
+    "inter_arm": true,
+    "self_collision": true,
+    "robot_fixture": true,
+    "unintended_object": true,
+    "grasp_contact": true,
+    "tea_door": true
+  },
+  "contact_tolerances_m": {
+    "all": 0.002,
+    "inter_arm": 0.0005,
+    "self_collision": 0.0005,
+    "robot_fixture": 0.0005,
+    "unintended_object": 0.0005,
+    "grasp_contact": 0.0015,
+    "tea_door": 0.0005
+  },
+  "contact_minima_m": {
+    "all": -0.0017222982070592893,
+    "inter_arm": 0.0,
+    "self_collision": 0.0,
+    "robot_fixture": 0.0,
+    "unintended_object": -0.00043100747449452767,
+    "grasp_contact": -0.0012395053926916987,
+    "tea_door": 0.0
+  },
+  "worst_contacts": {
+    "all": {
+      "minimum_m": -0.0017222982070592893,
+      "time_s": 35.225000000008606,
+      "frame": 704,
+      "phase": "pick_teapot_lid_descend",
+      "geoms": [
+        "lid_disc_collision",
+        "table_collision"
+      ]
+    },
+    "grasp_contact": {
+      "minimum_m": -0.0012395053926916987,
+      "time_s": 35.212000000008636,
+      "frame": 704,
+      "phase": "pick_teapot_lid_descend",
+      "geoms": [
+        "lid_knob_collision",
+        "gripper0_right_finger2_pad_collision"
+      ]
+    },
+    "unintended_object": {
+      "minimum_m": -0.00043100747449452767,
+      "time_s": 59.459999999952124,
+      "frame": 1189,
+      "phase": "right_aligns_prop_outside_door",
+      "geoms": [
+        "prop_handle_collision",
+        "robot0_link2_collision"
+      ]
+    }
+  },
+  "physics_substeps_checked": 141150,
+  "maximum_tilt_degrees": {
+    "saucer0": 2.5862789580374077,
+    "cup0": 3.385291747221783,
+    "saucer1": 2.58429860833173,
+    "cup1": 3.3630051272497585,
+    "teapot": 3.275139946241473,
+    "lid": 2.588523632813029,
+    "tray": 2.581851394515121,
+    "door": 118.37072765065626,
+    "prop": 7.932652685890661
+  },
+  "actions_finite": true,
+  "pre_action_alignment": true,
+  "replay": {
+    "pass_all": true,
+    "maximum_error_time_qpos_qvel_act": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "first_position_error_frame": null,
+    "mode": "continuous 1 ms integration; initial state restored once; no intermediate resets"
+  },
+  "trajectory_hash": "bdaa6026ea7288e068909265c374e0bc91e996deb61f5fb79161d90cf47be245",
+  "initial_state_hash": "05b11e7b549f4765e0d955b64ddc9c57305460450763d4199c6a51feb3ef013f",
+  "coordination": {
+    "total_steps": 2823,
+    "both_arms_moving_steps": 956,
+    "both_idle_steps": 255,
+    "robot0_only_steps": 814,
+    "robot1_only_steps": 798,
+    "parallel_motion_ratio": 0.3386468296138859
+  },
+  "scope": "rigid CAD and compliant MuJoCo contact; numerical tolerances declared in this validator; no policy performance claim"
+}

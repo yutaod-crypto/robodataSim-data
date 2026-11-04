@@ -1,0 +1,237 @@
+{
+  "pass_all": true,
+  "failed_checks": [],
+  "full_qa": true,
+  "task_success": true,
+  "task_predicates": {
+    "complete_sequence": true,
+    "four_new_tiles_in_assigned_slots": true,
+    "four_old_tiles_in_storage": true,
+    "backplate_seated": true,
+    "tabs_retain_backplate": true,
+    "frame_stands_upright": true,
+    "passive_leg_deployed": true,
+    "frame_and_leg_on_table": true,
+    "hands_released_and_clear": true,
+    "no_objects_dropped": true,
+    "final_stability_2s": true,
+    "no_hidden_attachment": true,
+    "no_simulation_warning": true
+  },
+  "dependency_success": true,
+  "dependency_checks": {
+    "both_tabs_open_before_backplate_lift": true,
+    "new_tiles_before_backplate_closure": true,
+    "backplate_and_both_tabs_closed_before_frame_lift": true,
+    "leg_deployed_before_release": true,
+    "right_unlock_tab0_left_stabilizes_rotate": true,
+    "left_unlock_tab1_right_stabilizes_rotate": true,
+    "right_lock_tab0_rotate": true,
+    "left_lock_tab1_rotate": true,
+    "synchronous_lift_backplate": true,
+    "carry_backplate_to_rear": true,
+    "synchronous_lower_backplate": true,
+    "lift_backplate_for_closure": true,
+    "align_backplate_over_new_tiles": true,
+    "both_lower_backplate_into_frame": true,
+    "both_lift_locked_frame": true,
+    "synchronous_rotate_frame_upright": true,
+    "synchronous_lower_frame_onto_feet": true,
+    "left_supports_leg_deployment": true,
+    "left_hands_support_to_right_for_unlock_release": true,
+    "left_hands_support_to_right_release": true,
+    "approved_action_logic_unchanged": true
+  },
+  "role_checks": {
+    "right_tab0_left_tab1": true,
+    "own_tile_partitions": true,
+    "right_operates_leg": true
+  },
+  "role_violations": 0,
+  "shared_resource_conflicts": 0,
+  "physical_safety_pass": true,
+  "contact_checks": {
+    "all": true,
+    "inter_arm": true,
+    "self_collision": true,
+    "robot_fixture": true,
+    "unintended_object": true,
+    "grasp_contact": true
+  },
+  "contact_tolerances_m": {
+    "all": 0.0025,
+    "inter_arm": 0.0005,
+    "self_collision": 0.0005,
+    "robot_fixture": 0.0005,
+    "unintended_object": 0.0005,
+    "grasp_contact": 0.0015
+  },
+  "contact_minima_m": {
+    "all": -0.0023288981551615254,
+    "inter_arm": 0.0,
+    "self_collision": 0.0,
+    "robot_fixture": 0.0,
+    "unintended_object": -2.7752043289996656e-05,
+    "grasp_contact": -0.0004026491475699582
+  },
+  "worst_contacts": {
+    "all": {
+      "minimum_m": -0.0023288981551615254,
+      "time_s": 75.4689999999963,
+      "frame": 1509,
+      "phase": "parallel_remove_old_tiles_row1_lift",
+      "geoms": [
+        "table_collision",
+        "frame_x1_collision"
+      ]
+    },
+    "grasp_contact": {
+      "minimum_m": -0.0004026491475699582,
+      "time_s": 161.62300000040767,
+      "frame": 3232,
+      "phase": "right_grasp_support_leg",
+      "geoms": [
+        "leg_grip_link_collision",
+        "gripper0_right_finger1_collision"
+      ]
+    },
+    "unintended_object": {
+      "minimum_m": -2.7752043289996656e-05,
+      "time_s": 7.558000000000859,
+      "frame": 151,
+      "phase": "right_unlock_tab0_left_stabilizes_grasp",
+      "geoms": [
+        "leg_bar_collision",
+        "gripper0_right_finger1_collision"
+      ]
+    }
+  },
+  "physics_substeps_checked": 188250,
+  "actions_finite": true,
+  "pre_action_alignment": true,
+  "replay": {
+    "pass_all": true,
+    "maximum_error_time_qpos_qvel_act": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "first_position_error_frame": null,
+    "mode": "continuous 1 ms integration; initial state restored once; no intermediate resets"
+  },
+  "trajectory_hash": "d480c9788ce3158013c942fc5d02c330ce1d104fe59ef4bf7559cb3b0cae2c38",
+  "initial_state_hash": "f77e6694b9e454ed43264a6668b91aca19011872046fa85520ba7828ec3c64ae",
+  "coordination": {
+    "right_unlock_tab0_left_stabilizes_rotate": {
+      "operator_contact_ratio": 1.0,
+      "support_contact_ratio": 1.0
+    },
+    "left_unlock_tab1_right_stabilizes_rotate": {
+      "operator_contact_ratio": 1.0,
+      "support_contact_ratio": 1.0
+    },
+    "right_lock_tab0_rotate": {
+      "operator_contact_ratio": 1.0,
+      "support_contact_ratio": 1.0
+    },
+    "left_lock_tab1_rotate": {
+      "operator_contact_ratio": 1.0,
+      "support_contact_ratio": 1.0
+    },
+    "synchronous_lift_backplate": 1.0,
+    "carry_backplate_to_rear": 1.0,
+    "synchronous_lower_backplate": 1.0,
+    "lift_backplate_for_closure": 1.0,
+    "align_backplate_over_new_tiles": 1.0,
+    "both_lower_backplate_into_frame": 1.0,
+    "both_lift_locked_frame": 1.0,
+    "synchronous_rotate_frame_upright": 1.0,
+    "synchronous_lower_frame_onto_feet": 1.0,
+    "support_leg": {
+      "left_frame_bilateral_contact_ratio": 1.0,
+      "right_leg_finger_contact_ratio": 1.0
+    }
+  },
+  "final_stability_max_displacement_m": 1.0056898029727026e-05,
+  "final_hinges_deg": [
+    -1.5505707141466403,
+    -0.691730014236364,
+    -37.0019197532849
+  ],
+  "final_relative_positions": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.1899999999999999,
+      -0.08499999999999996,
+      0.08799999999999997
+    ],
+    [
+      0.18999999999999997,
+      0.08499999999999995,
+      0.088
+    ],
+    [
+      0.0027454955224151326,
+      -0.0002494026528182768,
+      0.07944624334227567
+    ],
+    [
+      -0.12680598593014297,
+      -0.00024993768869574647,
+      0.10043227805970771
+    ],
+    [
+      0.14131896472623945,
+      -0.39728933336287847,
+      0.36526229943223665
+    ],
+    [
+      0.1418812792777479,
+      0.40326055194951027,
+      0.3625632074673525
+    ],
+    [
+      0.11077781253251041,
+      -0.39634345506306273,
+      0.511797280432967
+    ],
+    [
+      0.11130600948025211,
+      0.4034805810404468,
+      0.5092618841213569
+    ],
+    [
+      -0.07464070069613879,
+      -0.10912283316289988,
+      0.03955633855806283
+    ],
+    [
+      -0.07463496212890622,
+      0.1092487531626042,
+      0.039533795979308686
+    ],
+    [
+      0.07933787580689382,
+      -0.11058480519814462,
+      0.03643513006034085
+    ],
+    [
+      0.07933779368061307,
+      0.11012530733640791,
+      0.03643991083137289
+    ]
+  ],
+  "coordination_counts": {
+    "total_steps": 3765,
+    "both_arms_moving_steps": 1810,
+    "both_idle_steps": 665,
+    "robot0_only_steps": 619,
+    "robot1_only_steps": 671,
+    "parallel_motion_ratio": 0.4807436918990704
+  },
+  "scope": "Rigid CAD and compliant contact with physical gripper friction and passive hinges. No hardware/policy success claim."
+}

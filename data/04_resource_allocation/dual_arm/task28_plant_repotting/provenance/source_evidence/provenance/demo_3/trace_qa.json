@@ -1,0 +1,191 @@
+{
+  "task_success": true,
+  "dependency_success": true,
+  "dependency_checks": [
+    {
+      "pot": "A",
+      "pass_": true,
+      "base_particles_before_insertion": 462,
+      "filled_particles_before_release": 1055,
+      "held_during_backfill": true,
+      "released_at_end": true
+    },
+    {
+      "pot": "B",
+      "pass_": true,
+      "base_particles_before_insertion": 780,
+      "filled_particles_before_release": 1907,
+      "held_during_backfill": true,
+      "released_at_end": true
+    },
+    {
+      "pot": "C",
+      "pass_": true,
+      "base_particles_before_insertion": 935,
+      "filled_particles_before_release": 2391,
+      "held_during_backfill": true,
+      "released_at_end": true
+    }
+  ],
+  "role_violations": [],
+  "shared_resource_conflicts": 0,
+  "contact_penetrations_over_tolerance": {},
+  "contact_tolerance_m": 0.003,
+  "all_finite": true,
+  "particle_count_conserved": true,
+  "sample_clock_valid": true,
+  "total_steps": 4253,
+  "sim_seconds": 212.65000000065132,
+  "both_arms_moving_steps": 157,
+  "left_only_steps": 579,
+  "right_only_steps": 2557,
+  "both_idle_steps": 959,
+  "parallel_motion_ratio": 0.036923800564440265,
+  "action_sha256": "c7a924a82d386472ff0a0aa3d0528f4dd5dca891ec86cda6769de6c4c430e07b",
+  "scene_sha256": "149045eac6a9640c6c1baa8bc0b57a22d81d18cc59073c0ad35a57b927026bba",
+  "asset_mode": "synthetic_parametric_nursery_v1",
+  "assets_verified": true,
+  "pass_": true,
+  "measured_final": {
+    "pots": [
+      {
+        "pot": 0,
+        "particles": 1052,
+        "profile_sample_particles": 1052,
+        "height_p10_median_p95_m": [
+          0.03605218887857674,
+          0.03941580767333708,
+          0.04763919649801602
+        ],
+        "root_position": [
+          -0.00011215098992079815,
+          -0.0007407976453918828,
+          0.010071251446339358
+        ],
+        "tilt_deg": 0.37015624289063953,
+        "pass_": true
+      },
+      {
+        "pot": 1,
+        "particles": 1904,
+        "profile_sample_particles": 1904,
+        "height_p10_median_p95_m": [
+          0.04559979075021754,
+          0.04798476758139279,
+          0.05689290970694518
+        ],
+        "root_position": [
+          -8.618752601253098e-05,
+          -0.0012367889988861745,
+          0.010124145469076135
+        ],
+        "tilt_deg": 0.6559575183410925,
+        "pass_": true
+      },
+      {
+        "pot": 2,
+        "particles": 2389,
+        "profile_sample_particles": 2389,
+        "height_p10_median_p95_m": [
+          0.039321535439953106,
+          0.04159179765300218,
+          0.046517780421899094
+        ],
+        "root_position": [
+          -0.0002206145901382092,
+          0.0003325563166582017,
+          0.01005395826898388
+        ],
+        "tilt_deg": 0.7066511382233764,
+        "pass_": true
+      }
+    ],
+    "stock_particles": 0,
+    "scoop_particles": 0,
+    "tool": "soil_cup",
+    "tool_particles": 219,
+    "total_particles": 5600,
+    "outside_count_estimate": 36,
+    "task_success": true,
+    "scope": "Soil allocation and transplantation geometry; measured watering is checked separately",
+    "backend": "two-way coupled position-based grains; MuJoCo articulated rigid bodies",
+    "grasp_model": "proximity-gated compliant grasp support; 18 mm capture while closing",
+    "soil_root_support": "planning approximation: adequately buried roots receive restoring torque, angular damping and lateral spring support",
+    "limitations": [
+      "6 mm diameter (3 mm radius) aggregate collisions; no grain angular dynamics or cohesion",
+      "decorative noncolliding leaves; no plant-damage assessment",
+      "finite-volume outlet-based watering, visual droplets; no full fluid or wet-soil solver"
+    ]
+  },
+  "physics_matches_recording": true,
+  "scene_matches_recording": true,
+  "stability": [
+    {
+      "pot": 0,
+      "max_pot_tilt_all_steps_deg": 0.9890497774068951,
+      "final_pot_tilt_deg": 0.0005886191928371417,
+      "max_pot_shift_all_steps_m": 0.00028059567689351923,
+      "max_plant_tilt_all_steps_deg": 2.298761104221177,
+      "max_plant_tilt_before_release_deg": 2.221618566540649,
+      "max_plant_tilt_after_release_deg": 2.298761104221177,
+      "root_excursion_last_second_m": 0.00013532041426730194,
+      "pour_seconds": 13.700000000000001,
+      "tilt_ramp_seconds": 6.4,
+      "pass_": true
+    },
+    {
+      "pot": 1,
+      "max_pot_tilt_all_steps_deg": 0.812658445489752,
+      "final_pot_tilt_deg": 0.00031839003923911206,
+      "max_pot_shift_all_steps_m": 0.0002052815902217044,
+      "max_plant_tilt_all_steps_deg": 2.297644915091781,
+      "max_plant_tilt_before_release_deg": 2.1890684290371474,
+      "max_plant_tilt_after_release_deg": 2.297644915091781,
+      "root_excursion_last_second_m": 0.00018090252886852564,
+      "pour_seconds": 17.0,
+      "tilt_ramp_seconds": 7.550000000000001,
+      "pass_": true
+    },
+    {
+      "pot": 2,
+      "max_pot_tilt_all_steps_deg": 0.25126379801123677,
+      "final_pot_tilt_deg": 0.0004954190329477639,
+      "max_pot_shift_all_steps_m": 0.00014505522310080394,
+      "max_plant_tilt_all_steps_deg": 5.123190127513136,
+      "max_plant_tilt_before_release_deg": 3.484550604662271,
+      "max_plant_tilt_after_release_deg": 5.123190127513136,
+      "root_excursion_last_second_m": 0.0001870163525308287,
+      "pour_seconds": 38.85,
+      "tilt_ramp_seconds": 18.35,
+      "pass_": true
+    }
+  ],
+  "pot_stability_limits": {
+    "transient_tilt_deg": 2.0,
+    "settled_tilt_deg": 1.0,
+    "displacement_m": 0.002,
+    "rationale": "Compliant collars permit small elastic deflection under soil/gripper load; the settled task limit remains unchanged."
+  },
+  "water_checks": {
+    "mode": "disabled_by_user",
+    "amount_ml": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "remaining_ml": 180.0,
+    "spilled_ml": 0.0,
+    "watering_phases": [],
+    "watering_grasps": [],
+    "no_flow_or_consumption": true,
+    "pass_": true
+  },
+  "water_contact_penetrations_over_tolerance": {},
+  "spill_particles": 36,
+  "pour_times_small_medium_large": [
+    13.700000000000001,
+    17.0,
+    38.85
+  ],
+  "pour_time_increases_with_size": true
+}

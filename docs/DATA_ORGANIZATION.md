@@ -2,7 +2,7 @@
 
 Updated 4 November 2026 — private repository: **robodataSim-data**.
 Category 1 contains four single-arm datasets with 50 episodes each (200 total).
-Categories 1-3 also contain twelve complete dual-arm datasets with 50 episodes each (600 total). The remaining eight dual-arm tasks in Categories 4-5 retain one-episode samples. Total dual-arm inventory: 608 episodes and 3,040 camera videos.
+Categories 1-5 also contain twenty complete dual-arm datasets with 50 episodes each. Total dual-arm inventory: 1,000 episodes and 5,000 camera videos; all 20 task roots contain full collections.
 `catalog.json` is the authoritative inventory of published task roots.
 
 ## Repository layout

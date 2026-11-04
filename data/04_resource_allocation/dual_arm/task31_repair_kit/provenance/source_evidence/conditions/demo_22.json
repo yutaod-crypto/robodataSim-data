@@ -1,0 +1,122 @@
+{
+  "condition_id": "repair_orders_04",
+  "boms": [
+    [
+      "BEF",
+      "BCD"
+    ],
+    [
+      "BDF",
+      "ACF"
+    ],
+    [
+      "ABD",
+      "ACE"
+    ],
+    [
+      "CDE",
+      "ABC"
+    ]
+  ],
+  "initial_inventory": {
+    "A": 2,
+    "B": 2,
+    "C": 2,
+    "D": 2,
+    "E": 2,
+    "F": 2
+  },
+  "initial_object_offsets_m": {
+    "A0": [
+      -0.00013593741933990442,
+      0.0012717701314814396,
+      0.0
+    ],
+    "A1": [
+      0.0011170333196049253,
+      0.001403454289081668,
+      0.0
+    ],
+    "B0": [
+      0.00046580757169788515,
+      0.00014595649848120882,
+      0.0
+    ],
+    "B1": [
+      -0.0009544359075998743,
+      0.001397095570220335,
+      0.0
+    ],
+    "C0": [
+      5.158585054067786e-05,
+      0.0004168962684473565,
+      0.0
+    ],
+    "C1": [
+      -0.0010930207074058256,
+      -0.0010722555178140148,
+      0.0
+    ],
+    "D0": [
+      0.0007999627990228661,
+      0.00029996076042940276,
+      0.0
+    ],
+    "D1": [
+      -0.00014242908713520868,
+      -0.00018107373991058302,
+      0.0
+    ],
+    "E0": [
+      0.001085920972445358,
+      -0.0006620479792806592,
+      0.0
+    ],
+    "E1": [
+      0.0014124429781855988,
+      0.00027327870841345513,
+      0.0
+    ],
+    "F0": [
+      0.0012744558958749461,
+      -0.0013744345814115872,
+      0.0
+    ],
+    "F1": [
+      0.0014294640888266475,
+      0.00029217443862305506,
+      0.0
+    ]
+  },
+  "order_box_mapping": {
+    "1": "box0",
+    "2": "box1",
+    "3": "box2",
+    "4": "box3"
+  },
+  "order_pairs": [
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "language_instruction": "Complete four repair-kit orders. Part identifiers: A = blue L-shaped mounting bracket; B = orange hexagonal connector; C = green circular flange; D = purple T-shaped bracket; E = red fork clamp; F = yellow V-groove locating block. Use the table centerline between the two arms as a reference. On the side of the arm at the lower left of the image, the empty box initially nearer the centerline corresponds to order 1, and the box nearer the table edge to order 2. On the other arm's side, the boxes initially nearer the centerline and table edge correspond to orders 3 and 4, respectively. Order 1: one each of B, E, F, or one each of B, C, D. Order 2: one each of B, D, F, or one each of A, C, F. Order 3: one each of A, B, D, or one each of A, C, E. Order 4: one each of C, D, E, or one each of A, B, C. Initial shared inventory: two pieces of each part A, B, C, D, E, and F. Each order must use one complete allowed combination; do not mix alternatives or reuse a physical part. Plan all four orders against the limited inventory first. Complete orders 1 and 3 in parallel, followed by orders 2 and 4. After filling and verifying each round, close the lids. Each arm holds one box and simultaneously delivers it to its corresponding outlined completion zone. Release only after both boxes are stably seated. The two completion-zone outlines nearer the centerline correspond to orders 1 and 3; those nearer the table edge correspond to orders 2 and 4.",
+  "initial_layout_offsets_m": {
+    "F1": [
+      0.0,
+      -0.24,
+      0.0
+    ],
+    "F0": [
+      -0.02,
+      -0.28,
+      0.0
+    ]
+  },
+  "collection_seed": 23363128,
+  "condition_sha256": "0e667c810fe8d0c4f6eb54ec662807eb0d9a8394d8bf674143d1cea6fe5723ad"
+}

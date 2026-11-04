@@ -1,9 +1,8 @@
 # Dual-arm datasets
 
-Categories 1-3 contain twelve complete datasets with 50 episodes per task:
-**600 episodes and 3,000 separate camera videos**. The remaining 8 tasks retain
-their initial one-episode samples. Total dual-arm inventory: **608 episodes
-and 3,040 camera videos across 20 tasks**.
+Categories 1-5 contain twenty complete datasets with 50 episodes per task:
+**1,000 episodes and 5,000 separate camera videos**. All task roots now contain
+their full 50-episode collections.
 
 ## Category 1: complete conditional datasets
 
@@ -45,15 +44,38 @@ including contact-limit mode; original substep controls remain in source evidenc
 Tasks 21 and 24 retain their 18 actuator position targets. The task-specific controllers,
 observation permissions, phase roles and source acceptance evidence remain authoritative.
 
+## Category 4: complete resource-allocation datasets
+
+| Task | Episodes | Control steps | Action dimensions | Control Hz |
+| --- | ---: | ---: | ---: | ---: |
+| [task28_plant_repotting](../data/04_resource_allocation/dual_arm/task28_plant_repotting/README.md) | 50 | 211,370 | 18 | 20 |
+| [task29_cake_decoration](../data/04_resource_allocation/dual_arm/task29_cake_decoration/README.md) | 50 | 513,372 | 18 | 60 |
+| [task30_shelf_display](../data/04_resource_allocation/dual_arm/task30_shelf_display/README.md) | 50 | 279,282 | 18 | 20 |
+| [task31_repair_kit](../data/04_resource_allocation/dual_arm/task31_repair_kit/README.md) | 50 | 207,257 | 18 | 20 |
+
+Category 4 covers plant repotting, cake decoration, shelf display and repair-kit allocation. All four retain 18 action values. Cake decoration preserves its 60 Hz kinematic next-state joint targets and causal holds of the original 15 Hz imagery; it does not establish dynamic action replay. Plant repotting uses the training HDF5 source only, without a complete soil-particle playback archive. The other three tasks use 20 Hz actuator position targets.
+
+## Category 5: complete ordering-constraint datasets
+
+| Task | Episodes | Control steps | Action dimensions | Control Hz |
+| --- | ---: | ---: | ---: | ---: |
+| [task37_tea_storage](../data/05_ordering/dual_arm/task37_tea_storage/README.md) | 50 | 141,150 | 18 | 20 |
+| [task38_toy_bridge](../data/05_ordering/dual_arm/task38_toy_bridge/README.md) | 50 | 128,050 | 18 | 20 |
+| [task39_picture_frame](../data/05_ordering/dual_arm/task39_picture_frame/README.md) | 50 | 188,206 | 18 | 20 |
+| [task40_bento_packing](../data/05_ordering/dual_arm/task40_bento_packing/README.md) | 50 | 132,900 | 18 | 20 |
+
+Category 5 covers tea storage, toy-bridge assembly, picture-frame mounting and bento packing. All four retain 20 Hz control timing and 18 absolute joint/finger actuator targets. Source operation order, bilateral roles, support handoffs and synchronization remain unchanged.
+
 ## Format and controller contracts
 
-The twelve complete datasets use LeRobot v3.0 at 20 Hz with five independent 480 x 360
-RGB views. Each task contains one numeric Parquet shard, standard `meta/` tables and
+The twenty complete datasets use LeRobot v3.0 with five independent 480 x 360
+RGB views. Control timing is 20 Hz except for cake decoration at 60 Hz; its
+original 15 Hz imagery is held causally on the control timeline. Each task contains one numeric Parquet shard, standard `meta/` tables and
 statistics, and 50 separate MP4s per camera with zero start offsets. Each HTML gallery
 shows all 50 episodes. File indices and episode boundaries preserve the source row order.
 
-Tasks 5 and 13 use 14D OSC pose-delta/gripper commands. Tasks 6-8 and 14-16 use 18D
-absolute joint/finger targets: arm joints in radians and fingers in metres. Do not
+Tasks 5 and 13 use 14D OSC pose-delta/gripper commands. Tasks 6-8, 14-16, 21, 24, 28, 30-31 and 37-40 use 18D
+absolute actuator joint/finger targets: arm joints in radians and fingers in metres. Do not
 interchange these controllers. State and velocity have 18 dimensions; the original
 32D proprioception is retained. Read each task's `provenance/controller.json` and
 source policy-input whitelist before training or evaluation. Exporting a camera or
@@ -81,13 +103,6 @@ needs no original simulator checkout. Dataset roots follow
 
 Open [the dual-arm review index](review/dual_arm/index.html) locally. GitHub displays
 HTML source rather than executing the player. MP4 and Parquet files use Git LFS.
-
-## Categories 4-5: retained samples
-
-The remaining 8 tasks each contain one complete episode and five separate videos.
-Most use 20 Hz controls. The cake sample retains its original 60 Hz controls with
-causal holds of 15 Hz imagery. Plant repotting uses the training HDF5 source only.
-Their full local collections are not part of this Category 3 update.
 
 All delivered text and source comments are English. Source archives may describe larger
 collections; `meta/info.json` and `provenance/conversion.json` define the published data.

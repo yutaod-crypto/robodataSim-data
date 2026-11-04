@@ -1,0 +1,141 @@
+{
+  "pass_all": true,
+  "failed_checks": [],
+  "full_qa": true,
+  "task_success": true,
+  "task_predicates": {
+    "complete_sequence": true,
+    "piers_in_position": true,
+    "deck_on_both_piers": true,
+    "both_pins_seated": true,
+    "ramps_in_position": true,
+    "car_at_exit": true,
+    "car_crosses_in_order": true,
+    "car_guided_near_lane": true,
+    "bridge_stable_during_car": true,
+    "ramps_stable_during_car": true,
+    "car_wheels_roll_on_both_legs": true,
+    "piers_upright": true,
+    "deck_level": true,
+    "no_objects_dropped": true,
+    "hands_released": true,
+    "final_stable": true,
+    "no_hidden_attachment": true,
+    "no_simulation_warning": true
+  },
+  "dependency_success": true,
+  "dependency_checks": {
+    "both_piers_before_deck": true,
+    "both_hands_grasp_deck_during_lift": true,
+    "left_supports_right_pin": true,
+    "right_supports_left_pin": true,
+    "pins_inserted_before_release": true,
+    "support_transfer_before_left_releases": true,
+    "pinning_before_ramps_before_car": true,
+    "car_rests_on_bridge_for_handoff": true,
+    "left_clears_before_right_receive": true,
+    "car_grasp_during_guidance": true
+  },
+  "role_violations": 0,
+  "role_checks": {
+    "own_piers": true,
+    "own_pins": true,
+    "own_ramps": true,
+    "left_entry_right_exit": true,
+    "car_handoff_exclusive": true
+  },
+  "shared_resource_conflicts": 0,
+  "physical_safety_pass": true,
+  "contact_checks": {
+    "all": true,
+    "inter_arm": true,
+    "self_collision": true,
+    "robot_fixture": true,
+    "unintended_object": true,
+    "grasp_contact": true,
+    "car_pin": true
+  },
+  "contact_tolerances_m": {
+    "all": 0.0025,
+    "inter_arm": 0.0005,
+    "self_collision": 0.0005,
+    "robot_fixture": 0.0005,
+    "unintended_object": 0.0005,
+    "grasp_contact": 0.0015,
+    "car_pin": 0.0005
+  },
+  "contact_minima_m": {
+    "all": -0.0020425505278803824,
+    "inter_arm": 0.0,
+    "self_collision": 0.0,
+    "robot_fixture": 0.0,
+    "unintended_object": 0.0,
+    "grasp_contact": -0.0002738390544573095,
+    "car_pin": 0.0
+  },
+  "worst_contacts": {
+    "all": {
+      "minimum_m": -0.0020425505278803824,
+      "time_s": 70.51399999997264,
+      "frame": 1410,
+      "phase": "fit_entry_and_exit_ramps_release",
+      "geoms": [
+        "table_collision",
+        "ramp0_collision"
+      ]
+    },
+    "grasp_contact": {
+      "minimum_m": -0.0002738390544573095,
+      "time_s": 51.57899999997049,
+      "frame": 1031,
+      "phase": "arm1_align_pin_above_bridge",
+      "geoms": [
+        "gripper1_right_finger1_pad_collision",
+        "pin1_head_collision"
+      ]
+    }
+  },
+  "physics_substeps_checked": 128050,
+  "maximum_tilt_degrees": {
+    "pier0": 1.8136258138603387,
+    "pier1": 2.3122714158485747,
+    "deck": 2.282651961535452,
+    "pin0": 2.7375062535905546,
+    "pin1": 1.6585541353349504,
+    "ramp0": 1.6667303234208903,
+    "ramp1": 1.8509610220889388,
+    "car": 26.709220231393747
+  },
+  "car_guidance": {
+    "deck_max_displacement_m": 6.85075350081148e-05,
+    "ramp_max_displacement_m": 0.0006666133262084096,
+    "wheel_contact_ratios": [
+      0.5166666666666667,
+      0.6625
+    ],
+    "maximum_sampled_wheel_load_N": 12.431367598018953
+  },
+  "actions_finite": true,
+  "pre_action_alignment": true,
+  "replay": {
+    "pass_all": true,
+    "maximum_error_time_qpos_qvel_act": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "first_position_error_frame": null,
+    "mode": "continuous 1 ms integration; initial state restored once; no intermediate resets"
+  },
+  "trajectory_hash": "63887eee42375c7d2d29b5533ec47bd0722f0c301eb7e52810f1ef6b6658931d",
+  "initial_state_hash": "e7b359ec5efdaf5b8a2bdac73ca48253bd5a3a580bb12f1b6da449b62515bd55",
+  "coordination": {
+    "total_steps": 2561,
+    "both_arms_moving_steps": 775,
+    "both_idle_steps": 301,
+    "robot0_only_steps": 698,
+    "robot1_only_steps": 787,
+    "parallel_motion_ratio": 0.302616165560328
+  },
+  "scope": "Rigid CAD with compliant MuJoCo contact. Gripper-guided car with passive wheels and intermittent road contact; not a free-push task or hardware/policy score."
+}
