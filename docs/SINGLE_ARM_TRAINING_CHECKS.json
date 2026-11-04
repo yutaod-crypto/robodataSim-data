@@ -1,0 +1,444 @@
+{
+  "scope": "All 20 canonical single-arm datasets. Fresh training smoke results retained; full numerical and video audits were performed before publication. No new policy-quality claim.",
+  "passed": true,
+  "datasets": 20,
+  "episodes": 1000,
+  "frames": 6321615,
+  "video_files": 3000,
+  "image_statistics_float64_verified": true,
+  "smoke_test": {
+    "lerobot_version": "0.4.4",
+    "torch_version": "2.10.0+cpu",
+    "device": "cpu",
+    "scope": "One CPU ACT optimization step per task using three full-resolution camera streams and state. Checks official loader, future-action chunks, boundary padding, dataset-stat normalization, finite loss/gradients and parameter update. Small randomly initialized policy, no pretrained download, no saved model, no policy-quality or simulation evaluation. ACT does not condition on language in this test.",
+    "tasks": [
+      {
+        "task": "battery_orientation",
+        "passed": true,
+        "action_dimension": 7,
+        "action_chunk_shape": [
+          2,
+          2,
+          7
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.34958747029304504,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "dishwasher",
+        "passed": true,
+        "action_dimension": 7,
+        "action_chunk_shape": [
+          2,
+          2,
+          7
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.5286870002746582,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "delivery_box",
+        "passed": true,
+        "action_dimension": 7,
+        "action_chunk_shape": [
+          2,
+          2,
+          7
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.42642292380332947,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "filter_installation",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.7576059699058533,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "purse_memory",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.6856588125228882,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "mapping_memory",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.38088536262512207,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "label_memory",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.48128679394721985,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "fridge_memory",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.8071922063827515,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "water_recovery",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.5078009366989136,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "table_setting",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.3952454924583435,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "lunchbox_cleanup",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.9374257326126099,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "connector_recovery",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.6485570669174194,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "boba_tea_allocation",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.5429424047470093,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "burger_allocation",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.7150144577026367,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "flower_vase_allocation",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.6170635223388672,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "pizza_allocation",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.7761117219924927,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "shelf_assembly",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.8586549162864685,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "individual_packaging",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.48593971133232117,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "picture_frame_assembly",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.7655031085014343,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      },
+      {
+        "task": "bench_assembly",
+        "passed": true,
+        "action_dimension": 8,
+        "action_chunk_shape": [
+          2,
+          2,
+          8
+        ],
+        "episode_boundary_padding_passed": true,
+        "three_camera_shape": [
+          2,
+          3,
+          360,
+          480
+        ],
+        "finite_normalization": true,
+        "loss": 0.5548139214515686,
+        "finite_gradients": true,
+        "optimizer_updated_parameters": true
+      }
+    ],
+    "passed": true
+  },
+  "limitations": [
+    "No held-out split",
+    "Task-specific 7D or 8D action contracts",
+    "Connector recovery: 46 unique robot trajectories among 50 episodes",
+    "Human review status retained; new diversity candidates excluded"
+  ]
+}

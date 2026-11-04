@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "episodes": 50,
+  "cameras": [
+    "observation.images.robot0_eye_in_hand",
+    "observation.images.wrist_lower",
+    "observation.images.ego"
+  ],
+  "method": "Recompute decoded RGB statistics with floating-point accumulation.\n\nLeRobot 0.4.4's uint8 input path can overflow when squaring pixel values. Use its\nsampling and statistic shapes. Accumulate exact uint8 channel histograms and\ncompute moments in float64; independently compare against direct float64 pixel\nsums and squared sums. Quantiles use NumPy's linear rank interpolation exactly.\n",
+  "independent_mean_std_checks": 150,
+  "numeric_statistics_preserved": true
+}

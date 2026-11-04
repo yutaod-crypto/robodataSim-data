@@ -1,0 +1,30 @@
+{
+  "lerobot_version": "0.4.4",
+  "torch_version": "2.10.0+cpu",
+  "device": "cpu",
+  "scope": "One CPU ACT optimization step per task using three full-resolution camera streams and state. Checks official loader, future-action chunks, boundary padding, dataset-stat normalization, finite loss/gradients and parameter update. Small randomly initialized policy, no pretrained download, no saved model, no policy-quality or simulation evaluation. ACT does not condition on language in this test.",
+  "tasks": [
+    {
+      "task": "connector_recovery",
+      "passed": true,
+      "action_dimension": 8,
+      "action_chunk_shape": [
+        2,
+        2,
+        8
+      ],
+      "episode_boundary_padding_passed": true,
+      "three_camera_shape": [
+        2,
+        3,
+        360,
+        480
+      ],
+      "finite_normalization": true,
+      "loss": 0.7116512060165405,
+      "finite_gradients": true,
+      "optimizer_updated_parameters": true
+    }
+  ],
+  "passed": true
+}

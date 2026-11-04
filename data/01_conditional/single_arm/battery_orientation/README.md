@@ -57,7 +57,8 @@ checked in`validation.json`; relocated loading is recorded in`portability_check.
 H.264 is lossy. Source physics/replay evidence is retained per episode; conversion
 renders saved states using MuJoCo3.6.0 without stepping physics. A single-batch official ACT training compatibility check passed; see
 [training_compatibility.json](training_compatibility.json). Policy performance
-and physical robot deployment have not been evaluated. This is the Category 1 replacement export for the private robodataSim-data repository.
+and physical robot deployment have not been evaluated. This dataset is published in the private robodataSim-data repository
+(Category 1 replacement commit `5f22cd5545ed369d7a499d3b3b99788e8e16ec00`).
 
 Simulator scenes/assets are in the separate portable bundle:
 `exports/success_tasks/01_conditional/single_arm/battery_orientation/` (separate artifact;

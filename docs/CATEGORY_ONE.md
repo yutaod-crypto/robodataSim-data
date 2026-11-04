@@ -12,7 +12,7 @@ Their controller actions are not interchangeable.
 | [Filter installation](../data/01_conditional/single_arm/filter_installation/README.md) |50|139,407|8: absolute arm joint targets + gripper|
 | **Total** |**200**|**648,723**|Keep per-task action contracts|
 
-Updated 2 November 2026. Each task contains 50 complete episodes and 150 MP4s:
+Updated 4 November 2026. Corrected float64 RGB normalization statistics are included in global and per-episode metadata. Each task contains 50 complete episodes and 150 MP4s:
 one separate video per episode for each of the three cameras (600 MP4s total).
 All four use LeRobot v3.0 at 20 Hz and 480 × 360, with zero video start offsets.
 Parquet data, task instructions, episode metadata, statistics, controller configs,

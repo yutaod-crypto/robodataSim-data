@@ -5,14 +5,19 @@ Private robot-learning dataset collection. Organization:
 Each task directory is an independent, standard LeRobot v3 dataset root.
 Reserved folders contain no data until listed in `catalog.json`.
 
-## Category 1 single-arm datasets
+## Single-arm datasets
 
-The four conditional tasks each contain **50 complete episodes**: **200 episodes,
-648,723 timesteps and 600 MP4s** in total. Each camera has a separate video for
-each episode. The full LeRobot v3.0 datasets include metadata, statistics,
-instructions, provenance, validation and training compatibility reports.
-These replace the earlier 10/10/10/12-episode versions at the same task paths.
-See [Category 1 details](docs/CATEGORY_ONE.md).
+All five categories contain **20 tasks with 50 episodes each: 1,000 episodes,
+6,321,615 timesteps and 3,000 separate camera videos**. Each episode has three
+synchronized 480 × 360 RGB streams at 20 Hz. These are LeRobot v3.0 training
+datasets with instructions, controller contracts, provenance and validation reports.
+
+Category 1 includes corrected decoded-image statistics. The other 16 tasks include
+the same statistics repair; flower and boba videos also include the repaired liquid
+and scene visuals. Higher-resolution website previews are separate assets.
+
+See [all single-arm datasets and training checks](docs/SINGLE_ARM_DATASETS.md)
+and [Category 1 details](docs/CATEGORY_ONE.md).
 
 ## Three-camera views (single arm)
 
@@ -55,7 +60,7 @@ sample = dataset[0]
 Nine-dimensional robot observations contain seven arm joints and two finger joints.
 Three RGB views are synchronized at20Hz,480×360. **Actions are task-specific:**
 battery, dishwasher and delivery use seven-dimensional OSC pose-delta/gripper
-commands; filter installation uses eight-dimensional absolute joint-target/gripper
+commands; the other 17 single-arm tasks use eight-dimensional absolute joint-target/gripper
 commands. Read each task's controller and feature metadata before combining data.
 
 See [category1 datasets and controller contracts](docs/CATEGORY_ONE.md).
@@ -73,7 +78,7 @@ No public redistribution license has been assigned by this packaging operation.
 
 ## Review demonstrations
 
-[Open the four-task review index](docs/review/index.html). Each gallery uses the dishwasher display format with numbered examples, starting-layout thumbnails, three camera views, seeking and 1×/2×/4× playback.
+[Open the 20-task single-arm review index](docs/review/index.html). Each gallery uses the dishwasher display format with numbered examples, starting-layout thumbnails, three camera views, seeking and 1×/2×/4× playback.
 
 GitHub displays HTML source. After cloning and `git lfs pull`, open `docs/review/index.html` in your browser. Keep the repository folders together. See the [template and generation guide](docs/REVIEW_GALLERIES.md).
 
