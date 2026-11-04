@@ -1,16 +1,67 @@
-# Container transfer: remember through distraction
+# Container transfer: remember through distraction - LeRobot training data
 
-One complete source demonstration; 1,816 control steps at 20 Hz. See [validation.json](validation.json) for technical checks and [provenance/conversion.json](provenance/conversion.json) for source mappings. Task instructions are stored in the standard `meta/tasks` table, in English.
+**50 complete episodes · 90,514 timesteps · 20 Hz · five 480 x 360 RGB cameras.**
+Official LeRobot 0.4.4, dataset format v3.0. Source task and replay evidence is retained per episode;
+this publication changes the file layout, not the recorded behavior or acceptance labels.
 
-Images: fixed `overview`, plus upper and lower wrist cameras for each arm; 480x360 RGB, stored as five separate MP4 streams. `observation.state` and `observation.velocity`: robot0 arm joints 1-7 and both finger joints, followed by the same order for robot1. `observation.source_proprio` retains the original 18D proprioception.
+[Five-camera review](review/watch.html) · [Camera replication guide](docs/CAMERA_VIEW_SETUP.md) · [Validation](validation.json)
 
-Action (14D): OSC pose-delta commands for robot0 followed by robot1; each arm has dx,dy,dz,rx,ry,rz and gripper. Gripper -1 opens and +1 closes. Match [provenance/controller.json](provenance/controller.json) during evaluation. All observations precede their corresponding actions. Terminal simulator states are audit data, not extra rows with invented actions.
+| Overview | Robot 0 wrist | Robot 0 lower wrist | Robot 1 wrist | Robot 1 lower wrist |
+| --- | --- | --- | --- | --- |
+| ![overview](review/thumbnails/episode_000_overview.jpg) | ![robot0_eye_in_hand](review/thumbnails/episode_000_robot0_eye_in_hand.jpg) | ![robot0_wrist_lower](review/thumbnails/episode_000_robot0_wrist_lower.jpg) | ![robot1_eye_in_hand](review/thumbnails/episode_000_robot1_eye_in_hand.jpg) | ![robot1_wrist_lower](review/thumbnails/episode_000_robot1_wrist_lower.jpg) |
 
-The original policy proprioception is 18D end-effector pose/finger data, not 18 joint angles. Use observation.source_proprio and the original input whitelist for the original evaluation track.
+Instruction: "Remember the target container despite distractions and transport it with both arms."
 
-LeRobot 0.4.4 / format v3.0; PyAV video backend. This is a development collection, not a predeclared train/test split. Policy training and deployment have not been tested. Archive cameras and joint velocities do not expand the original benchmark input permissions; see [source contract](provenance/source_contract.json).
+| Feature | Meaning |
+| --- | --- |
+| observation.state | Float32[18]: robot0 seven arm joints and two fingers, then robot1; rad and m |
+| observation.velocity | Float32[18]: matching velocities; rad/s and m/s |
+| observation.source_proprio | Float32[32]: original source proprioception, preserved without reordering |
+| action | Float32[14]: robot0 then robot1; each has six normalized OSC pose deltas and one gripper command. |
+| observation.images.* | Five independent RGB streams listed in the camera guide |
+| task | English instruction resolved through the standard task table |
 
-This initial upload contains one complete episode and its five camera videos. The separate local collection retains 50 episodes.
+All observations precede their corresponding action. Gripper -1 opens and +1 closes. These are end-effector delta commands, not absolute joint targets.
+See [controller.json](provenance/controller.json) for exact names, units and the controller contract.
+Archived features do not expand benchmark policy-input permissions; use
+[source_contract.json](provenance/source_contract.json) to select allowed observations.
+Object poses, hidden evaluator history and terminal simulator states are provenance, not new policy inputs.
 
-<!-- demonstration-review -->
-[Review the example in five camera views](review/watch.html). For a future Git checkout, run `git lfs pull` before opening the HTML file in a browser. GitHub displays its source; it does not run the player. See the [review guide](../../../../docs/DUAL_ARM_DATASETS.md).
+## Load on another computer
+
+Copy this entire task folder, including `data/`, `meta/` and `videos/`.
+Install `lerobot==0.4.4` in Python 3.12. After Git cloning, run `git lfs pull` to obtain the data files.
+Local loading needs no Hub login or original simulator project.
+
+```python
+from pathlib import Path
+from lerobot.datasets.lerobot_dataset import LeRobotDataset
+from torch.utils.data import DataLoader
+
+dataset = LeRobotDataset(
+    repo_id="local/task13_container_transfer",
+    root=Path("/path/to/task13_container_transfer"),
+    video_backend="pyav",
+)
+batch = next(iter(DataLoader(dataset, batch_size=2, num_workers=0)))
+print(batch["action"].shape)                     # (2, 14)
+print(batch["observation.state"].shape)          # (2, 18)
+print(batch["observation.images.overview"].shape) # (2, 3, 360, 480)
+```
+
+## Files and verification
+
+`data/chunk-000/file-000.parquet` holds all 50 episodes in order. `meta/` contains
+the schema, statistics, English task table and episode boundaries. Each camera stores 50
+separate MP4s with zero start offsets: 250 videos per task. `review/watch.html` exposes all 50 examples.
+`provenance/` retains controller, source mappings, calibration, source evidence and conversion code.
+
+[validation.json](validation.json) records numeric preservation and video/file checks.
+[portability_check.json](portability_check.json) records official loading outside the source project.
+[training_compatibility.json](training_compatibility.json) records a single CPU ACT optimization step
+with five full-resolution cameras and state, future-action chunks, padding and normalization.
+This checks data compatibility; no policy-quality, human-review or physical-deployment result is inferred.
+The compatibility test does not change the benchmark observation whitelist.
+
+H.264 is lossy. These are development demonstrations without a held-out evaluation split.
+Simulator scenes and assets remain in the separate source delivery, not this LeRobot data-only folder.

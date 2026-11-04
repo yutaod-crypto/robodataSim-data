@@ -1,0 +1,88 @@
+{
+  "cameras": [
+    "robot0_eye_in_hand",
+    "wrist_lower",
+    "ego"
+  ],
+  "width": 480,
+  "height": 360,
+  "fps": 20,
+  "wrist_parent": "robot0_right_hand",
+  "robot0_world_base": [
+    0,
+    -0.65,
+    0.8
+  ],
+  "robot0_role": "negative-world-y arm; both wrist cameras on this same arm",
+  "world_table_height_m": 0.8,
+  "wrist_original_xml": {
+    "mode": "fixed",
+    "name": "robot0_eye_in_hand",
+    "pos": "0.05 0 0",
+    "quat": "0 0.707108 0.707108 0",
+    "fovy": "75"
+  },
+  "geometry_changed_for_camera": false,
+  "poses": {
+    "robot0_eye_in_hand": {
+      "mode": "fixed",
+      "name": "robot0_eye_in_hand",
+      "pos": "0.05 0 0",
+      "quat": "0 0.707108 0.707108 0",
+      "fovy": "75"
+    },
+    "wrist_lower": {
+      "name": "wrist_lower",
+      "pos": "-0.085 0 0.065",
+      "xyaxes": "0 1 0 0.888974556 0 -0.45795659",
+      "fovy": "85"
+    },
+    "ego": {
+      "name": "ego",
+      "pos": "-0.76 -0.6375 1.7875",
+      "xyaxes": "0.662910367 -0.748698768 0 0.474349787 0.419997207 0.773688972",
+      "fovy": "66"
+    }
+  },
+  "nominal_intrinsics": {
+    "robot0_eye_in_hand": {
+      "fx": 234.58056711141703,
+      "fy": 234.58056711141703,
+      "cx": 240.0,
+      "cy": 180.0,
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "wrist_lower": {
+      "fx": 196.43553019246886,
+      "fy": 196.43553019246886,
+      "cx": 240.0,
+      "cy": 180.0,
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "ego": {
+      "fx": 277.1756934866249,
+      "fy": 277.1756934866249,
+      "cx": 240.0,
+      "cy": 180.0,
+      "distortion": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

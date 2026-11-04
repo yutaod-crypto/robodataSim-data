@@ -1,8 +1,8 @@
 # Benchmark dataset organization and private publication
 
-Updated 2 November 2026 — private repository: **robodataSim-data**.
+Updated 4 November 2026 — private repository: **robodataSim-data**.
 Category 1 contains four single-arm datasets with 50 episodes each (200 total).
-Category 1 also contains four dual-arm datasets with 50 episodes each. The remaining 16 dual-arm tasks retain one-episode samples, documented separately.
+Categories 1 and 2 also contain eight complete dual-arm datasets with 50 episodes each (400 total). The remaining 12 dual-arm tasks retain one-episode samples. Total dual-arm inventory: 412 episodes and 2,060 camera videos.
 `catalog.json` is the authoritative inventory of published task roots.
 
 ## Repository layout
@@ -24,7 +24,7 @@ robodataSim-data/
           provenance/               # Conversion settings and source mapping
           validation.json
           README.md
-      dual_arm/                     # Published conditional dual-arm task samples
+      dual_arm/                     # Complete conditional dual-arm datasets
     02_memory/{single_arm,dual_arm}/
     03_branching/{single_arm,dual_arm}/
     04_resource_allocation/{single_arm,dual_arm}/

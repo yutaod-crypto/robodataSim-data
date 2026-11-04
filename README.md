@@ -80,13 +80,14 @@ GitHub displays HTML source. After cloning and `git lfs pull`, open `docs/review
 
 ## Dual-arm datasets
 
-Category 1 now includes four complete dual-arm tasks with **50 episodes each**, **200 episodes
-and 1,000 separate camera videos**. Each camera uses 480 x 360 at 20 Hz. The other 16 dual-arm
-tasks retain one episode each. Total dual-arm inventory: 216 episodes and 1,080 videos.
+Categories 1 and 2 contain eight complete dual-arm tasks with **50 episodes each**:
+**400 episodes and 2,000 separate camera videos**. Each view uses 480 x 360 at 20 Hz.
+Categories 3-5 retain 12 one-episode samples. Total dual-arm inventory: **412 episodes
+and 2,060 videos across 20 tasks**.
 
-Every task README documents its action and observation contract. The complete Category 1
-datasets include camera guides, conversion validation, relocated loading and one-step ACT
-training compatibility reports. Source actions and timing are preserved.
+Every task README documents its action and observation contract. The complete datasets
+include camera guides, conversion validation, relocated loading, and one-step ACT
+training compatibility reports. Source actions, timing, and video content are preserved.
 
-Open the [dual-arm review index](docs/review/dual_arm/index.html) after cloning and running
-`git lfs pull`. See the [dual-arm dataset guide](docs/DUAL_ARM_DATASETS.md) for details.
+Open the [dual-arm review index](docs/review/dual_arm/index.html) after cloning and
+running `git lfs pull`. See the [dual-arm dataset guide](docs/DUAL_ARM_DATASETS.md).

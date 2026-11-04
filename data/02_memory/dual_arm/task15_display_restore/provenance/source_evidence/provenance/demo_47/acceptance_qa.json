@@ -1,0 +1,249 @@
+{
+  "pass_": true,
+  "task_success": true,
+  "dependency_success": true,
+  "role_violations": 0,
+  "shared_resource_conflicts": 0,
+  "physics_pass": true,
+  "finite": true,
+  "items": {
+    "mug": {
+      "original_slot": 2,
+      "final_slot": 2,
+      "position_error_m": 0.001040276151478621,
+      "orientation_error_rad": 0.0008097031865401434,
+      "supported": true,
+      "upright": true,
+      "settled": true
+    },
+    "thermos": {
+      "original_slot": 1,
+      "final_slot": 1,
+      "position_error_m": 0.0010031210189056265,
+      "orientation_error_rad": 0.0006986713170217459,
+      "supported": true,
+      "upright": true,
+      "settled": true
+    },
+    "soap": {
+      "original_slot": 0,
+      "final_slot": 0,
+      "position_error_m": 0.0011783712425915043,
+      "orientation_error_rad": 0.00040585670836404907,
+      "supported": true,
+      "upright": true,
+      "settled": true
+    },
+    "tea_tin": {
+      "original_slot": 5,
+      "final_slot": 5,
+      "position_error_m": 0.0009827734370488654,
+      "orientation_error_rad": 0.005219778447208912,
+      "supported": true,
+      "upright": true,
+      "settled": true
+    },
+    "vase": {
+      "original_slot": 4,
+      "final_slot": 4,
+      "position_error_m": 0.006203299917941812,
+      "orientation_error_rad": 0.001585450678030889,
+      "supported": true,
+      "upright": true,
+      "settled": true
+    },
+    "planter": {
+      "original_slot": 3,
+      "final_slot": 3,
+      "position_error_m": 0.004774546001976477,
+      "orientation_error_rad": 0.002162045801289069,
+      "supported": true,
+      "upright": true,
+      "settled": true
+    }
+  },
+  "dependency_gates": [
+    {
+      "gate": "clear",
+      "frame": 2001,
+      "passed": true
+    },
+    {
+      "gate": "recycle",
+      "frame": 2625,
+      "passed": true
+    },
+    {
+      "gate": "install",
+      "frame": 3274,
+      "passed": true
+    }
+  ],
+  "handoffs": [
+    {
+      "frame": 469,
+      "item": "planter",
+      "table_supported": true,
+      "both_grippers_released": true
+    },
+    {
+      "frame": 908,
+      "item": "vase",
+      "table_supported": true,
+      "both_grippers_released": true
+    },
+    {
+      "frame": 1335,
+      "item": "mug",
+      "table_supported": true,
+      "both_grippers_released": true
+    },
+    {
+      "frame": 1764,
+      "item": "thermos",
+      "table_supported": true,
+      "both_grippers_released": true
+    },
+    {
+      "frame": 3715,
+      "item": "mug",
+      "table_supported": true,
+      "both_grippers_released": true
+    },
+    {
+      "frame": 4139,
+      "item": "thermos",
+      "table_supported": true,
+      "both_grippers_released": true
+    },
+    {
+      "frame": 4573,
+      "item": "vase",
+      "table_supported": true,
+      "both_grippers_released": true
+    },
+    {
+      "frame": 5012,
+      "item": "planter",
+      "table_supported": true,
+      "both_grippers_released": true
+    }
+  ],
+  "first_recall": {
+    "soap": {
+      "frame": 3457,
+      "slot": 0,
+      "correct": true
+    },
+    "tea_tin": {
+      "frame": 3458,
+      "slot": 5,
+      "correct": true
+    },
+    "mug": {
+      "frame": 3897,
+      "slot": 2,
+      "correct": true
+    },
+    "thermos": {
+      "frame": 4320,
+      "slot": 1,
+      "correct": true
+    },
+    "vase": {
+      "frame": 4766,
+      "slot": 4,
+      "correct": true
+    },
+    "planter": {
+      "frame": 5192,
+      "slot": 3,
+      "correct": true
+    }
+  },
+  "fallen": [],
+  "dual_hold_conflicts": [],
+  "max_tilt_rad": {
+    "mug": 0.02753681355048036,
+    "thermos": 0.025936496965601137,
+    "soap": 0.025994456324352627,
+    "tea_tin": 0.027830413845272607,
+    "vase": 0.024090637296603306,
+    "planter": 0.02485965485236561
+  },
+  "final_stability_m": 3.938046741267777e-08,
+  "contact_audit": {
+    "min_contact_m": -0.001125017936680638,
+    "worst_contact": {
+      "time": 167.32900000043492,
+      "geoms": [
+        "soap_pump_collision",
+        "gripper0_right_hand_collision"
+      ]
+    },
+    "inter_arm_collision_substeps": 0,
+    "gross_penetration_substeps": 0,
+    "physics_substeps": 265650
+  },
+  "replay": {
+    "pass_": true,
+    "max_state_error": 0.0,
+    "steps": 5313,
+    "continuous": true
+  },
+  "warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grasp_constraints": 0,
+  "dual_arm_motion": {
+    "total_steps": 5313,
+    "both_arms_moving_steps": 3393,
+    "left_only_steps": 1613,
+    "right_only_steps": 240,
+    "both_idle_steps": 67,
+    "parallel_motion_ratio": 0.6386222473178995
+  },
+  "trajectory_hash": "45b0f6dffbd043e592db29c092d430e51c703ce04c4ef2a52667d29b1f47b6b8",
+  "initial_state_hash": "f3c01452d142cd40cd262b2df656136d645810f9b5992b5d29a6d27f397bc4a9",
+  "raw_initial_vector_hash": "80d63fb8c3ada12f6c4a660b6fc25346737437271eeee68127975c6c1066b81f",
+  "initial_object_positions": {
+    "mug": [
+      -0.02,
+      -0.14,
+      0.8065
+    ],
+    "thermos": [
+      -0.22,
+      -0.14,
+      0.8065
+    ],
+    "soap": [
+      -0.42,
+      -0.14,
+      0.8065
+    ],
+    "tea_tin": [
+      -0.02,
+      0.14,
+      0.8065
+    ],
+    "vase": [
+      -0.22,
+      0.14,
+      0.8065
+    ],
+    "planter": [
+      -0.42,
+      0.14,
+      0.8065
+    ]
+  },
+  "first_observation_before_action": true,
+  "full_qa": true
+}
