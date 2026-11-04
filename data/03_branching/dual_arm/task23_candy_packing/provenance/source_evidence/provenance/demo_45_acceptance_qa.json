@@ -1,0 +1,790 @@
+{
+  "pass_": true,
+  "full_qa": false,
+  "task_success": true,
+  "dependency_success": true,
+  "role_violations": 0,
+  "role_details": [],
+  "shared_resource_conflicts": 0,
+  "physics_pass": true,
+  "contact_audit": {
+    "physics_substeps": 173850,
+    "min_contact_m": -0.003723955247123586,
+    "worst_contact": {
+      "time": 73.73699999998803,
+      "geoms": [
+        "scoop_handle_collision",
+        "gripper0_right_hand_collision"
+      ]
+    },
+    "inter_arm_collision_substeps": 0,
+    "candy_table_contact_substeps": 0,
+    "fallen_candy_substeps": 0
+  },
+  "contact_model_note": "Reported penetration is the actual compliant rigid-body contact residual; no claim of deformable foil or calibrated material fidelity.",
+  "finite": true,
+  "timing": true,
+  "no_spillage": true,
+  "final_box_contents": [
+    [
+      "candy03",
+      "candy08",
+      "candy09"
+    ],
+    [
+      "candy01",
+      "candy04",
+      "candy07"
+    ],
+    [
+      "candy14",
+      "candy15",
+      "candy16"
+    ]
+  ],
+  "final_source_count": 15,
+  "final_scoop_count": 0,
+  "final_accounted": true,
+  "lid_delta_m": [
+    [
+      0.0011793655296411104,
+      0.0007958254262788577,
+      0.032934349254445494
+    ],
+    [
+      -6.30951216759601e-08,
+      0.0005400182814210286,
+      0.02997641828522768
+    ],
+    [
+      2.8562693783762416e-05,
+      3.6127144190656324e-05,
+      0.0324746409943365
+    ]
+  ],
+  "final_stability_m": 3.418446638475771e-05,
+  "max_final_linear_speed_m_s": 0.0001181246048076548,
+  "dependency_gates": [
+    {
+      "name": "observed_actual_scoop",
+      "frame": 330,
+      "pass_": true
+    },
+    {
+      "name": "remaining_deficit",
+      "frame": 330,
+      "pass_": true
+    },
+    {
+      "name": "branch_from_actual_count",
+      "frame": 330,
+      "pass_": true
+    },
+    {
+      "name": "no_gripper_supplement",
+      "frame": 330,
+      "pass_": true
+    },
+    {
+      "name": "random_path_independent_of_deficit",
+      "frame": 330,
+      "pass_": true
+    },
+    {
+      "name": "pour_only_remaining_capacity",
+      "frame": 330,
+      "pass_": true
+    },
+    {
+      "name": "return_exact_surplus",
+      "frame": 330,
+      "pass_": true
+    },
+    {
+      "name": "direct_pour_preserves_existing_and_new",
+      "frame": 472,
+      "pass_": true
+    },
+    {
+      "name": "observed_actual_scoop",
+      "frame": 1170,
+      "pass_": true
+    },
+    {
+      "name": "remaining_deficit",
+      "frame": 1170,
+      "pass_": true
+    },
+    {
+      "name": "branch_from_actual_count",
+      "frame": 1170,
+      "pass_": true
+    },
+    {
+      "name": "no_gripper_supplement",
+      "frame": 1170,
+      "pass_": true
+    },
+    {
+      "name": "random_path_independent_of_deficit",
+      "frame": 1170,
+      "pass_": true
+    },
+    {
+      "name": "pour_only_remaining_capacity",
+      "frame": 1170,
+      "pass_": true
+    },
+    {
+      "name": "return_exact_surplus",
+      "frame": 1170,
+      "pass_": true
+    },
+    {
+      "name": "direct_pour_preserves_existing_and_new",
+      "frame": 1323,
+      "pass_": true
+    },
+    {
+      "name": "observed_actual_scoop",
+      "frame": 1711,
+      "pass_": true
+    },
+    {
+      "name": "remaining_deficit",
+      "frame": 1711,
+      "pass_": true
+    },
+    {
+      "name": "branch_from_actual_count",
+      "frame": 1711,
+      "pass_": true
+    },
+    {
+      "name": "no_gripper_supplement",
+      "frame": 1711,
+      "pass_": true
+    },
+    {
+      "name": "random_path_independent_of_deficit",
+      "frame": 1711,
+      "pass_": true
+    },
+    {
+      "name": "pour_only_remaining_capacity",
+      "frame": 2195,
+      "pass_": true
+    },
+    {
+      "name": "return_exact_surplus",
+      "frame": 2195,
+      "pass_": true
+    },
+    {
+      "name": "surplus_returned_before_pour",
+      "frame": 2139,
+      "pass_": true
+    },
+    {
+      "name": "direct_pour_preserves_existing_and_new",
+      "frame": 2344,
+      "pass_": true
+    },
+    {
+      "name": "observed_actual_scoop",
+      "frame": 2982,
+      "pass_": true
+    },
+    {
+      "name": "remaining_deficit",
+      "frame": 2982,
+      "pass_": true
+    },
+    {
+      "name": "branch_from_actual_count",
+      "frame": 2982,
+      "pass_": true
+    },
+    {
+      "name": "no_gripper_supplement",
+      "frame": 2982,
+      "pass_": true
+    },
+    {
+      "name": "random_path_independent_of_deficit",
+      "frame": 2982,
+      "pass_": true
+    },
+    {
+      "name": "pour_only_remaining_capacity",
+      "frame": 2982,
+      "pass_": true
+    },
+    {
+      "name": "return_exact_surplus",
+      "frame": 2982,
+      "pass_": true
+    },
+    {
+      "name": "direct_pour_preserves_existing_and_new",
+      "frame": 3134,
+      "pass_": true
+    },
+    {
+      "name": "lid_phase_exists",
+      "frame": 3477,
+      "pass_": true
+    },
+    {
+      "name": "three_before_lid",
+      "frame": 608,
+      "pass_": true
+    },
+    {
+      "name": "lid_phase_exists",
+      "frame": 3477,
+      "pass_": true
+    },
+    {
+      "name": "three_before_lid",
+      "frame": 2436,
+      "pass_": true
+    },
+    {
+      "name": "short_poured_before_rescoop",
+      "frame": 1711,
+      "pass_": true
+    },
+    {
+      "name": "lid_phase_exists",
+      "frame": 3477,
+      "pass_": true
+    },
+    {
+      "name": "three_before_lid",
+      "frame": 3231,
+      "pass_": true
+    },
+    {
+      "name": "surplus_taken_from_held_scoop_over_box",
+      "frame": 1803,
+      "pass_": true
+    },
+    {
+      "name": "right_keeps_scoop_every_recorded_frame_after_grasp",
+      "frame": 3477,
+      "pass_": true
+    }
+  ],
+  "grasp_evidence": [
+    {
+      "frame": 144,
+      "arm": 0,
+      "object": "scoop",
+      "bilateral": true
+    },
+    {
+      "frame": 710,
+      "arm": 1,
+      "object": "lid0",
+      "bilateral": true
+    },
+    {
+      "frame": 1916,
+      "arm": 1,
+      "object": "candy00",
+      "bilateral": true
+    },
+    {
+      "frame": 2507,
+      "arm": 1,
+      "object": "lid1",
+      "bilateral": true
+    },
+    {
+      "frame": 3294,
+      "arm": 1,
+      "object": "lid2",
+      "bilateral": true
+    }
+  ],
+  "premature_box_entry": [],
+  "continuous_scoop_grip_missing_frames": [
+    1475
+  ],
+  "continuous_scoop_grip_missing_count": 1,
+  "lost_scoop_grip_frames": [],
+  "near_contact_grasp_frames": [
+    {
+      "frame": 1475,
+      "pad_handle_distances_m": [
+        -0.0002560498339899637,
+        3.0363758094696922e-05
+      ]
+    }
+  ],
+  "grasp_contact_tolerance_m": 5e-05,
+  "completed_box_change_frames": [],
+  "inventory_samples": {
+    "0": {
+      "source": [
+        "candy00",
+        "candy01",
+        "candy02",
+        "candy03",
+        "candy04",
+        "candy05",
+        "candy06",
+        "candy07",
+        "candy08",
+        "candy09",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy14",
+        "candy15",
+        "candy16",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [],
+      "boxes": [
+        [],
+        [],
+        []
+      ]
+    },
+    "330": {
+      "source": [
+        "candy00",
+        "candy01",
+        "candy02",
+        "candy04",
+        "candy05",
+        "candy06",
+        "candy07",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy14",
+        "candy15",
+        "candy16",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [
+        "candy03",
+        "candy08",
+        "candy09"
+      ],
+      "boxes": [
+        [],
+        [],
+        []
+      ]
+    },
+    "472": {
+      "source": [
+        "candy00",
+        "candy01",
+        "candy02",
+        "candy04",
+        "candy05",
+        "candy06",
+        "candy07",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy14",
+        "candy15",
+        "candy16",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [],
+        []
+      ]
+    },
+    "1170": {
+      "source": [
+        "candy00",
+        "candy01",
+        "candy02",
+        "candy05",
+        "candy06",
+        "candy07",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy14",
+        "candy15",
+        "candy16",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [
+        "candy04"
+      ],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [],
+        []
+      ]
+    },
+    "1323": {
+      "source": [
+        "candy00",
+        "candy01",
+        "candy02",
+        "candy05",
+        "candy06",
+        "candy07",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy14",
+        "candy15",
+        "candy16",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [
+          "candy04"
+        ],
+        []
+      ]
+    },
+    "1711": {
+      "source": [
+        "candy02",
+        "candy05",
+        "candy06",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy14",
+        "candy15",
+        "candy16",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [
+        "candy00",
+        "candy01",
+        "candy07"
+      ],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [
+          "candy04"
+        ],
+        []
+      ]
+    },
+    "2195": {
+      "source": [
+        "candy00",
+        "candy02",
+        "candy05",
+        "candy06",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy14",
+        "candy15",
+        "candy16",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [
+        "candy01",
+        "candy07"
+      ],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [
+          "candy04"
+        ],
+        []
+      ]
+    },
+    "2344": {
+      "source": [
+        "candy00",
+        "candy02",
+        "candy05",
+        "candy06",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy14",
+        "candy15",
+        "candy16",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [
+          "candy01",
+          "candy04",
+          "candy07"
+        ],
+        []
+      ]
+    },
+    "2982": {
+      "source": [
+        "candy00",
+        "candy02",
+        "candy05",
+        "candy06",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [
+        "candy14",
+        "candy15",
+        "candy16"
+      ],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [
+          "candy01",
+          "candy04",
+          "candy07"
+        ],
+        []
+      ]
+    },
+    "3134": {
+      "source": [
+        "candy00",
+        "candy02",
+        "candy05",
+        "candy06",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [
+          "candy01",
+          "candy04",
+          "candy07"
+        ],
+        [
+          "candy14",
+          "candy15",
+          "candy16"
+        ]
+      ]
+    },
+    "3476": {
+      "source": [
+        "candy00",
+        "candy02",
+        "candy05",
+        "candy06",
+        "candy10",
+        "candy11",
+        "candy12",
+        "candy13",
+        "candy17",
+        "candy18",
+        "candy19",
+        "candy20",
+        "candy21",
+        "candy22",
+        "candy23"
+      ],
+      "scoop": [],
+      "boxes": [
+        [
+          "candy03",
+          "candy08",
+          "candy09"
+        ],
+        [
+          "candy01",
+          "candy04",
+          "candy07"
+        ],
+        [
+          "candy14",
+          "candy15",
+          "candy16"
+        ]
+      ]
+    }
+  },
+  "dual_arm_motion": {
+    "total_steps": 3477,
+    "both_arms_moving_steps": 1169,
+    "left_only_steps": 9,
+    "right_only_steps": 2156,
+    "both_idle_steps": 143,
+    "parallel_motion_ratio": 0.3362093758987633
+  },
+  "camera_parent_checks": {
+    "robot1_eye_in_hand": {
+      "parent": "robot1_right_hand",
+      "expected_parent": "robot1_right_hand",
+      "pass_": true
+    },
+    "robot1_wrist_lower": {
+      "parent": "robot1_right_hand",
+      "expected_parent": "robot1_right_hand",
+      "pass_": true
+    },
+    "overview_five": {
+      "parent": "world",
+      "expected_parent": "world",
+      "pass_": true
+    },
+    "robot0_eye_in_hand": {
+      "parent": "robot0_right_hand",
+      "expected_parent": "robot0_right_hand",
+      "pass_": true
+    },
+    "wrist_lower": {
+      "parent": "robot0_right_hand",
+      "expected_parent": "robot0_right_hand",
+      "pass_": true
+    }
+  },
+  "replay": {
+    "pass_": true,
+    "continuous": true,
+    "steps": 3477,
+    "max_state_error": 0.0,
+    "max_substep_control_error": 0.0,
+    "initial_integration_restored": true,
+    "intermediate_state_resets": 0,
+    "mode": "20 Hz requested targets and explicit contact-limit mode independently expanded to 1 kHz actuator commands"
+  },
+  "trajectory_hash": "f8bad0030069f1ab1ef153471e85e520161c514d3d94233121b780b56de23005",
+  "initial_state_hash": "dac2828f0c90b0e71a4fe677448f141d561853578774b8c97dcb78843f12511f",
+  "warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pass_all": true,
+  "failed_checks": [],
+  "task": 23,
+  "seed": 2301564,
+  "user_approved_group_video": true,
+  "individual_episode_user_reviewed": false,
+  "video_pending": true
+}

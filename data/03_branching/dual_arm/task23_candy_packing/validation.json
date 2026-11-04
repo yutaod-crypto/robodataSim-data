@@ -1,68 +1,1428 @@
 {
+  "passed": true,
   "status": "PASS",
   "format": "LeRobot v3.0",
   "loader_version": "0.4.4",
-  "episodes": 1,
-  "frames": 4254,
-  "videos": [
-    {
-      "camera": "overview",
-      "sha256": "eacab21f666f1fee8193912a5b649c042cb4095c7dba6a0cb3ff99077584a9b2",
-      "frames": 4254,
-      "resolution": [
-        480,
-        360
-      ]
-    },
-    {
-      "camera": "robot0_eye_in_hand",
-      "sha256": "3deb60cdddf1f41b7ffb184170f5f272823a8f9662cbf94cac700e71064370d6",
-      "frames": 4254,
-      "resolution": [
-        480,
-        360
-      ]
-    },
-    {
-      "camera": "robot0_wrist_lower",
-      "sha256": "31886793c0357fd9fc3a7ae6ef4c71b655e8f74ff7b2a7e2042b9760b919f302",
-      "frames": 4254,
-      "resolution": [
-        480,
-        360
-      ]
-    },
-    {
-      "camera": "robot1_eye_in_hand",
-      "sha256": "921f8401f2839f9a824b35e892d8002b60bdb8191dc042f964f7f0470fedde4f",
-      "frames": 4254,
-      "resolution": [
-        480,
-        360
-      ]
-    },
-    {
-      "camera": "robot1_wrist_lower",
-      "sha256": "f14108a8a216424631c6d27cca6e54e959f56a1cc364498c545de7825b199905",
-      "frames": 4254,
-      "resolution": [
-        480,
-        360
-      ]
-    }
+  "episodes": 50,
+  "frames": 203197,
+  "fps": 20,
+  "action_dimension": 19,
+  "independent_videos": 250,
+  "resolution": [
+    480,
+    360
   ],
-  "official_loader_frames_checked": [
+  "numeric_shards": 1,
+  "numeric_equal_validated_source_export": true,
+  "all_video_bytes_match_validated_source": true,
+  "all_video_headers_checked": true,
+  "official_loader_sampled_indices": [
     0,
-    2127,
-    4253
+    2126,
+    4253,
+    4254,
+    6129,
+    8005,
+    8006,
+    9391,
+    10776,
+    10777,
+    12992,
+    15208,
+    15209,
+    17711,
+    20214,
+    20215,
+    22144,
+    24074,
+    24075,
+    25447,
+    26820,
+    26821,
+    28885,
+    30950,
+    30951,
+    32525,
+    34099,
+    34100,
+    35548,
+    36996,
+    36997,
+    38793,
+    40590,
+    40591,
+    42145,
+    43700,
+    43701,
+    46469,
+    49237,
+    49238,
+    51206,
+    53175,
+    53176,
+    54897,
+    56619,
+    56620,
+    59042,
+    61465,
+    61466,
+    63635,
+    65804,
+    65805,
+    67700,
+    69595,
+    69596,
+    72381,
+    75167,
+    75168,
+    77466,
+    79765,
+    79766,
+    81354,
+    82943,
+    82944,
+    85026,
+    87108,
+    87109,
+    89228,
+    91347,
+    91348,
+    94115,
+    96883,
+    96884,
+    98905,
+    100927,
+    100928,
+    102152,
+    103377,
+    103378,
+    104795,
+    106213,
+    106214,
+    108673,
+    111133,
+    111134,
+    114181,
+    117228,
+    117229,
+    119104,
+    120979,
+    120980,
+    122834,
+    124688,
+    124689,
+    126240,
+    127791,
+    127792,
+    129632,
+    131472,
+    131473,
+    134501,
+    137529,
+    137530,
+    139812,
+    142095,
+    142096,
+    143870,
+    145644,
+    145645,
+    148032,
+    150420,
+    150421,
+    153033,
+    155646,
+    155647,
+    157266,
+    158886,
+    158887,
+    161188,
+    163490,
+    163491,
+    166004,
+    168518,
+    168519,
+    169999,
+    171480,
+    171481,
+    173260,
+    175039,
+    175040,
+    176685,
+    178330,
+    178331,
+    180069,
+    181807,
+    181808,
+    183393,
+    184978,
+    184979,
+    187406,
+    189833,
+    189834,
+    192171,
+    194509,
+    194510,
+    196776,
+    199043,
+    199044,
+    201120,
+    203196
   ],
-  "source_numeric_exact_after_float32": true,
-  "batch_shape": [
-    2,
-    19
-  ],
-  "source_behavior_or_physics_rerun": false,
+  "all_episode_boundary_padding_passed": true,
+  "trajectory_action_hashes_unique": 50,
   "full_video_decode_this_run": false,
-  "source_collection_episodes": 50,
-  "selected_source_episode": "demo_1"
+  "source_behavior_or_physics_rerun": false,
+  "source_qa": "Existing task, source replay and human-review evidence retained without recertification; see provenance/source_conversion_validation.json and source_evidence.",
+  "large_media_hashes": [
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-000.mp4",
+      "sha256": "eacab21f666f1fee8193912a5b649c042cb4095c7dba6a0cb3ff99077584a9b2",
+      "bytes": 4651897
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-000.mp4",
+      "sha256": "3deb60cdddf1f41b7ffb184170f5f272823a8f9662cbf94cac700e71064370d6",
+      "bytes": 11555304
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-000.mp4",
+      "sha256": "31886793c0357fd9fc3a7ae6ef4c71b655e8f74ff7b2a7e2042b9760b919f302",
+      "bytes": 12745569
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-000.mp4",
+      "sha256": "921f8401f2839f9a824b35e892d8002b60bdb8191dc042f964f7f0470fedde4f",
+      "bytes": 3790868
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-000.mp4",
+      "sha256": "f14108a8a216424631c6d27cca6e54e959f56a1cc364498c545de7825b199905",
+      "bytes": 4818810
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-001.mp4",
+      "sha256": "76ff1e153908e3d98d17e58b8b571fbe49f11ec688f2fed59081f7c676c7bdb0",
+      "bytes": 4578150
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-001.mp4",
+      "sha256": "71e4143fcbb762a1472b12fde639d2be1b7e8add128f319ecb49dcf96d3a0615",
+      "bytes": 11282022
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-001.mp4",
+      "sha256": "4f8ddcef33291135f459302d6febdf90872dafb86f0c4a84cc14a7b4d5910379",
+      "bytes": 12426043
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-001.mp4",
+      "sha256": "a9d3af19a0e4a45917d3b9385789280f46c9a3e2aaac6df8dde80d884d75d805",
+      "bytes": 5687402
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-001.mp4",
+      "sha256": "2ed7cac862a2b1a2c747f11e4bb3dbcf2c8a7ac9f6f66529b24ea4dbcfca17f3",
+      "bytes": 6817206
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-002.mp4",
+      "sha256": "1c12d35442a0e195f9ddbf74c66e95a4ea0e54e656f40dcff08e49c31acd1844",
+      "bytes": 3337006
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-002.mp4",
+      "sha256": "242acdf49898b858085a0a757411374997bdb0d0f63eddc239cc4a87284a7694",
+      "bytes": 8642841
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-002.mp4",
+      "sha256": "f3e867090437e22cc32c06dcf62c0cce6fd3ef66ea01e55bb3df25fd85ebffd1",
+      "bytes": 8875999
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-002.mp4",
+      "sha256": "ac090d290fc987c3686b45aabb05406da30f787a12446acb44b7266ccc14d11c",
+      "bytes": 3732722
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-002.mp4",
+      "sha256": "49f0b379a8166b557239816004f4755652fbae1b0fb227bf4ae501114436d97f",
+      "bytes": 4890172
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-003.mp4",
+      "sha256": "7773a9e8abd8d74dac9cd9806964c4773b95a1d5832dc21863ee2d905db21e96",
+      "bytes": 5136122
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-003.mp4",
+      "sha256": "60e97d16aef1156423b343fdf321566448d55ca75d22051bb0cc8a35657f7dff",
+      "bytes": 11384180
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-003.mp4",
+      "sha256": "0c9c57b11b07026b7efd18fef574bcd927023aa01f6b13559fc26f31b835897b",
+      "bytes": 12734034
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-003.mp4",
+      "sha256": "25c4a9b70be4b4352778df07fecd05db188b39860054139e1b342231e5a13394",
+      "bytes": 5135960
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-003.mp4",
+      "sha256": "41c0d36f5f9a6c7933b1d8bf1abe336ede6177fa67237cc8c3d0340618ec56f7",
+      "bytes": 6603081
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-004.mp4",
+      "sha256": "02ab44ac6213c02a7a276245953e78118b319a99e94b1c2468e6ffa91c56d387",
+      "bytes": 5360958
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-004.mp4",
+      "sha256": "5b16a46b9ac4cfcb68e44d8db91952605dd3a6169696e49967f2b45d6cd9ecdc",
+      "bytes": 14119484
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-004.mp4",
+      "sha256": "83dd80e271685002853f6ed0e3a48e436166175aad96f8600067f9ee578d04c5",
+      "bytes": 14929850
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-004.mp4",
+      "sha256": "237334d39978627ce1b3ceed5eead4f82d6df12da70aa55120b4b3ff6fc19fc5",
+      "bytes": 3930183
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-004.mp4",
+      "sha256": "91e232fb3e811e4f988f9208034f9aff55e55cce35f4e771f614c93807e849bd",
+      "bytes": 5164394
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-005.mp4",
+      "sha256": "1f96e18b4c59cd527f7b22dd9287a486ceaad35a10a50beb3410026ef0e36dcf",
+      "bytes": 4322698
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-005.mp4",
+      "sha256": "dc8e0f43f8da99ff5ceb4055d710f2f1f07570e37504f162d1642b9054290349",
+      "bytes": 11581764
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-005.mp4",
+      "sha256": "ef4d9a05cf9a3017c3a071cbd4217a6b5ff60b1fc720b946bc847be71f1fb11f",
+      "bytes": 11255135
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-005.mp4",
+      "sha256": "42572b257647b0f6029a18426a4c7418b219648e71f6c5b5c955aece16c28787",
+      "bytes": 3703454
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-005.mp4",
+      "sha256": "57be089ee162cedc217e8e3d20951e75baebaa141aee17ac8362606991dae729",
+      "bytes": 4736012
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-006.mp4",
+      "sha256": "78e147cd64f6934da93119593b23e437f789d7e03774823469d5d084cdb3f5d2",
+      "bytes": 2900940
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-006.mp4",
+      "sha256": "299700d694102cd076e2a5321c34603e8fcfd43644abc450c06cc4a6a63c103e",
+      "bytes": 8113628
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-006.mp4",
+      "sha256": "5ddef4277bd2e5dcad6a5fb4eac392684ae560435a4395220d41a5f99f7cab88",
+      "bytes": 8368061
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-006.mp4",
+      "sha256": "0d19b1a595cb82da99b0eb89913e3e8a074d60fa61db1d248e9ccef355e93323",
+      "bytes": 1967314
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-006.mp4",
+      "sha256": "b05271cca73f05caf2ad14e6618761c3de66f305998a67a3adce0f367c552aaa",
+      "bytes": 2638371
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-007.mp4",
+      "sha256": "f29b54a7e6a4040814f1697bde10e35c008fa6ece4f728f8e7e527c2e8824cbd",
+      "bytes": 4505437
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-007.mp4",
+      "sha256": "62a69d1f69130fa8087276317e1404da2782e2a2ead4106e9e1f4e726f2de6ba",
+      "bytes": 10907711
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-007.mp4",
+      "sha256": "0263c3f3c4b5f9ca2a53916d16b99f87989378e214c67b7b8c392dc246663aba",
+      "bytes": 12376483
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-007.mp4",
+      "sha256": "d0eca795756448222261d13de6a0bde428ae61a0cbc5dfea54add99dbd3a87b3",
+      "bytes": 3901781
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-007.mp4",
+      "sha256": "16b5d9613fb332ad12c870e00eee09bee8250f077e6a207c6b213594c7eb7427",
+      "bytes": 4910195
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-008.mp4",
+      "sha256": "b52557545499bf28dc0f48ad54ed790d24e3fc41681f94e3b687518f3711fae6",
+      "bytes": 3374038
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-008.mp4",
+      "sha256": "ace4c6d48105da3f5d6d7386ab4e528e3e0f15ec5432f55f44211a82599a80f0",
+      "bytes": 9642935
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-008.mp4",
+      "sha256": "98fa30526c41dc3eef94a213e80beaeb258581b30fe57f80d5ad52be5580fa3f",
+      "bytes": 10283425
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-008.mp4",
+      "sha256": "8a47150df09528260cb79afb8ccd803127ceb295a9c07b2d23b9e0fd0c5898c3",
+      "bytes": 1982774
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-008.mp4",
+      "sha256": "528d8f3153e37cdba65c277fc53f02fffe5624fb8a5a964feb281a4ea1829976",
+      "bytes": 2682613
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-009.mp4",
+      "sha256": "5ab9f88817eb98506e4ce6e2071e50045d7eade71124aeab8251e02d00b23ef9",
+      "bytes": 3090484
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-009.mp4",
+      "sha256": "e2478cab061564419ae524db04fe75b15f063ad1ef8a5ef65d21c0e02b7a59f9",
+      "bytes": 8433828
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-009.mp4",
+      "sha256": "0f35ba2a1725aac5da5c1ae7b328562b3d299b8cdc87d89d2f97e760516f3790",
+      "bytes": 9349624
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-009.mp4",
+      "sha256": "28c5c60a958ef63c047e0df1b10e86c6236e03b69ba8c004b257a46cdc016957",
+      "bytes": 1955419
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-009.mp4",
+      "sha256": "6f3939fe721bf486cc944105e47e1e5053fa2aa2af0d5499cd72a9192978cf80",
+      "bytes": 2658089
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-010.mp4",
+      "sha256": "8bd6dcc53f4b709d0a94954c8f7b1ff7d49294cd409a9fff90fe78ed38f5d725",
+      "bytes": 3971045
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-010.mp4",
+      "sha256": "1eaf5c625f6426186f42340880ec42b1ab583111f24c63adb05777b520b82bde",
+      "bytes": 11048926
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-010.mp4",
+      "sha256": "5829db5a2cc4f837e51ffe7b99febd574069f2addbd48ddb1dcc1312f2493bcb",
+      "bytes": 11226438
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-010.mp4",
+      "sha256": "05784b747fff6b4e8644b883006d57179eb59f4ce0504a6d99d66a20fcc4b619",
+      "bytes": 3761709
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-010.mp4",
+      "sha256": "24789af0ee2334d56bc6acc789606005403e0ca4600f8c0bed5282f7470d0f23",
+      "bytes": 4914242
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-011.mp4",
+      "sha256": "fbedd4c29c4cac900b09d6eec64c7d9b37f7f2a70c1372d76e7c3cb155e5eca2",
+      "bytes": 3317032
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-011.mp4",
+      "sha256": "4e4f075743e99cfe192fb89a6051dceb2a651886275ceacf0e6e074181a187ab",
+      "bytes": 9279828
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-011.mp4",
+      "sha256": "2fdadd7a99aa34bc520ee9939e69e13547c5c52cc6f56d3e1bc9ba22275930a3",
+      "bytes": 9890575
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-011.mp4",
+      "sha256": "f3b6c8207ab57516dc10573a97950c755454e476757c7001993fde4b226f56d6",
+      "bytes": 1977459
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-011.mp4",
+      "sha256": "fb54d9848b8ba95d32eb706f8c00632db26d669d4635d32e3f9eb140a65a878c",
+      "bytes": 2616911
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-012.mp4",
+      "sha256": "1608a345bb72150718faac697c6d1a882f6e371c9227e93bf644e1f71ee305f3",
+      "bytes": 6412898
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-012.mp4",
+      "sha256": "41362223703f1d14e37f1c2c10f99f95041827561143f22772c44b19031123c9",
+      "bytes": 16862667
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-012.mp4",
+      "sha256": "df18bafc1b23536cd99b9af0fdabc80728d83405d14197aef770099025413f6d",
+      "bytes": 17877740
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-012.mp4",
+      "sha256": "8aec3ba22084f2fdaa7827a2b6c7b5ac65b4798b4240befec897810f50e5aab2",
+      "bytes": 5692753
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-012.mp4",
+      "sha256": "a531e2ed8447b5f0c8ae00dc53c5da0931bae8c31b1b9fcdecd3900716db8e58",
+      "bytes": 7083411
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-013.mp4",
+      "sha256": "c780d6376047498272778f4a7663f2cde8170b87ed764924d30ed44a87fb009f",
+      "bytes": 4624174
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-013.mp4",
+      "sha256": "6a6722bd932873775f2e68e06fb60bffb2205930150c12dc99c1ed6aad18bfbe",
+      "bytes": 10456822
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-013.mp4",
+      "sha256": "3b5c13dac6a7073470f909e9e30e517bd1e7972e63e686bb9133f6af12631f76",
+      "bytes": 12388451
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-013.mp4",
+      "sha256": "aad6e7d1375e01be322f4a8f4d019debb000096ea5d7fdb435304bf575a10459",
+      "bytes": 5257184
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-013.mp4",
+      "sha256": "1df868a2ee10ec8db0a0f518c6d213e41a185626f76b76bf4750fd0e87d61aaf",
+      "bytes": 6355645
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-014.mp4",
+      "sha256": "8df596bfa4f5fba154a142d16edbbfb22863410f0d07bb91895121af4083b784",
+      "bytes": 3631420
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-014.mp4",
+      "sha256": "143df8860bc347c3b0ecac9d7030ac418614e2a27474e3c16740767c37692c3f",
+      "bytes": 9599884
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-014.mp4",
+      "sha256": "58e753347c64d76067ff7456b5970dbb9a136f191858d56729c13da6280840df",
+      "bytes": 11191023
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-014.mp4",
+      "sha256": "10e6787f559b4de43be962b8552b9fd3397b3cceba192bcb30210c9e207dfc5f",
+      "bytes": 2008652
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-014.mp4",
+      "sha256": "3a2e7641257f4bf13d05812a0bed05a3309ac17bd8dd711aab987a7a919e0f89",
+      "bytes": 2724390
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-015.mp4",
+      "sha256": "f30d7147c578c9240d1dc748a9ae41b6c0a9be68b14c8d9b032602b6d962ffe9",
+      "bytes": 5769969
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-015.mp4",
+      "sha256": "559ff8a85a20734a2b42a25c094b3093a0ad5a374a0ebd91cd755ce2e49655ba",
+      "bytes": 14139779
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-015.mp4",
+      "sha256": "e023680e635cea1418109daba29b8ce5a2e4fec2cc38a2157a03d53bbd67eb50",
+      "bytes": 14904786
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-015.mp4",
+      "sha256": "b63107bc049e1431b366b9c4bf3dc97b9c15873348a5914963881e82d8b67ec3",
+      "bytes": 5694383
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-015.mp4",
+      "sha256": "4b19d4207f6a1676f39565675cb1e29e5f644a720940a065ebe3ba20f08f8602",
+      "bytes": 7140437
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-016.mp4",
+      "sha256": "83f96a25cab2ff59444106c00fc0cbebebce1359669c847f7cd43366ddcf0730",
+      "bytes": 4825309
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-016.mp4",
+      "sha256": "723a71097285254730eb4fb028535681ce930bc8e4b0570d110d13367f0cc554",
+      "bytes": 13354975
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-016.mp4",
+      "sha256": "f1efffb120ad5bef11a9f1789c3ef0c854d30173501b7cc0035728d0389add91",
+      "bytes": 14088393
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-016.mp4",
+      "sha256": "c2c75274f5e6f8be269b0eb79753562659140d75869ace2f7b3c6d0a6723c056",
+      "bytes": 3930420
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-016.mp4",
+      "sha256": "6df060e2ec950ec5024efe6970b53f18f71c937fc4b0fa22a790bc47284f53e5",
+      "bytes": 4932811
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-017.mp4",
+      "sha256": "cafd9141a26b8b9c552491e46d608494207f30672a0ffeb3a52c1f55ccd18ed1",
+      "bytes": 3876242
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-017.mp4",
+      "sha256": "9a04575410503bc914ceef0f2707c2b346adb651c859bd8bf73fcdb54195fd02",
+      "bytes": 11585911
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-017.mp4",
+      "sha256": "4e7a136c28ef99d95a6ec7d15f31e4798ca578bc4a56ca9d3adbd4e6a5afa9cf",
+      "bytes": 12557350
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-017.mp4",
+      "sha256": "8684a917bdf5bd27ddbacf2ca233f2006082cf1c64db9fce50cf45381dad59d9",
+      "bytes": 2040257
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-017.mp4",
+      "sha256": "02230f2b6801f97bd65e84534417ef6c53d2d2b39e84b4893a6ae20ce9f91aaf",
+      "bytes": 2753669
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-018.mp4",
+      "sha256": "cf8d37859196ad978a9bf688e3e75b20aeb51fdcc4e13658e0ad074e66da820f",
+      "bytes": 6113050
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-018.mp4",
+      "sha256": "dc17a715a3c03bd7969e7c878f3d3b9863768683c1c82b76d42c1b3c425f5064",
+      "bytes": 17356922
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-018.mp4",
+      "sha256": "ce624e8bc943d7b45bbad1cbe426479357ecf0935d6d858e5a0df0512abb484f",
+      "bytes": 18296201
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-018.mp4",
+      "sha256": "2fa0560be5ac15d3877c7f7e98e83bfa37c35dde4baa32a06165a9c7d1fe8a92",
+      "bytes": 5340243
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-018.mp4",
+      "sha256": "55cb079bf119b5f8c9c508927e1ded69a937e98375af9550bd581bdd0c0dfc17",
+      "bytes": 6639543
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-019.mp4",
+      "sha256": "0649f6977dea6c6a7855373a4b0f257a8bb6159fd30d44223be8df2d0d2ea99c",
+      "bytes": 5323752
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-019.mp4",
+      "sha256": "5005a204c41de83121186982412079dfbab885839d5fbacd89c25cd05609185a",
+      "bytes": 13104443
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-019.mp4",
+      "sha256": "738a4a7ffaf944169c19f42edcb75a6877458b76fa72e33b276c9ca672a5c58c",
+      "bytes": 13872944
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-019.mp4",
+      "sha256": "b801ef764ae39cdc1825a79d18c4d89037bdd531708f8e3b8afe13662fbc1657",
+      "bytes": 5897155
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-019.mp4",
+      "sha256": "b416dad5c700781fdb26aaab2b6445e81364055794a923f2f941051ca70f2237",
+      "bytes": 7392555
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-020.mp4",
+      "sha256": "63dabfd0a64f2a2496c18f3fccc915e670f2e037d282920206e07e76fff1537f",
+      "bytes": 3654363
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-020.mp4",
+      "sha256": "6bf0b8fd1e9a4b2d742ad45988d2f8172f97b0563b10349b8285e39769f31169",
+      "bytes": 9353849
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-020.mp4",
+      "sha256": "d82574d232e5b67e93bfa51dd3ebbe71d339aa0739dad255c636e6e09dac70a7",
+      "bytes": 10031999
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-020.mp4",
+      "sha256": "3983126a2cfb253ca822855867a3bbc8765c39217481664b0f9e7edc7aa2d662",
+      "bytes": 3665238
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-020.mp4",
+      "sha256": "6c0d5287862fb77da1113a25db8dac2f88a9ac74a43519d47b167b209ae24606",
+      "bytes": 5005378
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-021.mp4",
+      "sha256": "90424666edae5023accd9def1d8bb9e81f609e054f74c2458ccb779fe1e4385a",
+      "bytes": 4993841
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-021.mp4",
+      "sha256": "247bbfc039cce8fc17258a4c5be1817d3a599440db88e8e0bcb38547f94f1c58",
+      "bytes": 10759624
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-021.mp4",
+      "sha256": "784a3cbacdefe845f96bab2d31f9bf8fa49a757652369e0a729195c1da98c8a5",
+      "bytes": 11828262
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-021.mp4",
+      "sha256": "11adf48fb00f68c78de34ebabd3c338b0825e78e5eed141611e9d5b1e5e0637b",
+      "bytes": 5600605
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-021.mp4",
+      "sha256": "98c524a70d40cfcdc1fbed1c644bc528a0c6667fc092f343c063ec413f58d3d9",
+      "bytes": 7143580
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-022.mp4",
+      "sha256": "579865f14bdf0878974bd7496ec58f26426ac3854bfa189c92aeee0c96925395",
+      "bytes": 5515484
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-022.mp4",
+      "sha256": "1eab33ad9043f0e6fff0dbf12f178152e3344cccce9b1f337a7501c2d87b15f2",
+      "bytes": 12735439
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-022.mp4",
+      "sha256": "49be00dbbdaf3e33c3f23eec1c50f6005dd4b98902be8b0910d0fd9875da5a6f",
+      "bytes": 13775479
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-022.mp4",
+      "sha256": "9dbea5b5824fd445600644375998aecde467234b997875e57cda26ff1f68fa0b",
+      "bytes": 7443636
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-022.mp4",
+      "sha256": "ab473b13996c1b4c762aac3cbe2df53e99f1c6280f911d268cc87320dd4c595a",
+      "bytes": 9101176
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-023.mp4",
+      "sha256": "571df0202959ed8cb1266dcaa42658ad42ae69ac5f817e4c1bc9383316635c8b",
+      "bytes": 6251372
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-023.mp4",
+      "sha256": "bfe4bc53dd44619b81967b874d29b8d2dffa83dccf216f52adcff2a9b9b822fd",
+      "bytes": 15603721
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-023.mp4",
+      "sha256": "973eb8d85486861c0574576958bdedec205f2cf32cf6b43b0883194fd28a5b40",
+      "bytes": 16849465
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-023.mp4",
+      "sha256": "8bdeeda3ac73e60ef2ab968cc9e363be959477937a2f716460e0f8e78ff44d26",
+      "bytes": 6177530
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-023.mp4",
+      "sha256": "51b5ea41bcd265e4ffc3e282c6ad18b9e9c3ab55a831aa639f5f916f8e7f0cbb",
+      "bytes": 7264667
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-024.mp4",
+      "sha256": "c0a02325b7447bf96e2e027bfd8b34b86864d3cbe880b0db13cd4b3594146bc4",
+      "bytes": 4812096
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-024.mp4",
+      "sha256": "9dfb010d7dc734fb0541dbac433a90549fbf8afbbd33e2a1246bf8f85db08b1a",
+      "bytes": 11588181
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-024.mp4",
+      "sha256": "77c9a88319d0dbbe9383b0cf0669a747765203e08ef4b221cf047440bee1f81e",
+      "bytes": 12813806
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-024.mp4",
+      "sha256": "160666ada3c131169de491d56653eb1817850592eb54bf44c823a67710da14da",
+      "bytes": 5095190
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-024.mp4",
+      "sha256": "b915d9a2a7073091910624c7d4708241255854f76fc7cbadc356c99691299b12",
+      "bytes": 6564874
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-025.mp4",
+      "sha256": "306b5ab6134d65ad2f7568fc76bb4e41474eae2c912ae6bd302b44300348e7c7",
+      "bytes": 2659625
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-025.mp4",
+      "sha256": "c75b0d22c9b3288e87446310d262e925af1c1f8111b55df8c42b31f06a9a06d1",
+      "bytes": 7068855
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-025.mp4",
+      "sha256": "d8aa031f468178aedd2c256e34531852d6497483aeccc3110d8d51c4341526b3",
+      "bytes": 7782206
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-025.mp4",
+      "sha256": "0605db60f95d049485fd118aaaf41025d9399ac3907eb3f222b08e3c5830ea15",
+      "bytes": 1918006
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-025.mp4",
+      "sha256": "b6c7cb43c8ffdd4ab7747523303828e9a1daa00c54bcf5d93192dec106671db1",
+      "bytes": 2592996
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-026.mp4",
+      "sha256": "783b4c0cf13f2b06c05bf1656d9f5429e12d7c51c08e3490ced87687a349e8cb",
+      "bytes": 3350498
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-026.mp4",
+      "sha256": "39d799092759deb23d0fa5a809683cab36b9d833faea61d4a1c01101f244444d",
+      "bytes": 8864453
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-026.mp4",
+      "sha256": "ec21da609e644e28089db661018ff75ab72879040cdfdfe57f8729aeb19bee37",
+      "bytes": 9096213
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-026.mp4",
+      "sha256": "ba4c95c0eabf0a6475907da860aac71d06d43b60ef0e172b530e22db8608da57",
+      "bytes": 3601643
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-026.mp4",
+      "sha256": "c04c256ed6ce088a6271c33d9158c09c3c5fc50ab6a74a7f30ee154110724b97",
+      "bytes": 4892531
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-027.mp4",
+      "sha256": "9a2d08c4ab0abdb11ee52cfa057a8c1008789d432fc72d489b90c8a00f02fdb2",
+      "bytes": 5865184
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-027.mp4",
+      "sha256": "3d01e9f119f27ca8285d2c73406236e9c0f5a63763245a74de9cb79bf9daccfe",
+      "bytes": 17311523
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-027.mp4",
+      "sha256": "0ad7fd5c9839903734993af2c564106b7b9cbca967354a4ea6332952a677a2c0",
+      "bytes": 17175752
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-027.mp4",
+      "sha256": "9edbf0d0b48eac041336b3dcffa5c01798d7e15789509947f65ead289c302939",
+      "bytes": 7720913
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-027.mp4",
+      "sha256": "1c61fcccdbb550d852a98d18ed8e4e6bf091346237c9ac66c8d399b2f2bb857e",
+      "bytes": 8847260
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-028.mp4",
+      "sha256": "6dca4e90b8372b6804d48747bd9ba4a5ef99a4d38bfbbc284ca167e3edcd57d6",
+      "bytes": 7252566
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-028.mp4",
+      "sha256": "af6325ae81550d35eb5271cae69c8f91dd9c9946f111ff9a368052120508cf73",
+      "bytes": 20284181
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-028.mp4",
+      "sha256": "39b68e4dbb317f817c0320425e587e64776399abdc22d7a0a71b7d6223fa94ce",
+      "bytes": 19676074
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-028.mp4",
+      "sha256": "9e360ec58c663cf93b1bd5aacf49118ff9d4d4491b91c4d76711710cdac753d3",
+      "bytes": 9616840
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-028.mp4",
+      "sha256": "49bed211aaad262216534be3616925a88149aae3fb49d7de532de5658c7f0518",
+      "bytes": 11362345
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-029.mp4",
+      "sha256": "abbe40c6c64f5e952ec97e2b6bf1e60ea60498ee0ca04b29f7b5b1fea9e0ca65",
+      "bytes": 4265702
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-029.mp4",
+      "sha256": "5a8f6cffdf4520b53b5af7e277b9cbece524c5a28f85e1f02dbf8431e8e3992c",
+      "bytes": 11075671
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-029.mp4",
+      "sha256": "d7ff9e1ef23c8e4accc143a3da2b70fb92abafc5e3b0c49c30ec97192f26b6f7",
+      "bytes": 11583262
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-029.mp4",
+      "sha256": "f5a45744b4eea488c40da56ee5c4974679f53841ef794a30eba3e359fe86abbf",
+      "bytes": 3752626
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-029.mp4",
+      "sha256": "a77fba4bc94a6047562a2db8ddf59a1b8e063041a6fad51a89ed82f5345c268b",
+      "bytes": 4965059
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-030.mp4",
+      "sha256": "e74f901f8d7308bdbaddb37313967babc8111b31b265491f7b729ef6f659cb85",
+      "bytes": 4418927
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-030.mp4",
+      "sha256": "696e5262fb6d46470acb9601cd44879ebd9f6beee3ba62115529cd905e50640f",
+      "bytes": 10929223
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-030.mp4",
+      "sha256": "621f7c44f70d75d7937ced72c52140b0c06765e33b436529ebaa742dfbfb9dee",
+      "bytes": 10722605
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-030.mp4",
+      "sha256": "d7803d298d83a8d44687614023092c4a967320d965507b2eecfadcd90475439f",
+      "bytes": 4864898
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-030.mp4",
+      "sha256": "6cb6ae3a90d5d0ce2998d71a32d0e1a791e0522f2946e22ea7fb260a4f6b92e5",
+      "bytes": 6467363
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-031.mp4",
+      "sha256": "410f761735d8a29d31c0678332e292d45ff6288c426e7956576f5d9d83db1eea",
+      "bytes": 3280308
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-031.mp4",
+      "sha256": "8ab14a1684e8b16ab8e7552c525ac75e5283f5bb9831d478866f301e95a8039c",
+      "bytes": 9309711
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-031.mp4",
+      "sha256": "f4b5994a8f2b298d82cdf3f1edecf9f905393a00e9aeafc492bb8d83199ad663",
+      "bytes": 10010550
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-031.mp4",
+      "sha256": "f6fe362bf48e73ba5fd9d007c77c73d35bbe0f3053e5d85b0e97177679502152",
+      "bytes": 1971677
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-031.mp4",
+      "sha256": "b37e9e993f470459bb12788f7c4c8bb8877467f4a01898c8a6ace1854404fa6e",
+      "bytes": 2670796
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-032.mp4",
+      "sha256": "dc32c78a3e99d92576975f343a8930501ec9151eec03c23dcbad6d75e644c8bf",
+      "bytes": 4331887
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-032.mp4",
+      "sha256": "2eea21ddb13f9047a45074bcc4afdc62b5e6928a32210a75e1f6d8649d6bb4c8",
+      "bytes": 11709323
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-032.mp4",
+      "sha256": "eb145913db3168a2d490e1b578e120d8ea127b56a0eeff4d27ea20bd8ca1155a",
+      "bytes": 12545525
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-032.mp4",
+      "sha256": "ab0b65ab333fdc075f72643462fb5403f3e677636f8900ca66a1950564207e62",
+      "bytes": 4049817
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-032.mp4",
+      "sha256": "81a753d346b030643a77f73f9a8663581e92cdb8b873f63126912b3c77646f79",
+      "bytes": 5028411
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-033.mp4",
+      "sha256": "77a5da4c954562406070b7a4596dabcbec942b2846b70ad82778b8c12774f8e8",
+      "bytes": 6131814
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-033.mp4",
+      "sha256": "98fdc3137924ff37ab2c9ca0d2e232ae6a2050ffad45e4eacd6984c4ad2620ce",
+      "bytes": 17626283
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-033.mp4",
+      "sha256": "14d26c8dbfb76a4fc6762af4fd639b9adcbc9164c75e3fcb3c676529326392c1",
+      "bytes": 18993729
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-033.mp4",
+      "sha256": "1e8a38133e2c06f5a78b2f871d7f84fd6f4ee095a8a14774db7662a447fb8337",
+      "bytes": 4350454
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-033.mp4",
+      "sha256": "2f91733635b7e88f2401ec57be685a95ad1c390cc5682059b1d0cd5dbf585b40",
+      "bytes": 5403977
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-034.mp4",
+      "sha256": "f125d8d1f594aa6482eeec893471ac931673aa7a558d656a3d19bdabfaeb65fb",
+      "bytes": 5527597
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-034.mp4",
+      "sha256": "2ca413c755963c5a8d07695a6012baa01cdc6bd009eda5d4f05bb682fa8c9322",
+      "bytes": 14284420
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-034.mp4",
+      "sha256": "00e71444ee169f11c3c1af3ead612e3193a9a0dae79002c8e7457e147342d11a",
+      "bytes": 14425473
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-034.mp4",
+      "sha256": "f409494e73430287ec39427cf4378ac4d5918548298468b6f04b94cc6c18b01a",
+      "bytes": 6966206
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-034.mp4",
+      "sha256": "4c47c2a48191ed97d50f58865aeb0ac37220bb7c31e580dc6ca8274dec52c73c",
+      "bytes": 8758803
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-035.mp4",
+      "sha256": "e4ced2e9544d1c5efaeae3cb38c01c134faaffc344c65285f902482dfa4047b1",
+      "bytes": 4030899
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-035.mp4",
+      "sha256": "6f1516f5ee2af0f981ee1be095a7cc16a24c9715d2e6ec4f0893793343d30cd9",
+      "bytes": 11092304
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-035.mp4",
+      "sha256": "f97178d3df918fe46f843d9797899024229c9a8653fcec0e70f04a95c6e498d4",
+      "bytes": 11802110
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-035.mp4",
+      "sha256": "ebfc44967226a14a51b824bf194700623a5235e3f35df63592071cf4d2dd54c5",
+      "bytes": 3774198
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-035.mp4",
+      "sha256": "f3f39a5aa7e3ca4380ed96013046f15eb407217fbdfd9a192342893c1ffeec48",
+      "bytes": 4934709
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-036.mp4",
+      "sha256": "73c64588dfc361f538624cf5228f18f49e1bc177caffb96a73b2a033e3ed6595",
+      "bytes": 5551278
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-036.mp4",
+      "sha256": "c4e3bec1a684206cc5017c37535beda535c26b29d42d579a0b408df2b6e0abaf",
+      "bytes": 13568411
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-036.mp4",
+      "sha256": "a26a7b3f4ce4e0d77bb8d9b0859967838ffa8afabf2b04ad7bbb215f4fbc136a",
+      "bytes": 14496575
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-036.mp4",
+      "sha256": "c5d681104603a4365d1a117a119a89a9e6828f4fb423b05ea5521c86d0084f02",
+      "bytes": 5583076
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-036.mp4",
+      "sha256": "7489019c80c9ad0758059f4e1f296be73f49d2b28f3d0d3d3ec4dedd8b3469ac",
+      "bytes": 7114380
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-037.mp4",
+      "sha256": "cf002120be43ead761a1924f274cb958e6c9c248c70dae1f77b0257cf91eb818",
+      "bytes": 6006834
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-037.mp4",
+      "sha256": "75bc113d6f2b8fc2bcb6497f987bc1bd4493b9b0750316dd62a516a7b95a87cc",
+      "bytes": 13143823
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-037.mp4",
+      "sha256": "2312c3b0deed35f5142b12470479204c23cdf6a44859a286e71c7239752c6886",
+      "bytes": 15367724
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-037.mp4",
+      "sha256": "2c12b595fae74089e125d40713b86fbb075d0fb537e3d8e07de3d8c2c62efe3a",
+      "bytes": 5732192
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-037.mp4",
+      "sha256": "4c71f8b220450a380a76fc7e6f3864f4719f38ab1a9c5be4efcc2467446c2c2c",
+      "bytes": 7118267
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-038.mp4",
+      "sha256": "b5e4c375e43aeff31eb0d240d6edec434a02576cedc20f70426d5cd90054be30",
+      "bytes": 3733818
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-038.mp4",
+      "sha256": "e2d55e90e369ffdbd47e9cf7bb86522b0257604884f68f913810eb0ef40395de",
+      "bytes": 9591543
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-038.mp4",
+      "sha256": "e4ab9c6b6221d53e5dabb7ef5eb0b4dfc0bc68951aff6087b3c748c16c7fc061",
+      "bytes": 10370063
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-038.mp4",
+      "sha256": "625c6edf39b1f4a1d339cf835fad494e6bc4c104ee0d97621d5f6eca2a9455f0",
+      "bytes": 3800428
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-038.mp4",
+      "sha256": "fb3ed3ae7fa2643f09830d0972368e05bfdcf09b5a1011691516f746c84aa969",
+      "bytes": 4998672
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-039.mp4",
+      "sha256": "2e3c2411aa256bbf86bce45c0236aafd3a328640963e60eeeaceabdab7b82910",
+      "bytes": 5398467
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-039.mp4",
+      "sha256": "e269c060307ddc1bf8a3d2f8ee0c20ea44383c742600654ce7fcf10ea008a707",
+      "bytes": 14640541
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-039.mp4",
+      "sha256": "037d97d8a4fff14fe79d0fe317e63798d8b5c0d052e9afbd320008c6847df7b8",
+      "bytes": 14539193
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-039.mp4",
+      "sha256": "bf2900c7cb4bd9b36e20ed11bf2ebebf92250201bcc41a35b1ad37cca76de838",
+      "bytes": 5601084
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-039.mp4",
+      "sha256": "dc631eb6232b5fa108a4a8a1a660295a34fac88950108f61b87de60b80da2cba",
+      "bytes": 7209381
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-040.mp4",
+      "sha256": "87525bd694eebd13ee6450873b4c8c4f0e8e5bbc930bc03f631b8109e200e74a",
+      "bytes": 5399227
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-040.mp4",
+      "sha256": "9315bcbc2ed5804a07ce428206b658281d7982ef35fd14d2b11e040095d03f3c",
+      "bytes": 12803405
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-040.mp4",
+      "sha256": "2cb3c650d226025c0d17be3c2a465f4534dc8a3824d421648c38744ddc4809f0",
+      "bytes": 15156212
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-040.mp4",
+      "sha256": "52ea849f2985dfb858e7ab73bd920663a066ead72b854983be0a2438e0333008",
+      "bytes": 3978654
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-040.mp4",
+      "sha256": "b78268a4f71c4d2e2026e48a966daa2b755fd090580b627a50724a36e21cdb08",
+      "bytes": 5003075
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-041.mp4",
+      "sha256": "d0584bda3505f242a072261929f3e116384a8235ca61618005d1ff9f5bdba8c4",
+      "bytes": 3167288
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-041.mp4",
+      "sha256": "1d75ddcedd48b3e8f7e5247911b6b832e0ee01fbabc103961a918c8e3df5fb60",
+      "bytes": 8331471
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-041.mp4",
+      "sha256": "a0c3a734948d75528c1cf7fd02d7205806dfd3a7cfef8a8e651d32a5cfff444a",
+      "bytes": 9412808
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-041.mp4",
+      "sha256": "699a21abbc82b1870a3b91d93903d0768ef62cf7f5ab9b3904853642e70fb984",
+      "bytes": 1957388
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-041.mp4",
+      "sha256": "8633b321d2203edb791b5962c059a3ab6bdf89489bad4ce520506c9faa385a1f",
+      "bytes": 2639380
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-042.mp4",
+      "sha256": "82eda439a2a4cbf6bf9b83222f9ed0322d2c14d9f6a2f6abe4064cda22846b06",
+      "bytes": 3953618
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-042.mp4",
+      "sha256": "8ff5b90e0141b7674d992beba8bcf1f5dad939cc73ec66d59c0e7fe565e6ed52",
+      "bytes": 10707278
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-042.mp4",
+      "sha256": "cbeb0ec53d491d33b02f151e49fb4177ccf83f7f4e1a208fe9847f5efd7929f3",
+      "bytes": 11182724
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-042.mp4",
+      "sha256": "11ec56faf260457bf8635dcc78ccba420e6b9ec285324332fe6d1f76a3c10a4f",
+      "bytes": 3610090
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-042.mp4",
+      "sha256": "f62a8bd7269acbfe87c721d1439b4a6aff5a4d6acd830aa9618c8376b1d969cb",
+      "bytes": 4945573
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-043.mp4",
+      "sha256": "f434b081941cb9ce31a73f6e7af540201e7223d9c73963c3344e0a8716b7dc4f",
+      "bytes": 3473383
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-043.mp4",
+      "sha256": "eb48d75a8674f4e4a18e3eb75b580bb6afef5d344eb6010cd0792c841ecff7f6",
+      "bytes": 10219935
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-043.mp4",
+      "sha256": "d9becccd8207ff19f4fea59118aa6a8f099ccda442d0334fb76b66b7b7a6b9f7",
+      "bytes": 10497224
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-043.mp4",
+      "sha256": "ce8b6a4d908b51f921ee8f807e2dfcb6de74a92202dd1f280c46f95fb5b82d56",
+      "bytes": 2000357
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-043.mp4",
+      "sha256": "2f6649e6bc3310d63067c50926d4b0c769846634c7636f564568cc197b3ebb2a",
+      "bytes": 2668355
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-044.mp4",
+      "sha256": "caa0a5ed501a0a7fadac35c96fa5292983498cb711f6e2fe809f0ee035eece0a",
+      "bytes": 4050821
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-044.mp4",
+      "sha256": "2c6033ba5b825b0fee1dd672f0d35e2210b38f4874cc9053a08668fcff38ca93",
+      "bytes": 10124985
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-044.mp4",
+      "sha256": "82eea25c9c166f680883229b319957f4a369601b35f6f4e949db8cf0ec5ce835",
+      "bytes": 10925382
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-044.mp4",
+      "sha256": "f6fc67e64a2e938acd111e973ea6b4be33a7d5c18916df5369518143e67aaa1a",
+      "bytes": 3905628
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-044.mp4",
+      "sha256": "69034a893d4b593a7c2e908705ec235d291ba4881a4f3caa46065d8b872fe2c2",
+      "bytes": 4841870
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-045.mp4",
+      "sha256": "7c59e72717014d11a3e2550de2adb0881de1c4112e6fe7e130e0eb4b998b9db2",
+      "bytes": 3352689
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-045.mp4",
+      "sha256": "31cd9f0d04b03637a7de1ef8c43ae91f78eae09f187efe84f4512a0c57fd0136",
+      "bytes": 9464450
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-045.mp4",
+      "sha256": "8234755195b39ddecc1642d7af74fb0cc2ad0af6e3d19f51e2d7e0212d1b7f5e",
+      "bytes": 10250062
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-045.mp4",
+      "sha256": "811106024b9338692c33abb059db4ebff9c3fd428e4ae668b5f4aead181b7f42",
+      "bytes": 1985500
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-045.mp4",
+      "sha256": "1d7935bee967925ecef4a76a0f36174202e4fec198b4b66b7cca65d7c4e2af6b",
+      "bytes": 2676947
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-046.mp4",
+      "sha256": "be6f1b70b29d605dde101678c6d4552107fb437eefa09aec1583ee19eb65dd42",
+      "bytes": 4911972
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-046.mp4",
+      "sha256": "fd6eb38b53874a3a5eae0faa10fb58e3a1fb99ec57f3a272782aaa3534f13f5c",
+      "bytes": 12924917
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-046.mp4",
+      "sha256": "c5f0c4e97882e8756da7d73bb39f1b52a4060e6f2575456a2e848f56ae15161e",
+      "bytes": 15136831
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-046.mp4",
+      "sha256": "e395a2bd6f84cae9596bc91a9732288d66f862d779471fcfee26d476dd677bb9",
+      "bytes": 2136035
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-046.mp4",
+      "sha256": "1b006b228973f041dec80581f0d35e4ecdbab93e303a7343823defb3dc60e90c",
+      "bytes": 2889165
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-047.mp4",
+      "sha256": "f3f00f968ac3a3714cfff2f8867fe9da0d386cfaa9c75161061a6ae93a1c6361",
+      "bytes": 5670169
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-047.mp4",
+      "sha256": "0567d46b0afc0ab09555d48274699e45819ce2cccc7f84fefad842c7d767adbe",
+      "bytes": 13643769
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-047.mp4",
+      "sha256": "c293884a889402b22a7f8a1eb644689e8dccfaaf575b3e4efce1717b86bc4752",
+      "bytes": 14283535
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-047.mp4",
+      "sha256": "9afc37dd8c22c979dec4eb6b4fc9619edeb21eb8b9ac2424995c17db6f2e3f0d",
+      "bytes": 5671575
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-047.mp4",
+      "sha256": "9d9c5d25f48a18562336726b2368b0a6dc13754b7c238eba143935c9d5a413e3",
+      "bytes": 7141442
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-048.mp4",
+      "sha256": "ddd0682d565cddc0cc3d7c09fa6adc01ae04e230dec94ecae7de9511bdaa9fa1",
+      "bytes": 4943502
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-048.mp4",
+      "sha256": "e6be5d454d990492b936d825165405b44d9028b70501f56b092a6170dfdbed70",
+      "bytes": 13251684
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-048.mp4",
+      "sha256": "91fb3a97c260e7ef2a5d880437b947231cd1105e28f718f96410467fe6249c5a",
+      "bytes": 14215584
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-048.mp4",
+      "sha256": "6fc79bc2b1f5334a82695cf9bbe962d36ee809a5dfed39ddbb0fc87fd687d34c",
+      "bytes": 3795427
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-048.mp4",
+      "sha256": "e7db3e087524cd8cb82fa980705fe9f8913159c08cba795546caad005b3deea7",
+      "bytes": 5133966
+    },
+    {
+      "path": "videos/observation.images.overview/chunk-000/file-049.mp4",
+      "sha256": "2002fc448c7d93e47ec228eca71e0ca2976e187fbbeea703a7d34bf7f2457ce6",
+      "bytes": 4501782
+    },
+    {
+      "path": "videos/observation.images.robot0_eye_in_hand/chunk-000/file-049.mp4",
+      "sha256": "69370b9f302945cec8c5696e26438b8647372d0ca9d56c5eb4a6eac0e6c6cad5",
+      "bytes": 13211617
+    },
+    {
+      "path": "videos/observation.images.robot0_wrist_lower/chunk-000/file-049.mp4",
+      "sha256": "6773786f2e5c9142f49bb0aa8530498845d7496a21f49573875f219f27b779fa",
+      "bytes": 13727036
+    },
+    {
+      "path": "videos/observation.images.robot1_eye_in_hand/chunk-000/file-049.mp4",
+      "sha256": "1d63c29230bf79688690939bedce4fb8ae37c2f217c49320c38d624b02803561",
+      "bytes": 3853172
+    },
+    {
+      "path": "videos/observation.images.robot1_wrist_lower/chunk-000/file-049.mp4",
+      "sha256": "612349c11809fa6f4ca01d2bfdc660cd3e2c3f422e0401a4fe82a1a2468f5e4e",
+      "bytes": 5076578
+    }
+  ]
 }

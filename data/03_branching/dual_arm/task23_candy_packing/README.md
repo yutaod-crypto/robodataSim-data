@@ -1,16 +1,69 @@
-# Candy packing: continuous spatula holding
+# Candy packing: continuous spatula holding - LeRobot training data
 
-One complete source demonstration; 4,254 control steps at 20 Hz. See [validation.json](validation.json) for technical checks and [provenance/conversion.json](provenance/conversion.json) for source mappings. Task instructions are stored in the standard `meta/tasks` table, in English.
+**50 complete episodes · 203,197 timesteps · 20 Hz · five 480 x 360 RGB cameras.**
+Official LeRobot 0.4.4, dataset format v3.0. Source task and replay evidence is retained per episode;
+this publication changes the file layout, not the recorded behavior or acceptance labels.
 
-Images: fixed `overview`, plus upper and lower wrist cameras for each arm; 480x360 RGB, stored as five separate MP4 streams. `observation.state` and `observation.velocity`: robot0 arm joints 1-7 and both finger joints, followed by the same order for robot1. `observation.source_proprio` retains the original 32D proprioception.
+[Five-camera review](review/watch.html) · [Camera replication guide](docs/CAMERA_VIEW_SETUP.md) · [Validation](validation.json)
+
+| Overview | Robot 0 wrist | Robot 0 lower wrist | Robot 1 wrist | Robot 1 lower wrist |
+| --- | --- | --- | --- | --- |
+| ![overview](review/thumbnails/episode_000_overview.jpg) | ![robot0_eye_in_hand](review/thumbnails/episode_000_robot0_eye_in_hand.jpg) | ![robot0_wrist_lower](review/thumbnails/episode_000_robot0_wrist_lower.jpg) | ![robot1_eye_in_hand](review/thumbnails/episode_000_robot1_eye_in_hand.jpg) | ![robot1_wrist_lower](review/thumbnails/episode_000_robot1_wrist_lower.jpg) |
+
+Instruction: "The right arm continuously holds the spatula while filling three boxes with three candies each. If the amount is insufficient, tip the candies back and scoop again. The left arm returns excess candies from the suspended spatula. Close each box after it is filled."
+
+| Feature | Meaning |
+| --- | --- |
+| observation.state | Float32[18]: robot0 seven arm joints and two fingers, then robot1; rad and m |
+| observation.velocity | Float32[18]: matching velocities; rad/s and m/s; source described below |
+| observation.source_proprio | Float32[32]: original source proprioception, preserved without reordering |
+| action | Float32[19]: 18 actuator position targets plus explicit contact-limit mode (19 total); privileged/substep_controls records actual 1kHz actuator targets |
+| observation.images.* | Five independent RGB streams listed in the camera guide |
+| task | English instruction resolved through the standard task table |
 
 Action (19D): Eighteen absolute joint/finger position targets followed by the contact-limit mode. Match [provenance/controller.json](provenance/controller.json) during evaluation. All observations precede their corresponding actions. Terminal simulator states are audit data, not extra rows with invented actions.
 
+Velocity source: saved simulation qvel.
+See [controller.json](provenance/controller.json) for exact names, units and the controller contract.
+Archived features do not expand benchmark policy-input permissions; use
+[source_contract.json](provenance/source_contract.json) to select allowed observations.
+Object poses, hidden evaluator history and terminal simulator states are provenance, not new policy inputs.
 
+## Load on another computer
 
-LeRobot 0.4.4 / format v3.0; PyAV video backend. This is a development collection, not a predeclared train/test split. Policy training and deployment have not been tested. Archive cameras and joint velocities do not expand the original benchmark input permissions; see [source contract](provenance/source_contract.json).
+Copy this entire task folder, including `data/`, `meta/` and `videos/`.
+Install `lerobot==0.4.4` in Python 3.12. After Git cloning, run `git lfs pull` to obtain the data files.
+Local loading needs no Hub login or original simulator project.
 
-This initial upload contains one complete episode and its five camera videos. The separate local collection retains 50 episodes.
+```python
+from pathlib import Path
+from lerobot.datasets.lerobot_dataset import LeRobotDataset
+from torch.utils.data import DataLoader
 
-<!-- demonstration-review -->
-[Review the example in five camera views](review/watch.html). For a future Git checkout, run `git lfs pull` before opening the HTML file in a browser. GitHub displays its source; it does not run the player. See the [review guide](../../../../docs/DUAL_ARM_DATASETS.md).
+dataset = LeRobotDataset(
+    repo_id="local/task23_candy_packing",
+    root=Path("/path/to/task23_candy_packing"),
+    video_backend="pyav",
+)
+batch = next(iter(DataLoader(dataset, batch_size=2, num_workers=0)))
+print(batch["action"].shape)                     # (2, 19)
+print(batch["observation.state"].shape)          # (2, 18)
+print(batch["observation.images.overview"].shape) # (2, 3, 360, 480)
+```
+
+## Files and verification
+
+`data/chunk-000/file-000.parquet` holds all 50 episodes in order. `meta/` contains
+the schema, statistics, English task table and episode boundaries. Each camera stores 50
+separate MP4s with zero start offsets: 250 videos per task. `review/watch.html` exposes all 50 examples.
+`provenance/` retains controller, source mappings, calibration, source evidence and conversion code.
+
+[validation.json](validation.json) records numeric preservation and video/file checks.
+[portability_check.json](portability_check.json) records official loading outside the source project.
+[training_compatibility.json](training_compatibility.json) records a single CPU ACT optimization step
+with five full-resolution cameras and state, future-action chunks, padding and normalization.
+This checks data compatibility; no policy-quality, human-review or physical-deployment result is inferred.
+The compatibility test does not change the benchmark observation whitelist.
+
+H.264 is lossy. These are development demonstrations without a held-out evaluation split.
+Simulator scenes and assets remain in the separate source delivery, not this LeRobot data-only folder.

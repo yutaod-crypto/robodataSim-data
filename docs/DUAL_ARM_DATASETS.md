@@ -1,9 +1,9 @@
 # Dual-arm datasets
 
-Categories 1 and 2 contain eight complete datasets with 50 episodes per task:
-**400 episodes and 2,000 separate camera videos**. The remaining 12 tasks retain
-their initial one-episode samples. Total dual-arm inventory: **412 episodes
-and 2,060 camera videos across 20 tasks**.
+Categories 1-3 contain twelve complete datasets with 50 episodes per task:
+**600 episodes and 3,000 separate camera videos**. The remaining 8 tasks retain
+their initial one-episode samples. Total dual-arm inventory: **608 episodes
+and 3,040 camera videos across 20 tasks**.
 
 ## Category 1: complete conditional datasets
 
@@ -27,9 +27,27 @@ Category 2 contains container transfer, delayed weight classification, remembere
 restoration, and batch delivery. All 50 source episodes per task retain their original
 actions, timing, video bytes, task instructions, and source acceptance evidence.
 
+
+## Category 3: complete branching and recovery datasets
+
+| Task | Episodes | Control steps | Action dimensions |
+| --- | ---: | ---: | ---: |
+| [task21_table_cleaning](../data/03_branching/dual_arm/task21_table_cleaning/README.md) | 50 | 299,489 | 18 |
+| [task22_lamp_clamping](../data/03_branching/dual_arm/task22_lamp_clamping/README.md) | 50 | 141,022 | 36 |
+| [task23_candy_packing](../data/03_branching/dual_arm/task23_candy_packing/README.md) | 50 | 203,197 | 19 |
+| [task24_jam_jars](../data/03_branching/dual_arm/task24_jam_jars/README.md) | 50 | 514,700 | 18 |
+
+Category 3 contains feedback-driven table cleaning, lamp clamping, candy packing,
+and jam-jar recovery. All four retain 50 original episodes and 250 separate camera
+videos per task. Task 22 preserves 36 action values: 18 joint/finger position targets
+plus 18 explicit Cartesian force-test parameters. Task 23 preserves 19 action values,
+including contact-limit mode; original substep controls remain in source evidence.
+Tasks 21 and 24 retain their 18 actuator position targets. The task-specific controllers,
+observation permissions, phase roles and source acceptance evidence remain authoritative.
+
 ## Format and controller contracts
 
-The eight complete datasets use LeRobot v3.0 at 20 Hz with five independent 480 x 360
+The twelve complete datasets use LeRobot v3.0 at 20 Hz with five independent 480 x 360
 RGB views. Each task contains one numeric Parquet shard, standard `meta/` tables and
 statistics, and 50 separate MP4s per camera with zero start offsets. Each HTML gallery
 shows all 50 episodes. File indices and episode boundaries preserve the source row order.
@@ -64,12 +82,12 @@ needs no original simulator checkout. Dataset roots follow
 Open [the dual-arm review index](review/dual_arm/index.html) locally. GitHub displays
 HTML source rather than executing the player. MP4 and Parquet files use Git LFS.
 
-## Categories 3-5: retained samples
+## Categories 4-5: retained samples
 
-The remaining 12 tasks each contain one complete episode and five separate videos.
+The remaining 8 tasks each contain one complete episode and five separate videos.
 Most use 20 Hz controls. The cake sample retains its original 60 Hz controls with
 causal holds of 15 Hz imagery. Plant repotting uses the training HDF5 source only.
-Their full local collections are not part of this Category 2 update.
+Their full local collections are not part of this Category 3 update.
 
 All delivered text and source comments are English. Source archives may describe larger
 collections; `meta/info.json` and `provenance/conversion.json` define the published data.

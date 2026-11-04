@@ -1,0 +1,127 @@
+{
+  "pass_all": true,
+  "full_qa": true,
+  "task_success": true,
+  "task_predicates": {
+    "lamp_seated": true,
+    "lamp_upright": true,
+    "clamp_on_edge": true,
+    "base_stable_after_release": true,
+    "both_grippers_released": true,
+    "finite": true,
+    "no_simulation_warnings": true,
+    "oracle_completed": true
+  },
+  "dependency_success": true,
+  "test_sequence": {
+    "expected_cumulative_turns": [
+      6,
+      8,
+      10
+    ],
+    "observed": [
+      5.99690822267494,
+      7.993279984160026,
+      9.989051847124616
+    ],
+    "pass_all": true
+  },
+  "role_violations": 0,
+  "role_contact_fractions": {
+    "turn_operator_on_handle": 1.0,
+    "turn_helper_on_clamp": 1.0,
+    "insert_operator_on_clamp": 1.0,
+    "insert_helper_on_lamp": 1.0
+  },
+  "shared_resource_conflicts": 0,
+  "physical_safety_pass": true,
+  "crank_safety": {
+    "max_tilt_deg": 0.4722487058228372,
+    "max_tilt_time_s": 51.61150000006441,
+    "unintended_contacts": {},
+    "substeps_checked": 147300,
+    "scope": "operator approach, grasp, crank turning, release and withdrawal; excludes deliberate looseness tests"
+  },
+  "episode_audit": {
+    "substeps": 262400,
+    "inter_arm_contacts": {},
+    "nonfinger_object_contacts": {
+      "spine_collision / gripper0_right_hand_collision": {
+        "count": 58520,
+        "min_m": -5.7538930651332816e-05,
+        "time_s": 107.17850000032973,
+        "phase": "align_clamp"
+      },
+      "upper_jaw_collision / gripper0_right_hand_collision": {
+        "count": 58520,
+        "min_m": -5.753893065144049e-05,
+        "time_s": 107.17850000032973,
+        "phase": "align_clamp"
+      }
+    },
+    "minimum_contact_m": -0.0012433571418744226
+  },
+  "replay": {
+    "pass_all": true,
+    "maximum_absolute_errors": {
+      "time": 0.0,
+      "qpos": 0.0,
+      "qvel": 0.0,
+      "act": 0.0
+    },
+    "first_position_error_over_tolerance": null,
+    "mode": "continuous integration from initial integration state; no intermediate resets",
+    "frames": 2624
+  },
+  "actions_finite": true,
+  "pre_action_alignment": true,
+  "local_continuation": {
+    "pass_all": true,
+    "initial_route_counts": {
+      "operator_moves_outside_table": 1,
+      "operator_lowers_outside_table_edge": 1
+    },
+    "resume_segments": [
+      {
+        "start_time_s": 62.25000000011521,
+        "turn_start_time_s": 66.20000000013407,
+        "return_vertical_span_m": 0.017482767138638833,
+        "return_radius_m": 0.1714776194928513,
+        "return_endpoint_distance_m": 0.17032647114981048,
+        "operator_wait_drift_m": 0.0019808313782383284,
+        "ordered_local_release_test_resume": true,
+        "pass_all": true
+      },
+      {
+        "start_time_s": 81.90000000020903,
+        "turn_start_time_s": 85.8500000002279,
+        "return_vertical_span_m": 0.016600377755763618,
+        "return_radius_m": 0.17386502913408508,
+        "return_endpoint_distance_m": 0.17276054333204388,
+        "operator_wait_drift_m": 0.002009458152011468,
+        "ordered_local_release_test_resume": true,
+        "pass_all": true
+      }
+    ],
+    "scope": "first approach once; local clearance while helper probes, then direct regrasp; no raised reset route"
+  },
+  "final_lamp_in_base_frame_m": [
+    0.03845737446263063,
+    9.200364377417043e-05,
+    0.03402173116763243
+  ],
+  "final_base_drift_m": 7.73263712803343e-08,
+  "final_lamp_tilt_deg": 4.28285913280774,
+  "final_base_tilt_deg": 0.0023670847783857957,
+  "trajectory_hash": "8c3a470f43caf344f0ee536805b0a7b835a64fd10fb9e30a4f0d77b6ff0965c5",
+  "initial_state_hash": "dc5723690891bedcb8b8cf916f51088cf194844a72a7e793be91c0cd43b1085e",
+  "coordination": {
+    "total_steps": 2624,
+    "both_arms_moving_steps": 83,
+    "both_idle_steps": 380,
+    "robot0_only_steps": 1435,
+    "robot1_only_steps": 726,
+    "parallel_motion_ratio": 0.03163109756097561
+  },
+  "scope": "declared rigid CAD/contact and screw-pitch model; public action includes force-test command; no learned-policy performance claim"
+}

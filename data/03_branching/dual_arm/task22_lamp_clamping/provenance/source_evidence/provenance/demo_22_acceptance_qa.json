@@ -1,0 +1,133 @@
+{
+  "pass_all": true,
+  "full_qa": false,
+  "task_success": true,
+  "task_predicates": {
+    "lamp_seated": true,
+    "lamp_upright": true,
+    "clamp_on_edge": true,
+    "base_stable_after_release": true,
+    "both_grippers_released": true,
+    "finite": true,
+    "no_simulation_warnings": true,
+    "oracle_completed": true
+  },
+  "dependency_success": true,
+  "test_sequence": {
+    "expected_cumulative_turns": [
+      6,
+      8,
+      10
+    ],
+    "observed": [
+      5.996801394897504,
+      7.99311750409601,
+      9.98937635118959
+    ],
+    "pass_all": true
+  },
+  "role_violations": 0,
+  "role_contact_fractions": {
+    "turn_operator_on_handle": 1.0,
+    "turn_helper_on_clamp": 1.0,
+    "insert_operator_on_clamp": 1.0,
+    "insert_helper_on_lamp": 1.0
+  },
+  "shared_resource_conflicts": 0,
+  "physical_safety_pass": true,
+  "crank_safety": {
+    "max_tilt_deg": 0.474151293025496,
+    "max_tilt_time_s": 51.60750000006439,
+    "unintended_contacts": {},
+    "substeps_checked": 147300,
+    "scope": "operator approach, grasp, crank turning, release and withdrawal; excludes deliberate looseness tests"
+  },
+  "episode_audit": {
+    "substeps": 262100,
+    "inter_arm_contacts": {},
+    "nonfinger_object_contacts": {
+      "spine_collision / gripper0_right_hand_collision": {
+        "count": 78237,
+        "min_m": -4.711558111337859e-05,
+        "time_s": 107.026000000329,
+        "phase": "align_clamp"
+      },
+      "upper_jaw_collision / gripper0_right_hand_collision": {
+        "count": 78237,
+        "min_m": -4.711558111347233e-05,
+        "time_s": 107.026000000329,
+        "phase": "align_clamp"
+      }
+    },
+    "minimum_contact_m": -0.0012434091400636913
+  },
+  "replay": {
+    "pass_all": true,
+    "maximum_absolute_errors": {
+      "time": 0.0,
+      "qpos": 0.0,
+      "qvel": 0.0,
+      "act": 0.0
+    },
+    "first_position_error_over_tolerance": null,
+    "mode": "continuous integration from initial integration state; no intermediate resets",
+    "frames": 2621
+  },
+  "actions_finite": true,
+  "pre_action_alignment": true,
+  "local_continuation": {
+    "pass_all": true,
+    "initial_route_counts": {
+      "operator_moves_outside_table": 1,
+      "operator_lowers_outside_table_edge": 1
+    },
+    "resume_segments": [
+      {
+        "start_time_s": 62.25000000011521,
+        "turn_start_time_s": 66.20000000013407,
+        "return_vertical_span_m": 0.01764859634966609,
+        "return_radius_m": 0.16939909774193582,
+        "return_endpoint_distance_m": 0.16823137199255098,
+        "operator_wait_drift_m": 0.0019510544679741365,
+        "ordered_local_release_test_resume": true,
+        "pass_all": true
+      },
+      {
+        "start_time_s": 81.75000000020832,
+        "turn_start_time_s": 85.70000000022718,
+        "return_vertical_span_m": 0.016398455613552243,
+        "return_radius_m": 0.1704527844699103,
+        "return_endpoint_distance_m": 0.169336399190585,
+        "operator_wait_drift_m": 0.001982138875847337,
+        "ordered_local_release_test_resume": true,
+        "pass_all": true
+      }
+    ],
+    "scope": "first approach once; local clearance while helper probes, then direct regrasp; no raised reset route"
+  },
+  "final_lamp_in_base_frame_m": [
+    0.03844096116593356,
+    9.58808511183659e-05,
+    0.03404614236936411
+  ],
+  "final_base_drift_m": 1.1064121805778687e-07,
+  "final_lamp_tilt_deg": 4.356236443100379,
+  "final_base_tilt_deg": 0.003173112212619283,
+  "trajectory_hash": "76e450948f9a0ebc19512b4f305cdf74dea38a1f24001de814cd452756048902",
+  "initial_state_hash": "16353b72cd4a522384ecacbc4fa1f680f7d8c18230c0fd408dc28d33db0b1733",
+  "coordination": {
+    "total_steps": 2621,
+    "both_arms_moving_steps": 82,
+    "both_idle_steps": 364,
+    "robot0_only_steps": 1435,
+    "robot1_only_steps": 740,
+    "parallel_motion_ratio": 0.03128576879053796
+  },
+  "scope": "declared rigid CAD/contact and screw-pitch model; public action includes force-test command; no learned-policy performance claim",
+  "task": 22,
+  "seed": 2201042,
+  "user_approved_group_video": true,
+  "individual_episode_user_reviewed": false,
+  "video_pending": true,
+  "failed_checks": []
+}

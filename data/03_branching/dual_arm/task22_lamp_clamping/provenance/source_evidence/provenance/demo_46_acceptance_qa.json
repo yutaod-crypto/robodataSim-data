@@ -1,0 +1,145 @@
+{
+  "pass_all": true,
+  "full_qa": false,
+  "task_success": true,
+  "task_predicates": {
+    "lamp_seated": true,
+    "lamp_upright": true,
+    "clamp_on_edge": true,
+    "base_stable_after_release": true,
+    "both_grippers_released": true,
+    "finite": true,
+    "no_simulation_warnings": true,
+    "oracle_completed": true
+  },
+  "dependency_success": true,
+  "test_sequence": {
+    "expected_cumulative_turns": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "observed": [
+      5.996200016433489,
+      7.992106774430347,
+      9.988175287136443,
+      11.9843836475583
+    ],
+    "pass_all": true
+  },
+  "role_violations": 0,
+  "role_contact_fractions": {
+    "turn_operator_on_handle": 1.0,
+    "turn_helper_on_clamp": 1.0,
+    "insert_operator_on_clamp": 1.0,
+    "insert_helper_on_lamp": 1.0
+  },
+  "shared_resource_conflicts": 0,
+  "physical_safety_pass": true,
+  "crank_safety": {
+    "max_tilt_deg": 0.48318766219744286,
+    "max_tilt_time_s": 51.46000000006369,
+    "unintended_contacts": {},
+    "substeps_checked": 180100,
+    "scope": "operator approach, grasp, crank turning, release and withdrawal; excludes deliberate looseness tests"
+  },
+  "episode_audit": {
+    "substeps": 301100,
+    "inter_arm_contacts": {},
+    "nonfinger_object_contacts": {
+      "spine_collision / gripper0_right_hand_collision": {
+        "count": 76574,
+        "min_m": -0.00015225889476534648,
+        "time_s": 126.54550000042221,
+        "phase": "align_clamp"
+      },
+      "upper_jaw_collision / gripper0_right_hand_collision": {
+        "count": 76574,
+        "min_m": -0.00015225889476545417,
+        "time_s": 126.54550000042221,
+        "phase": "align_clamp"
+      }
+    },
+    "minimum_contact_m": -0.0012435934102937626
+  },
+  "replay": {
+    "pass_all": true,
+    "maximum_absolute_errors": {
+      "time": 0.0,
+      "qpos": 0.0,
+      "qvel": 0.0,
+      "act": 0.0
+    },
+    "first_position_error_over_tolerance": null,
+    "mode": "continuous integration from initial integration state; no intermediate resets",
+    "frames": 3011
+  },
+  "actions_finite": true,
+  "pre_action_alignment": true,
+  "local_continuation": {
+    "pass_all": true,
+    "initial_route_counts": {
+      "operator_moves_outside_table": 1,
+      "operator_lowers_outside_table_edge": 1
+    },
+    "resume_segments": [
+      {
+        "start_time_s": 62.25000000011521,
+        "turn_start_time_s": 66.20000000013407,
+        "return_vertical_span_m": 0.01423982252177547,
+        "return_radius_m": 0.15992173221783937,
+        "return_endpoint_distance_m": 0.15873675589906755,
+        "operator_wait_drift_m": 0.0018295926819547092,
+        "ordered_local_release_test_resume": true,
+        "pass_all": true
+      },
+      {
+        "start_time_s": 81.75000000020832,
+        "turn_start_time_s": 85.70000000022718,
+        "return_vertical_span_m": 0.013554178460773558,
+        "return_radius_m": 0.16088321369711545,
+        "return_endpoint_distance_m": 0.15975069349217733,
+        "operator_wait_drift_m": 0.0018609989465946358,
+        "ordered_local_release_test_resume": true,
+        "pass_all": true
+      },
+      {
+        "start_time_s": 101.25000000030143,
+        "turn_start_time_s": 105.20000000032029,
+        "return_vertical_span_m": 0.011665988452984721,
+        "return_radius_m": 0.1621521073179205,
+        "return_endpoint_distance_m": 0.16108371335411134,
+        "operator_wait_drift_m": 0.0018748393260508865,
+        "ordered_local_release_test_resume": true,
+        "pass_all": true
+      }
+    ],
+    "scope": "first approach once; local clearance while helper probes, then direct regrasp; no raised reset route"
+  },
+  "final_lamp_in_base_frame_m": [
+    0.038441485216720084,
+    8.18768565464692e-05,
+    0.03404320959917007
+  ],
+  "final_base_drift_m": 5.005434965302621e-07,
+  "final_lamp_tilt_deg": 4.420839557405488,
+  "final_base_tilt_deg": 0.0759817673091158,
+  "trajectory_hash": "4e564e52eafdaba7876bb53134f93da52a91e6b9db1b405b5fbfea3baeb93e33",
+  "initial_state_hash": "6b0d86ca08c8360a60c7a4e89f07f78648ff8aa55b612eabf1528682e5fc821b",
+  "coordination": {
+    "total_steps": 3011,
+    "both_arms_moving_steps": 99,
+    "both_idle_steps": 429,
+    "robot0_only_steps": 1715,
+    "robot1_only_steps": 768,
+    "parallel_motion_ratio": 0.03287944204583195
+  },
+  "scope": "declared rigid CAD/contact and screw-pitch model; public action includes force-test command; no learned-policy performance claim",
+  "task": 22,
+  "seed": 2201202,
+  "user_approved_group_video": true,
+  "individual_episode_user_reviewed": false,
+  "video_pending": true,
+  "failed_checks": []
+}
