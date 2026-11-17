@@ -1,0 +1,88 @@
+{
+  "task": "battery_orientation",
+  "scene_index": 8,
+  "seed": 1100014,
+  "version": "conditional-id-v1",
+  "population": "new reset scene constrained to recorded training support",
+  "human_review": "pending",
+  "control_mode": "osc_pose",
+  "action_dimension": 7,
+  "fps": 20,
+  "camera_names": [
+    "robot0_eye_in_hand",
+    "wrist_lower",
+    "ego"
+  ],
+  "camera_resolution": [
+    480,
+    360
+  ],
+  "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+  "initial_poses": {
+    "battery_root": {
+      "position": [
+        0.11567884449057933,
+        -0.045291466037639866,
+        0.8195000000000001
+      ],
+      "quaternion_wxyz": [
+        0.7385679666013686,
+        0.0,
+        0.0,
+        0.6741790257122507
+      ],
+      "yaw_rad": 1.4797051232956542
+    },
+    "compartment_root": {
+      "position": [
+        -0.12931241274408647,
+        -0.07152193001458096,
+        0.809
+      ],
+      "quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_rad": 0.0
+    },
+    "lid_main": {
+      "position": [
+        -0.12140770413656665,
+        0.16246654657691711,
+        0.8280000000000001
+      ],
+      "quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_rad": 0.0
+    }
+  },
+  "object_bodies": [
+    "battery_root",
+    "compartment_root",
+    "lid_main"
+  ],
+  "pose_hash_1um": "f194c5d102bf5af9f00c57af80a37a47d19131247cf3efdd38deecf988326874",
+  "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+  "state_sha256": "f4643a34931ad2be9f3ca3025a5834b5d2a6ebc74e127286a653d7c726a91532",
+  "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+  "nearest_training_layout_distance": 0.3849016039163675,
+  "initial_contacts": {},
+  "validation": {
+    "independent_same_seed_reset_passed": true,
+    "saved_xml_state_reconstruction_passed": true,
+    "five_neutral_action_steps_replayed": true,
+    "max_state_absolute_error": 0.0,
+    "full_robot_solution_tested": false
+  },
+  "full_policy_evaluation": "not_run",
+  "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+  "source_manifest": "../../../manifest.json",
+  "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+  "package_version": "conditional-id-v1-portable-1"
+}

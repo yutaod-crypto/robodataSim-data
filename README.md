@@ -5,6 +5,15 @@ Private robot-learning dataset collection. Organization:
 Each task directory is an independent, standard LeRobot v3 dataset root.
 Reserved folders contain no data until listed in `catalog.json`.
 
+## Test scene examples
+
+The separate [test scene example](test%20scene%20example/README.md) folder contains
+80 Category 1 single-arm initial states, their required assets and frozen simulator
+code, three-camera previews, installation instructions, and a policy evaluation
+interface. These are development scenes with human review pending, not additional
+training demonstrations or measured policy results. The package has its own
+integrity manifest and can be downloaded without the training-video collection.
+
 ## Single-arm datasets
 
 All five categories contain **20 tasks with 50 episodes each: 1,000 episodes,
@@ -65,10 +74,12 @@ commands. Read each task's controller and feature metadata before combining data
 
 See [category1 datasets and controller contracts](docs/CATEGORY_ONE.md).
 
-This repository contains training observations, actions and conversion provenance.
-It is not a self-contained MuJoCo scene/replay installation. Source recordings and
-matching simulator assets are maintained separately. These selected demonstrations
-do not establish a policy success rate or held-out generalization.
+The `data/` folders contain training observations, actions and conversion provenance;
+they are not self-contained MuJoCo scene/replay installations. The separate
+[test scene example](test%20scene%20example/README.md) package supplies the simulator
+and assets for its 80 Category 1 starts. Source recordings and simulator setups for
+other tasks remain separate. Selected training demonstrations do not establish a
+policy success rate or held-out generalization.
 
 See [data organization and benchmark references](docs/DATA_ORGANIZATION.md).
 For camera poses, sample views, rendering code and observation/action conventions,

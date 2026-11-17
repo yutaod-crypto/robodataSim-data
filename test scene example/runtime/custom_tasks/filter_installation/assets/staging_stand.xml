@@ -1,0 +1,13 @@
+<mujoco model="staging_stand">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="support" type="cylinder" pos="0 0 0.0135" size="0.048 0.0135" rgba="0.38 0.43 0.47 1" group="0" density="1800" friction=".7 .003 .0001" solref=".006 1" />
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.027" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.048 0 0" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

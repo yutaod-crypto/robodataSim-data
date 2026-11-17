@@ -1,0 +1,3602 @@
+[
+  {
+    "task": "battery_orientation",
+    "scene_index": 0,
+    "seed": 1100000,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.12049203067179298,
+          -0.03266350520815786,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.3912593846872375,
+          0.0,
+          0.0,
+          0.9202804430683966
+        ],
+        "yaw_rad": -2.3375933045759916
+      },
+      "compartment_root": {
+        "position": [
+          -0.12130558800514407,
+          -0.09480120493596139,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.12494214050504383,
+          0.1610783210166253,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "77ef251871ed8f3cc528f19d70bb6845ae30e483be6c98b51cb30f28a24d70c3",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "143c228474644cd8ea94dd65c97b1229194c6f3ab53c78a574b0e113dee2513c",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.45507470909023157,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_000",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.127775649688452,
+            -0.006006913265072505
+          ],
+          [
+            0.09412478858071807,
+            -0.04093354417485251
+          ],
+          [
+            0.09581700384633532,
+            -0.060616075325464515
+          ],
+          [
+            0.10301837104422809,
+            -0.0675543972033478
+          ],
+          [
+            0.11320841165513394,
+            -0.059320097151243215
+          ],
+          [
+            0.1468592727628679,
+            -0.024393466241463217
+          ]
+        ],
+        "position": [
+          0.12049203067179298,
+          -0.03266350520815786,
+          0.8195000000000001
+        ],
+        "yaw_rad": -2.3375933045759916
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.17755558800514407,
+            -0.12442620493596139
+          ],
+          [
+            -0.06505558800514408,
+            -0.12442620493596139
+          ],
+          [
+            -0.06505558800514408,
+            -0.0651762049359614
+          ],
+          [
+            -0.17755558800514407,
+            -0.0651762049359614
+          ]
+        ],
+        "position": [
+          -0.12130558800514407,
+          -0.09480120493596139,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.18769214050504385,
+            0.12495332101662532
+          ],
+          [
+            -0.06219214050504383,
+            0.12495332101662532
+          ],
+          [
+            -0.06219214050504383,
+            0.1972033210166253
+          ],
+          [
+            -0.18769214050504385,
+            0.1972033210166253
+          ]
+        ],
+        "position": [
+          -0.12494214050504383,
+          0.1610783210166253,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 1,
+    "seed": 1100002,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.12704392774084422,
+          0.014343799554024247,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.012880015187279506,
+          0.0,
+          0.0,
+          0.9999170491639672
+        ],
+        "yaw_rad": -3.1158319109195816
+      },
+      "compartment_root": {
+        "position": [
+          -0.10302293607063046,
+          -0.05231049020072248,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.10471941525454012,
+          0.16429302883270336,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "84fd4c5a2eec5f9ce000aaa1e85e7edb9e7d25ed02a807f6f2992deb752b6053",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "d4b5f7c1354c0972c4015b6bbb8c50d5b15fe87647ecfcec289a500e5ed0d3fc",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.3873799423634051,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_001",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.15162717393312,
+            0.0017228246847853998
+          ],
+          [
+            0.15094458975381966,
+            0.0282140322608505
+          ],
+          [
+            0.10246068154856844,
+            0.026964774423263095
+          ],
+          [
+            0.089848143479823,
+            0.011759857177041482
+          ],
+          [
+            0.09010572241540804,
+            0.0017631750728659716
+          ],
+          [
+            0.10314326572786878,
+            0.00047356684719799397
+          ]
+        ],
+        "position": [
+          0.12704392774084422,
+          0.014343799554024247,
+          0.8195000000000001
+        ],
+        "yaw_rad": -3.1158319109195816
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.15927293607063045,
+            -0.08193549020072248
+          ],
+          [
+            -0.046772936070630454,
+            -0.08193549020072248
+          ],
+          [
+            -0.046772936070630454,
+            -0.022685490200722483
+          ],
+          [
+            -0.15927293607063045,
+            -0.022685490200722483
+          ]
+        ],
+        "position": [
+          -0.10302293607063046,
+          -0.05231049020072248,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.16746941525454012,
+            0.12816802883270337
+          ],
+          [
+            -0.04196941525454012,
+            0.12816802883270337
+          ],
+          [
+            -0.04196941525454012,
+            0.20041802883270335
+          ],
+          [
+            -0.16746941525454012,
+            0.20041802883270335
+          ]
+        ],
+        "position": [
+          -0.10471941525454012,
+          0.16429302883270336,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 2,
+    "seed": 1100003,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.09134725987667869,
+          0.014097739785965041,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          0.7112201131763798,
+          0.0,
+          0.0,
+          0.7029693809927838
+        ],
+        "yaw_rad": 1.5591279632474615
+      },
+      "compartment_root": {
+        "position": [
+          -0.10885968030219789,
+          -0.09855842173863641,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.09865893166928502,
+          0.1556477718355805,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "2b3b17e0c78c56d5a9f4fd911d622e14b69bf1ad5e0bfde077e66186a6e09bbd",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "4495b59e6bee9a80d84bda2beca26faa88acca3c22f8ebaf024bcd080bcc9ac3",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.6356631198988274,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_002",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.07781521046963324,
+            -0.009996007096686507
+          ],
+          [
+            0.10431340649322177,
+            -0.010305211714177497
+          ],
+          [
+            0.10487930928372413,
+            0.03819148666861659
+          ],
+          [
+            0.0901570071771771,
+            0.051364164668308246
+          ],
+          [
+            0.08015768792299276,
+            0.0514808456560407
+          ],
+          [
+            0.07838111326013561,
+            0.03850069128610758
+          ]
+        ],
+        "position": [
+          0.09134725987667869,
+          0.014097739785965041,
+          0.8195000000000001
+        ],
+        "yaw_rad": 1.5591279632474615
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.1651096803021979,
+            -0.1281834217386364
+          ],
+          [
+            -0.05260968030219789,
+            -0.1281834217386364
+          ],
+          [
+            -0.05260968030219789,
+            -0.06893342173863641
+          ],
+          [
+            -0.1651096803021979,
+            -0.06893342173863641
+          ]
+        ],
+        "position": [
+          -0.10885968030219789,
+          -0.09855842173863641,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.16140893166928502,
+            0.11952277183558052
+          ],
+          [
+            -0.03590893166928502,
+            0.11952277183558052
+          ],
+          [
+            -0.03590893166928502,
+            0.1917727718355805
+          ],
+          [
+            -0.16140893166928502,
+            0.1917727718355805
+          ]
+        ],
+        "position": [
+          -0.09865893166928502,
+          0.1556477718355805,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 3,
+    "seed": 1100007,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.11933919715440477,
+          -0.026488443466532275,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.5364211855151595,
+          0.0,
+          0.0,
+          0.8439504201850432
+        ],
+        "yaw_rad": -2.009211022196261
+      },
+      "compartment_root": {
+        "position": [
+          -0.10668787590226021,
+          -0.0695291986492633,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.11375865689086057,
+          0.16731586059658132,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "90688ada39f8c09a3cfe1306ac85f5b1c05234a9966a5ed7bb1b3cd90cde0f2c",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "c7ab96e3e6c207410ed0699a1b4cffc5afc3a9378d5fca7da9dc7712aae23b1f",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.4586449087233484,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_003",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.1176365428231751,
+            0.0010928177125426389
+          ],
+          [
+            0.09704806858531553,
+            -0.04282033212389011
+          ],
+          [
+            0.10499771680644467,
+            -0.06090537340557643
+          ],
+          [
+            0.11405197450467822,
+            -0.06515041964018665
+          ],
+          [
+            0.12104185148563446,
+            -0.05406970464560719
+          ],
+          [
+            0.14163032572349402,
+            -0.010156554809174441
+          ]
+        ],
+        "position": [
+          0.11933919715440477,
+          -0.026488443466532275,
+          0.8195000000000001
+        ],
+        "yaw_rad": -2.009211022196261
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.16293787590226022,
+            -0.0991541986492633
+          ],
+          [
+            -0.05043787590226021,
+            -0.0991541986492633
+          ],
+          [
+            -0.05043787590226021,
+            -0.0399041986492633
+          ],
+          [
+            -0.16293787590226022,
+            -0.0399041986492633
+          ]
+        ],
+        "position": [
+          -0.10668787590226021,
+          -0.0695291986492633,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.17650865689086057,
+            0.13119086059658133
+          ],
+          [
+            -0.051008656890860565,
+            0.13119086059658133
+          ],
+          [
+            -0.051008656890860565,
+            0.2034408605965813
+          ],
+          [
+            -0.17650865689086057,
+            0.2034408605965813
+          ]
+        ],
+        "position": [
+          -0.11375865689086057,
+          0.16731586059658132,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 4,
+    "seed": 1100009,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.1258782953892495,
+          -0.024211389665916096,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          0.7773471394785672,
+          0.0,
+          0.0,
+          0.6290718756584888
+        ],
+        "yaw_rad": 1.360717340216745
+      },
+      "compartment_root": {
+        "position": [
+          -0.1062757517256361,
+          -0.0725716361148417,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.11812848962250827,
+          0.14554973716927777,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "9ed5fa6acddc16b70ede90e5a00df3c0d73cead13034b6b250e29672766f861b",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "485e268d798fd0d0e7230af25c18dba465f64f75f377a9e208ad2048d0c302c5",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.757581692650894,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_004",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.10786257807801433,
+            -0.0451651227405179
+          ],
+          [
+            0.1337799609007001,
+            -0.05069135722905998
+          ],
+          [
+            0.14389401270048466,
+            -0.003257656591314294
+          ],
+          [
+            0.13205703077080905,
+            0.012558521322345275
+          ],
+          [
+            0.12227688630941819,
+            0.014643892827455492
+          ],
+          [
+            0.11797662987779887,
+            0.002268577897227786
+          ]
+        ],
+        "position": [
+          0.1258782953892495,
+          -0.024211389665916096,
+          0.8195000000000001
+        ],
+        "yaw_rad": 1.360717340216745
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.1625257517256361,
+            -0.1021966361148417
+          ],
+          [
+            -0.05002575172563609,
+            -0.1021966361148417
+          ],
+          [
+            -0.05002575172563609,
+            -0.0429466361148417
+          ],
+          [
+            -0.1625257517256361,
+            -0.0429466361148417
+          ]
+        ],
+        "position": [
+          -0.1062757517256361,
+          -0.0725716361148417,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.18087848962250827,
+            0.10942473716927778
+          ],
+          [
+            -0.05537848962250827,
+            0.10942473716927778
+          ],
+          [
+            -0.05537848962250827,
+            0.18167473716927776
+          ],
+          [
+            -0.18087848962250827,
+            0.18167473716927776
+          ]
+        ],
+        "position": [
+          -0.11812848962250827,
+          0.14554973716927777,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 5,
+    "seed": 1100010,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.11033972448120075,
+          0.017115519421118094,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          0.9794248027643726,
+          0.0,
+          0.0,
+          0.20180945401534045
+        ],
+        "yaw_rad": 0.4064100726613971
+      },
+      "compartment_root": {
+        "position": [
+          -0.1129259863926895,
+          -0.09809815244421936,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.1274273441301216,
+          0.15204329303676642,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "83ace06954cb391ae8241a008a70daa977bce0b80ae6617b347ad1379d1d3650",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "8bb6015ba92a559632c2cb601619af2b18424f8d95a670fab6df6229a3a54799",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.5149535418131057,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_005",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.08282707128968783,
+            0.019699878986568307
+          ],
+          [
+            0.09330290207852074,
+            -0.004641587059743293
+          ],
+          [
+            0.13785237767271366,
+            0.014531159855667882
+          ],
+          [
+            0.14391317297905937,
+            0.033333616749770256
+          ],
+          [
+            0.13996002928516016,
+            0.04251907563517086
+          ],
+          [
+            0.12737654688388075,
+            0.038872625901979485
+          ]
+        ],
+        "position": [
+          0.11033972448120075,
+          0.017115519421118094,
+          0.8195000000000001
+        ],
+        "yaw_rad": 0.4064100726613971
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.1691759863926895,
+            -0.12772315244421936
+          ],
+          [
+            -0.0566759863926895,
+            -0.12772315244421936
+          ],
+          [
+            -0.0566759863926895,
+            -0.06847315244421937
+          ],
+          [
+            -0.1691759863926895,
+            -0.06847315244421937
+          ]
+        ],
+        "position": [
+          -0.1129259863926895,
+          -0.09809815244421936,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.1901773441301216,
+            0.11591829303676643
+          ],
+          [
+            -0.0646773441301216,
+            0.11591829303676643
+          ],
+          [
+            -0.0646773441301216,
+            0.1881682930367664
+          ],
+          [
+            -0.1901773441301216,
+            0.1881682930367664
+          ]
+        ],
+        "position": [
+          -0.1274273441301216,
+          0.15204329303676642,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 6,
+    "seed": 1100011,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.11926787258324961,
+          0.011892929486029089,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.8601739805805371,
+          0.0,
+          0.0,
+          0.5100007089526777
+        ],
+        "yaw_rad": -1.0703712289444793
+      },
+      "compartment_root": {
+        "position": [
+          -0.12488540423075907,
+          -0.0771895479255082,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.12827028050347167,
+          0.16700008328503319,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "9eb4d9874bf6ea23e4bcc24f1593af81c65663c48cb67d1f1bdebdddfdfa959d",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "e1747ae5faf84f1ab9dbd7f582b6390aaec4622f7c2d90fd8483b4fc068d9d89",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.3638655694667486,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_006",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.11925802516300905,
+            0.039526693309082844
+          ],
+          [
+            0.09600749014731685,
+            0.026812031635091244
+          ],
+          [
+            0.11927772000349017,
+            -0.01574083433702467
+          ],
+          [
+            0.13856610906463404,
+            -0.020009753688095364
+          ],
+          [
+            0.14733989586300847,
+            -0.015211768150740042
+          ],
+          [
+            0.14252825501918237,
+            -0.003026172663033065
+          ]
+        ],
+        "position": [
+          0.11926787258324961,
+          0.011892929486029089,
+          0.8195000000000001
+        ],
+        "yaw_rad": -1.0703712289444793
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.18113540423075908,
+            -0.1068145479255082
+          ],
+          [
+            -0.06863540423075906,
+            -0.1068145479255082
+          ],
+          [
+            -0.06863540423075906,
+            -0.0475645479255082
+          ],
+          [
+            -0.18113540423075908,
+            -0.0475645479255082
+          ]
+        ],
+        "position": [
+          -0.12488540423075907,
+          -0.0771895479255082,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.19102028050347167,
+            0.1308750832850332
+          ],
+          [
+            -0.06552028050347167,
+            0.1308750832850332
+          ],
+          [
+            -0.06552028050347167,
+            0.20312508328503318
+          ],
+          [
+            -0.19102028050347167,
+            0.20312508328503318
+          ]
+        ],
+        "position": [
+          -0.12827028050347167,
+          0.16700008328503319,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 7,
+    "seed": 1100012,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.09206980883436723,
+          0.03343399083574597,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.24717496629152408,
+          0.0,
+          0.0,
+          0.9689708643910734
+        ],
+        "yaw_rad": -2.642065319747916
+      },
+      "compartment_root": {
+        "position": [
+          -0.1046872957464151,
+          -0.09809669040416438,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.11658459368941548,
+          0.17611935409024562,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "6e2eb7b40a80cc9f7bbc8040a55cf42f9c640dffcff420f82971c0eed8b092db",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "50df2a7cb45c9bed8571491ed2dfce00299318ae7a2ef73c5429c8b33b4fa94a",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.474487718411367,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_007",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.11970357036194657,
+            0.03341902965676982
+          ],
+          [
+            0.10700978730254994,
+            0.05668097006682537
+          ],
+          [
+            0.0644360473067879,
+            0.033448952014722116
+          ],
+          [
+            0.06014981325689367,
+            0.014164403208241649
+          ],
+          [
+            0.06493992007176032,
+            0.00538631248746597
+          ],
+          [
+            0.07712983036618452,
+            0.01018701160466657
+          ]
+        ],
+        "position": [
+          0.09206980883436723,
+          0.03343399083574597,
+          0.8195000000000001
+        ],
+        "yaw_rad": -2.642065319747916
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.1609372957464151,
+            -0.12772169040416437
+          ],
+          [
+            -0.048437295746415095,
+            -0.12772169040416437
+          ],
+          [
+            -0.048437295746415095,
+            -0.06847169040416438
+          ],
+          [
+            -0.1609372957464151,
+            -0.06847169040416438
+          ]
+        ],
+        "position": [
+          -0.1046872957464151,
+          -0.09809669040416438,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.17933459368941548,
+            0.13999435409024563
+          ],
+          [
+            -0.05383459368941548,
+            0.13999435409024563
+          ],
+          [
+            -0.05383459368941548,
+            0.2122443540902456
+          ],
+          [
+            -0.17933459368941548,
+            0.2122443540902456
+          ]
+        ],
+        "position": [
+          -0.11658459368941548,
+          0.17611935409024562,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 8,
+    "seed": 1100014,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.11567884449057933,
+          -0.045291466037639866,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          0.7385679666013686,
+          0.0,
+          0.0,
+          0.6741790257122507
+        ],
+        "yaw_rad": 1.4797051232956542
+      },
+      "compartment_root": {
+        "position": [
+          -0.12931241274408647,
+          -0.07152193001458096,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.12140770413656665,
+          0.16246654657691711,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "f194c5d102bf5af9f00c57af80a37a47d19131247cf3efdd38deecf988326874",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "f4643a34931ad2be9f3ca3025a5834b5d2a6ebc74e127286a653d7c726a91532",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.3849016039163675,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_008",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.10027787003617174,
+            -0.0682356371025244
+          ],
+          [
+            0.12666800273988793,
+            -0.07064621709087746
+          ],
+          [
+            0.13107981894498694,
+            -0.022347294972755335
+          ],
+          [
+            0.11744903841218736,
+            -0.008048083558602039
+          ],
+          [
+            0.10749049776927558,
+            -0.007138430732808433
+          ],
+          [
+            0.10468968624127072,
+            -0.01993671498440228
+          ]
+        ],
+        "position": [
+          0.11567884449057933,
+          -0.045291466037639866,
+          0.8195000000000001
+        ],
+        "yaw_rad": 1.4797051232956542
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.18556241274408647,
+            -0.10114693001458096
+          ],
+          [
+            -0.07306241274408648,
+            -0.10114693001458096
+          ],
+          [
+            -0.07306241274408648,
+            -0.04189693001458096
+          ],
+          [
+            -0.18556241274408647,
+            -0.04189693001458096
+          ]
+        ],
+        "position": [
+          -0.12931241274408647,
+          -0.07152193001458096,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.18415770413656665,
+            0.12634154657691712
+          ],
+          [
+            -0.05865770413656665,
+            0.12634154657691712
+          ],
+          [
+            -0.05865770413656665,
+            0.1985915465769171
+          ],
+          [
+            -0.18415770413656665,
+            0.1985915465769171
+          ]
+        ],
+        "position": [
+          -0.12140770413656665,
+          0.16246654657691711,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 9,
+    "seed": 1100015,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.0882575408114665,
+          0.03520632562570723,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.9977576291103127,
+          0.0,
+          0.0,
+          0.06693066227199253
+        ],
+        "yaw_rad": -0.13396146995414188
+      },
+      "compartment_root": {
+        "position": [
+          -0.12958891219744528,
+          -0.06887670266404924,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.0934793199817498,
+          0.15923681618309105,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "a469ab8180051b6ff8846af5ff658b5cfa4bf19a91be7ae3fd47f6b9ad4b17a3",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "83e71b719c7514fea619f5bb1696f41e5a30088232394c26d05b783f78e85ae8",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.630013593956984,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_009",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.0659944922596837,
+            0.05157647129338418
+          ],
+          [
+            0.06245512157780954,
+            0.02531389611164906
+          ],
+          [
+            0.1105205893632493,
+            0.018836179958030285
+          ],
+          [
+            0.1253908390332657,
+            0.03184161342836785
+          ],
+          [
+            0.12672645061133142,
+            0.0417520191573245
+          ],
+          [
+            0.11405996004512346,
+            0.045098755139765405
+          ]
+        ],
+        "position": [
+          0.0882575408114665,
+          0.03520632562570723,
+          0.8195000000000001
+        ],
+        "yaw_rad": -0.13396146995414188
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.18583891219744528,
+            -0.09850170266404924
+          ],
+          [
+            -0.07333891219744529,
+            -0.09850170266404924
+          ],
+          [
+            -0.07333891219744529,
+            -0.039251702664049246
+          ],
+          [
+            -0.18583891219744528,
+            -0.039251702664049246
+          ]
+        ],
+        "position": [
+          -0.12958891219744528,
+          -0.06887670266404924,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.1562293199817498,
+            0.12311181618309106
+          ],
+          [
+            -0.030729319981749798,
+            0.12311181618309106
+          ],
+          [
+            -0.030729319981749798,
+            0.19536181618309104
+          ],
+          [
+            -0.1562293199817498,
+            0.19536181618309104
+          ]
+        ],
+        "position": [
+          -0.0934793199817498,
+          0.15923681618309105,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 10,
+    "seed": 1100017,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.14346583739674865,
+          -0.022438311125106337,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.9643376999146026,
+          0.0,
+          0.0,
+          0.2646748959070614
+        ],
+        "yaw_rad": -0.5357335598091153
+      },
+      "compartment_root": {
+        "position": [
+          -0.10715005721890393,
+          -0.09720300245532792,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.12059767034946364,
+          0.14880702630978526,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "075f2f8d57825f7954bb98c259a5316da3a5cb4d125cfd91c888f0d7ad6774d6",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "8431a2aed8f79a162d16747afd8e8f397f1a3e5245684e07a6343206ff9fdc8f",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.7456294648133592,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_010",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.12937715170125424,
+            0.0013342347077145884
+          ],
+          [
+            0.11584964474301418,
+            -0.021452966864544475
+          ],
+          [
+            0.15755452309224305,
+            -0.04621085695792726
+          ],
+          [
+            0.17632642069387283,
+            -0.04005606326244679
+          ],
+          [
+            0.18143114030075588,
+            -0.031457119272915064
+          ],
+          [
+            0.1710820300504831,
+            -0.0234236553856682
+          ]
+        ],
+        "position": [
+          0.14346583739674865,
+          -0.022438311125106337,
+          0.8195000000000001
+        ],
+        "yaw_rad": -0.5357335598091153
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.16340005721890394,
+            -0.12682800245532794
+          ],
+          [
+            -0.05090005721890393,
+            -0.12682800245532794
+          ],
+          [
+            -0.05090005721890393,
+            -0.06757800245532793
+          ],
+          [
+            -0.16340005721890394,
+            -0.06757800245532793
+          ]
+        ],
+        "position": [
+          -0.10715005721890393,
+          -0.09720300245532792,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.18334767034946364,
+            0.11268202630978527
+          ],
+          [
+            -0.05784767034946364,
+            0.11268202630978527
+          ],
+          [
+            -0.05784767034946364,
+            0.18493202630978525
+          ],
+          [
+            -0.18334767034946364,
+            0.18493202630978525
+          ]
+        ],
+        "position": [
+          -0.12059767034946364,
+          0.14880702630978526,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 11,
+    "seed": 1100018,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.1478996074402934,
+          -0.047571491192342635,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          0.9909259720920537,
+          0.0,
+          0.0,
+          0.1344087714154788
+        ],
+        "yaw_rad": 0.26963359150202487
+      },
+      "compartment_root": {
+        "position": [
+          -0.10459443639171626,
+          -0.07489881031480769,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.09038224759920405,
+          0.15959713439959752,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "26a3bba0c70f0c9c6e06d8ad07174a29f6a746894e15419904e37d502a022867",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "6eac76b5f657cc3c7fff41ff9657593aff2354787e279e5ff3888ee0ec9f5aac",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.6803264137193274,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_011",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.12099628247969077,
+            -0.04125990612484845
+          ],
+          [
+            0.12805530703073761,
+            -0.06680242307967726
+          ],
+          [
+            0.17480293240089603,
+            -0.05388307625983682
+          ],
+          [
+            0.18337084674866785,
+            -0.03608261366109389
+          ],
+          [
+            0.1807070638992162,
+            -0.02644392801776226
+          ],
+          [
+            0.1677439078498492,
+            -0.028340559305008
+          ]
+        ],
+        "position": [
+          0.1478996074402934,
+          -0.047571491192342635,
+          0.8195000000000001
+        ],
+        "yaw_rad": 0.26963359150202487
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.16084443639171625,
+            -0.10452381031480769
+          ],
+          [
+            -0.048344436391716254,
+            -0.10452381031480769
+          ],
+          [
+            -0.048344436391716254,
+            -0.04527381031480769
+          ],
+          [
+            -0.16084443639171625,
+            -0.04527381031480769
+          ]
+        ],
+        "position": [
+          -0.10459443639171626,
+          -0.07489881031480769,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.15313224759920405,
+            0.12347213439959753
+          ],
+          [
+            -0.027632247599204046,
+            0.12347213439959753
+          ],
+          [
+            -0.027632247599204046,
+            0.1957221343995975
+          ],
+          [
+            -0.15313224759920405,
+            0.1957221343995975
+          ]
+        ],
+        "position": [
+          -0.09038224759920405,
+          0.15959713439959752,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 12,
+    "seed": 1100021,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.12405596823485736,
+          -0.027233330752242647,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.29328187737949296,
+          0.0,
+          0.0,
+          0.956026014500003
+        ],
+        "yaw_rad": -2.5462769105099583
+      },
+      "compartment_root": {
+        "position": [
+          -0.11383096260295031,
+          -0.08201572041629827,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.1083686952166743,
+          0.15784999876637829,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "94a7a9e99efb15ae58b7819e2c2d3c98f8a2a78b0f84d053870ca5555cc8e575",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "9b5b72dd1d4342b2bef069c854075791bfd6b943c296c9d848396b2e40419668",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.5980377605511744,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_012",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.1515644819097334,
+            -0.024605275311587318
+          ],
+          [
+            0.13670407137885504,
+            -0.002664031070347038
+          ],
+          [
+            0.09654745455998132,
+            -0.029861386192897976
+          ],
+          [
+            0.09412528216415837,
+            -0.04946747468308166
+          ],
+          [
+            0.09973298425128228,
+            -0.05774718949109686
+          ],
+          [
+            0.11140786509085968,
+            -0.051802630434138255
+          ]
+        ],
+        "position": [
+          0.12405596823485736,
+          -0.027233330752242647,
+          0.8195000000000001
+        ],
+        "yaw_rad": -2.5462769105099583
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.1700809626029503,
+            -0.11164072041629827
+          ],
+          [
+            -0.05758096260295031,
+            -0.11164072041629827
+          ],
+          [
+            -0.05758096260295031,
+            -0.052390720416298275
+          ],
+          [
+            -0.1700809626029503,
+            -0.052390720416298275
+          ]
+        ],
+        "position": [
+          -0.11383096260295031,
+          -0.08201572041629827,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.1711186952166743,
+            0.1217249987663783
+          ],
+          [
+            -0.045618695216674304,
+            0.1217249987663783
+          ],
+          [
+            -0.045618695216674304,
+            0.19397499876637828
+          ],
+          [
+            -0.1711186952166743,
+            0.19397499876637828
+          ]
+        ],
+        "position": [
+          -0.1083686952166743,
+          0.15784999876637829,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 13,
+    "seed": 1100022,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.1415815230987567,
+          0.030028317499219345,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.7828410210189802,
+          0.0,
+          0.0,
+          0.6222217738153821
+        ],
+        "yaw_rad": -1.3431552076470583
+      },
+      "compartment_root": {
+        "position": [
+          -0.10411009399232513,
+          -0.08831724491160578,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.0948924137672462,
+          0.15692902109360743,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "5159daf9593ea31ad60cab3abb114a1bd1b6a8c2b79dbe320a4906bd82450bdc",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "fb855a5d58c78a15fb0a8fba9a0fd7ec0128cd174456204227f6a0479b34c991",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.6727484813530331,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_013",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.14901694929645748,
+            0.056642964542878316
+          ],
+          [
+            0.12320061067462212,
+            0.05066244114080622
+          ],
+          [
+            0.13414609690105594,
+            0.0034136704555603747
+          ],
+          [
+            0.15157118524923474,
+            -0.005893956581346694
+          ],
+          [
+            0.16131319982351225,
+            -0.003637155297545905
+          ],
+          [
+            0.1599624355228913,
+            0.009394193857632467
+          ]
+        ],
+        "position": [
+          0.1415815230987567,
+          0.030028317499219345,
+          0.8195000000000001
+        ],
+        "yaw_rad": -1.3431552076470583
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.16036009399232512,
+            -0.11794224491160578
+          ],
+          [
+            -0.047860093992325124,
+            -0.11794224491160578
+          ],
+          [
+            -0.047860093992325124,
+            -0.05869224491160578
+          ],
+          [
+            -0.16036009399232512,
+            -0.05869224491160578
+          ]
+        ],
+        "position": [
+          -0.10411009399232513,
+          -0.08831724491160578,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.1576424137672462,
+            0.12080402109360744
+          ],
+          [
+            -0.032142413767246206,
+            0.12080402109360744
+          ],
+          [
+            -0.032142413767246206,
+            0.19305402109360742
+          ],
+          [
+            -0.1576424137672462,
+            0.19305402109360742
+          ]
+        ],
+        "position": [
+          -0.0948924137672462,
+          0.15692902109360743,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 14,
+    "seed": 1100023,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.10624390495654011,
+          0.0068591264440277175,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.4476865425748508,
+          0.0,
+          0.0,
+          0.8941905611207134
+        ],
+        "yaw_rad": -2.2132397538933426
+      },
+      "compartment_root": {
+        "position": [
+          -0.10008730252162985,
+          -0.08696154536288658,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.1057031049071534,
+          0.14500501484947337,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "cc5f5697b84fad8eda448dbe1c4b5831bb3ab95b699d97f0a66a770a43745bb3",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "beeb7c74ea507201ea24a294351d12d10136ea64dbd90d10e571c0293a5e3227",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.4755562780422685,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_014",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.11016497515816612,
+            0.034213288987851295
+          ],
+          [
+            0.08110602947722062,
+            -0.004617467841134915
+          ],
+          [
+            0.08522646687884697,
+            -0.023938120537648003
+          ],
+          [
+            0.09323280849307093,
+            -0.02992965572959553
+          ],
+          [
+            0.1023228347549141,
+            -0.020495036099795857
+          ],
+          [
+            0.1313817804358596,
+            0.01833572072919035
+          ]
+        ],
+        "position": [
+          0.10624390495654011,
+          0.0068591264440277175,
+          0.8195000000000001
+        ],
+        "yaw_rad": -2.2132397538933426
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.15633730252162986,
+            -0.11658654536288658
+          ],
+          [
+            -0.04383730252162985,
+            -0.11658654536288658
+          ],
+          [
+            -0.04383730252162985,
+            -0.057336545362886585
+          ],
+          [
+            -0.15633730252162986,
+            -0.057336545362886585
+          ]
+        ],
+        "position": [
+          -0.10008730252162985,
+          -0.08696154536288658,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.1684531049071534,
+            0.10888001484947338
+          ],
+          [
+            -0.0429531049071534,
+            0.10888001484947338
+          ],
+          [
+            -0.0429531049071534,
+            0.18113001484947336
+          ],
+          [
+            -0.1684531049071534,
+            0.18113001484947336
+          ]
+        ],
+        "position": [
+          -0.1057031049071534,
+          0.14500501484947337,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 15,
+    "seed": 1100024,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.0872315804413915,
+          -0.022966222856419662,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.31628576175772055,
+          0.0,
+          0.0,
+          0.9486639641671536
+        ],
+        "yaw_rad": -2.497969277793479
+      },
+      "compartment_root": {
+        "position": [
+          -0.09036988945764299,
+          -0.07854261528059672,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.11826617698946748,
+          0.1686996279601792,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "4f0de409a9c40132026474b47aabd66f9114a5f9b6ad0168d203612eb3053442",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "9b74f94223bb7e067e3fa2bd0a61d27e126b55e33a4c102c54a038b32698e17b",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.45292862217001395,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_015",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.11458109728230015,
+            -0.019012878883419834
+          ],
+          [
+            0.09867850534068867,
+            0.0021851769127751025
+          ],
+          [
+            0.05988206360048284,
+            -0.02691956682941949
+          ],
+          [
+            0.05840947227146158,
+            -0.046619747025998685
+          ],
+          [
+            0.06441045036263572,
+            -0.054619013364185454
+          ],
+          [
+            0.07578465554209432,
+            -0.04811762262561443
+          ]
+        ],
+        "position": [
+          0.0872315804413915,
+          -0.022966222856419662,
+          0.8195000000000001
+        ],
+        "yaw_rad": -2.497969277793479
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.14661988945764298,
+            -0.10816761528059672
+          ],
+          [
+            -0.034119889457642986,
+            -0.10816761528059672
+          ],
+          [
+            -0.034119889457642986,
+            -0.048917615280596724
+          ],
+          [
+            -0.14661988945764298,
+            -0.048917615280596724
+          ]
+        ],
+        "position": [
+          -0.09036988945764299,
+          -0.07854261528059672,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.18101617698946748,
+            0.13257462796017921
+          ],
+          [
+            -0.05551617698946748,
+            0.13257462796017921
+          ],
+          [
+            -0.05551617698946748,
+            0.2048246279601792
+          ],
+          [
+            -0.18101617698946748,
+            0.2048246279601792
+          ]
+        ],
+        "position": [
+          -0.11826617698946748,
+          0.1686996279601792,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 16,
+    "seed": 1100025,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.09971500699447498,
+          0.024099252761238116,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.9618253352639303,
+          0.0,
+          0.0,
+          0.273664072257262
+        ],
+        "yaw_rad": -0.5544009538481157
+      },
+      "compartment_root": {
+        "position": [
+          -0.10694754004763828,
+          -0.060021403907894316,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.10566755717186865,
+          0.14318482992033726,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "dc5239bdf8adfcd5e43998251f678ac2b14f444fdd3366d76facd87134ceedef",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "362ac1cf07c501f900b78a7f9b42cc7c616d457d312c451a3168de92562780b8",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.5972288718172837,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_016",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.08607252168831588,
+            0.048130640458814655
+          ],
+          [
+            0.0721220186717436,
+            0.02559991775436933
+          ],
+          [
+            0.11335749230063409,
+            6.786506366157977e-05
+          ],
+          [
+            0.13224100654702284,
+            0.005871184347177976
+          ],
+          [
+            0.13750534730799352,
+            0.014373343858289417
+          ],
+          [
+            0.12730799531720638,
+            0.0225985877681069
+          ]
+        ],
+        "position": [
+          0.09971500699447498,
+          0.024099252761238116,
+          0.8195000000000001
+        ],
+        "yaw_rad": -0.5544009538481157
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.16319754004763828,
+            -0.08964640390789431
+          ],
+          [
+            -0.050697540047638275,
+            -0.08964640390789431
+          ],
+          [
+            -0.050697540047638275,
+            -0.030396403907894318
+          ],
+          [
+            -0.16319754004763828,
+            -0.030396403907894318
+          ]
+        ],
+        "position": [
+          -0.10694754004763828,
+          -0.060021403907894316,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.16841755717186865,
+            0.10705982992033727
+          ],
+          [
+            -0.04291755717186865,
+            0.10705982992033727
+          ],
+          [
+            -0.04291755717186865,
+            0.17930982992033725
+          ],
+          [
+            -0.16841755717186865,
+            0.17930982992033725
+          ]
+        ],
+        "position": [
+          -0.10566755717186865,
+          0.14318482992033726,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 17,
+    "seed": 1100026,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.12318641969715959,
+          -0.02766824696890552,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          0.8767856743791304,
+          0.0,
+          0.0,
+          0.4808813587606964
+        ],
+        "yaw_rad": 1.0033193027375475
+      },
+      "compartment_root": {
+        "position": [
+          -0.09195762438973376,
+          -0.08683522303437348,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.09202716150354184,
+          0.18743970095724952,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "3fedb671552962ad8316ca1e618f133cb89234d17ac307dd6d10b16227f06d6e",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "cef9d14f3e58b0ad3b13bf88127baaa5420915d081587f1067e8fb21bbea900c",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.5803147166710948,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_017",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.0989787014449412,
+            -0.04099533881301062
+          ],
+          [
+            0.12132508542612074,
+            -0.05523925410922334
+          ],
+          [
+            0.14739413794937797,
+            -0.014341155124800416
+          ],
+          [
+            0.14183822991657494,
+            0.004616627206765549
+          ],
+          [
+            0.13340563218782794,
+            0.009991689582694878
+          ],
+          [
+            0.12504775396819845,
+            -9.723982858769742e-05
+          ]
+        ],
+        "position": [
+          0.12318641969715959,
+          -0.02766824696890552,
+          0.8195000000000001
+        ],
+        "yaw_rad": 1.0033193027375475
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.14820762438973376,
+            -0.11646022303437348
+          ],
+          [
+            -0.03570762438973376,
+            -0.11646022303437348
+          ],
+          [
+            -0.03570762438973376,
+            -0.05721022303437348
+          ],
+          [
+            -0.14820762438973376,
+            -0.05721022303437348
+          ]
+        ],
+        "position": [
+          -0.09195762438973376,
+          -0.08683522303437348,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.15477716150354184,
+            0.15131470095724953
+          ],
+          [
+            -0.029277161503541843,
+            0.15131470095724953
+          ],
+          [
+            -0.029277161503541843,
+            0.2235647009572495
+          ],
+          [
+            -0.15477716150354184,
+            0.2235647009572495
+          ]
+        ],
+        "position": [
+          -0.09202716150354184,
+          0.18743970095724952,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 18,
+    "seed": 1100028,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.11930536676020403,
+          -0.03627587735360613,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          0.780968871888638,
+          0.0,
+          0.0,
+          0.6245699489576713
+        ],
+        "yaw_rad": 1.3491614962326814
+      },
+      "compartment_root": {
+        "position": [
+          -0.11789757566019757,
+          -0.06941106197394961,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.1070687039556507,
+          0.18658296694291593,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "7e0ac29a9c2dbad25ef2fa4761d7c17bf9d116fdbea531c285849c7c48ada55e",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "e2fc22b2e1efe562e93a55b0c6dfe319e8c5d05c19bd26d4a5f895265c20158b",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.5080828965421855,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_018",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.10104871964153701,
+            -0.057020029203813626
+          ],
+          [
+            0.1269005131295469,
+            -0.06284538528334126
+          ],
+          [
+            0.13756201387887104,
+            -0.015531725503398632
+          ],
+          [
+            0.12590858749772812,
+            0.00042017966743540785
+          ],
+          [
+            0.11615319372866778,
+            0.002618427244615646
+          ],
+          [
+            0.11171022039086116,
+            -0.009706369423871
+          ]
+        ],
+        "position": [
+          0.11930536676020403,
+          -0.03627587735360613,
+          0.8195000000000001
+        ],
+        "yaw_rad": 1.3491614962326814
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.17414757566019756,
+            -0.09903606197394961
+          ],
+          [
+            -0.061647575660197566,
+            -0.09903606197394961
+          ],
+          [
+            -0.061647575660197566,
+            -0.03978606197394961
+          ],
+          [
+            -0.17414757566019756,
+            -0.03978606197394961
+          ]
+        ],
+        "position": [
+          -0.11789757566019757,
+          -0.06941106197394961,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.16981870395565068,
+            0.15045796694291594
+          ],
+          [
+            -0.0443187039556507,
+            0.15045796694291594
+          ],
+          [
+            -0.0443187039556507,
+            0.22270796694291592
+          ],
+          [
+            -0.16981870395565068,
+            0.22270796694291592
+          ]
+        ],
+        "position": [
+          -0.1070687039556507,
+          0.18658296694291593,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "battery_orientation",
+    "scene_index": 19,
+    "seed": 1100030,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+    "initial_poses": {
+      "battery_root": {
+        "position": [
+          0.08268595273300025,
+          -0.03606203565552584,
+          0.8195000000000001
+        ],
+        "quaternion_wxyz": [
+          -0.969116727682223,
+          0.0,
+          0.0,
+          0.24660244955494648
+        ],
+        "yaw_rad": -0.49834572219075063
+      },
+      "compartment_root": {
+        "position": [
+          -0.11452403581993728,
+          -0.053109165213466765,
+          0.809
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      },
+      "lid_main": {
+        "position": [
+          -0.1091104783699838,
+          0.1478955006501618,
+          0.8280000000000001
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_rad": 0.0
+      }
+    },
+    "object_bodies": [
+      "battery_root",
+      "compartment_root",
+      "lid_main"
+    ],
+    "pose_hash_1um": "e14031feca41ac1dccc54f5b7d9c8626d3ab835f4d6137bf9f392542821cf193",
+    "xml_sha256": "e046a5f95120ebc925acb550eb3ba8a9513080fd567f907da58a5ad33d7a4e26",
+    "state_sha256": "c1ef805cd6c106a5e764ede795e3f11d7dfb87365003e9ee077b8293e9463d5b",
+    "training_source_sha256": "240f719ee2d7cd963d1b8c91592fc0d02173de3444d98d2a6846ed46c8b818a3",
+    "nearest_training_layout_distance": 0.6928957745968756,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_019",
+    "objects": [
+      {
+        "name": "battery_root",
+        "polygon_xy": [
+          [
+            0.06771851579933992,
+            -0.012832725901749244
+          ],
+          [
+            0.05505222817493108,
+            -0.03610964919104474
+          ],
+          [
+            0.09765338966666058,
+            -0.059291345409302434
+          ],
+          [
+            0.1161821078241671,
+            -0.05243917579379468
+          ],
+          [
+            0.12096183900318931,
+            -0.04365543115632468
+          ],
+          [
+            0.11031967729106942,
+            -0.03601442212000694
+          ]
+        ],
+        "position": [
+          0.08268595273300025,
+          -0.03606203565552584,
+          0.8195000000000001
+        ],
+        "yaw_rad": -0.49834572219075063
+      },
+      {
+        "name": "compartment_root",
+        "polygon_xy": [
+          [
+            -0.17077403581993728,
+            -0.08273416521346677
+          ],
+          [
+            -0.05827403581993728,
+            -0.08273416521346677
+          ],
+          [
+            -0.05827403581993728,
+            -0.023484165213466766
+          ],
+          [
+            -0.17077403581993728,
+            -0.023484165213466766
+          ]
+        ],
+        "position": [
+          -0.11452403581993728,
+          -0.053109165213466765,
+          0.809
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "name": "lid_main",
+        "polygon_xy": [
+          [
+            -0.1718604783699838,
+            0.11177050065016181
+          ],
+          [
+            -0.046360478369983804,
+            0.11177050065016181
+          ],
+          [
+            -0.046360478369983804,
+            0.1840205006501618
+          ],
+          [
+            -0.1718604783699838,
+            0.1840205006501618
+          ]
+        ],
+        "position": [
+          -0.1091104783699838,
+          0.1478955006501618,
+          0.8280000000000001
+        ],
+        "yaw_rad": 0.0
+      }
+    ],
+    "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
+    "package_version": "conditional-id-v1-portable-1"
+  }
+]

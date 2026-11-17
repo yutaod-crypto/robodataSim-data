@@ -1,0 +1,118 @@
+{
+  "task": "delivery_box",
+  "scene_index": 15,
+  "seed": 1120021,
+  "version": "conditional-id-v1",
+  "population": "new reset scene constrained to recorded training support",
+  "human_review": "pending",
+  "control_mode": "osc_pose",
+  "action_dimension": 7,
+  "fps": 20,
+  "camera_names": [
+    "robot0_eye_in_hand",
+    "wrist_lower",
+    "ego"
+  ],
+  "camera_resolution": [
+    480,
+    360
+  ],
+  "instruction": "Pack the cup, jar, water bottle and spoon fully inside the delivery box, then close its lid.",
+  "initial_poses": {
+    "packing_box_main": {
+      "position": [
+        -0.2,
+        0.04,
+        0.8
+      ],
+      "quaternion_wxyz": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865475
+      ],
+      "yaw_rad": 1.5707963267948966
+    },
+    "cup_main": {
+      "position": [
+        -0.2877984612373887,
+        -0.3594616911571771,
+        0.8595000026089441
+      ],
+      "quaternion_wxyz": [
+        0.19769225829518444,
+        0.0,
+        0.0,
+        0.9802641332876308
+      ],
+      "yaw_rad": 2.743586342539153
+    },
+    "jar_main": {
+      "position": [
+        -0.06045805218226702,
+        -0.22091782718162536,
+        0.8340000024512411
+      ],
+      "quaternion_wxyz": [
+        0.9936438185120268,
+        0.0,
+        0.0,
+        0.11256980915342395
+      ],
+      "yaw_rad": 0.22561784382801117
+    },
+    "bottle_main": {
+      "position": [
+        -0.03170679189636744,
+        -0.373075862513898,
+        0.8945000030151383
+      ],
+      "quaternion_wxyz": [
+        -0.13366494823684014,
+        0.0,
+        0.0,
+        0.9910265796702139
+      ],
+      "yaw_rad": -2.8734602547233945
+    },
+    "spoon_main": {
+      "position": [
+        -0.2858675787133002,
+        -0.22922602792766142,
+        0.808
+      ],
+      "quaternion_wxyz": [
+        0.9988552446410668,
+        0.0,
+        0.0,
+        0.04783513617660766
+      ],
+      "yaw_rad": 0.09570679543007998
+    }
+  },
+  "object_bodies": [
+    "packing_box_main",
+    "cup_main",
+    "jar_main",
+    "bottle_main",
+    "spoon_main"
+  ],
+  "pose_hash_1um": "5323517d3f5d713fca367c01ca8f6bc2c7ae607846edb8e62d62097498fade60",
+  "xml_sha256": "4096fa562a525200135526dab5d2eb5e6061212086c73e78ceda5987941f31a8",
+  "state_sha256": "5563ee17df1d7ff9c4a0516d1978cb2a639122252ba514ab334a7199155be05b",
+  "training_source_sha256": "ed85045cd17740eae99ff44f00375113280a007cc59f5a59e2440f986827b614",
+  "nearest_training_layout_distance": 1.2351842791362815,
+  "initial_contacts": {},
+  "validation": {
+    "independent_same_seed_reset_passed": true,
+    "saved_xml_state_reconstruction_passed": true,
+    "five_neutral_action_steps_replayed": true,
+    "max_state_absolute_error": 0.0,
+    "full_robot_solution_tested": false
+  },
+  "full_policy_evaluation": "not_run",
+  "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+  "source_manifest": "../../../manifest.json",
+  "original_xml_sha256": "4152796af6a07a4b34d75d37b881f405fe40c959afe1624e395ab80d6b940625",
+  "package_version": "conditional-id-v1-portable-1"
+}

@@ -1,0 +1,4602 @@
+[
+  {
+    "task": "dishwasher",
+    "scene_index": 0,
+    "seed": 1110001,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.12625879740815665,
+          -0.3985940995405345,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.6065097823858724,
+          0.0,
+          0.0,
+          0.7950760239563521
+        ],
+        "yaw_rad": 1.8382658316678886
+      },
+      "large1_root": {
+        "position": [
+          -0.12143772444262771,
+          0.44574270315071,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.89880689238311,
+          0.0,
+          0.0,
+          0.4383448074343036
+        ],
+        "yaw_rad": -0.9075126010214352
+      },
+      "small_root": {
+        "position": [
+          -0.4044287168332069,
+          0.42417090671003344,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.22948697846042768,
+          0.0,
+          0.0,
+          0.9733117315213575
+        ],
+        "yaw_rad": 2.6784915306706414
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "a8f87302c8dcfc930f1032d1c0f6b16fcecf5b677a4faca4f6981744b1c9da09",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "05aefbbb426dc5bd224f81bd0a056b6d0b26743dd26fca0d8db783b3d51e11a0",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.0959444478508311,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_000",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.07024671702419666,
+            -0.30029533631809713
+          ],
+          [
+            -0.224557560630594,
+            -0.3425820191565745
+          ],
+          [
+            -0.18227087779211665,
+            -0.49689286276297184
+          ],
+          [
+            -0.027960034185719282,
+            -0.4546061799244945
+          ]
+        ],
+        "position": [
+          -0.12625879740815665,
+          -0.3985940995405345,
+          1.0515
+        ],
+        "yaw_rad": 1.8382658316678886
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.23373231067585692,
+            0.4595240638494165
+          ],
+          [
+            -0.13521908514133424,
+            0.3334481169174808
+          ],
+          [
+            -0.009143138209398494,
+            0.4319613424520035
+          ],
+          [
+            -0.10765636374392118,
+            0.5580372893839393
+          ]
+        ],
+        "position": [
+          -0.12143772444262771,
+          0.44574270315071,
+          1.0515
+        ],
+        "yaw_rad": -0.9075126010214352
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.4621087530104332,
+            0.404909197891918
+          ],
+          [
+            -0.38516700801509146,
+            0.36649087053280716
+          ],
+          [
+            -0.34674868065598063,
+            0.4434326155281489
+          ],
+          [
+            -0.42369042565132237,
+            0.4818509428872597
+          ]
+        ],
+        "position": [
+          -0.4044287168332069,
+          0.42417090671003344,
+          0.884
+        ],
+        "yaw_rad": 2.6784915306706414
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 1,
+    "seed": 1110006,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.15914804509800465,
+          0.4058163726158973,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.9423212546312546,
+          0.0,
+          0.0,
+          0.33470980426360125
+        ],
+        "yaw_rad": 0.682594509723961
+      },
+      "large1_root": {
+        "position": [
+          -0.1582239163451515,
+          -0.3987854192175648,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.20311295254222853,
+          0.0,
+          0.0,
+          0.9791553137830477
+        ],
+        "yaw_rad": -2.7325204517187287
+      },
+      "small_root": {
+        "position": [
+          -0.40985603094589973,
+          0.3877418070350042,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.7339312291339858,
+          0.0,
+          0.0,
+          0.6792237855831293
+        ],
+        "yaw_rad": -1.493409008902439
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "1ee0c22dfecff433a6a2fda39bd4abe9d03ac306ddea159d85d984730f5555ce",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "f5349aedbd41e674ab817e172c15f7901661fb294397feeacfa55f8f3896e268",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.8604548694078903,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_001",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.1475376156198025,
+            0.5183561341552382
+          ],
+          [
+            -0.2716878066373455,
+            0.41742680209409944
+          ],
+          [
+            -0.1707584745762068,
+            0.2932766110765565
+          ],
+          [
+            -0.046608283558663824,
+            0.3942059431376952
+          ]
+        ],
+        "position": [
+          -0.15914804509800465,
+          0.4058163726158973,
+          1.0515
+        ],
+        "yaw_rad": 0.682594509723961
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.263443797191466,
+            -0.35720685894081416
+          ],
+          [
+            -0.19980247662190215,
+            -0.5040053000638792
+          ],
+          [
+            -0.05300403549883703,
+            -0.4403639794943154
+          ],
+          [
+            -0.11664535606840087,
+            -0.2935655383712503
+          ]
+        ],
+        "position": [
+          -0.1582239163451515,
+          -0.3987854192175648,
+          1.0515
+        ],
+        "yaw_rad": -2.7325204517187287
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.45605167028000393,
+            0.4272887779242312
+          ],
+          [
+            -0.4494030018351267,
+            0.34154616770090007
+          ],
+          [
+            -0.36366039161179553,
+            0.34819483614577723
+          ],
+          [
+            -0.37030906005667275,
+            0.43393744636910836
+          ]
+        ],
+        "position": [
+          -0.40985603094589973,
+          0.3877418070350042,
+          0.884
+        ],
+        "yaw_rad": -1.493409008902439
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 2,
+    "seed": 1110007,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.1723866475877983,
+          -0.4287020185799672,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.11817261614947673,
+          0.0,
+          0.0,
+          0.9929930678470965
+        ],
+        "yaw_rad": 2.904693851112378
+      },
+      "large1_root": {
+        "position": [
+          -0.3968965132760805,
+          0.42572165670686857,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.7313243263941598,
+          0.0,
+          0.0,
+          0.6820298597745764
+        ],
+        "yaw_rad": 1.5010692992877739
+      },
+      "small_root": {
+        "position": [
+          -0.10660602225976627,
+          0.43978879409809246,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.5707598470793387,
+          0.0,
+          0.0,
+          0.8211170421821544
+        ],
+        "yaw_rad": -1.9267307733932653
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "c7993e8e1179fa89f6c11ff56ea03d23d876f3532665af68816e38fba4f95ea6",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "27ffb77393cf2f3835054a8cfab60801a81035352c42ec3fd9daf00311541a58",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.0296355849933876,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_002",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.26892741901790623,
+            -0.4876925216434236
+          ],
+          [
+            -0.11339614452434194,
+            -0.5252427900100751
+          ],
+          [
+            -0.07584587615769034,
+            -0.3697115155165108
+          ],
+          [
+            -0.23137715065125464,
+            -0.3321612471498593
+          ]
+        ],
+        "position": [
+          -0.1723866475877983,
+          -0.4287020185799672,
+          1.0515
+        ],
+        "yaw_rad": 2.904693851112378
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.4822757609810752,
+            0.35148969552215276
+          ],
+          [
+            -0.3226645520913647,
+            0.34034240900187385
+          ],
+          [
+            -0.3115172655710858,
+            0.4999536178915844
+          ],
+          [
+            -0.4711284744607963,
+            0.5111009044118633
+          ]
+        ],
+        "position": [
+          -0.3968965132760805,
+          0.42572165670686857,
+          1.0515
+        ],
+        "yaw_rad": 1.5010692992877739
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.13192678214002765,
+            0.49507766385581264
+          ],
+          [
+            -0.16189489201748647,
+            0.41446803421783107
+          ],
+          [
+            -0.08128526237950491,
+            0.3844999243403723
+          ],
+          [
+            -0.05131715250204608,
+            0.46510955397835385
+          ]
+        ],
+        "position": [
+          -0.10660602225976627,
+          0.43978879409809246,
+          0.884
+        ],
+        "yaw_rad": -1.9267307733932653
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 3,
+    "seed": 1110008,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.39937213309404435,
+          -0.416675637426114,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.6892039545059233,
+          0.0,
+          0.0,
+          0.724567394445401
+        ],
+        "yaw_rad": -1.6208129965508118
+      },
+      "large1_root": {
+        "position": [
+          -0.3727755407768162,
+          0.4620731471774974,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.9725517748268308,
+          0.0,
+          0.0,
+          0.23268658165262032
+        ],
+        "yaw_rad": -0.4696783577521402
+      },
+      "small_root": {
+        "position": [
+          -0.16685286459352436,
+          0.4139960596008896,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.6462272077663295,
+          0.0,
+          0.0,
+          0.7631450687402319
+        ],
+        "yaw_rad": -1.7363320878038906
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "182953586c7ef82ccdef1063a3c2d653832a9be8b1dc89d1e88beb315376c96f",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "7acd5a547ee3628ff0b6ff6b909ecd42b73caca689551e0b69e2a5895ebc7ba1",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.1315932585106392,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_003",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.4832717527182397,
+            -0.4925759261404222
+          ],
+          [
+            -0.32347184437973614,
+            -0.5005752570503094
+          ],
+          [
+            -0.315472513469849,
+            -0.3407753487118058
+          ],
+          [
+            -0.47527242180835255,
+            -0.3327760178019187
+          ]
+        ],
+        "position": [
+          -0.39937213309404435,
+          -0.416675637426114,
+          1.0515
+        ],
+        "yaw_rad": -1.6208129965508118
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.4803206132061702,
+            0.42694399409682954
+          ],
+          [
+            -0.3376463876961483,
+            0.3545280747481434
+          ],
+          [
+            -0.26523046834746217,
+            0.4972023002581653
+          ],
+          [
+            -0.40790469385748407,
+            0.5696182196068514
+          ]
+        ],
+        "position": [
+          -0.3727755407768162,
+          0.4620731471774974,
+          1.0515
+        ],
+        "yaw_rad": -0.4696783577521402
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.21635063783734956,
+            0.3786694344591801
+          ],
+          [
+            -0.13152623945181485,
+            0.3644982863570644
+          ],
+          [
+            -0.11735509134969915,
+            0.44932268474259907
+          ],
+          [
+            -0.20217948973523386,
+            0.4634938328447148
+          ]
+        ],
+        "position": [
+          -0.16685286459352436,
+          0.4139960596008896,
+          0.884
+        ],
+        "yaw_rad": -1.7363320878038906
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 4,
+    "seed": 1110010,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.38059818655777555,
+          -0.38561892874036374,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.48689438630621495,
+          0.0,
+          0.0,
+          0.8734608500576854
+        ],
+        "yaw_rad": -2.124531277824883
+      },
+      "large1_root": {
+        "position": [
+          -0.39930082830098096,
+          0.43413509553695706,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.8122016739076542,
+          0.0,
+          0.0,
+          0.5833767572517821
+        ],
+        "yaw_rad": 1.2457600976775705
+      },
+      "small_root": {
+        "position": [
+          -0.13011696041592186,
+          0.4432582357927647,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.13234878483562137,
+          0.0,
+          0.0,
+          0.9912032077997601
+        ],
+        "yaw_rad": -2.876116179311188
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "d7f575063f51fa70d7b4f2a4f6f28f1f3d2265344df73885864c2c0c08825744",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "ba5c434ca76cc31646eb90495b3f1d45ecc7629fc53f1cb3520426ec407336b3",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.7304012862642077,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_004",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.4907129131393493,
+            -0.4115948212152193
+          ],
+          [
+            -0.35462229408292,
+            -0.49573365532193747
+          ],
+          [
+            -0.2704834599762018,
+            -0.3596430362655082
+          ],
+          [
+            -0.4065740790326311,
+            -0.27550420215879
+          ]
+        ],
+        "position": [
+          -0.38059818655777555,
+          -0.38561892874036374,
+          1.0515
+        ],
+        "yaw_rad": -2.124531277824883
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.5006594103581189,
+            0.3838714123913057
+          ],
+          [
+            -0.3490371451553296,
+            0.3327765134798191
+          ],
+          [
+            -0.297942246243843,
+            0.48439877868260844
+          ],
+          [
+            -0.44956451144663234,
+            0.5354936775940949
+          ]
+        ],
+        "position": [
+          -0.39930082830098096,
+          0.43413509553695706,
+          1.0515
+        ],
+        "yaw_rad": 1.2457600976775705
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.18289243758970208,
+            0.4734699720732204
+          ],
+          [
+            -0.16032869669637756,
+            0.39048275861898446
+          ],
+          [
+            -0.07734148324214163,
+            0.413046499512309
+          ],
+          [
+            -0.09990522413546615,
+            0.4960337129665449
+          ]
+        ],
+        "position": [
+          -0.13011696041592186,
+          0.4432582357927647,
+          0.884
+        ],
+        "yaw_rad": -2.876116179311188
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 5,
+    "seed": 1110011,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.13122926831516413,
+          -0.4505491888402595,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.9003164853060119,
+          0.0,
+          0.0,
+          0.4352358283577188
+        ],
+        "yaw_rad": -0.9006003991780178
+      },
+      "large1_root": {
+        "position": [
+          -0.4024861913283597,
+          -0.4131575261212274,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.9417100527014239,
+          0.0,
+          0.0,
+          0.3364255885646651
+        ],
+        "yaw_rad": -0.6862373023252205
+      },
+      "small_root": {
+        "position": [
+          -0.14505531046736325,
+          0.45779948113895486,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.7979579011487294,
+          0.0,
+          0.0,
+          0.6027131888338885
+        ],
+        "yaw_rad": -1.2937938513953438
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "687ad82a76aed9e49435fd7155b1f54a6ddd46e9b16935db161a16b97b594249",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "604785bb063bbff0859e4d9f2dfd62ba86c93c56ffad48ae388dfc0140e2f1b4",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.7409886694139469,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_005",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.24361643071197092,
+            -0.43754435403185926
+          ],
+          [
+            -0.14423410312356438,
+            -0.5629363512370663
+          ],
+          [
+            -0.018842105918357333,
+            -0.4635540236486598
+          ],
+          [
+            -0.11822443350676386,
+            -0.3381620264434527
+          ]
+        ],
+        "position": [
+          -0.13122926831516413,
+          -0.4505491888402595,
+          1.0515
+        ],
+        "yaw_rad": -0.9006003991780178
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.5150675004637608,
+            -0.42435792046068027
+          ],
+          [
+            -0.39128579698890686,
+            -0.5257388352566286
+          ],
+          [
+            -0.2899048821929586,
+            -0.40195713178177456
+          ],
+          [
+            -0.4136865856678126,
+            -0.30057621698582626
+          ]
+        ],
+        "position": [
+          -0.4024861913283597,
+          -0.4131575261212274,
+          1.0515
+        ],
+        "yaw_rad": -0.6862373023252205
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.1981754948993153,
+            0.487400933905929
+          ],
+          [
+            -0.17465676323433738,
+            0.4046792967070028
+          ],
+          [
+            -0.09193512603541122,
+            0.42819802837198073
+          ],
+          [
+            -0.11545385770038913,
+            0.5109196655709068
+          ]
+        ],
+        "position": [
+          -0.14505531046736325,
+          0.45779948113895486,
+          0.884
+        ],
+        "yaw_rad": -1.2937938513953438
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 6,
+    "seed": 1110012,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.12687942451300355,
+          0.399931499192558,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.2717972434274914,
+          0.0,
+          0.0,
+          0.962354538860402
+        ],
+        "yaw_rad": 2.5910724767296105
+      },
+      "large1_root": {
+        "position": [
+          -0.11450334752866191,
+          -0.45237197239379723,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.9420317541631269,
+          0.0,
+          0.0,
+          0.33552373112544825
+        ],
+        "yaw_rad": -0.6843222683921717
+      },
+      "small_root": {
+        "position": [
+          -0.4009527526259706,
+          -0.4581180823959005,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.6617671707935293,
+          0.0,
+          0.0,
+          0.7497094181480768
+        ],
+        "yaw_rad": -1.695245739735799
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "3ee52e52b8c19db84d055c172bf2c0a8f16eecf96cfa23d03251a4dfde81148e",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "b18c2a2f55bb3ff28c3491f18666b521ca957123d04c7cfca7d5b4e3e6ab7211",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.9559945295805333,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_006",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.236910075605389,
+            0.37360174757607395
+          ],
+          [
+            -0.10054967289651953,
+            0.2899008481001726
+          ],
+          [
+            -0.016848773420618107,
+            0.42626125080904204
+          ],
+          [
+            -0.15320917612948756,
+            0.5099621502849434
+          ]
+        ],
+        "position": [
+          -0.12687942451300355,
+          0.399931499192558,
+          1.0515
+        ],
+        "yaw_rad": 2.5910724767296105
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.2270630011042013,
+            -0.46378794309078836
+          ],
+          [
+            -0.10308737683167078,
+            -0.5649316259693367
+          ],
+          [
+            -0.0019436939531225078,
+            -0.4409560016968061
+          ],
+          [
+            -0.12591931822565305,
+            -0.3398123188182578
+          ]
+        ],
+        "position": [
+          -0.11450334752866191,
+          -0.45237197239379723,
+          1.0515
+        ],
+        "yaw_rad": -0.6843222683921717
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.44895771975732435,
+            -0.4954480051217467
+          ],
+          [
+            -0.3636228299001244,
+            -0.5061230495272543
+          ],
+          [
+            -0.3529477854946168,
+            -0.42078815967005434
+          ],
+          [
+            -0.43828267535181675,
+            -0.41011311526454675
+          ]
+        ],
+        "position": [
+          -0.4009527526259706,
+          -0.4581180823959005,
+          0.884
+        ],
+        "yaw_rad": -1.695245739735799
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 7,
+    "seed": 1110014,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.410071579139089,
+          0.4644603741801087,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.47586967407219855,
+          0.0,
+          0.0,
+          0.8795158061674728
+        ],
+        "yaw_rad": -2.1496874984599663
+      },
+      "large1_root": {
+        "position": [
+          -0.1639461366121841,
+          0.3892868068796931,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.22913552877543575,
+          0.0,
+          0.0,
+          0.9733945291878322
+        ],
+        "yaw_rad": 2.6792136728618225
+      },
+      "small_root": {
+        "position": [
+          -0.11126208746015756,
+          -0.410119111451984,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.9534971205322804,
+          0.0,
+          0.0,
+          0.30140212530214505
+        ],
+        "yaw_rad": -0.6123256422028256
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "7efb143d09a0b2a66840eaf003542ea8cccfbb4096730a92e431154d9f582c11",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "6af12d0d8fc016d64d8cc131b018911859d0378e7e7da138771251c15a4b1950",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.2170512133594695,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_007",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.520804851670398,
+            0.44126247870429386
+          ],
+          [
+            -0.3868736836632742,
+            0.3537271016487996
+          ],
+          [
+            -0.2993383066077799,
+            0.48765826965592357
+          ],
+          [
+            -0.4332694746149038,
+            0.5751936467114178
+          ]
+        ],
+        "position": [
+          -0.410071579139089,
+          0.4644603741801087,
+          1.0515
+        ],
+        "yaw_rad": -2.1496874984599663
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.27123192534904356,
+            0.3533735845916561
+          ],
+          [
+            -0.1280329143241471,
+            0.2820010181428336
+          ],
+          [
+            -0.05666034787532463,
+            0.4252000291677301
+          ],
+          [
+            -0.1998593589002211,
+            0.49657259561655254
+          ]
+        ],
+        "position": [
+          -0.1639461366121841,
+          0.3892868068796931,
+          1.0515
+        ],
+        "yaw_rad": 2.6792136728618225
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.17116476976182549,
+            -0.4205913916748123
+          ],
+          [
+            -0.10078980723732928,
+            -0.4700217937536519
+          ],
+          [
+            -0.051359405158489635,
+            -0.3996468312291557
+          ],
+          [
+            -0.12173436768298584,
+            -0.3502164291503161
+          ]
+        ],
+        "position": [
+          -0.11126208746015756,
+          -0.410119111451984,
+          0.884
+        ],
+        "yaw_rad": -0.6123256422028256
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 8,
+    "seed": 1110015,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.13563816269291387,
+          0.39876486519944265,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.12636682976137484,
+          0.0,
+          0.0,
+          0.9919835806786621
+        ],
+        "yaw_rad": 2.8881814814143976
+      },
+      "large1_root": {
+        "position": [
+          -0.36330592888568336,
+          0.4131910403682359,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.9660503465701495,
+          0.0,
+          0.0,
+          0.2583538811237293
+        ],
+        "yaw_rad": 0.5226356913194397
+      },
+      "small_root": {
+        "position": [
+          -0.4021283358023652,
+          -0.44808946421827406,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.4263026715096145,
+          0.0,
+          0.0,
+          0.9045805836208103
+        ],
+        "yaw_rad": 2.2607896911944225
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "5c50ed36b5bbfd079c62a1b91ddc96976610f28e14fbaa7dde7a2a5003d189d1",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "8b28b8bd3de2c1f62c0c074f7b9ed1ede24a4f23528763434d1e02e6acd82c8a",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.2537060170166474,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_008",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.23313980182919536,
+            0.34137644854818505
+          ],
+          [
+            -0.07824974604165624,
+            0.30126322606316114
+          ],
+          [
+            -0.038136523556632385,
+            0.45615328185070025
+          ],
+          [
+            -0.1930265793441715,
+            0.49626650433572417
+          ]
+        ],
+        "position": [
+          -0.13563816269291387,
+          0.39876486519944265,
+          1.0515
+        ],
+        "yaw_rad": 2.8881814814143976
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.4725597094465838,
+            0.44257830688199334
+          ],
+          [
+            -0.3926931953994408,
+            0.30393725980733544
+          ],
+          [
+            -0.2540521483247829,
+            0.38380377385447845
+          ],
+          [
+            -0.3339186623719259,
+            0.5224448209291364
+          ]
+        ],
+        "position": [
+          -0.36330592888568336,
+          0.4131910403682359,
+          1.0515
+        ],
+        "yaw_rad": 0.5226356913194397
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.4626629748448709,
+            -0.44229658272513606
+          ],
+          [
+            -0.4079212172955032,
+            -0.5086241032607798
+          ],
+          [
+            -0.34159369675985946,
+            -0.45388234571141206
+          ],
+          [
+            -0.3963354543092272,
+            -0.38755482517576834
+          ]
+        ],
+        "position": [
+          -0.4021283358023652,
+          -0.44808946421827406,
+          0.884
+        ],
+        "yaw_rad": 2.2607896911944225
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 9,
+    "seed": 1110020,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.11315530401661869,
+          0.3985247068500125,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.7440820044860489,
+          0.0,
+          0.0,
+          0.6680882955119207
+        ],
+        "yaw_rad": 1.4632732046157297
+      },
+      "large1_root": {
+        "position": [
+          -0.37345426382237257,
+          0.436109937154844,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.4948813054136447,
+          0.0,
+          0.0,
+          0.8689605822775202
+        ],
+        "yaw_rad": 2.106196188456724
+      },
+      "small_root": {
+        "position": [
+          -0.39124538249726953,
+          -0.3913458127341272,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.9964028425040139,
+          0.0,
+          0.0,
+          0.08474299646532081
+        ],
+        "yaw_rad": 0.16968950839494937
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "c487449fda55002ad359623c43a9f83a2c58143bc9314ea1426417acdb96838e",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "ccdb9cd6510f672ce78894c7b55d2de1e232b107ff3006f846e57f9662e3f899",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.0050979620947593,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_009",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.20127858521632336,
+            0.3275719950583003
+          ],
+          [
+            -0.04220259222490648,
+            0.3104014256503078
+          ],
+          [
+            -0.02503202281691401,
+            0.4694774186417247
+          ],
+          [
+            -0.18410801580833092,
+            0.4866479880497172
+          ]
+        ],
+        "position": [
+          -0.11315530401661869,
+          0.3985247068500125,
+          1.0515
+        ],
+        "yaw_rad": 1.4632732046157297
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.4830742383603865,
+            0.4641003137561901
+          ],
+          [
+            -0.4014446404237187,
+            0.32648996261683005
+          ],
+          [
+            -0.26383428928435865,
+            0.40811956055349785
+          ],
+          [
+            -0.34546388722102644,
+            0.5457299116928579
+          ]
+        ],
+        "position": [
+          -0.37345426382237257,
+          0.436109937154844,
+          1.0515
+        ],
+        "yaw_rad": 2.106196188456724
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.4408894661887667,
+            -0.35622509300301086
+          ],
+          [
+            -0.4263661022283859,
+            -0.44098989642562436
+          ],
+          [
+            -0.3416012988057724,
+            -0.4264665324652436
+          ],
+          [
+            -0.3561246627661532,
+            -0.3417017290426301
+          ]
+        ],
+        "position": [
+          -0.39124538249726953,
+          -0.3913458127341272,
+          0.884
+        ],
+        "yaw_rad": 0.16968950839494937
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 10,
+    "seed": 1110021,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.13417981873836532,
+          0.394043553689039,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.6485253053132851,
+          0.0,
+          0.0,
+          0.7611930953235916
+        ],
+        "yaw_rad": -1.730301678384132
+      },
+      "large1_root": {
+        "position": [
+          -0.41463700267293035,
+          -0.45495521692768287,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.5656000544651945,
+          0.0,
+          0.0,
+          0.8246796822942646
+        ],
+        "yaw_rad": 1.9392712667171343
+      },
+      "small_root": {
+        "position": [
+          -0.11819411591445278,
+          -0.4136892313619046,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.6922390397004601,
+          0.0,
+          0.0,
+          0.7216682838497095
+        ],
+        "yaw_rad": 1.612418567387084
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "5e8aff514bebac06a0d304575631725accfbf10054f1b3a9b30dc21e57db529e",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "761f43faa38582dea5adcc75b76af366735ed654a3ae7fc8bd235455831dfca2",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.9807508903838372,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_010",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.22587068480483047,
+            0.32776546470043316
+          ],
+          [
+            -0.0679017297497595,
+            0.30235268762257383
+          ],
+          [
+            -0.04248895267190017,
+            0.4603216426776448
+          ],
+          [
+            -0.20045790772697114,
+            0.48573441975550413
+          ]
+        ],
+        "position": [
+          -0.13417981873836532,
+          0.394043553689039,
+          1.0515
+        ],
+        "yaw_rad": -1.730301678384132
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.5180826749306815,
+            -0.4091404497544019
+          ],
+          [
+            -0.46045176984621133,
+            -0.558400889185434
+          ],
+          [
+            -0.3111913304151792,
+            -0.5007699841009638
+          ],
+          [
+            -0.3688222354996494,
+            -0.3515095446699318
+          ]
+        ],
+        "position": [
+          -0.41463700267293035,
+          -0.45495521692768287,
+          1.0515
+        ],
+        "yaw_rad": 1.9392712667171343
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.16294611408142565,
+            -0.3725157124442403
+          ],
+          [
+            -0.15936763483211705,
+            -0.45844122952887745
+          ],
+          [
+            -0.07344211774747991,
+            -0.4548627502795689
+          ],
+          [
+            -0.07702059699678851,
+            -0.36893723319493177
+          ]
+        ],
+        "position": [
+          -0.11819411591445278,
+          -0.4136892313619046,
+          0.884
+        ],
+        "yaw_rad": 1.612418567387084
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 11,
+    "seed": 1110022,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.12374063516471662,
+          0.4138175949028427,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.21857622283452716,
+          0.0,
+          0.0,
+          0.9758198782620648
+        ],
+        "yaw_rad": 2.7008823053336926
+      },
+      "large1_root": {
+        "position": [
+          -0.4194653186878284,
+          -0.4362662522255252,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.4107408590521058,
+          0.0,
+          0.0,
+          0.911752130079847
+        ],
+        "yaw_rad": -2.2950596937812024
+      },
+      "small_root": {
+        "position": [
+          -0.16351078065018979,
+          -0.38765941647083224,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.9388627949005318,
+          0.0,
+          0.0,
+          0.3442915223347242
+        ],
+        "yaw_rad": -0.702968136035601
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "46aff86cdbb2eceafa05149d181f1bf4d3abf4511e5cb22c8806f6b2664fca32",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "5d0e2d7d17abc8cc79f284b44d7be87bb812c9570a6e6edb72fc577e2808b39f",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.2258178209436954,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_011",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.23022310843971844,
+            0.3755882490381994
+          ],
+          [
+            -0.08551128930007329,
+            0.3073351216278409
+          ],
+          [
+            -0.017258161889714796,
+            0.452046940767486
+          ],
+          [
+            -0.16196998102935994,
+            0.5203000681778445
+          ]
+        ],
+        "position": [
+          -0.12374063516471662,
+          0.4138175949028427,
+          1.0515
+        ],
+        "yaw_rad": 2.7008823053336926
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.42637762371925964,
+            -0.32334052424844967
+          ],
+          [
+            -0.5323910466649039,
+            -0.44317855725695643
+          ],
+          [
+            -0.4125530136563971,
+            -0.5491919802026006
+          ],
+          [
+            -0.3065395907107529,
+            -0.4293539471940939
+          ]
+        ],
+        "position": [
+          -0.4194653186878284,
+          -0.4362662522255252,
+          1.0515
+        ],
+        "yaw_rad": -2.2950596937812024
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.2241154836270529,
+            -0.3926664092895005
+          ],
+          [
+            -0.15850378783152158,
+            -0.4482641194476954
+          ],
+          [
+            -0.10290607767332664,
+            -0.382652423652164
+          ],
+          [
+            -0.168517773468858,
+            -0.3270547134939691
+          ]
+        ],
+        "position": [
+          -0.16351078065018979,
+          -0.38765941647083224,
+          0.884
+        ],
+        "yaw_rad": -0.702968136035601
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 12,
+    "seed": 1110023,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.16736574833009654,
+          -0.3903315944811216,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.6171578712033474,
+          0.0,
+          0.0,
+          0.7868393495572984
+        ],
+        "yaw_rad": 1.8113416910093654
+      },
+      "large1_root": {
+        "position": [
+          -0.13560723260165702,
+          0.41120904925073093,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.4213409528212464,
+          0.0,
+          0.0,
+          0.906902310877905
+        ],
+        "yaw_rad": 2.271745811829847
+      },
+      "small_root": {
+        "position": [
+          -0.419775615904092,
+          -0.4283692351784554,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.9996048794894655,
+          0.0,
+          0.0,
+          0.028108448922896385
+        ],
+        "yaw_rad": 0.05622430316599604
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "9a8b0e08ae76d3b3df8a83fe8fa4697932ff727872b663efadcf8f363c79ad90",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "3e07b5b15a3a2e2d3f04e5219d9ca7e8688ef47540515f4977d07a60d6988ad5",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.0465065204820976,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_012",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.26412098992426636,
+            -0.33169352473071256
+          ],
+          [
+            -0.22600381808050557,
+            -0.4870868360752914
+          ],
+          [
+            -0.07061050673592674,
+            -0.4489696642315306
+          ],
+          [
+            -0.10872767857968753,
+            -0.2935763528869518
+          ]
+        ],
+        "position": [
+          -0.16736574833009654,
+          -0.3903315944811216,
+          1.0515
+        ],
+        "yaw_rad": 1.8113416910093654
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.24834113424274035,
+            0.42075197441959533
+          ],
+          [
+            -0.14515015777052143,
+            0.29847514760964755
+          ],
+          [
+            -0.022873330960573687,
+            0.4016661240818665
+          ],
+          [
+            -0.12606430743279262,
+            0.5239429508918143
+          ]
+        ],
+        "position": [
+          -0.13560723260165702,
+          0.41120904925073093,
+          1.0515
+        ],
+        "yaw_rad": 2.271745811829847
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.4651240400746647,
+            -0.3878535539519744
+          ],
+          [
+            -0.460291297130573,
+            -0.47371765934902804
+          ],
+          [
+            -0.37442719173351935,
+            -0.46888491640493635
+          ],
+          [
+            -0.37925993467761104,
+            -0.3830208110078827
+          ]
+        ],
+        "position": [
+          -0.419775615904092,
+          -0.4283692351784554,
+          0.884
+        ],
+        "yaw_rad": 0.05622430316599604
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 13,
+    "seed": 1110025,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.14371178954761363,
+          -0.4441933764925484,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.6738477349646819,
+          0.0,
+          0.0,
+          0.7388702390020644
+        ],
+        "yaw_rad": 1.662784463216978
+      },
+      "large1_root": {
+        "position": [
+          -0.4253678347950052,
+          0.44618569737501534,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.018623236274038214,
+          0.0,
+          0.0,
+          0.9998265724967912
+        ],
+        "yaw_rad": 3.104344027704758
+      },
+      "small_root": {
+        "position": [
+          -0.12032276065491962,
+          0.4069338459457223,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.6278805002022004,
+          0.0,
+          0.0,
+          0.7783097567587307
+        ],
+        "yaw_rad": 1.7839386500927459
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "5da09a7c4ce712a26998af02da20685a49ce9323c4e135305eccb671ca6ec04d",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "1d53726f161d9f041d11377d9c1ab10ea10e59e6932b57d3f428b4d618a680c6",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 1.0764885046477692,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_013",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.23072223227838518,
+            -0.37188028738832657
+          ],
+          [
+            -0.21602487865183545,
+            -0.5312038192233199
+          ],
+          [
+            -0.056701346816842094,
+            -0.5165064655967703
+          ],
+          [
+            -0.07139870044339179,
+            -0.3571829337617769
+          ]
+        ],
+        "position": [
+          -0.14371178954761363,
+          -0.4441933764925484,
+          1.0515
+        ],
+        "yaw_rad": 1.662784463216978
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.5082915438451413,
+            0.36922039040253346
+          ],
+          [
+            -0.3484025278225233,
+            0.3632619883248792
+          ],
+          [
+            -0.34244412574486904,
+            0.5231510043474972
+          ],
+          [
+            -0.502333141767487,
+            0.5291094064251515
+          ]
+        ],
+        "position": [
+          -0.4253678347950052,
+          0.44618569737501534,
+          1.0515
+        ],
+        "yaw_rad": 3.104344027704758
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.17144559798417092,
+            0.43986491795085003
+          ],
+          [
+            -0.15325383266004738,
+            0.35581100861647097
+          ],
+          [
+            -0.06919992332566832,
+            0.37400277394059456
+          ],
+          [
+            -0.08739168864979185,
+            0.4580566832749736
+          ]
+        ],
+        "position": [
+          -0.12032276065491962,
+          0.4069338459457223,
+          0.884
+        ],
+        "yaw_rad": 1.7839386500927459
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 14,
+    "seed": 1110026,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.15697661658178216,
+          0.451470500639979,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.9931375525113691,
+          0.0,
+          0.0,
+          0.11695213461808811
+        ],
+        "yaw_rad": -0.23444079419688205
+      },
+      "large1_root": {
+        "position": [
+          -0.16486454678443643,
+          -0.4664842271707837,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.9568658192370927,
+          0.0,
+          0.0,
+          0.29053021181234745
+        ],
+        "yaw_rad": -0.5895618083917002
+      },
+      "small_root": {
+        "position": [
+          -0.40038231178602135,
+          -0.42377270465198685,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.0244409879039741,
+          0.0,
+          0.0,
+          0.9997012744366578
+        ],
+        "yaw_rad": -3.09270580976824
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "e9d3b301b624bd31c89803f56e7b3bed95db6a5d83ac9cce9daba463b98e51d8",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "6e378ced4b807efca3fdaa4918d354326b1dd3340f65c3739f236d7ed2c0db32",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.8185279115184392,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_014",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.25337209737279986,
+            0.39224287800434954
+          ],
+          [
+            -0.09774899394615266,
+            0.3550750198489613
+          ],
+          [
+            -0.060581135790764434,
+            0.5106981232756085
+          ],
+          [
+            -0.21620423921741166,
+            0.5478659814309967
+          ]
+        ],
+        "position": [
+          -0.15697661658178216,
+          0.451470500639979,
+          1.0515
+        ],
+        "yaw_rad": -0.23444079419688205
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.2758390468105517,
+            -0.48849922987243566
+          ],
+          [
+            -0.1428495440827845,
+            -0.577458727196899
+          ],
+          [
+            -0.05389004675832115,
+            -0.44446922446913173
+          ],
+          [
+            -0.18687954948608837,
+            -0.35550972714466844
+          ]
+        ],
+        "position": [
+          -0.16486454678443643,
+          -0.4664842271707837,
+          1.0515
+        ],
+        "yaw_rad": -0.5895618083917002
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.4454322357245293,
+            -0.382925374835527
+          ],
+          [
+            -0.4412296416024812,
+            -0.4688226285904948
+          ],
+          [
+            -0.3553323878475134,
+            -0.4646200344684467
+          ],
+          [
+            -0.3595349819695615,
+            -0.3787227807134789
+          ]
+        ],
+        "position": [
+          -0.40038231178602135,
+          -0.42377270465198685,
+          0.884
+        ],
+        "yaw_rad": -3.09270580976824
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 15,
+    "seed": 1110027,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.3532239642772652,
+          0.38655583429496354,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.9436981463830502,
+          0.0,
+          0.0,
+          0.33080781204982923
+        ],
+        "yaw_rad": 0.6743189073746428
+      },
+      "large1_root": {
+        "position": [
+          -0.1734373214837143,
+          -0.4419148195243809,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.7278059891886084,
+          0.0,
+          0.0,
+          0.6857830867710221
+        ],
+        "yaw_rad": -1.5113582191430706
+      },
+      "small_root": {
+        "position": [
+          -0.40029033145131565,
+          -0.4450545495545617,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.733823212120947,
+          0.0,
+          0.0,
+          0.6793404841112411
+        ],
+        "yaw_rad": -1.4937270417411368
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "06a5cbf320ed9a817812fe81af61ac20f920d3a782a76487dfa3607d29dc2002",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "c2ea807d3330da1b6fa9295bc3472f7ee43603ead15d0d5a9b731db6052b0c72",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.9368127408635818,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_015",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.465663789961627,
+            0.3990971898863793
+          ],
+          [
+            -0.365765319868681,
+            0.27411600861060176
+          ],
+          [
+            -0.24078413859290343,
+            0.37401447870354776
+          ],
+          [
+            -0.34068260868584943,
+            0.4989956599793253
+          ]
+        ],
+        "position": [
+          -0.3532239642772652,
+          0.38655583429496354,
+          1.0515
+        ],
+        "yaw_rad": 0.6743189073746428
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.25804829680131586,
+            -0.3668083427343981
+          ],
+          [
+            -0.24854379827369705,
+            -0.5265257948419825
+          ],
+          [
+            -0.08882634616611274,
+            -0.5170212963143637
+          ],
+          [
+            -0.09833084469373155,
+            -0.3573038442067793
+          ]
+        ],
+        "position": [
+          -0.1734373214837143,
+          -0.4419148195243809,
+          1.0515
+        ],
+        "yaw_rad": -1.5113582191430706
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.4464733912139917,
+            -0.4054928889352564
+          ],
+          [
+            -0.4398519920706209,
+            -0.49123760931723776
+          ],
+          [
+            -0.3541072716886396,
+            -0.48461621017386697
+          ],
+          [
+            -0.3607286708320104,
+            -0.39887148979188564
+          ]
+        ],
+        "position": [
+          -0.40029033145131565,
+          -0.4450545495545617,
+          0.884
+        ],
+        "yaw_rad": -1.4937270417411368
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 16,
+    "seed": 1110030,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.12192544851548313,
+          -0.444238838529362,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.4476951890428851,
+          0.0,
+          0.0,
+          0.8941862321171442
+        ],
+        "yaw_rad": 2.213220414639854
+      },
+      "large1_root": {
+        "position": [
+          -0.12664119063040152,
+          0.38925235393491825,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.28937720895977037,
+          0.0,
+          0.0,
+          0.9572151434942164
+        ],
+        "yaw_rad": 2.554440362320027
+      },
+      "small_root": {
+        "position": [
+          -0.4029338535969335,
+          -0.426412007883133,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          -0.32314117055086056,
+          0.0,
+          0.0,
+          0.946350772121532
+        ],
+        "yaw_rad": -2.48349893356571
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "e956a7eb514ec6265eb4bf18d12a5baa92130c5f281a6543af486337d302bf49",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "42b281408fafdbbaae2f8408ae61bc148ecc9feac6a958e456fb3e4e7aee1be5",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.17220484505395084,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_016",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.23390815122509678,
+            -0.42811822148626205
+          ],
+          [
+            -0.1380460655585831,
+            -0.5562215412389757
+          ],
+          [
+            -0.009942745805869485,
+            -0.460359455572462
+          ],
+          [
+            -0.10580483147238318,
+            -0.33225613581974833
+          ]
+        ],
+        "position": [
+          -0.12192544851548313,
+          -0.444238838529362,
+          1.0515
+        ],
+        "yaw_rad": 2.213220414639854
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.23756232303568725,
+            0.36697002044111493
+          ],
+          [
+            -0.10435885713659818,
+            0.2783312215296325
+          ],
+          [
+            -0.015720058225115796,
+            0.41153468742872157
+          ],
+          [
+            -0.14892352412420487,
+            0.500173486340204
+          ]
+        ],
+        "position": [
+          -0.12664119063040152,
+          0.38925235393491825,
+          1.0515
+        ],
+        "yaw_rad": 2.554440362320027
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.4632529360898406,
+            -0.4186913675460967
+          ],
+          [
+            -0.4106544939339698,
+            -0.48673109037604007
+          ],
+          [
+            -0.34261477110402644,
+            -0.4341326482201693
+          ],
+          [
+            -0.3952132132598972,
+            -0.3660929253902259
+          ]
+        ],
+        "position": [
+          -0.4029338535969335,
+          -0.426412007883133,
+          0.884
+        ],
+        "yaw_rad": -2.48349893356571
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 17,
+    "seed": 1110031,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.3524740068977124,
+          -0.4603489322319532,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.5208806616766113,
+          0.0,
+          0.0,
+          0.8536295076268953
+        ],
+        "yaw_rad": -2.045828066213643
+      },
+      "large1_root": {
+        "position": [
+          -0.14636720632922431,
+          0.42969247726774285,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.19214875895055764,
+          0.0,
+          0.0,
+          0.9813658107116635
+        ],
+        "yaw_rad": 2.754890176077596
+      },
+      "small_root": {
+        "position": [
+          -0.3721703169074632,
+          0.4527004106577552,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.9869628636741218,
+          0.0,
+          0.0,
+          0.1609481460849332
+        ],
+        "yaw_rad": 0.3233024966774771
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "087c1f038e61fee52b6318f021505eceb9826a195dd9faa2360c481f8079e3f6",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "a94ef667e35f1669fa3e9eb893862942f81e4e5a234d052cdfb44eb1b4e085fa",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.9254428472918023,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_017",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.38702692953259904,
+            -0.3526173419838392
+          ],
+          [
+            -0.46020559714582643,
+            -0.49490185486683985
+          ],
+          [
+            -0.3179210842628258,
+            -0.5680805224800672
+          ],
+          [
+            -0.24474241664959837,
+            -0.4257960095970666
+          ]
+        ],
+        "position": [
+          -0.3524740068977124,
+          -0.4603489322319532,
+          1.0515
+        ],
+        "yaw_rad": -2.045828066213643
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.25063073865538665,
+            0.3857707761751018
+          ],
+          [
+            -0.10244550523658327,
+            0.3254289449415805
+          ],
+          [
+            -0.04210367400306199,
+            0.4736141783603839
+          ],
+          [
+            -0.19028890742186536,
+            0.5339560095939052
+          ]
+        ],
+        "position": [
+          -0.14636720632922431,
+          0.42969247726774285,
+          1.0515
+        ],
+        "yaw_rad": 2.754890176077596
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.4266036331268603,
+            0.4798115538531117
+          ],
+          [
+            -0.39928146010281973,
+            0.3982670944383581
+          ],
+          [
+            -0.31773700068806615,
+            0.42558926746239867
+          ],
+          [
+            -0.3450591737121067,
+            0.5071337268771522
+          ]
+        ],
+        "position": [
+          -0.3721703169074632,
+          0.4527004106577552,
+          0.884
+        ],
+        "yaw_rad": 0.3233024966774771
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 18,
+    "seed": 1110032,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.15950179060682523,
+          -0.4189956716077702,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.798526700421064,
+          0.0,
+          0.0,
+          0.6019593912504799
+        ],
+        "yaw_rad": 1.2919052079930804
+      },
+      "large1_root": {
+        "position": [
+          -0.4159002645157082,
+          -0.4417662553812217,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.8987031458733529,
+          0.0,
+          0.0,
+          0.43855747125928557
+        ],
+        "yaw_rad": 0.9079858419368428
+      },
+      "small_root": {
+        "position": [
+          -0.12019707126206255,
+          0.4189677963326205,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.13516074109155898,
+          0.0,
+          0.0,
+          0.9908236846521083
+        ],
+        "yaw_rad": 2.870441272719305
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "ee31c390f9c827ae261cb420553b5766974de8268354072fafcc237529f7730f",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "fea3461e0065134bbefa7502a8139341d050ae105d2d6262584b5b4e07c52c09",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.7690108288644417,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_018",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.2584338766497164,
+            -0.4738813924393488
+          ],
+          [
+            -0.10461606977524662,
+            -0.5179277576506613
+          ],
+          [
+            -0.06056970456393408,
+            -0.36410995077619157
+          ],
+          [
+            -0.21438751143840384,
+            -0.320063585564879
+          ]
+        ],
+        "position": [
+          -0.15950179060682523,
+          -0.4189956716077702,
+          1.0515
+        ],
+        "yaw_rad": 1.2919052079930804
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.5281883162708512,
+            -0.4556007569275132
+          ],
+          [
+            -0.40206576296941676,
+            -0.5540543071363647
+          ],
+          [
+            -0.30361221276056527,
+            -0.42793175383493026
+          ],
+          [
+            -0.4297347660619997,
+            -0.32947820362607877
+          ]
+        ],
+        "position": [
+          -0.4159002645157082,
+          -0.4417662553812217,
+          1.0515
+        ],
+        "yaw_rad": 0.9079858419368428
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.17314314649361823,
+            0.3890560408245523
+          ],
+          [
+            -0.09028531575399437,
+            0.36602172110106485
+          ],
+          [
+            -0.06725099603050688,
+            0.4488795518406887
+          ],
+          [
+            -0.15010882677013074,
+            0.47191387156417614
+          ]
+        ],
+        "position": [
+          -0.12019707126206255,
+          0.4189677963326205,
+          0.884
+        ],
+        "yaw_rad": 2.870441272719305
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  },
+  {
+    "task": "dishwasher",
+    "scene_index": 19,
+    "seed": 1110033,
+    "version": "conditional-id-v1",
+    "population": "new reset scene constrained to recorded training support",
+    "human_review": "pending",
+    "control_mode": "osc_pose",
+    "action_dimension": 7,
+    "fps": 20,
+    "camera_names": [
+      "robot0_eye_in_hand",
+      "wrist_lower",
+      "ego"
+    ],
+    "camera_resolution": [
+      480,
+      360
+    ],
+    "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+    "initial_poses": {
+      "dishwasher_main": {
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "quaternion_wxyz": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          -0.7071067811865475
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      "large0_root": {
+        "position": [
+          -0.421797341330453,
+          -0.411050093342069,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          -0.8610608776572017,
+          0.0,
+          0.0,
+          0.5085018829544384
+        ],
+        "yaw_rad": -1.0668880886577734
+      },
+      "large1_root": {
+        "position": [
+          -0.12452107121714301,
+          -0.4158522038947768,
+          1.0515
+        ],
+        "quaternion_wxyz": [
+          0.5541149191140964,
+          0.0,
+          0.0,
+          0.832440181884067
+        ],
+        "yaw_rad": 1.9669939479925578
+      },
+      "small_root": {
+        "position": [
+          -0.11545338191969205,
+          0.40717568068697735,
+          0.884
+        ],
+        "quaternion_wxyz": [
+          0.3844335519181778,
+          0.0,
+          0.0,
+          0.9231526656840534
+        ],
+        "yaw_rad": 2.352404368870069
+      }
+    },
+    "object_bodies": [
+      "dishwasher_main",
+      "large0_root",
+      "large1_root",
+      "small_root"
+    ],
+    "pose_hash_1um": "7c132edf35fabc23aec9f06b7e24df8c34ffe4107e94651eb3cd1caf340b64b8",
+    "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+    "state_sha256": "25a2a111f8ea13dab4423e52c55ad15ef916726c4d072bafc40fd6cb786b4c68",
+    "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+    "nearest_training_layout_distance": 0.6655486996389347,
+    "initial_contacts": {},
+    "validation": {
+      "independent_same_seed_reset_passed": true,
+      "saved_xml_state_reconstruction_passed": true,
+      "five_neutral_action_steps_replayed": true,
+      "max_state_absolute_error": 0.0,
+      "full_robot_solution_tested": false
+    },
+    "full_policy_evaluation": "not_run",
+    "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+    "source_manifest": "../../../manifest.json",
+    "directory": "scene_019",
+    "objects": [
+      {
+        "name": "dishwasher_main",
+        "polygon_xy": [
+          [
+            0.44999999999999996,
+            -0.27499999999999997
+          ],
+          [
+            0.44999999999999996,
+            0.27499999999999997
+          ],
+          [
+            -0.035999999999999935,
+            0.27799999999999997
+          ],
+          [
+            -0.05399999999999993,
+            0.27799999999999997
+          ],
+          [
+            -0.4189999999999999,
+            0.26999999999999996
+          ],
+          [
+            -0.4189999999999999,
+            -0.26999999999999996
+          ],
+          [
+            -0.05399999999999993,
+            -0.27799999999999997
+          ],
+          [
+            -0.035999999999999935,
+            -0.27799999999999997
+          ]
+        ],
+        "position": [
+          0.2,
+          0.0,
+          0.8
+        ],
+        "yaw_rad": -1.5707963267948966
+      },
+      {
+        "name": "large0_root",
+        "polygon_xy": [
+          [
+            -0.5304816473558737,
+            -0.37962205452682135
+          ],
+          [
+            -0.45322538014570063,
+            -0.5197343993674897
+          ],
+          [
+            -0.3131130353050324,
+            -0.44247813215731663
+          ],
+          [
+            -0.39036930251520535,
+            -0.30236578731664837
+          ]
+        ],
+        "position": [
+          -0.421797341330453,
+          -0.411050093342069,
+          1.0515
+        ],
+        "yaw_rad": -1.0668880886577734
+      },
+      {
+        "name": "large1_root",
+        "polygon_xy": [
+          [
+            -0.22919694009189373,
+            -0.3729224650728832
+          ],
+          [
+            -0.1674508100390366,
+            -0.5205280727695275
+          ],
+          [
+            -0.0198452023423923,
+            -0.4587819427166704
+          ],
+          [
+            -0.08159133239524942,
+            -0.31117633502002606
+          ]
+        ],
+        "position": [
+          -0.12452107121714301,
+          -0.4158522038947768,
+          1.0515
+        ],
+        "yaw_rad": 1.9669939479925578
+      },
+      {
+        "name": "small_root",
+        "polygon_xy": [
+          [
+            -0.1762641283253377,
+            0.4074061618971763
+          ],
+          [
+            -0.11568386312989103,
+            0.3463649342813317
+          ],
+          [
+            -0.054642635514046405,
+            0.4069451994767784
+          ],
+          [
+            -0.11522290070949308,
+            0.467986427092623
+          ]
+        ],
+        "position": [
+          -0.11545338191969205,
+          0.40717568068697735,
+          0.884
+        ],
+        "yaw_rad": 2.352404368870069
+      }
+    ],
+    "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+    "package_version": "conditional-id-v1-portable-1"
+  }
+]

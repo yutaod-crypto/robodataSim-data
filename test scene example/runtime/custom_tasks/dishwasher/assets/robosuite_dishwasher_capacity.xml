@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="capacity_dishwasher">
+  <compiler angle="radian" autolimits="true" />
+  <asset>
+    <material name="black" rgba="0.035 0.038 0.042 1" specular="0.35" shininess="0.45" />
+    <material name="steel" rgba="0.48 0.51 0.53 1" specular="0.65" shininess="0.45" />
+    <material name="wire" rgba="0.2 0.22 0.23 1" specular="0.65" shininess="0.45" />
+    <material name="rubber" rgba="0.018 0.02 0.023 1" specular="0.1" shininess="0.45" />
+    <material name="ceramic" rgba="0.91 0.88 0.79 1" specular="0.5" shininess="0.45" />
+    <material name="blue" rgba="0.1 0.6 0.9 1" specular="0.4" shininess="0.45" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object" pos="0 0 0">
+        <geom name="base" type="box" pos="0 0 0.027" size="0.275 0.25 0.018" material="black" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="floor_liner" type="box" pos="0 0 0.048" size="0.247 0.228 0.004" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="side_-1" type="box" pos="-0.266 0.0125 0.248" size="0.009 0.2375 0.202" material="black" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="liner_-1" type="box" pos="-0.255 0.005 0.246" size="0.002 0.226 0.183" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="rail_-1" type="box" pos="-0.222 -0.005 0.084" size="0.012 0.218 0.004" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="foot_-1_-0.19" type="box" pos="-0.225 -0.19 0.0045" size="0.025 0.026 0.0045" material="rubber" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="foot_-1_0.19" type="box" pos="-0.225 0.19 0.0045" size="0.025 0.026 0.0045" material="rubber" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="seal_side_-1" type="capsule" fromto="-0.25 -0.227 0.061 -0.25 -0.227 0.425" size="0.004" material="rubber" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="side_1" type="box" pos="0.266 0.0125 0.248" size="0.009 0.2375 0.202" material="black" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="liner_1" type="box" pos="0.255 0.005 0.246" size="0.002 0.226 0.183" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="rail_1" type="box" pos="0.222 -0.005 0.084" size="0.012 0.218 0.004" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="foot_1_-0.19" type="box" pos="0.225 -0.19 0.0045" size="0.025 0.026 0.0045" material="rubber" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="foot_1_0.19" type="box" pos="0.225 0.19 0.0045" size="0.025 0.026 0.0045" material="rubber" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="seal_side_1" type="capsule" fromto="0.25 -0.227 0.061 0.25 -0.227 0.425" size="0.004" material="rubber" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="back" type="box" pos="0 0.242 0.248" size="0.257 0.008 0.202" material="black" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="back_liner" type="box" pos="0 0.231 0.246" size="0.25 0.002 0.184" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="top" type="box" pos="0 0.0125 0.442" size="0.275 0.2375 0.008" material="black" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="ceiling_liner" type="box" pos="0 0.005 0.431" size="0.25 0.226 0.002" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="seal_top" type="capsule" fromto="-0.25 -0.22 0.425 0.25 -0.22 0.425" size="0.004" material="rubber" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="filter" type="cylinder" pos="0 0.07 0.055" size="0.043 0.003" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <geom name="spray_arm" type="capsule" fromto="-0.17 0 0.072 0.17 0 0.072" size="0.008" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <body name="door" pos="0 -0.245 0.069" gravcomp="1">
+          <joint name="door_hinge" type="hinge" axis="1 0 0" range="0 1.570796327" damping="1.5" frictionloss="0.25" limited="true" />
+          <inertial pos="0 0 0.185" mass="2.5" diaginertia="0.035 0.087 0.06" />
+          <geom name="door_outer" type="box" pos="0 -0.006 0.187" size="0.27 0.012 0.187" material="black" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="door_inner" type="box" pos="0 0.008 0.187" size="0.244 0.003 0.174" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="door_track_-1" type="box" pos="-0.222 0.014 0.19" size="0.012 0.003 0.17" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="hinge_pin_-1" type="capsule" fromto="-0.244 0 0 -0.269 0 0" size="0.009" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="handle_mount_-1" type="capsule" fromto="-0.18 -0.025 0.326 -0.18 -0.046 0.326" size="0.009" material="black" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="door_track_1" type="box" pos="0.222 0.014 0.19" size="0.012 0.003 0.17" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="hinge_pin_1" type="capsule" fromto="0.244 0 0 0.269 0 0" size="0.009" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="handle_mount_1" type="capsule" fromto="0.18 -0.025 0.326 0.18 -0.046 0.326" size="0.009" material="black" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="door_handle" type="capsule" fromto="-0.18 -0.046 0.326 0.18 -0.046 0.326" size="0.011" material="steel" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="detergent_dispenser" type="box" pos="-0.11 0.017 0.11" size="0.045 0.006 0.029" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="control_strip" type="box" pos="0 -0.019 0.357" size="0.235 0.001 0.012" material="wire" contype="0" conaffinity="0" group="1" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="status_light" type="box" pos="0.18 -0.021 0.357" size="0.008 0.001 0.002" material="blue" contype="0" conaffinity="0" group="1" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <site name="door_handle_site" pos="0 -0.046 0.326" size="0.008" rgba="1 0.3 0.1 0" />
+        </body>
+        <body name="basket" pos="0 0 0.128">
+          <joint name="rack_slide" type="slide" axis="0 -1 0" range="0 0.43" damping="8" frictionloss="2" limited="true" />
+          <inertial pos="0 0 0.055" mass="2.6" diaginertia=".06 .07 .09" />
+          <geom name="rim_side_-1_0" type="capsule" fromto="-0.235 -0.2 0 -0.235 0.2 0" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_side_1_0" type="capsule" fromto="0.235 -0.2 0 0.235 0.2 0" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_cross_-0.2_0" type="capsule" fromto="-0.235 -0.2 0 0.235 -0.2 0" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_cross_0.2_0" type="capsule" fromto="-0.235 0.2 0 0.235 0.2 0" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_side_-1_0.055" type="capsule" fromto="-0.235 -0.2 0.055 -0.235 0.2 0.055" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_side_1_0.055" type="capsule" fromto="0.235 -0.2 0.055 0.235 0.2 0.055" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_cross_-0.2_0.055" type="capsule" fromto="-0.235 -0.2 0.055 0.235 -0.2 0.055" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_cross_0.2_0.055" type="capsule" fromto="-0.235 0.2 0.055 0.235 0.2 0.055" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_side_-1_0.115" type="capsule" fromto="-0.235 -0.2 0.115 -0.235 0.2 0.115" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_side_1_0.115" type="capsule" fromto="0.235 -0.2 0.115 0.235 0.2 0.115" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_cross_-0.2_0.115" type="capsule" fromto="-0.235 -0.2 0.115 0.235 -0.2 0.115" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="rim_cross_0.2_0.115" type="capsule" fromto="-0.235 0.2 0.115 0.235 0.2 0.115" size="0.0024" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_0" type="capsule" fromto="-0.224 -0.2 0 -0.224 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_0_-0.2" type="capsule" fromto="-0.224 -0.2 0 -0.224 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_0_0.2" type="capsule" fromto="-0.224 0.2 0 -0.224 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_1" type="capsule" fromto="-0.192 -0.2 0 -0.192 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_1_-0.2" type="capsule" fromto="-0.192 -0.2 0 -0.192 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_1_0.2" type="capsule" fromto="-0.192 0.2 0 -0.192 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_2" type="capsule" fromto="-0.16 -0.2 0 -0.16 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_2_-0.2" type="capsule" fromto="-0.16 -0.2 0 -0.16 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_2_0.2" type="capsule" fromto="-0.16 0.2 0 -0.16 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_3" type="capsule" fromto="-0.128 -0.2 0 -0.128 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_3_-0.2" type="capsule" fromto="-0.128 -0.2 0 -0.128 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_3_0.2" type="capsule" fromto="-0.128 0.2 0 -0.128 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_4" type="capsule" fromto="-0.096 -0.2 0 -0.096 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_4_-0.2" type="capsule" fromto="-0.096 -0.2 0 -0.096 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_4_0.2" type="capsule" fromto="-0.096 0.2 0 -0.096 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_5" type="capsule" fromto="-0.064 -0.2 0 -0.064 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_5_-0.2" type="capsule" fromto="-0.064 -0.2 0 -0.064 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_5_0.2" type="capsule" fromto="-0.064 0.2 0 -0.064 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_6" type="capsule" fromto="-0.032 -0.2 0 -0.032 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_6_-0.2" type="capsule" fromto="-0.032 -0.2 0 -0.032 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_6_0.2" type="capsule" fromto="-0.032 0.2 0 -0.032 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_7" type="capsule" fromto="0.0 -0.2 0 0.0 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_7_-0.2" type="capsule" fromto="0.0 -0.2 0 0.0 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_7_0.2" type="capsule" fromto="0.0 0.2 0 0.0 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_8" type="capsule" fromto="0.032 -0.2 0 0.032 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_8_-0.2" type="capsule" fromto="0.032 -0.2 0 0.032 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_8_0.2" type="capsule" fromto="0.032 0.2 0 0.032 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_9" type="capsule" fromto="0.06400000000000003 -0.2 0 0.06400000000000003 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_9_-0.2" type="capsule" fromto="0.06400000000000003 -0.2 0 0.06400000000000003 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_9_0.2" type="capsule" fromto="0.06400000000000003 0.2 0 0.06400000000000003 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_10" type="capsule" fromto="0.096 -0.2 0 0.096 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_10_-0.2" type="capsule" fromto="0.096 -0.2 0 0.096 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_10_0.2" type="capsule" fromto="0.096 0.2 0 0.096 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_11" type="capsule" fromto="0.12799999999999997 -0.2 0 0.12799999999999997 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_11_-0.2" type="capsule" fromto="0.12799999999999997 -0.2 0 0.12799999999999997 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_11_0.2" type="capsule" fromto="0.12799999999999997 0.2 0 0.12799999999999997 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_12" type="capsule" fromto="0.16 -0.2 0 0.16 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_12_-0.2" type="capsule" fromto="0.16 -0.2 0 0.16 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_12_0.2" type="capsule" fromto="0.16 0.2 0 0.16 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_13" type="capsule" fromto="0.19200000000000003 -0.2 0 0.19200000000000003 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_13_-0.2" type="capsule" fromto="0.19200000000000003 -0.2 0 0.19200000000000003 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_13_0.2" type="capsule" fromto="0.19200000000000003 0.2 0 0.19200000000000003 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_floor_14" type="capsule" fromto="0.224 -0.2 0 0.224 0.2 0" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_14_-0.2" type="capsule" fromto="0.224 -0.2 0 0.224 -0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="basket_upright_14_0.2" type="capsule" fromto="0.224 0.2 0 0.224 0.2 0.115" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_0" type="capsule" fromto="-0.235 -0.2 -0.003 0.235 -0.2 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_1" type="capsule" fromto="-0.235 -0.15000000000000002 -0.003 0.235 -0.15000000000000002 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_2" type="capsule" fromto="-0.235 -0.1 -0.003 0.235 -0.1 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_3" type="capsule" fromto="-0.235 -0.04999999999999999 -0.003 0.235 -0.04999999999999999 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_4" type="capsule" fromto="-0.235 0.0 -0.003 0.235 0.0 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_5" type="capsule" fromto="-0.235 0.04999999999999999 -0.003 0.235 0.04999999999999999 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_6" type="capsule" fromto="-0.235 0.10000000000000003 -0.003 0.235 0.10000000000000003 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_7" type="capsule" fromto="-0.235 0.15000000000000002 -0.003 0.235 0.15000000000000002 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <geom name="floor_cross_8" type="capsule" fromto="-0.235 0.2 -0.003 0.235 0.2 -0.003" size="0.0018" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <body name="wheel_-1_-0.155" pos="-0.222 -0.155 -0.021">
+            <joint name="wheel_spin_-1_-0.155" type="hinge" axis="1 0 0" damping="0.0002" limited="false" />
+            <geom type="cylinder" size="0.018 0.007" quat="0.70710678 0 0.70710678 0" material="rubber" mass="0.035" friction="0.6 0.005 0.0001" name="part_144" group="0" solref=".01 1" solimp=".95 .99 .001" />
+          </body>
+          <body name="wheel_-1_0.155" pos="-0.222 0.155 -0.021">
+            <joint name="wheel_spin_-1_0.155" type="hinge" axis="1 0 0" damping="0.0002" limited="false" />
+            <geom type="cylinder" size="0.018 0.007" quat="0.70710678 0 0.70710678 0" material="rubber" mass="0.035" friction="0.6 0.005 0.0001" name="part_145" group="0" solref=".01 1" solimp=".95 .99 .001" />
+          </body>
+          <body name="wheel_1_-0.155" pos="0.222 -0.155 -0.021">
+            <joint name="wheel_spin_1_-0.155" type="hinge" axis="1 0 0" damping="0.0002" limited="false" />
+            <geom type="cylinder" size="0.018 0.007" quat="0.70710678 0 0.70710678 0" material="rubber" mass="0.035" friction="0.6 0.005 0.0001" name="part_146" group="0" solref=".01 1" solimp=".95 .99 .001" />
+          </body>
+          <body name="wheel_1_0.155" pos="0.222 0.155 -0.021">
+            <joint name="wheel_spin_1_0.155" type="hinge" axis="1 0 0" damping="0.0002" limited="false" />
+            <geom type="cylinder" size="0.018 0.007" quat="0.70710678 0 0.70710678 0" material="rubber" mass="0.035" friction="0.6 0.005 0.0001" name="part_147" group="0" solref=".01 1" solimp=".95 .99 .001" />
+          </body>
+          <geom name="basket_handle" type="capsule" fromto="-0.11 -0.214 0.095 0.11 -0.214 0.095" size="0.005" material="wire" group="0" solref=".01 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <site name="basket_handle_site" pos="0 -0.214 0.095" size="0.008" rgba="1 0.3 0.1 0" />
+          <geom name="capacity_floor" type="box" pos="0 0 0.003" size="0.235 0.2 0.003" material="steel" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="raised_small_compartment" type="box" pos="-0.1035 0 0.1" size="0.1315 0.2 0.094" material="steel" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="bay_outer_wall" type="box" pos="0.225 0 0.059" size="0.003 0.2 0.053" material="wire" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="bay_front" type="box" pos="0.125 -0.2 0.059" size="0.097 0.003 0.053" material="wire" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="bay_divider" type="box" pos="0.125 0 0.059" size="0.097 0.003 0.053" material="wire" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="bay_back" type="box" pos="0.125 0.2 0.059" size="0.097 0.003 0.053" material="wire" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="shelf_lip_-0.2" type="box" pos="-0.1035 -0.2 0.203" size="0.1315 0.003 0.009" material="wire" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="shelf_lip_0.2" type="box" pos="-0.1035 0.2 0.203" size="0.1315 0.003 0.009" material="wire" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="shelf_outer_lip" type="box" pos="-0.235 0 0.203" size="0.003 0.2 0.009" material="wire" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+          <geom name="shelf_inner_lip" type="box" pos="0.025 0 0.203" size="0.003 0.2 0.009" material="wire" group="0" friction=".8 .005 .0001" solref=".01 1" solimp=".95 .99 .001" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.45" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.7 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

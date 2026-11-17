@@ -1,0 +1,176 @@
+{
+  "source": "original-source-checkout/custom_tasks/categories/01_conditional/filter_installation/demonstrations/expansion_50/successes.hdf5",
+  "source_sha256": "9db08f5d59ac675c4b831cf0467484d21ffb67b83f5cada6c39910f12dba3db9",
+  "training_episodes": 50,
+  "known_training_seeds": [
+    42,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    209,
+    303,
+    530001,
+    530002,
+    530003,
+    530004,
+    530005,
+    530006,
+    530007,
+    530008,
+    530009,
+    530011,
+    530012,
+    530013,
+    530014,
+    530015,
+    530016,
+    530017,
+    530018,
+    530019,
+    530020,
+    530021,
+    530022,
+    530023,
+    530024,
+    530025,
+    530026,
+    530027,
+    530028,
+    530029,
+    530030,
+    530031,
+    530032,
+    530033,
+    530034,
+    530035,
+    530036,
+    530037,
+    530038,
+    530039,
+    530040
+  ],
+  "unknown_training_seeds": 0,
+  "geometry_physics_fields_checked": [
+    "geom_type",
+    "geom_size",
+    "geom_pos",
+    "geom_quat",
+    "geom_rgba",
+    "geom_friction",
+    "geom_contype",
+    "geom_conaffinity",
+    "body_mass",
+    "body_inertia",
+    "jnt_type",
+    "jnt_range",
+    "actuator_ctrlrange",
+    "actuator_gainprm",
+    "actuator_biasprm"
+  ],
+  "initial_object_ranges": {
+    "filter_housing_main": {
+      "min_xyz": [
+        -0.161067,
+        0.10826,
+        0.801
+      ],
+      "max_xyz": [
+        -0.138543,
+        0.13168,
+        0.801
+      ],
+      "yaw_bins_45_degrees": [
+        5
+      ]
+    },
+    "filter_cartridge_main": {
+      "min_xyz": [
+        -0.4211599346429459,
+        -0.2568115155545105,
+        0.8285
+      ],
+      "max_xyz": [
+        -0.18040441555238146,
+        0.2941191657905779,
+        0.8285
+      ],
+      "yaw_bins_45_degrees": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "pre_filter_main": {
+      "min_xyz": [
+        -0.4211899068369674,
+        -0.26426081149856445,
+        0.8310000000000001
+      ],
+      "max_xyz": [
+        -0.18632301090291825,
+        0.2938800358871137,
+        0.8310000000000001
+      ],
+      "yaw_bins_45_degrees": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "retaining_collar_main": {
+      "min_xyz": [
+        -0.4175701887030115,
+        -0.26498201868262194,
+        0.8430000000000001
+      ],
+      "max_xyz": [
+        -0.17921910689283554,
+        0.29336542602605237,
+        0.8430000000000001
+      ],
+      "yaw_bins_45_degrees": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "prefilter_stand_main": {
+      "min_xyz": [
+        -0.4211899068369674,
+        -0.26426081149856445,
+        0.801
+      ],
+      "max_xyz": [
+        -0.18632301090291825,
+        0.2938800358871137,
+        0.801
+      ],
+      "yaw_bins_45_degrees": [
+        4
+      ]
+    }
+  },
+  "nearest_layout_distance_threshold": 1.3078889361755366,
+  "distance_rule": "XY scaled by observed object spans plus half-weight sine/cosine yaw; threshold is training leave-one-out nearest-neighbor 95th percentile. This constrains support; it does not prove identical statistical distributions.",
+  "sampler": "Original task reset sampler, with documented rejection outside observed training support; no geometry changes, enlarged workspace or new object identities."
+}

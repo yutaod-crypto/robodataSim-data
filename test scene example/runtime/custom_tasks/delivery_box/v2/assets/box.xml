@@ -1,0 +1,24 @@
+<mujoco model="box">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="floor" type="box" pos="0 0 0.003" size="0.131 0.1085 0.003" rgba="0.69 0.47 0.26 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+        <geom name="end_-0.128" type="box" pos="-0.128 0 0.0455" size="0.003 0.1085 0.0395" rgba="0.53 0.32 0.17 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+        <geom name="end_0.128" type="box" pos="0.128 0 0.0455" size="0.003 0.1085 0.0395" rgba="0.53 0.32 0.17 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+        <geom name="side_-0.1055" type="box" pos="0 -0.1055 0.0455" size="0.125 0.003 0.0395" rgba="0.53 0.32 0.17 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+        <geom name="side_0.1055" type="box" pos="0 0.1055 0.0455" size="0.125 0.003 0.0395" rgba="0.53 0.32 0.17 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+        <body name="lid" pos=".134 0 .091">
+          <joint name="lid_hinge" axis="0 1 0" range="0 2.443460953" damping=".08" frictionloss=".01" armature=".001" />
+          <geom name="panel" type="box" pos="-0.134 0 0" size="0.134 0.1115 0.003" rgba="0.69 0.47 0.26 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+          <geom name="push_tab_left" type="box" pos="-0.085 0.145 0" size="0.045 0.04 0.003" rgba="0.69 0.47 0.26 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+          <geom name="push_tab_right" type="box" pos="-0.085 -0.145 0" size="0.045 0.04 0.003" rgba="0.69 0.47 0.26 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+          <geom name="flap" type="box" pos="-0.271 0 -0.012" size="0.002 0.1085 0.015" rgba="0.53 0.32 0.17 1" group="0" density="250" friction="1 .008 .0002" solref=".008 1" />
+        </body>
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.36" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.18 0 0" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

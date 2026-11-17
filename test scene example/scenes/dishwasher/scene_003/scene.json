@@ -1,0 +1,103 @@
+{
+  "task": "dishwasher",
+  "scene_index": 3,
+  "seed": 1110008,
+  "version": "conditional-id-v1",
+  "population": "new reset scene constrained to recorded training support",
+  "human_review": "pending",
+  "control_mode": "osc_pose",
+  "action_dimension": 7,
+  "fps": 20,
+  "camera_names": [
+    "robot0_eye_in_hand",
+    "wrist_lower",
+    "ego"
+  ],
+  "camera_resolution": [
+    480,
+    360
+  ],
+  "instruction": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.",
+  "initial_poses": {
+    "dishwasher_main": {
+      "position": [
+        0.2,
+        0.0,
+        0.8
+      ],
+      "quaternion_wxyz": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        -0.7071067811865475
+      ],
+      "yaw_rad": -1.5707963267948966
+    },
+    "large0_root": {
+      "position": [
+        -0.39937213309404435,
+        -0.416675637426114,
+        1.0515
+      ],
+      "quaternion_wxyz": [
+        -0.6892039545059233,
+        0.0,
+        0.0,
+        0.724567394445401
+      ],
+      "yaw_rad": -1.6208129965508118
+    },
+    "large1_root": {
+      "position": [
+        -0.3727755407768162,
+        0.4620731471774974,
+        1.0515
+      ],
+      "quaternion_wxyz": [
+        -0.9725517748268308,
+        0.0,
+        0.0,
+        0.23268658165262032
+      ],
+      "yaw_rad": -0.4696783577521402
+    },
+    "small_root": {
+      "position": [
+        -0.16685286459352436,
+        0.4139960596008896,
+        0.884
+      ],
+      "quaternion_wxyz": [
+        -0.6462272077663295,
+        0.0,
+        0.0,
+        0.7631450687402319
+      ],
+      "yaw_rad": -1.7363320878038906
+    }
+  },
+  "object_bodies": [
+    "dishwasher_main",
+    "large0_root",
+    "large1_root",
+    "small_root"
+  ],
+  "pose_hash_1um": "182953586c7ef82ccdef1063a3c2d653832a9be8b1dc89d1e88beb315376c96f",
+  "xml_sha256": "8b20c798352fbca7a1a33ea8516e79c8a5760c4ff0e3a69d9d1be62b2751e558",
+  "state_sha256": "7acd5a547ee3628ff0b6ff6b909ecd42b73caca689551e0b69e2a5895ebc7ba1",
+  "training_source_sha256": "830faf74b6d4e29b161b23252d41865a5e3a23c98e04c7c3aa3a06b11dd69d10",
+  "nearest_training_layout_distance": 1.1315932585106392,
+  "initial_contacts": {},
+  "validation": {
+    "independent_same_seed_reset_passed": true,
+    "saved_xml_state_reconstruction_passed": true,
+    "five_neutral_action_steps_replayed": true,
+    "max_state_absolute_error": 0.0,
+    "full_robot_solution_tested": false
+  },
+  "full_policy_evaluation": "not_run",
+  "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
+  "source_manifest": "../../../manifest.json",
+  "original_xml_sha256": "d32ac3477a1a1719fd451e13f57226c0e22ad3e89ced8f2edecdef42686016ea",
+  "package_version": "conditional-id-v1-portable-1"
+}

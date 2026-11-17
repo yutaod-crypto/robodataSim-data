@@ -1,0 +1,16 @@
+<mujoco model="spoon">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="tail" type="capsule" size="0.005" rgba="0.65 0.69 0.72 1" group="0" density="2500" friction="1 .008 .0002" solref=".008 1" fromto="-0.074 0 0 -0.04 0 0.01" />
+        <geom name="grip" type="capsule" size="0.006" rgba="0.65 0.69 0.72 1" group="0" density="2500" friction="1 .008 .0002" solref=".008 1" fromto="-0.04 0 0.01 0.006 0 0.01" />
+        <geom name="neck" type="capsule" size="0.004" rgba="0.65 0.69 0.72 1" group="0" density="2500" friction="1 .008 .0002" solref=".008 1" fromto="0.006 0 0.01 0.028 0 0.004" />
+        <geom name="bowl" type="ellipsoid" pos="0.052 0 0" size="0.028 0.017 0.006" rgba="0.65 0.69 0.72 1" group="0" density="2500" friction="1 .008 .0002" solref=".008 1" />
+        <site name="bottom_site" pos="0 0 -0.011" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.011" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.08 0 0" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>
