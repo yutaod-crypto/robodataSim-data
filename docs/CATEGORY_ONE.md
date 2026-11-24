@@ -5,21 +5,13 @@ All tasks use the same three-camera schema and9-dimensional robot observations.
 Their controller actions are not interchangeable.
 
 | Task | Episodes | Timesteps | Actions |
-|---|---:|---:|---|
-| [Battery orientation](../data/01_conditional/single_arm/battery_orientation/README.md) |50|94,804|7: OSC pose deltas + gripper|
-| [Dishwasher](../data/01_conditional/single_arm/dishwasher/README.md) |50|244,355|7: OSC pose deltas + gripper|
-| [Delivery box](../data/01_conditional/single_arm/delivery_box/README.md) |50|170,157|7: OSC pose deltas + gripper|
-| [Filter installation](../data/01_conditional/single_arm/filter_installation/README.md) |50|139,407|8: absolute arm joint targets + gripper|
-| **Total** |**200**|**648,723**|Keep per-task action contracts|
+| --- | ---: | ---: | --- |
+| [battery_orientation](../data/01_conditional/single_arm/battery_orientation) | 50 | 82,015 | 7D osc_pose |
+| [delivery_box](../data/01_conditional/single_arm/delivery_box) | 50 | 166,917 | 7D osc_pose |
+| [dishwasher](../data/01_conditional/single_arm/dishwasher) | 50 | 206,588 | 7D osc_pose |
+| [filter_installation](../data/01_conditional/single_arm/filter_installation) | 50 | 99,009 | 8D joint_position |
 
-Updated 4 November 2026. Corrected float64 RGB normalization statistics are included in global and per-episode metadata. Each task contains 50 complete episodes and 150 MP4s:
-one separate video per episode for each of the three cameras (600 MP4s total).
-All four use LeRobot v3.0 at 20 Hz and 480 × 360, with zero video start offsets.
-Parquet data, task instructions, episode metadata, statistics, controller configs,
-provenance, validation reports and 50-example galleries are included.
-
-These exports replace the earlier 10/10/10/12-episode single-arm release.
-Dual-arm datasets are documented separately in [DUAL_ARM_DATASETS.md](DUAL_ARM_DATASETS.md).
+Updated 24 November 2026. 200 episodes, 554,529 timesteps and 600 MP4s. All four tasks use LeRobot v3.0 at 20 Hz, three separate 480 × 360 cameras and zero video start offsets. See [release checks](SINGLE_ARM_DATASETS.md).
 
 ## Camera samples
 

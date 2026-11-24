@@ -1,66 +1,57 @@
-# Delivery Box — LeRobot training data
+# Delivery Box — LeRobot training dataset
 
-**50 complete episodes · 170,157 timesteps ·20 Hz · three480×360 RGB cameras.**
-Official LeRobot0.4.4, dataset formatv3.0. Source trajectories pass task metrics
-and exact action replay. Human visual review remains pending.
+Updated 24 November 2026. **50 episodes · 166,917 timesteps · 20 Hz.**
+LeRobot v3.0, verified with LeRobot 0.4.4. Each episode has three separate,
+synchronized 480 × 360 RGB videos: `robot0_eye_in_hand`, `wrist_lower`, and `ego`.
 
-[Three-camera review](review/watch.html) · [Camera replication guide](docs/CAMERA_VIEW_SETUP.md) · [Validation](validation.json)
+[Review all episodes](review/watch.html) · [Release validation](publication_validation.json)
 
-| Default wrist | Lower wrist | Ego view |
-| --- | --- | --- |
-| ![](review/thumbnails/episode_000_robot0_eye_in_hand.jpg) | ![](review/thumbnails/episode_000_wrist_lower.jpg) | ![](review/thumbnails/episode_000_ego.jpg) |
+Instruction: Pack the cup, jar, water bottle and spoon fully inside the delivery box, then close its lid.
 
-Instruction: “Pack the cup, jar, water bottle and spoon fully inside the delivery box, then close its lid.”
+## Training contract
 
-Fifty distinct metric-passing source episodes with replay evidence; human review status retained separately.
+- `observation.state`: float32[9], seven arm joint angles and two finger positions.
+- `observation.velocity`: float32[9], corresponding joint and finger velocities.
+- `action`: float32[7], OSC_POSE: six normalized pose deltas and a gripper command.
+- Read [controller.json](provenance/controller.json) for command scaling and reference frame.
+- Observations precede their paired action. Each video begins at zero; frame indices and timestamps reset per episode.
+- Instructions are stored in the LeRobot task table. Hidden object poses, evaluator history and terminal simulator states remain in provenance, outside policy observations.
 
-| Feature | Meaning |
-| --- | --- |
-| observation.state | Float32[9]:7 arm joint angles(rad),2 finger positions(m) |
-| observation.velocity | Float32[9]: matching velocities(rad/s,m/s) |
-| action | Float32[7]:6 normalized end-effector pose deltas, then gripper command |
-| observation.images.robot0_eye_in_hand | Original wrist camera, unchanged |
-| observation.images.wrist_lower | Additional lower wrist camera |
-| observation.images.ego | Fixed above-arm side view |
-| task | Full instruction via LeRobot task index/table |
+## Validation and outcome
 
-All observations precede their paired action. Controller:OSC_POSE with normalized delta input,20 Hz; use provenance/controller.json for scaling and reference frame.
-Gripper−1 opens,+1 closes;0 holds. Action semantics must match the controller.
-Object poses and hidden evaluator history are
-excluded from policy observations. Terminal simulator state stays in provenance.
+All 50 episodes passed fresh terminal-state task predicates using their recorded
+history/context. Every recorded array, model and relevant context matches the
+attempt with a successful full action-replay report. This release reused those
+full replay reports; the fresh end-state audit is not a new full physics replay.
+Human visual acceptance remains recorded separately and is pending unless an
+explicit earlier approval applies. Automated success does not establish policy performance.
 
-## Load on another computer
+Every numeric row, dtype, shape, index, timestamp, instruction, episode boundary,
+and source action/state/velocity was checked. Numeric global and episode statistics
+were recomputed in float64. Prior complete video decoding and RGB-statistic evidence
+are retained; fresh first/final-frame checks cover all 150 videos. An official
+three-camera ACT optimization-step test passed with episode-boundary padding,
+finite normalization, loss, gradients and updated parameters.
 
-Copy this whole folder, including`data/`,`meta/`,`videos/`. In Python3.12 install
-`lerobot==0.4.4`; no Hub login or original simulator checkout is required.
+Earlier conversion reports remain historical evidence. The current release check is
+[publication_validation.json](publication_validation.json).
+
+## Load
+
+Download Git LFS payloads before loading. Keep `data/`, `meta/` and `videos/` together.
 
 ```python
 from pathlib import Path
 from lerobot.datasets.lerobot_dataset import LeRobotDataset
-from torch.utils.data import DataLoader
 
 dataset = LeRobotDataset(
-    repo_id="local/delivery_box_three_view",
-    root=Path("/path/to/delivery_box"), video_backend="pyav",
+    "local/delivery_box_three_view",
+    root=Path("/path/to/delivery_box"),
+    video_backend="pyav",
 )
-batch = next(iter(DataLoader(dataset, batch_size=2, num_workers=0)))
-print(batch["action"].shape)                  # (2, 7)
-print(batch["observation.state"].shape)       # (2, 9)
-print(batch["observation.images.ego"].shape)  # (2, 3, 360, 480)
 ```
 
-Each camera stores one video per episode with a zero start offset. This avoids
-float32 offset-rounding errors in the standard loader; no custom tolerance is needed.
-The included HTML gallery also handles those offsets and opens directly from disk.
-Numeric source fidelity, every video frame/timestamp and official loading are
-checked in`validation.json`; relocated loading is recorded in`portability_check.json`.
-H.264 is lossy. Source physics/replay evidence is retained per episode; conversion
-renders saved states using MuJoCo3.6.0 without stepping physics. A single-batch official ACT training compatibility check passed; see
-[training_compatibility.json](training_compatibility.json). Policy performance
-and physical robot deployment have not been evaluated. This dataset is published in the private robodataSim-data repository
-(Category 1 replacement commit `5f22cd5545ed369d7a499d3b3b99788e8e16ec00`).
-
-Simulator scenes/assets are in the separate portable bundle:
-`exports/success_tasks/01_conditional/single_arm/delivery_box/` (separate artifact;
-its inventory may be older than this conversion).
-Its5 fps preview is not the full-rate20 Hz training video used here.
+All episodes are in the training split; no held-out split is declared here.
+Simulator replay additionally requires the original environment and assets; this
+training export is not a standalone simulator bundle. Category 1 portable scene
+examples are provided separately in the repository's `test scene example` folder.

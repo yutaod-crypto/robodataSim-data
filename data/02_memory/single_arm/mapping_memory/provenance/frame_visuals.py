@@ -20,6 +20,20 @@ class FrameVisuals:
         if task == 'water_recovery':
             self.volumes = group['volumes_ml'][:len(group['actions'])]
             self.volume_keys = json.loads(group.attrs['volume_keys'])
+            branch = group.attrs['branch']
+            self.liquid_surfaces = []
+            for name, prefix, radius, height in (
+                ('bottle', 'water_bottle', .030, .11),
+                ('primary', 'primary_cup', .029, .063),
+                ('spare', 'spare_cup', .029, .063),
+            ):
+                gid = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_GEOM, prefix + '_liquid_surface')
+                if name == 'primary' and branch == 'missing':
+                    assert gid == -1, 'Missing-cup branch unexpectedly contains the primary cup'
+                    assert np.all(self.volumes[:, self.volume_keys.index(name)] == 0)
+                    continue
+                assert gid >= 0, f'Required liquid surface missing: {prefix}, branch={branch}'
+                self.liquid_surfaces.append((name, gid, radius, height))
         if task == 'lunchbox_cleanup':
             self.stains = group['stain_alpha'][:len(group['actions'])]
             self.stain_ids = [model.geom(f'lunchbox_stain{i}').id for i in range(self.stains.shape[1])]
@@ -30,12 +44,7 @@ class FrameVisuals:
             model.geom_rgba[self.stain_ids, 3] = self.stains[index]
         if self.volumes is not None:
             volumes = dict(zip(self.volume_keys, self.volumes[index]))
-            for name, prefix, radius, height in (
-                ('bottle', 'water_bottle', .030, .11),
-                ('primary', 'primary_cup', .029, .063),
-                ('spare', 'spare_cup', .029, .063),
-            ):
-                gid = model.geom(prefix + '_liquid_surface').id
+            for name, gid, radius, height in self.liquid_surfaces:
                 volume = volumes[name]
                 model.geom_pos[gid, 2] = .005 + min(height, volume * 1e-6 / (np.pi * radius**2))
                 model.geom_rgba[gid, 3] = .85 if volume > .1 else 0.

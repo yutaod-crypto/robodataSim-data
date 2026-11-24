@@ -124,6 +124,7 @@ def convert_episode(job):
     model = mujoco.MjModel.from_xml_string(augment_xml(xml))
     data = mujoco.MjData(model)
     from frame_visuals import FrameVisuals, set_recorded_state
+    from recorded_renderer import RecordedRenderer
     with h5py.File(source, 'r') as f:
         visuals = FrameVisuals(task, f['data'][key], model,
                               Path(visual_root) / (key + '.hdf5') if visual_root else None)
@@ -137,16 +138,15 @@ def convert_episode(job):
         vcodec='h264', encoder_threads=1, video_backend='pyav')
     start = time.monotonic()
     try:
-        with mujoco.Renderer(model, height=HEIGHT, width=WIDTH) as renderer:
-            from OpenGL import GL
-            graphics_renderer = GL.glGetString(GL.GL_RENDERER).decode()
-            print(f'{task}/{key}: renderer={graphics_renderer}', flush=True)
+        with RecordedRenderer(model, height=HEIGHT, width=WIDTH) as renderer:
             for index in range(n):
                 set_recorded_state(model, data, states[index])
                 mesh_changed = visuals.apply(model, data, index)
-                if mesh_changed:
-                    for mesh_id in range(model.nmesh):
-                        mujoco.mjr_uploadMesh(model, renderer._mjr_context, mesh_id)
+                renderer.prepare(mesh_changed)
+                if index == 0:
+                    from OpenGL import GL
+                    graphics_renderer = GL.glGetString(GL.GL_RENDERER).decode()
+                    print(f'{task}/{key}: renderer={graphics_renderer}', flush=True)
                 frame = {
                     'observation.state': data.qpos[qids].astype(np.float32),
                     'observation.velocity': data.qvel[vids].astype(np.float32),
@@ -188,6 +188,8 @@ def main():
     parser.add_argument('--workers', type=int, default=6)
     parser.add_argument('--episodes', type=int)
     parser.add_argument('--limit-frames', type=int, default=0, help='Diagnostic only; never a complete demonstration')
+    parser.add_argument('--defer-validation', action='store_true',
+                        help='Leave output staged so a separate CPU validation worker can check it')
     args = parser.parse_args()
     spec = EXPANSION_TASKS[args.task] if args.expansion else TASKS[args.task]
     args.source = args.source or ROOT / spec['source']
@@ -205,6 +207,8 @@ def main():
         'registry_sha256': digest(Path(__file__).with_name('category_one.py')),
         'expansion_registry_sha256': digest(Path(__file__).with_name('expansion_registry.py')),
         'frame_visuals_sha256': digest(Path(__file__).with_name('frame_visuals.py')),
+        'recorded_renderer_sha256': digest(Path(__file__).with_name('recorded_renderer.py')),
+        'image_statistics_sha256': digest(Path(__file__).with_name('recompute_image_stats.py')),
         'expansion': args.expansion, 'instruction': spec['instruction'],
         'visual_signatures': {p.name: digest(p) for p in sorted(args.visual_root.glob('demo_*.hdf5'))} if args.visual_root else None,
         'limit': args.limit_frames, 'features': features(args.task), 'fps': FPS,
@@ -220,12 +224,14 @@ def main():
     with ProcessPoolExecutor(max_workers=args.workers, mp_context=multiprocessing.get_context('spawn')) as pool:
         results = list(pool.map(convert_episode, jobs))
     write_json(work / 'status.json', {'status': 'aggregating', 'completed_episodes': len(results)})
-    from lerobot.datasets.aggregate import aggregate_datasets
-    aggregate_datasets([repo_id] * len(keys), repo_id,
-                       roots=[work / k for k in keys], aggr_root=args.output)
+    from aggregate_episodes import aggregate_episodes
+    aggregate_episodes(repo_id, [work / k for k in keys], args.output)
+    # Avoid uint8 overflow in image variance; verify independent float64 reductions.
+    from recompute_image_stats import recompute
+    recompute(args.output)
     provenance = args.output / 'provenance'
-    provenance.mkdir()
-    for filename in ['export_task.py', 'category_one.py', 'expansion_registry.py', 'frame_visuals.py', 'cameras.py', 'validate_dishwasher.py']:
+    provenance.mkdir(exist_ok=True)
+    for filename in ['export_task.py', 'aggregate_episodes.py', 'category_one.py', 'expansion_registry.py', 'frame_visuals.py', 'recorded_renderer.py', 'recompute_image_stats.py', 'cameras.py', 'validate_dishwasher.py']:
         shutil.copy2(Path(__file__).with_name(filename), provenance / filename)
     shutil.copy2(ROOT / 'custom_tasks/portable_tools/visual_trace.py', provenance / 'visual_trace.py')
     write_json(provenance / 'controller.json', controller(args.task, env_info))
@@ -236,12 +242,17 @@ def main():
         'task': args.task, 'repo_id': repo_id, 'task_notes': args.notes or spec['notes'],
         'action_semantics': spec['control'],
         'instruction': spec['instruction'], 'scene_descriptions_included': False,
+        'video_packaging': 'one_episode_per_file_zero_offset',
         'source_env_info_stored': env_info_stored,
         'lerobot_version': '0.4.4', 'mujoco_version': mujoco.__version__,
         'source_mujoco_version': spec.get('source_mujoco_version', 'not_recorded'),
         'source_robosuite_version': '1.5.2', 'observation_alignment': 'pre-action',
         'diagnostic': bool(args.limit_frames or (args.expansion and args.episodes != 50)), 'episodes': results,
     })
+    if args.defer_validation:
+        write_json(work / 'status.json', {'status': 'rendered_awaiting_validation', 'episodes': len(results)})
+        print('RENDERED_AWAITING_VALIDATION', args.task, flush=True)
+        return
     from validate_dishwasher import validate
     report = validate(args.source, args.output)
     write_json(args.output / 'validation.json', report)

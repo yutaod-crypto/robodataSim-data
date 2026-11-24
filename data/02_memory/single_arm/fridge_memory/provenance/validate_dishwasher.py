@@ -80,8 +80,10 @@ def validate(source, root):
                     assert bool(image.isfinite().all()) and 0 <= image.min() <= image.max() <= 1
                 sampled_frames.append(start + local)
             start = stop
+            if (episode_index + 1) % 10 == 0:
+                print(f'Validated source arrays and sampled loading: {episode_index + 1}/{len(manifest["episodes"])} episodes', flush=True)
     decoded_frames = 0
-    for path, expected in expected_videos.items():
+    for video_number, (path, expected) in enumerate(expected_videos.items(), 1):
         queries = np.concatenate(expected_video_queries[path])
         with av.open(str(path)) as container:
             stream = container.streams.video[0]
@@ -100,6 +102,8 @@ def validate(source, root):
                 count += 1
             assert count == expected, (path, count, expected)
             decoded_frames += count
+        if video_number % 15 == 0:
+            print(f'Validated video timelines: {video_number}/{len(expected_videos)} files; {decoded_frames} frames', flush=True)
     from torch.utils.data import DataLoader, Subset
     batch = next(iter(DataLoader(Subset(dataset, sampled_frames[:2]), batch_size=2, num_workers=0)))
     action_dim = dataset.features['action']['shape'][0]
@@ -122,5 +126,11 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--source', type=Path, required=True)
     p.add_argument('--root', type=Path, required=True)
+    p.add_argument('--write-report', action='store_true')
     args = p.parse_args()
-    print(json.dumps(validate(args.source, args.root), indent=2))
+    report = validate(args.source, args.root)
+    if args.write_report:
+        temporary = args.root / 'validation.tmp.json'
+        temporary.write_text(json.dumps(report, indent=2) + '\n')
+        temporary.replace(args.root / 'validation.json')
+    print(json.dumps(report, indent=2))

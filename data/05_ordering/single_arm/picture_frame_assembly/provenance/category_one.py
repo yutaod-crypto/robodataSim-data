@@ -4,14 +4,17 @@ import json
 
 ROOT = Path(__file__).resolve().parents[2]
 TASKS = {
-    'individual_packaging': {
-        'source': 'custom_tasks/categories/05_ordering/individual_packaging/demonstrations/successes/demonstrations.hdf5',
-        'output': 'exports/lerobot/05_ordering/single_arm/individual_packaging',
-        'episodes': 10, 'frames': 77662, 'control': 'joint_position',
-        'source_mujoco_version': '3.9.0',
-        'instruction': 'Insert the loose foam pad into the long protective case first, then put the bottle on the pad and the jar into the octagonal case. Close both cases, place them inside the delivery box, then close its outer lid. Either case may be prepared first.',
-        'notes': 'Ten complete metric-passing recordings with distinct seeded layouts and three pad-release gestures. Exact action/context replay verified. Human review pending. Legacy source does not store env_info; the absolute joint controller is documented by the recorded task implementation. Original arrays are unchanged.',
-    },
+    'individual_packaging': {'source': 'custom_tasks/categories/05_ordering/individual_packaging/demonstrations/expansion_50/successes.hdf5',
+ 'output': 'exports/lerobot/05_ordering/single_arm/individual_packaging',
+ 'episodes': 50,
+ 'frames': 377974,
+ 'control': 'joint_position',
+ 'source_mujoco_version': '3.9.0',
+ 'instruction': 'Insert the loose foam pad into the long protective case first, then put the bottle on the '
+                'pad and the jar into the octagonal case. Close both cases, place them inside the delivery '
+                'box, then close its outer lid. Either case may be prepared first.',
+ 'notes': 'Fifty complete metric/action-replay passes, preserving the ten baseline examples. Seeded XY/yaw '
+          'and opening-angle variation, three pad gestures. Human visual review pending.'},
     'shelf_assembly': {'source': 'custom_tasks/categories/05_ordering/shelf_assembly/demonstrations/expansion_50/successes.hdf5',
  'output': 'exports/lerobot/05_ordering/single_arm/shelf_assembly',
  'episodes': 50,
@@ -23,14 +26,17 @@ TASKS = {
  'notes': 'Fifty complete metric/action-replay passes, preserving the ten baseline examples. Small pose '
           'jitter within fixed staging slots; dimensions and broad layout fixed. Human visual review '
           'pending.'},
-    'picture_frame_assembly': {
-        'source': 'custom_tasks/categories/05_ordering/picture_frame_assembly/demonstrations/success/successes.hdf5',
-        'output': 'exports/lerobot/05_ordering/single_arm/picture_frame_assembly',
-        'episodes': 10, 'frames': 65948, 'control': 'joint_position',
-        'source_mujoco_version': '3.9.0',
-        'instruction': 'Place the clear panel, picture facing the front, and backing into the frame. Close both retaining tabs, unfold the stand, then turn the frame upright.',
-        'notes': 'Ten complete passive_detents_v1 metric passes (022–028,030–032), exact action replay verified. Human review pending. Small fixed-slot pose variation only; earlier friction-only versions and failed029 excluded. Seven absolute joint targets plus gripper.',
-    },
+    'picture_frame_assembly': {'source': 'custom_tasks/categories/05_ordering/picture_frame_assembly/demonstrations/expansion_50/successes.hdf5',
+ 'output': 'exports/lerobot/05_ordering/single_arm/picture_frame_assembly',
+ 'episodes': 50,
+ 'frames': 328558,
+ 'control': 'joint_position',
+ 'source_mujoco_version': '3.9.0',
+ 'instruction': 'Place the clear panel, picture facing the front, and backing into the frame. Close both '
+                'retaining tabs, unfold the stand, then turn the frame upright.',
+ 'notes': 'Fifty complete metric/action-replay passes, preserving the ten baseline examples. Small pose '
+          'jitter within fixed staging slots; dimensions and broad layout fixed. Human visual review '
+          'pending.'},
     'bench_assembly': {'source': 'custom_tasks/categories/05_ordering/bench_assembly/demonstrations/expansion_50/successes.hdf5',
  'output': 'exports/lerobot/05_ordering/single_arm/bench_assembly',
  'episodes': 50,

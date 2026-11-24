@@ -1,68 +1,54 @@
 # Single-arm LeRobot datasets
 
-Published 4 November 2026. All 20 tasks contain 50 episodes, totaling 1,000
-episodes, 6,321,615 timesteps and 3,000 MP4s. Each episode has three separate
-RGB streams: `robot0_eye_in_hand`, `wrist_lower`, and `ego`, at 480 × 360 and
-20 Hz. Videos start at zero; numeric observations precede their paired actions.
+Updated 24 November 2026: 20 tasks, 1,000 episodes, 5,307,167 timesteps,
+3,000 separate videos. All use LeRobot v3.0 at 20 Hz with three 480 × 360 RGB
+streams and pre-action observations. Website previews remain separate assets.
 
 | Category | Task | Episodes | Timesteps | Action dimension |
 | --- | --- | ---: | ---: | ---: |
-| 01_conditional | [battery_orientation](../data/01_conditional/single_arm/battery_orientation/README.md) | 50 | 94,804 | 7 |
-| 01_conditional | [dishwasher](../data/01_conditional/single_arm/dishwasher/README.md) | 50 | 244,355 | 7 |
-| 01_conditional | [delivery_box](../data/01_conditional/single_arm/delivery_box/README.md) | 50 | 170,157 | 7 |
-| 01_conditional | [filter_installation](../data/01_conditional/single_arm/filter_installation/README.md) | 50 | 139,407 | 8 |
-| 02_memory | [purse_memory](../data/02_memory/single_arm/purse_memory/README.md) | 50 | 361,417 | 8 |
-| 02_memory | [mapping_memory](../data/02_memory/single_arm/mapping_memory/README.md) | 50 | 505,632 | 8 |
-| 02_memory | [label_memory](../data/02_memory/single_arm/label_memory/README.md) | 50 | 327,710 | 8 |
-| 02_memory | [fridge_memory](../data/02_memory/single_arm/fridge_memory/README.md) | 50 | 807,444 | 8 |
-| 03_branching | [water_recovery](../data/03_branching/single_arm/water_recovery/README.md) | 50 | 79,421 | 8 |
-| 03_branching | [table_setting](../data/03_branching/single_arm/table_setting/README.md) | 50 | 81,561 | 8 |
-| 03_branching | [lunchbox_cleanup](../data/03_branching/single_arm/lunchbox_cleanup/README.md) | 50 | 265,240 | 8 |
-| 03_branching | [connector_recovery](../data/03_branching/single_arm/connector_recovery/README.md) | 50 | 57,997 | 8 |
-| 04_resource_allocation | [boba_tea_allocation](../data/04_resource_allocation/single_arm/boba_tea_allocation/README.md) | 50 | 553,250 | 8 |
-| 04_resource_allocation | [burger_allocation](../data/04_resource_allocation/single_arm/burger_allocation/README.md) | 50 | 658,410 | 8 |
-| 04_resource_allocation | [flower_vase_allocation](../data/04_resource_allocation/single_arm/flower_vase_allocation/README.md) | 50 | 446,884 | 8 |
-| 04_resource_allocation | [pizza_allocation](../data/04_resource_allocation/single_arm/pizza_allocation/README.md) | 50 | 455,942 | 8 |
-| 05_ordering | [shelf_assembly](../data/05_ordering/single_arm/shelf_assembly/README.md) | 50 | 230,872 | 8 |
-| 05_ordering | [individual_packaging](../data/05_ordering/single_arm/individual_packaging/README.md) | 50 | 377,974 | 8 |
-| 05_ordering | [picture_frame_assembly](../data/05_ordering/single_arm/picture_frame_assembly/README.md) | 50 | 328,558 | 8 |
-| 05_ordering | [bench_assembly](../data/05_ordering/single_arm/bench_assembly/README.md) | 50 | 134,580 | 8 |
+| 01_conditional | [battery_orientation](../data/01_conditional/single_arm/battery_orientation) | 50 | 82,015 | 7 |
+| 01_conditional | [delivery_box](../data/01_conditional/single_arm/delivery_box) | 50 | 166,917 | 7 |
+| 01_conditional | [dishwasher](../data/01_conditional/single_arm/dishwasher) | 50 | 206,588 | 7 |
+| 01_conditional | [filter_installation](../data/01_conditional/single_arm/filter_installation) | 50 | 99,009 | 8 |
+| 02_memory | [fridge_memory](../data/02_memory/single_arm/fridge_memory) | 50 | 752,845 | 8 |
+| 02_memory | [label_memory](../data/02_memory/single_arm/label_memory) | 50 | 247,442 | 8 |
+| 02_memory | [mapping_memory](../data/02_memory/single_arm/mapping_memory) | 50 | 397,477 | 8 |
+| 02_memory | [purse_memory](../data/02_memory/single_arm/purse_memory) | 50 | 251,953 | 8 |
+| 03_branching | [connector_recovery](../data/03_branching/single_arm/connector_recovery) | 50 | 51,758 | 8 |
+| 03_branching | [lunchbox_cleanup](../data/03_branching/single_arm/lunchbox_cleanup) | 50 | 248,108 | 8 |
+| 03_branching | [table_setting](../data/03_branching/single_arm/table_setting) | 50 | 59,862 | 8 |
+| 03_branching | [water_recovery](../data/03_branching/single_arm/water_recovery) | 50 | 56,002 | 8 |
+| 04_resource_allocation | [boba_tea_allocation](../data/04_resource_allocation/single_arm/boba_tea_allocation) | 50 | 439,561 | 8 |
+| 04_resource_allocation | [burger_allocation](../data/04_resource_allocation/single_arm/burger_allocation) | 50 | 587,793 | 8 |
+| 04_resource_allocation | [flower_vase_allocation](../data/04_resource_allocation/single_arm/flower_vase_allocation) | 50 | 383,114 | 8 |
+| 04_resource_allocation | [pizza_allocation](../data/04_resource_allocation/single_arm/pizza_allocation) | 50 | 357,521 | 8 |
+| 05_ordering | [bench_assembly](../data/05_ordering/single_arm/bench_assembly) | 50 | 112,622 | 8 |
+| 05_ordering | [individual_packaging](../data/05_ordering/single_arm/individual_packaging) | 50 | 357,728 | 8 |
+| 05_ordering | [picture_frame_assembly](../data/05_ordering/single_arm/picture_frame_assembly) | 50 | 257,979 | 8 |
+| 05_ordering | [shelf_assembly](../data/05_ordering/single_arm/shelf_assembly) | 50 | 190,873 | 8 |
 
-## Training format and validation
+## Checks before publication
 
-The full local audit checked every numeric row, numeric statistics, source action
-and joint-state fidelity, episode boundaries, instructions and camera references.
-All 20 datasets passed a fresh official LeRobot 0.4.4 three-camera ACT optimization
-step, including normalization and action padding at episode boundaries. This tests
-training execution, not learned policy quality or language conditioning.
+- Every numeric row, dtype, shape, index, timestamp, episode boundary, instruction and source action/state/velocity matched.
+- Global and episode numeric statistics were recomputed in float64; every task has `provenance/controller.json` at the documented location.
+- All 3,000 videos passed fresh resolution, FPS, frame-count, first-frame and last-frame decoding/timestamp checks. Previous full-frame decoding and decoded-RGB statistics checks are retained.
+- All 20 tasks passed a fresh official LeRobot three-camera ACT optimization step, including normalization and episode-boundary action padding. This measures training compatibility, not learned-policy quality.
+- All 1,000 terminal simulator states passed the task's existing success predicate with recorded history/context. All episode arrays and relevant model/context attributes matched the original attempt carrying successful full action-replay evidence. Full physics replay was not repeated for this release.
 
-Image statistics use decoded RGB pixels with float64 accumulation. This replaces
-the earlier single-arm uint8-variance results in both global and per-episode
-metadata. Numeric actions and robot states are preserved. Each task includes
-`image_statistics_validation.json`, `validation.json`, `portability_check.json`
-and `training_compatibility.json`. Earlier full-frame video decoding and sampled
-source-versus-video comparisons are retained as audit evidence; publication does
-not claim a new full-frame visual review.
+Detailed [numeric](release_20261124/numeric-audit.json), [video](release_20261124/video-audit.json), [training](release_20261124/training-audit.json) and [task-success](release_20261124/task-success.json) reports are included. Each dataset includes `publication_validation.json`.
 
-## Action contracts and limitations
+## Controller contracts and limits
 
 Battery orientation, dishwasher and delivery box use seven-dimensional OSC pose
-delta plus gripper commands. The other 17 tasks use eight-dimensional absolute
-arm joint targets plus gripper. Do not combine them under one action interpretation.
-Robot state and velocity each contain nine values. Match each controller contract.
+commands; the other 17 tasks use eight-dimensional absolute joint commands.
+Keep these controller meanings separate. Robot state and velocity each have nine values.
+All episodes remain in the training split. Human visual acceptance is independent
+of automated metrics. Selected successful recordings do not establish a solver's
+unconditional success rate. Timing updates do not add new randomized initial states. Connector recovery retains 46 unique action/state sequences: episode indices 15, 16, 17, 38 and 49 are identical. The other 19 tasks have 50 unique sequences each. This is not a measure of broader trajectory or scene diversity.
 
-All 50 episodes are currently in the training split; no held-out evaluation split
-is declared. Human visual review status is preserved separately from task metrics.
-Connector recovery contains 46 unique robot trajectories across 50 episodes:
-indices 15, 16, 17, 38 and 49 repeat one action/joint trajectory. The episodes are
-retained and this diversity limitation is documented. New initial-state-diversity
-candidate collections remain separate and are not included in this publication.
+## Download
 
-## Download and review
-
-Run `git lfs pull` after cloning. For only single-arm data, use
-`git lfs pull --include="data/*/single_arm/**"`. Check the downloaded files against
-the repository's `SHA256SUMS`. Every task folder is an independent LeRobot root.
-
-Open the [single-arm review index](review/index.html) after downloading videos.
-See the root README and each task README for official loader examples.
+Run `git lfs pull --include="data/*/single_arm/**"` after cloning, then verify
+`SHA256SUMS`. Each task folder is a standalone LeRobot training root.
+Open the [review index](review/index.html) after downloading videos.
+The dual-arm datasets and portable test scene examples are unchanged by this update.

@@ -124,6 +124,7 @@ def convert_episode(job):
     model = mujoco.MjModel.from_xml_string(augment_xml(xml))
     data = mujoco.MjData(model)
     from frame_visuals import FrameVisuals, set_recorded_state
+    from recorded_renderer import RecordedRenderer
     with h5py.File(source, 'r') as f:
         visuals = FrameVisuals(task, f['data'][key], model,
                               Path(visual_root) / (key + '.hdf5') if visual_root else None)
@@ -137,16 +138,15 @@ def convert_episode(job):
         vcodec='h264', encoder_threads=1, video_backend='pyav')
     start = time.monotonic()
     try:
-        with mujoco.Renderer(model, height=HEIGHT, width=WIDTH) as renderer:
-            from OpenGL import GL
-            graphics_renderer = GL.glGetString(GL.GL_RENDERER).decode()
-            print(f'{task}/{key}: renderer={graphics_renderer}', flush=True)
+        with RecordedRenderer(model, height=HEIGHT, width=WIDTH) as renderer:
             for index in range(n):
                 set_recorded_state(model, data, states[index])
                 mesh_changed = visuals.apply(model, data, index)
-                if mesh_changed:
-                    for mesh_id in range(model.nmesh):
-                        mujoco.mjr_uploadMesh(model, renderer._mjr_context, mesh_id)
+                renderer.prepare(mesh_changed)
+                if index == 0:
+                    from OpenGL import GL
+                    graphics_renderer = GL.glGetString(GL.GL_RENDERER).decode()
+                    print(f'{task}/{key}: renderer={graphics_renderer}', flush=True)
                 frame = {
                     'observation.state': data.qpos[qids].astype(np.float32),
                     'observation.velocity': data.qvel[vids].astype(np.float32),
@@ -207,6 +207,8 @@ def main():
         'registry_sha256': digest(Path(__file__).with_name('category_one.py')),
         'expansion_registry_sha256': digest(Path(__file__).with_name('expansion_registry.py')),
         'frame_visuals_sha256': digest(Path(__file__).with_name('frame_visuals.py')),
+        'recorded_renderer_sha256': digest(Path(__file__).with_name('recorded_renderer.py')),
+        'image_statistics_sha256': digest(Path(__file__).with_name('recompute_image_stats.py')),
         'expansion': args.expansion, 'instruction': spec['instruction'],
         'visual_signatures': {p.name: digest(p) for p in sorted(args.visual_root.glob('demo_*.hdf5'))} if args.visual_root else None,
         'limit': args.limit_frames, 'features': features(args.task), 'fps': FPS,
@@ -224,9 +226,12 @@ def main():
     write_json(work / 'status.json', {'status': 'aggregating', 'completed_episodes': len(results)})
     from aggregate_episodes import aggregate_episodes
     aggregate_episodes(repo_id, [work / k for k in keys], args.output)
+    # Avoid uint8 overflow in image variance; verify independent float64 reductions.
+    from recompute_image_stats import recompute
+    recompute(args.output)
     provenance = args.output / 'provenance'
-    provenance.mkdir()
-    for filename in ['export_task.py', 'aggregate_episodes.py', 'category_one.py', 'expansion_registry.py', 'frame_visuals.py', 'cameras.py', 'validate_dishwasher.py']:
+    provenance.mkdir(exist_ok=True)
+    for filename in ['export_task.py', 'aggregate_episodes.py', 'category_one.py', 'expansion_registry.py', 'frame_visuals.py', 'recorded_renderer.py', 'recompute_image_stats.py', 'cameras.py', 'validate_dishwasher.py']:
         shutil.copy2(Path(__file__).with_name(filename), provenance / filename)
     shutil.copy2(ROOT / 'custom_tasks/portable_tools/visual_trace.py', provenance / 'visual_trace.py')
     write_json(provenance / 'controller.json', controller(args.task, env_info))

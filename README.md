@@ -16,17 +16,18 @@ integrity manifest and can be downloaded without the training-video collection.
 
 ## Single-arm datasets
 
-All five categories contain **20 tasks with 50 episodes each: 1,000 episodes,
-6,321,615 timesteps and 3,000 separate camera videos**. Each episode has three
-synchronized 480 × 360 RGB streams at 20 Hz. These are LeRobot v3.0 training
-datasets with instructions, controller contracts, provenance and validation reports.
+Updated 24 November 2026: **20 tasks × 50 episodes = 1,000 episodes,
+5,307,167 timesteps and 3,000 separate camera videos**. The updated trajectories
+shorten unnecessary travel and pauses while retaining successful task completion.
+All use LeRobot v3.0, three synchronized 480 × 360 RGB streams at 20 Hz,
+with numeric statistics recomputed from the final trajectories.
 
-Category 1 includes corrected decoded-image statistics. The other 16 tasks include
-the same statistics repair; flower and boba videos also include the repaired liquid
-and scene visuals. Higher-resolution website previews are separate assets.
+All 1,000 episodes passed fresh final-state task scoring and exact binding to
+successful prior action replay. All-row format/source checks, all-video boundary
+checks and three-camera ACT training compatibility checks passed. Human visual
+review is separate from automated scoring.
 
-See [all single-arm datasets and training checks](docs/SINGLE_ARM_DATASETS.md)
-and [Category 1 details](docs/CATEGORY_ONE.md).
+See [single-arm datasets and validation](docs/SINGLE_ARM_DATASETS.md).
 
 ## Three-camera views (single arm)
 

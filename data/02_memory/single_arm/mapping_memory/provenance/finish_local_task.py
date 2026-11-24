@@ -25,7 +25,7 @@ def main():
     assert validation['episodes']==(args.expected_episodes or spec['episodes'])
     conversion=json.loads((root/'provenance/conversion.json').read_text())
     assert validation['frames']==(args.expected_frames or spec.get('frames') or sum(e['frames'] for e in conversion['episodes']))
-    build(root)
+    build(root, title=args.task.replace('_', ' ').title())
     docs=root/'docs';docs.mkdir(exist_ok=True)
     reference=ROOT/'exports/lerobot/05_ordering/single_arm/bench_assembly/docs/CAMERA_VIEW_SETUP.md'
     guide=reference.read_text().replace('coffee-table',args.task.replace('_',' ')).replace('bench_assembly',args.task)
