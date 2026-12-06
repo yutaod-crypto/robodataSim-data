@@ -1,0 +1,450 @@
+{
+  "version": "0.1-proposed",
+  "date": "2026-12-06",
+  "status": "Recommended budgets; development validation and runner enforcement pending. Not a completed or frozen benchmark.",
+  "dataset_commit": "6c083c3d",
+  "scope": "20 single-arm tasks; dual-arm budgets not set",
+  "test_episode_indices": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "test_trials_per_task": 10,
+  "development_episode_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "excluded_training_and_practice_episodes": {
+    "connector_recovery": [
+      15,
+      16,
+      17,
+      38
+    ]
+  },
+  "physics_budget_rule": "ceil(1.5 * max episode frame count for indices 0..39); count every executed native control step",
+  "wall_budget_rule": "max(1000, ceil(3 * max_simulated_seconds)); shared across methods on declared hardware",
+  "attempts_per_test_start": 1,
+  "task_failure_retries": 0,
+  "infrastructure_retry_limit": 1,
+  "capx": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "medium",
+    "max_code_blocks": 11,
+    "candidates_per_generation": 9,
+    "synthesis_calls_per_generation": 1,
+    "visual_difference_feedback": true,
+    "upstream_reference_wall_seconds": 1000,
+    "wall_budget": "shared task-specific wall cap above; HorizonLogic adaptation",
+    "transport": "Codex login; no exact temperature/max_tokens enforcement; record serialized sampling"
+  },
+  "vla_and_wam": {
+    "code_round_limit": null,
+    "max_executed_steps": "shared task-specific cap",
+    "inference_settings": "Pin exact checkpoint, action chunk/execution horizon, precision, sampling/denoising/planning settings before tests; values pending model selection."
+  },
+  "aspire": {
+    "max_development_wall_seconds_per_task": 14400,
+    "max_debug_rollouts_per_task": 60,
+    "max_validation_rollouts_per_task": 30,
+    "debug_episode_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "validation_episode_indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "max_finalist_programs": 3,
+    "validation_rollouts_per_finalist": 10,
+    "connector_validation_rollouts_per_finalist": 9,
+    "budget_stop": "Stop at the first applicable rollout or wall-time cap; validation is included in four hours.",
+    "freeze": "Freeze all task programs and shared skills globally before any held-out trial.",
+    "test_program_edits": false,
+    "test_cross_episode_memory": false,
+    "profile": "HorizonLogic proposed bounded development budget, not the ASPIRE paper budget"
+  },
+  "tasks": [
+    {
+      "task": "battery_orientation",
+      "category": "01_conditional",
+      "control_hz": 20,
+      "max_development_episode_frames": 1912,
+      "max_control_steps": 2868,
+      "max_simulated_seconds": 143.4,
+      "max_wall_seconds": 1000,
+      "metadata_sources": [
+        {
+          "path": "data/01_conditional/single_arm/battery_orientation/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "1e3fc90837bbf10789d81c1361ae24e4989801aa8b8f54ec85b03b8bf21ea801"
+        }
+      ]
+    },
+    {
+      "task": "delivery_box",
+      "category": "01_conditional",
+      "control_hz": 20,
+      "max_development_episode_frames": 6123,
+      "max_control_steps": 9185,
+      "max_simulated_seconds": 459.25,
+      "max_wall_seconds": 1378,
+      "metadata_sources": [
+        {
+          "path": "data/01_conditional/single_arm/delivery_box/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "999ef8107ba3b7bbb576978cd58a08753305f6b3230864f5d555bb5493a0cae3"
+        }
+      ]
+    },
+    {
+      "task": "dishwasher",
+      "category": "01_conditional",
+      "control_hz": 20,
+      "max_development_episode_frames": 4647,
+      "max_control_steps": 6971,
+      "max_simulated_seconds": 348.55,
+      "max_wall_seconds": 1046,
+      "metadata_sources": [
+        {
+          "path": "data/01_conditional/single_arm/dishwasher/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "c32b119f75d248ca48222bac178a25d2bb78be0350e1f42a1643e6350146e6b9"
+        }
+      ]
+    },
+    {
+      "task": "filter_installation",
+      "category": "01_conditional",
+      "control_hz": 20,
+      "max_development_episode_frames": 2445,
+      "max_control_steps": 3668,
+      "max_simulated_seconds": 183.4,
+      "max_wall_seconds": 1000,
+      "metadata_sources": [
+        {
+          "path": "data/01_conditional/single_arm/filter_installation/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "3bc42bfb20893c5b4ef7af2b97358b2022420153033e330673f94f10fb8e700f"
+        }
+      ]
+    },
+    {
+      "task": "fridge_memory",
+      "category": "02_memory",
+      "control_hz": 20,
+      "max_development_episode_frames": 20838,
+      "max_control_steps": 31257,
+      "max_simulated_seconds": 1562.85,
+      "max_wall_seconds": 4689,
+      "metadata_sources": [
+        {
+          "path": "data/02_memory/single_arm/fridge_memory/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "80a700954bd6e1bd743caf9e43bc5877c3c3b1ea7f288fdc89fdc15f8e24add5"
+        }
+      ]
+    },
+    {
+      "task": "label_memory",
+      "category": "02_memory",
+      "control_hz": 20,
+      "max_development_episode_frames": 6393,
+      "max_control_steps": 9590,
+      "max_simulated_seconds": 479.5,
+      "max_wall_seconds": 1439,
+      "metadata_sources": [
+        {
+          "path": "data/02_memory/single_arm/label_memory/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "39a3959069374a4cb7fec78c654d82538190e176492a4a7f784d579d4c7e9b55"
+        }
+      ]
+    },
+    {
+      "task": "mapping_memory",
+      "category": "02_memory",
+      "control_hz": 20,
+      "max_development_episode_frames": 11065,
+      "max_control_steps": 16598,
+      "max_simulated_seconds": 829.9,
+      "max_wall_seconds": 2490,
+      "metadata_sources": [
+        {
+          "path": "data/02_memory/single_arm/mapping_memory/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "526469d0bdcb45fc9416ac31828cccb4e2d561c97da58ea43b4d2205400c7681"
+        }
+      ]
+    },
+    {
+      "task": "purse_memory",
+      "category": "02_memory",
+      "control_hz": 20,
+      "max_development_episode_frames": 5922,
+      "max_control_steps": 8883,
+      "max_simulated_seconds": 444.15,
+      "max_wall_seconds": 1333,
+      "metadata_sources": [
+        {
+          "path": "data/02_memory/single_arm/purse_memory/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "32a10bbf07af0a43438b7cfc08917e14c1978e5b8a5bae2fcc0255612f42639a"
+        }
+      ]
+    },
+    {
+      "task": "connector_recovery",
+      "category": "03_branching",
+      "control_hz": 20,
+      "max_development_episode_frames": 1451,
+      "max_control_steps": 2177,
+      "max_simulated_seconds": 108.85,
+      "max_wall_seconds": 1000,
+      "metadata_sources": [
+        {
+          "path": "data/03_branching/single_arm/connector_recovery/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "59e8bf1227245b2652d6028ccd1b8cd25031a30e1c95f739ec9da3cddcec8658"
+        }
+      ]
+    },
+    {
+      "task": "lunchbox_cleanup",
+      "category": "03_branching",
+      "control_hz": 20,
+      "max_development_episode_frames": 7412,
+      "max_control_steps": 11118,
+      "max_simulated_seconds": 555.9,
+      "max_wall_seconds": 1668,
+      "metadata_sources": [
+        {
+          "path": "data/03_branching/single_arm/lunchbox_cleanup/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "106570d2b2813d988e5199a7057cf27ea33f4c45ca835f90a6a762ba4c1fb8e9"
+        }
+      ]
+    },
+    {
+      "task": "table_setting",
+      "category": "03_branching",
+      "control_hz": 20,
+      "max_development_episode_frames": 1724,
+      "max_control_steps": 2586,
+      "max_simulated_seconds": 129.3,
+      "max_wall_seconds": 1000,
+      "metadata_sources": [
+        {
+          "path": "data/03_branching/single_arm/table_setting/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "d15c346f7e24384f0533ee58ebaddbea001c88349437ad4819655e688197749c"
+        }
+      ]
+    },
+    {
+      "task": "water_recovery",
+      "category": "03_branching",
+      "control_hz": 20,
+      "max_development_episode_frames": 1499,
+      "max_control_steps": 2249,
+      "max_simulated_seconds": 112.45,
+      "max_wall_seconds": 1000,
+      "metadata_sources": [
+        {
+          "path": "data/03_branching/single_arm/water_recovery/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "465833fde48b117985874257cbcb290d74b4daabb1120c65b79252bd2d022707"
+        }
+      ]
+    },
+    {
+      "task": "boba_tea_allocation",
+      "category": "04_resource_allocation",
+      "control_hz": 20,
+      "max_development_episode_frames": 10636,
+      "max_control_steps": 15954,
+      "max_simulated_seconds": 797.7,
+      "max_wall_seconds": 2394,
+      "metadata_sources": [
+        {
+          "path": "data/04_resource_allocation/single_arm/boba_tea_allocation/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "0ecbe98087add913537120be75d122773342bca8fae98f3e3ad6b737dd2ba2ec"
+        }
+      ]
+    },
+    {
+      "task": "burger_allocation",
+      "category": "04_resource_allocation",
+      "control_hz": 20,
+      "max_development_episode_frames": 13396,
+      "max_control_steps": 20094,
+      "max_simulated_seconds": 1004.7,
+      "max_wall_seconds": 3015,
+      "metadata_sources": [
+        {
+          "path": "data/04_resource_allocation/single_arm/burger_allocation/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "38813392bc291498aa2b48d7760f7ced9121e0b45a7843d806074ad51e76b495"
+        }
+      ]
+    },
+    {
+      "task": "flower_vase_allocation",
+      "category": "04_resource_allocation",
+      "control_hz": 20,
+      "max_development_episode_frames": 10174,
+      "max_control_steps": 15261,
+      "max_simulated_seconds": 763.05,
+      "max_wall_seconds": 2290,
+      "metadata_sources": [
+        {
+          "path": "data/04_resource_allocation/single_arm/flower_vase_allocation/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "18040b261092f16453674454e5a7496352beac1e5725ee6a8c1a194281313312"
+        }
+      ]
+    },
+    {
+      "task": "pizza_allocation",
+      "category": "04_resource_allocation",
+      "control_hz": 20,
+      "max_development_episode_frames": 8570,
+      "max_control_steps": 12855,
+      "max_simulated_seconds": 642.75,
+      "max_wall_seconds": 1929,
+      "metadata_sources": [
+        {
+          "path": "data/04_resource_allocation/single_arm/pizza_allocation/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "299458b33c63e44373a14f643926ecf0c72df04810dd85fbc1118acb875fdc83"
+        }
+      ]
+    },
+    {
+      "task": "bench_assembly",
+      "category": "05_ordering",
+      "control_hz": 20,
+      "max_development_episode_frames": 2348,
+      "max_control_steps": 3522,
+      "max_simulated_seconds": 176.1,
+      "max_wall_seconds": 1000,
+      "metadata_sources": [
+        {
+          "path": "data/05_ordering/single_arm/bench_assembly/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "e4a54e2486edb9129bfce9326bc963c985afa6c47c075f2786cf14e51806d98b"
+        }
+      ]
+    },
+    {
+      "task": "individual_packaging",
+      "category": "05_ordering",
+      "control_hz": 20,
+      "max_development_episode_frames": 7988,
+      "max_control_steps": 11982,
+      "max_simulated_seconds": 599.1,
+      "max_wall_seconds": 1798,
+      "metadata_sources": [
+        {
+          "path": "data/05_ordering/single_arm/individual_packaging/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "e448622fdcc656485bac4f08feb92a9ffefefa7d859741cbbad3dd89d84513ae"
+        }
+      ]
+    },
+    {
+      "task": "picture_frame_assembly",
+      "category": "05_ordering",
+      "control_hz": 20,
+      "max_development_episode_frames": 6695,
+      "max_control_steps": 10043,
+      "max_simulated_seconds": 502.15,
+      "max_wall_seconds": 1507,
+      "metadata_sources": [
+        {
+          "path": "data/05_ordering/single_arm/picture_frame_assembly/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "a2c58abeb8547024deeba2f3ff08f593f19985dffb962ec027ab02672ed1fd59"
+        }
+      ]
+    },
+    {
+      "task": "shelf_assembly",
+      "category": "05_ordering",
+      "control_hz": 20,
+      "max_development_episode_frames": 4447,
+      "max_control_steps": 6671,
+      "max_simulated_seconds": 333.55,
+      "max_wall_seconds": 1001,
+      "metadata_sources": [
+        {
+          "path": "data/05_ordering/single_arm/shelf_assembly/meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "2d25444a6f0ed093db1e7a5ced40e26440848efb1a5b7ac9f002bc95ab5e0028"
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,13 @@ Private robot-learning dataset collection. Organization:
 Each task directory is an independent, standard LeRobot v3 dataset root.
 Reserved folders contain no data until listed in `catalog.json`.
 
+## Evaluation plan
+
+See the [proposed evaluation budgets](docs/EVALUATION_BUDGET.md) for the shared
+last-ten test split, per-task robot/time limits, and VLA, WAM, CaP-Agent0 and ASPIRE
+settings. The recommendations include machine-readable budgets and duplicate
+exclusions; they are pending development validation, not completed benchmark results.
+
 ## Test scene examples
 
 The separate [test scene example](test%20scene%20example/README.md) folder contains
