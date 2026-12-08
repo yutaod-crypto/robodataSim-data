@@ -115,3 +115,13 @@ training compatibility reports. Source actions, timing, and video content are pr
 
 Open the [dual-arm review index](docs/review/dual_arm/index.html) after cloning and
 running `git lfs pull`. See the [dual-arm dataset guide](docs/DUAL_ARM_DATASETS.md).
+
+## Versioned single-arm evaluation rules
+
+[Supported placement v2](evaluation/supported_placement_v2/README.md) provides an
+opt-in scoring revision for eight single-arm tasks, with public instructions and
+native-simulator validation. It replaces unnecessary centering and heading gates
+with physical support and target-region checks. Original datasets, historical
+results and the Category 1 portable test package remain unchanged. The extension
+requires the corresponding original task environments; it is not a standalone
+release of Category 2–5 simulation assets.
