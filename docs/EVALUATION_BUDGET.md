@@ -5,6 +5,12 @@ the first 20-task single-arm comparison. Development checks and full runner
 enforcement must pass before the configuration is frozen. This document does not
 report completed benchmark results. Dual-arm budgets are not set yet.
 
+> **Scope clarification (9 December 2026):** this proposed last-ten protocol
+> is separate from the [frozen 40-task OpenVLA / pi0.5 campaign split](FROZEN_TRAIN_TEST_SPLIT_20261203.md).
+> The current checkpoints were trained on that fixed-seed grouped split, so
+> episodes 40–49 cannot be assumed held out for them. Use the published per-task
+> assignments for this campaign; this proposal has not changed those assignments.
+
 ## Recommended limits
 
 | Item | Budget |

@@ -7,10 +7,15 @@ Reserved folders contain no data until listed in `catalog.json`.
 
 ## Evaluation plan
 
-See the [proposed evaluation budgets](docs/EVALUATION_BUDGET.md) for the shared
-last-ten test split, per-task robot/time limits, and VLA, WAM, CaP-Agent0 and ASPIRE
-settings. The recommendations include machine-readable budgets and duplicate
-exclusions; they are pending development validation, not completed benchmark results.
+The current **OpenVLA / pi0.5 campaign** uses a frozen seed-20261203 grouped
+**40 train / 10 test split per task**, not the last ten episodes. See the
+[40-task split index](docs/FROZEN_TRAIN_TEST_SPLIT_20261203.md) and each task's
+`meta/splits/horizonlogic_20261203.{json,csv}` for explicit episode labels.
+
+The separate [proposed evaluation budgets](docs/EVALUATION_BUDGET.md) describe a
+last-ten split, per-task robot/time limits, and VLA, WAM, CaP-Agent0 and ASPIRE
+settings. That proposal is not the split used by the current trained checkpoints;
+it remains pending development validation, not completed benchmark results.
 
 ## Test scene examples
 

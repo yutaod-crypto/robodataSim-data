@@ -57,3 +57,21 @@ training export is not a standalone simulator bundle. Category 1 portable scene
 examples are provided separately in the repository's `test scene example` folder.
 
 Trajectory diversity: 46 unique action/state sequences among 50 episodes. Identical episode-index groups: [[15, 16, 17, 38, 49]]. All recorded episodes are retained.
+
+## Frozen campaign split (horizonlogic_20261203)
+
+The current OpenVLA / pi0.5 campaign uses **40 train + 10 held-out test episodes**,
+selected once with seed **20261203** and identical numeric trajectories kept together.
+Indices are the **zero-based LeRobot `episode_index`**, not one-based display labels.
+
+- **Train (40):** 0, 2, 3, 4, 6, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 34, 35, 36, 37, 38, 39, 40, 42, 43, 45, 47, 49.
+- **Test (10):** 1, 5, 10, 13, 31, 33, 41, 44, 46, 48.
+- **Validation:** none.
+
+Every episode is labeled in [CSV](meta/splits/horizonlogic_20261203.csv); the exact frozen
+assignments and numeric fingerprints are in [JSON](meta/splits/horizonlogic_20261203.json).
+See the [40-task split specification](../../../../docs/FROZEN_TRAIN_TEST_SPLIT_20261203.md).
+This campaign does not use the separate proposed last-ten split. Metadata such as
+`meta/info.json`'s `train: 0:50` describes the stored dataset; loaders must explicitly
+apply these episode lists. This annotation does not change trajectories or claim
+completed policy evaluation. Normalize using the 40 training episodes only.
