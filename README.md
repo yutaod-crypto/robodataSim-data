@@ -11,6 +11,8 @@ The current **OpenVLA / pi0.5 campaign** uses a frozen seed-20261203 grouped
 **40 train / 10 test split per task**, not the last ten episodes. See the
 [40-task split index](docs/FROZEN_TRAIN_TEST_SPLIT_20261203.md) and each task's
 `meta/splits/horizonlogic_20261203.{json,csv}` for explicit episode labels.
+The [current campaign evaluation rules](docs/FROZEN_CAMPAIGN_EVALUATION.md) define
+success-first stopping and training-derived step/wall limits for all 40 tasks.
 
 The separate [proposed evaluation budgets](docs/EVALUATION_BUDGET.md) describe a
 last-ten split, per-task robot/time limits, and VLA, WAM, CaP-Agent0 and ASPIRE

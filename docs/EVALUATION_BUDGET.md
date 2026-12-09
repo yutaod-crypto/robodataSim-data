@@ -11,6 +11,10 @@ report completed benchmark results. Dual-arm budgets are not set yet.
 > episodes 40–49 cannot be assumed held out for them. Use the published per-task
 > assignments for this campaign; this proposal has not changed those assignments.
 
+For the current grouped-split trained-model campaign, including dual-arm tasks,
+use [frozen-campaign execution limits](FROZEN_CAMPAIGN_EVALUATION.md). The older
+last-ten proposal and its table below remain a separate comparison protocol.
+
 ## Recommended limits
 
 | Item | Budget |

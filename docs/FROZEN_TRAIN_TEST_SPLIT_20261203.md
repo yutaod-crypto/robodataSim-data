@@ -13,6 +13,10 @@ evaluation-plan entries, and all 16 pi0.5 formal protocols created as of the
 9 December 2026 audit. Pending pi0.5 tasks use the same frozen task configurations.
 No task-success or convergence result is implied by these annotations.
 
+Execution limits and success/failure stopping are defined separately in the
+[current campaign evaluation rules](FROZEN_CAMPAIGN_EVALUATION.md). Those limits
+do not change episode membership.
+
 ## Selection algorithm
 
 1. Within each episode, sort rows by `frame_index`.
