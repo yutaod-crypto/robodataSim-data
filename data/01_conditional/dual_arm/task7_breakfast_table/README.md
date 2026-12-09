@@ -63,5 +63,23 @@ with five full-resolution cameras and state, future-action chunks, padding and n
 This checks data compatibility; no policy-quality, human-review or physical-deployment result is inferred.
 The compatibility test does not change the benchmark observation whitelist.
 
-H.264 is lossy. These are development demonstrations without a held-out evaluation split.
+H.264 is lossy. These are development demonstrations; the versioned campaign split is documented below.
 Simulator scenes and assets remain in the separate source delivery, not this LeRobot data-only folder.
+
+## Frozen campaign split (horizonlogic_20261203)
+
+The current OpenVLA / pi0.5 campaign uses **40 train + 10 held-out test episodes**,
+selected once with seed **20261203** and identical numeric trajectories kept together.
+Indices are the **zero-based LeRobot `episode_index`**, not one-based display labels.
+
+- **Train (40):** 0, 1, 2, 3, 4, 5, 7, 8, 11, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 26, 27, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48.
+- **Test (10):** 6, 9, 10, 12, 18, 21, 25, 29, 47, 49.
+- **Validation:** none.
+
+Every episode is labeled in [CSV](meta/splits/horizonlogic_20261203.csv); the exact frozen
+assignments and numeric fingerprints are in [JSON](meta/splits/horizonlogic_20261203.json).
+See the [40-task split specification](../../../../docs/FROZEN_TRAIN_TEST_SPLIT_20261203.md).
+This campaign does not use the separate proposed last-ten split. Metadata such as
+`meta/info.json`'s `train: 0:50` describes the stored dataset; loaders must explicitly
+apply these episode lists. This annotation does not change trajectories or claim
+completed policy evaluation. Normalize using the 40 training episodes only.
