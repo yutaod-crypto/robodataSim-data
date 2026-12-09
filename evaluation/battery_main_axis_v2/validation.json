@@ -1,0 +1,145 @@
+{
+  "profile": "battery_main_axis_v2",
+  "native_predicate_fixtures": [
+    {
+      "case": "upright",
+      "expected": true,
+      "portable_success": true,
+      "overlay_success": true,
+      "legacy_success": true
+    },
+    {
+      "case": "sideways",
+      "expected": true,
+      "portable_success": true,
+      "overlay_success": true,
+      "legacy_success": false
+    },
+    {
+      "case": "rolled180",
+      "expected": true,
+      "portable_success": true,
+      "overlay_success": true,
+      "legacy_success": false
+    },
+    {
+      "case": "open_cap",
+      "expected": false,
+      "portable_success": false,
+      "overlay_success": false,
+      "legacy_success": false
+    },
+    {
+      "case": "high_cap",
+      "expected": false,
+      "portable_success": false,
+      "overlay_success": false,
+      "legacy_success": false
+    },
+    {
+      "case": "tilted_cap",
+      "expected": false,
+      "portable_success": false,
+      "overlay_success": false,
+      "legacy_success": false
+    },
+    {
+      "case": "missing_battery",
+      "expected": false,
+      "portable_success": false,
+      "overlay_success": false,
+      "legacy_success": false
+    },
+    {
+      "case": "wrong_polarity",
+      "expected": false,
+      "portable_success": false,
+      "overlay_success": false,
+      "legacy_success": false
+    }
+  ],
+  "frozen_initial_states": [
+    {
+      "scene": "scene_000",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_001",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_002",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_003",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_004",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_005",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_006",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_007",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_008",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_009",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_010",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_011",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_012",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_013",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_014",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_015",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_016",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_017",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_018",
+      "initial_success": false
+    },
+    {
+      "scene": "scene_019",
+      "initial_success": false
+    }
+  ],
+  "note": "Diagnostic state placements are checker tests, not policy successes. All 20 portable battery resets remain unsolved.",
+  "scorer_sha256": "7a08a9b3baf09fc81edc98980390ec05a71e3855b58a82cb05c51a7ff089f296"
+}

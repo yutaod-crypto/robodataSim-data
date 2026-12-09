@@ -52,7 +52,7 @@ class EvaluationReportingTest(unittest.TestCase):
         self.assertEqual(len(factories), 3)
         self.assertEqual(len(received), 5)
         self.assertTrue(report['complete'])
-        self.assertEqual(report['scoring_protocol'], 'supported_placement_v2')
+        self.assertEqual(report['scoring_protocol'], 'single_arm_scoring_v3')
         self.assertEqual(report['scoring_profile'], 'original')
         self.assertEqual(report['successful_scenes'], 1)
         self.assertAlmostEqual(report['success_rate_over_requested_scenes'], 1/3)

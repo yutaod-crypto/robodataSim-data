@@ -18,7 +18,7 @@ class DefaultRulesTest(unittest.TestCase):
             for task, expected in DEFAULTS['tasks'].items():
                 env = configure(SimpleNamespace(), task)
                 self.assertEqual(env.evaluation_scoring_profile, expected)
-                self.assertEqual(env.evaluation_protocol, 'supported_placement_v2')
+                self.assertEqual(env.evaluation_protocol, 'single_arm_scoring_v3')
         self.assertEqual(len(DEFAULTS['tasks']), 20)
         self.assertEqual(len(calls), 8)
 

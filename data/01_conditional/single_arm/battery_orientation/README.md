@@ -73,3 +73,7 @@ This campaign does not use the separate proposed last-ten split. Metadata such a
 `meta/info.json`'s `train: 0:50` describes the stored dataset; loaders must explicitly
 apply these episode lists. This annotation does not change trajectories or claim
 completed policy evaluation. Normalize using the 40 training episodes only.
+
+## Current evaluation rule
+
+Use [`battery_main_axis_v2`](../../../../evaluation/battery_main_axis_v2/README.md): battery inside, correct main-axis polarity, and cap on. No independent battery roll/upright check. Dataset trajectories and frozen split assignments are unchanged. Historical validation reports retain their original scoring version.

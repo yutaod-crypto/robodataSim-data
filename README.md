@@ -125,12 +125,7 @@ running `git lfs pull`. See the [dual-arm dataset guide](docs/DUAL_ARM_DATASETS.
 
 ## Versioned single-arm evaluation rules
 
-[Supported placement v2](evaluation/supported_placement_v2/README.md) provides an
-default scoring revision for eight single-arm tasks, with public instructions and
-native-simulator validation. It replaces unnecessary centering and heading gates
-with physical support and target-region checks. Original datasets, historical
-results remain unchanged. Category 1 retains its native checks under the new
-release because none of its four tasks required this relaxation. Use
+The current release is `single_arm_scoring_v3`. [Battery main-axis v2](evaluation/battery_main_axis_v2/README.md) requires the battery inside, correct main-axis polarity, and the cap on; there is no independent battery roll/upright gate. [Supported placement v2](evaluation/supported_placement_v2/README.md) continues to apply to eight other single-arm tasks. All other task rules, datasets, and historical results remain unchanged. Use
 `from evaluation import configure; configure(env, task)` after restoring a fresh
 environment, then deliver `env.evaluation_instruction` for revised tasks. The extension
 requires the corresponding original task environments; it is not a standalone

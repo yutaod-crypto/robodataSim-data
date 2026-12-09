@@ -14,16 +14,23 @@ def configure(env, task, *, profile=None):
     if task not in DEFAULTS['tasks']:
         raise ValueError(f'Unknown single-arm task: {task}')
     selected = DEFAULTS['tasks'][task] if profile is None else profile
-    if selected not in ('original', DEFAULTS['protocol']):
+    if selected not in ('original', 'supported_placement_v2', 'battery_main_axis_v2'):
         raise ValueError(f'Unknown scoring profile: {selected}')
     if hasattr(env, 'evaluation_scoring_profile'):
         raise ValueError('Configure a fresh restored environment only')
-    if selected != 'original':
-        if DEFAULTS['tasks'][task] == 'original':
+    if selected == 'battery_main_axis_v2':
+        if task != 'battery_orientation':
+            raise ValueError('Battery profile applies only to battery_orientation')
+        from .battery_main_axis_v2 import apply
+        apply(env)
+    elif selected == 'supported_placement_v2':
+        if DEFAULTS['tasks'][task] != 'supported_placement_v2':
             raise ValueError(f'{task} retains native scoring in this release')
         from .supported_placement_v2.placement_rules_v2 import apply
         apply(env, task=task, profile=selected)
     else:
+        if task == 'battery_orientation' and hasattr(env, '_check_success_original'):
+            env._check_success = env._check_success_original
         env.evaluation_scoring_profile = 'original'
     env.evaluation_protocol = DEFAULTS['protocol'] if profile is None else selected
     return env

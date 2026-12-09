@@ -125,3 +125,7 @@ interfaces still require validation before any model trial.
 | task7_breakfast_table | dual | 20 | 10502 | 15753 | 2363 |
 | task8_vacuum_dustcup | dual | 20 | 3605 | 5408 | 1000 |
 | water_recovery | single | 20 | 1499 | 2249 | 1000 |
+
+## Battery scoring amendment (December 9, 2026)
+
+New runs use [`battery_main_axis_v2`](../evaluation/battery_main_axis_v2/README.md) within `single_arm_scoring_v3`: battery inside, correct main-axis polarity and cap on; no independent battery roll constraint. Budgets and frozen splits in this document are unchanged. Already running frozen trials retain original execution instructions and code, with any retrospective rescoring reported separately under the amended profile.

@@ -13,8 +13,7 @@ its two terminal studs on one end give a natural, simpler shape-key than a
 cylinder+cap.
 
 Success = battery resting in the compartment slot, terminal end facing the
-compartment's marked end AND right-side up (both checked from the battery's
-own orientation -- no separate "polarity" state variable), AND the lid placed
+compartment's marked end (main-axis polarity; roll about that axis is allowed), AND the lid placed
 on top (see custom_tasks/objects.py's CompartmentBaseObject docstring for why
 this is a separate pick-and-place lid rather than a hinged one, and for how
 the slot itself now physically blocks a backwards-inserted battery).
@@ -226,10 +225,18 @@ class BatteryOrientationClosure(CustomTaskEnv):
 
         return within_x and within_y and within_z and is_level
 
-    def _check_success(self):
+    def _check_success_original(self):
         return (
             self._battery_in_slot()
             and self._polarity_alignment() >= self.polarity_alignment_thresh
             and self._right_side_up() >= self.right_side_up_thresh
+            and self._lid_closed()
+        )
+
+    def _check_success(self):
+        """battery_main_axis_v2: cap on, battery inside, correct main polarity."""
+        return (
+            self._battery_in_slot()
+            and self._polarity_alignment() >= self.polarity_alignment_thresh
             and self._lid_closed()
         )

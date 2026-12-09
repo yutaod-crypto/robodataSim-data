@@ -8,9 +8,9 @@ import mujoco
 import numpy as np
 
 PACKAGE = Path(__file__).resolve().parents[2]
-SCORING_PROTOCOL = 'supported_placement_v2'
-# All four Category 1 predicates were retained by the single-arm rule audit.
-SCORING_PROFILE = 'original'
+SCORING_PROTOCOL = 'single_arm_scoring_v3'
+SCORING_PROFILES = {task: 'original' for task in ('dishwasher', 'delivery_box', 'filter_installation')}
+SCORING_PROFILES['battery_orientation'] = 'battery_main_axis_v2'
 TASKS = ('battery_orientation', 'dishwasher', 'delivery_box', 'filter_installation')
 CAMERAS = ('robot0_eye_in_hand', 'wrist_lower', 'ego')
 ROBOT_JOINTS = [f'robot0_joint{i}' for i in range(1, 8)] + [
@@ -132,7 +132,7 @@ class TestScene:
         return self.observation(), {'scene_index': self.record['scene_index'],
                                     'seed': self.record['seed'],
                                     'scoring_protocol': SCORING_PROTOCOL,
-                                    'scoring_profile': SCORING_PROFILE}
+                                    'scoring_profile': SCORING_PROFILES[self.record['task']]}
 
     def observation(self):
         if self.closed:
@@ -168,7 +168,7 @@ class TestScene:
         self.ever_success |= success
         return self.observation(), float(reward), False, self.steps >= self.max_steps, {
             'success': success, 'ever_success': self.ever_success, 'steps': self.steps,
-            'scoring_protocol': SCORING_PROTOCOL, 'scoring_profile': SCORING_PROFILE,
+            'scoring_protocol': SCORING_PROTOCOL, 'scoring_profile': SCORING_PROFILES[self.record['task']],
         }
 
     def close(self):

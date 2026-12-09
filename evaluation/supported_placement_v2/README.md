@@ -2,7 +2,7 @@
 
 This default evaluator revision removes unnecessary centering and heading requirements in eight single-arm HorizonLogic tasks. It replaces pose proxies with region membership and physical support while retaining native memory, ordering, insertion, quantity and closure requirements.
 
-**Protocol ID: `supported_placement_v2`.** Original task source, recorded trajectories, historical results are unchanged. The Category 1 portable package records this release while retaining its four native task checkers. Do not combine success rates from different scoring versions.
+**Protocol ID: `supported_placement_v2`.** Original task source, recorded trajectories, historical results are unchanged. The current aggregate release is `single_arm_scoring_v3`; its separate [battery amendment](../battery_main_axis_v2/README.md) applies to Category 1 battery. Do not combine success rates from different scoring versions.
 
 | Task | Revised placement rule | Retained requirements |
 |---|---|---|
@@ -15,7 +15,7 @@ This default evaluator revision removes unnecessary centering and heading requir
 | Bench assembly | Four foot footprints inside the marked destination and supported by the table | Connections, exposed-underside assembly, turnover order and release |
 | Picture frame | Final upright assembly may face any horizontal heading | Frame-relative layer fit, picture-facing-front, retaining tabs, stand, support and sequence |
 
-The four audit candidates—dishwasher, boba, burger and pizza—retain native rules pending additional physical evidence. The other eight audited tasks also retain native rules. The lunchbox any-compartment diagnostic is not adopted by this revision.
+The four audit candidates—dishwasher, boba, burger and pizza—retain native rules pending additional physical evidence. Seven other audited tasks retain native rules; battery now uses the separately versioned main-axis rule. The lunchbox any-compartment diagnostic is not adopted by this revision.
 
 ## Physical checks
 
@@ -27,7 +27,7 @@ Purse bay containment uses collision geometry and actual divider/back-wall bound
 
 ## Use with an existing task environment
 
-`placement_rules_v2.py` is a host-side extension to the original HorizonLogic environment classes. It requires their MuJoCo/robosuite runtime, NumPy and SciPy. It is **not a standalone simulator or a full release of Category 2–5 scene assets**. The repository's existing `test scene example` package contains Category 1 only and retains its original task checks: none of these four tasks is in the eight-task revision.
+`placement_rules_v2.py` is a host-side extension to the original HorizonLogic environment classes. It requires their MuJoCo/robosuite runtime, NumPy and SciPy. It is **not a standalone simulator or a full release of Category 2–5 scene assets**. The repository's existing `test scene example` package contains Category 1 only; battery uses the separate main-axis rule, and the other three tasks retain native checks.
 
 Place the repository root on the Python import path, then apply the current default after restoring a fresh frozen initial state and task context:
 

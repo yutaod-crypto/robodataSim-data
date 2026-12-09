@@ -17,7 +17,7 @@
     480,
     360
   ],
-  "instruction": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.",
+  "instruction": "Scene: a battery, a marked battery compartment, and a separate cap/lid. Put the battery fully inside the compartment with its main axis and terminal polarity matching the marked end, then place the cap on to close the compartment. The cap must cover the compartment at its closed height and be roughly level. Rotation of the battery about its correctly aligned main axis is allowed; no separate right-side-up or exact roll orientation is required. A closed cap alone is insufficient if the battery is outside or its polarity is reversed.",
   "initial_poses": {
     "battery_root": {
       "position": [
@@ -84,5 +84,6 @@
   "scene_assets": "Bundled in runtime/; XML file references are relative to this scene folder.",
   "source_manifest": "../../../manifest.json",
   "original_xml_sha256": "42ad69b45b7388d43164e6a29621783f84dc70c85a9aa262026dfd2ca9f0e428",
-  "package_version": "conditional-id-v1-portable-1"
+  "package_version": "conditional-id-v1-portable-1",
+  "scoring_profile": "battery_main_axis_v2"
 }

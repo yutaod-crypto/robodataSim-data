@@ -140,7 +140,7 @@ MUJOCO_GL=egl PYNPUT_BACKEND=dummy python -m horizonlogic_eval evaluate \
 ```
 
 This development protocol runs every selected scene to the explicit step budget,
-without stopping on a transient success. **Final success** is the original task
+without stopping on a transient success. **Final success** is the selected task
 predicate at the final step. `ever_success` is a separate diagnostic. Exceptions
 count as failures and are recorded; incomplete runs are marked incomplete. The
 reported rate uses all requested scenes as denominator. Results record the policy
@@ -185,8 +185,9 @@ not assign a new redistribution license to the project's custom content.
 
 ## Current scoring release
 
-The default scoring release is `supported_placement_v2`. All four Category 1
-tasks retain their native success checks because the approved relaxation affects
-eight tasks in Categories 2–5. The loader records both `scoring_protocol` and
-`scoring_profile` in evaluator output. Policy observations are unchanged.
-See [the revised rules](../evaluation/supported_placement_v2/README.md).
+The default scoring release is `single_arm_scoring_v3`. Battery uses
+`battery_main_axis_v2`: battery inside, correct main-axis polarity, and cap on;
+there is no separate battery roll/upright requirement. The other three Category 1
+tasks retain native checks. The loader records the selected task profile and
+protocol in output, and provides the revised battery instruction in observations.
+See [the battery rule](../evaluation/battery_main_axis_v2/README.md).
