@@ -8,7 +8,7 @@ import time
 import mujoco
 import numpy as np
 
-from .scene import PACKAGE, TASKS, CAMERAS, TestScene, digest, resolved_xml, verify_package
+from .scene import SCORING_PROTOCOL, SCORING_PROFILE, PACKAGE, TASKS, CAMERAS, TestScene, digest, resolved_xml, verify_package
 
 
 def save(path, value):
@@ -91,7 +91,8 @@ def evaluate(args):
     factory = getattr(importlib.import_module(module), symbol)
     paths = scenes(args.task)
     rows = []
-    report = {'protocol': 'development-final-state-v1', 'max_steps': args.max_steps,
+    report = {'protocol': 'development-final-state-v1',
+              'scoring_protocol': SCORING_PROTOCOL, 'scoring_profile': SCORING_PROFILE, 'max_steps': args.max_steps,
               'control_hz': 20, 'policy_factory': args.policy,
               'package_manifest_sha256': digest(PACKAGE / 'manifest.json'),
               'requested_scenes': len(paths), 'human_review': 'pending',
