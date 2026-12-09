@@ -1,8 +1,8 @@
 # Supported placement scoring v2
 
-This opt-in evaluator revision removes unnecessary centering and heading requirements in eight single-arm HorizonLogic tasks. It replaces pose proxies with region membership and physical support while retaining native memory, ordering, insertion, quantity and closure requirements.
+This default evaluator revision removes unnecessary centering and heading requirements in eight single-arm HorizonLogic tasks. It replaces pose proxies with region membership and physical support while retaining native memory, ordering, insertion, quantity and closure requirements.
 
-**Protocol ID: `supported_placement_v2`.** Original task source, recorded trajectories, historical results and the existing Category 1 portable test package are unchanged. Do not combine success rates from different scoring versions.
+**Protocol ID: `supported_placement_v2`.** Original task source, recorded trajectories, historical results are unchanged. The Category 1 portable package records this release while retaining its four native task checkers. Do not combine success rates from different scoring versions.
 
 | Task | Revised placement rule | Retained requirements |
 |---|---|---|
@@ -27,15 +27,15 @@ Purse bay containment uses collision geometry and actual divider/back-wall bound
 
 ## Use with an existing task environment
 
-`placement_rules_v2.py` is a host-side extension to the original HorizonLogic environment classes. It requires their MuJoCo/robosuite runtime, NumPy and SciPy. It is **not a standalone simulator or a full release of Category 2–5 scene assets**. The repository's existing `test scene example` package contains Category 1 only and remains on its original rules.
+`placement_rules_v2.py` is a host-side extension to the original HorizonLogic environment classes. It requires their MuJoCo/robosuite runtime, NumPy and SciPy. It is **not a standalone simulator or a full release of Category 2–5 scene assets**. The repository's existing `test scene example` package contains Category 1 only and retains its original task checks: none of these four tasks is in the eight-task revision.
 
-Place this directory on the Python import path, then apply the profile after restoring a fresh frozen initial state and task context:
+Place the repository root on the Python import path, then apply the current default after restoring a fresh frozen initial state and task context:
 
 ```python
-from placement_rules_v2 import apply, PROFILE
+from evaluation import configure
 
 # env is the original task environment, already reset and restored.
-apply(env, task="table_setting", profile=PROFILE)
+configure(env, task="table_setting")
 public_instruction = env.evaluation_instruction
 # Deliver this instruction through the policy's declared input interface.
 success = bool(env._check_success())

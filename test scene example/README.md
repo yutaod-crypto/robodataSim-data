@@ -182,3 +182,11 @@ robosuite 1.5.2 checkout, based on ARISE-Initiative/robosuite. Its original lice
 is preserved in `licenses/ROBOSUITE-LICENSE.txt`. Custom task source and geometry
 are from this project's original Category 1 implementation. This packaging does
 not assign a new redistribution license to the project's custom content.
+
+## Current scoring release
+
+The default scoring release is `supported_placement_v2`. All four Category 1
+tasks retain their native success checks because the approved relaxation affects
+eight tasks in Categories 2–5. The loader records both `scoring_protocol` and
+`scoring_profile` in evaluator output. Policy observations are unchanged.
+See [the revised rules](../evaluation/supported_placement_v2/README.md).
