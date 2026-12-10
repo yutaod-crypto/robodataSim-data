@@ -21,6 +21,11 @@ it remains pending development validation, not completed benchmark results.
 
 ## Test scene examples
 
+The [single-arm test initial states](docs/SINGLE_ARM_INITIAL_STATES.md) provide
+the **200 frozen test starts (10 per task)** using the same per-task provenance
+organization as the dual-arm data. They include object poses, physics states,
+task context, scene XML, shared assets and a reset-loading example.
+
 The separate [test scene example](test%20scene%20example/README.md) folder contains
 80 Category 1 single-arm initial states, their required assets and frozen simulator
 code, three-camera previews, installation instructions, and a policy evaluation

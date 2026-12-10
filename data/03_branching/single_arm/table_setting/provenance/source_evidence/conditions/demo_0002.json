@@ -1,0 +1,71 @@
+{
+  "initial_context": {
+    "required": [
+      "plate",
+      "cup",
+      "spoon"
+    ],
+    "initial_states": [
+      "correct",
+      "correct",
+      "missing"
+    ],
+    "initial_kinds": [
+      "plate",
+      "cup",
+      "spoon"
+    ],
+    "instruction": "Place the white plate inside the boundary on the woven placemat, the blue mug upright on the round coaster, and the silver spoon inside the boundary on the linen napkin with its scoop pointing toward the back of the table. Retrieve any missing item from elsewhere on the table and correct any misplaced, tipped, or rotated item. Leave correctly placed items untouched. Finally, place the green serving bowl on the small trivet.",
+    "initial_positions": {
+      "initial0": [
+        -0.09618389494717969,
+        -0.11205180525975354,
+        0.807
+      ],
+      "initial1": [
+        -0.07556174282868229,
+        0.16417342436955518,
+        0.807
+      ],
+      "initial2": [
+        -0.32706090965529183,
+        -0.24660247718444336,
+        0.801
+      ],
+      "serving": [
+        0.04,
+        0.3,
+        0.801
+      ]
+    },
+    "events": [],
+    "violations": [],
+    "completed": [
+      false,
+      false,
+      false
+    ],
+    "finished": false,
+    "asset_version": 5,
+    "object_catalog": {
+      "initial0": {
+        "name": "white plate",
+        "target": "woven placemat"
+      },
+      "initial1": {
+        "name": "blue mug",
+        "target": "round coaster"
+      },
+      "initial2": {
+        "name": "silver spoon",
+        "target": "linen napkin"
+      },
+      "serving": {
+        "name": "green serving bowl",
+        "target": "small trivet"
+      }
+    }
+  },
+  "seed": 502,
+  "source_path": "custom_tasks/categories/03_branching/table_setting/demonstrations/tempo_v3_50_20261120/attempts/demo_002/demo.hdf5"
+}

@@ -1,0 +1,648 @@
+<mujoco model="base">
+  <compiler angle="radian" />
+
+  <option impratio="20" density="1.2" viscosity="2e-05" cone="elliptic" />
+
+  <size njmax="5000" nconmax="5000" />
+
+  <visual>
+    <map znear="0.001" />
+  <global offwidth="480" offheight="360" /></visual>
+
+  <asset>
+    <texture type="skybox" colorspace="auto" builtin="gradient" rgb1="0.9 0.9 1" rgb2="0.2 0.3 0.4" width="256" height="1536" />
+    <texture type="2d" colorspace="sRGB" name="texplane" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5.png" />
+    <texture type="cube" colorspace="linear" name="tex-ceramic" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/beef464a2aa9143ba6a25a44adcbfd1f1aff16c5969edbf08019b61025388402.png" />
+    <texture type="cube" colorspace="linear" name="tex-steel-brushed" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5.png" />
+    <texture type="2d" colorspace="linear" name="tex-light-gray-plaster" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/d0bdaf13b44ab6ef3122451f6b3853e40bdf20bb9be7662649683ba525dfe191.png" />
+    <texture type="cube" colorspace="auto" name="textable" builtin="flat" rgb1="0.5 0.5 0.5" width="512" height="3072" />
+    <material name="floorplane" texture="texplane" texuniform="true" texrepeat="2 2" specular="0" shininess="0" reflectance="0.01" />
+    <material name="table_ceramic" texture="tex-ceramic" specular="0.2" shininess="0" />
+    <material name="table_legs_metal" texture="tex-steel-brushed" shininess="0.8" reflectance="0.8" />
+    <material name="walls_mat" texture="tex-light-gray-plaster" texuniform="true" texrepeat="3 3" specular="0.1" shininess="0.1" />
+    <material name="table_mat" texture="textable" />
+    <material name="robot0_Face636_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Part__Feature017_001" shininess="0.45" />
+    <material name="robot0_Part__Feature018_001" shininess="0.45" />
+    <material name="robot0_Part__Feature019_001" shininess="0.45" />
+    <material name="robot0_Part__Feature022_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Part__Feature023_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell001_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell002_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell003_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell009_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell010_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature_001" shininess="0.45" />
+    <material name="robot0_Part__Feature024" shininess="0.45" />
+    <material name="robot0_Part__Feature001_010_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature002_007_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature003_004_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature_001_001_001_002" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature001_001_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature002_001_003_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature003_001_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature_002_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature_002_004_003" shininess="0.45" />
+    <material name="robot0_Shell001_001_001_003" shininess="0.45" rgba="0.25 0.25 0.25 1" />
+    <material name="robot0_Shell_001_001_003" shininess="0.45" />
+    <material name="robot0_Face064_002_001_002_001" shininess="0.45" rgba="1 0 0 1" />
+    <material name="robot0_Face065_002_001_002_001" shininess="0.45" rgba="0 1 0 1" />
+    <material name="robot0_Face374_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Face539_002_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature001_009_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature002_006_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell002_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell003_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell004_001_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell005_001_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell006_003_002_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell007_002_002_001" shininess="0.45" rgba="0.25 0.25 0.25 1" />
+    <material name="robot0_Shell011_002_002_001" shininess="0.45" />
+    <material name="robot0_Shell012_002_002_001" shininess="0.45" />
+    <material name="robot0_Shell_003_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Union001_001_001_002_001" shininess="0.45" rgba="0.039216 0.541176 0.780392 1" />
+    <material name="robot0_Union_001_001_002_001" shininess="0.45" rgba="0.039216 0.541176 0.780392 1" />
+    <material name="robot0_Part__Mirroring001_004_002" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring002_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring003_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring004_004_002" shininess="0.45" />
+    <material name="robot0_Part__Mirroring005_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring006_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring007_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring_004_001" shininess="0.45" rgba="0.898039 0.917647 0.929412 1" />
+    <mesh name="robot0_link0" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa.stl" />
+    <mesh name="robot0_link1" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603.stl" />
+    <mesh name="robot0_link2" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039.stl" />
+    <mesh name="robot0_link3" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1.stl" />
+    <mesh name="robot0_link4" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d.stl" />
+    <mesh name="robot0_link5" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a.stl" />
+    <mesh name="robot0_link6" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77.stl" />
+    <mesh name="robot0_link7" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c.stl" />
+    <mesh name="robot0_link0_vis_0" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c.obj" />
+    <mesh name="robot0_link0_vis_1" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2.obj" />
+    <mesh name="robot0_link0_vis_2" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766.obj" />
+    <mesh name="robot0_link0_vis_3" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28.obj" />
+    <mesh name="robot0_link0_vis_4" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d.obj" />
+    <mesh name="robot0_link0_vis_5" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3.obj" />
+    <mesh name="robot0_link0_vis_6" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e.obj" />
+    <mesh name="robot0_link0_vis_7" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f.obj" />
+    <mesh name="robot0_link0_vis_8" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d.obj" />
+    <mesh name="robot0_link0_vis_9" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2.obj" />
+    <mesh name="robot0_link0_vis_10" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3.obj" />
+    <mesh name="robot0_link0_vis_11" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5.obj" />
+    <mesh name="robot0_link1_vis" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d.obj" />
+    <mesh name="robot0_link2_vis" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd.obj" />
+    <mesh name="robot0_link3_vis_0" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b.obj" />
+    <mesh name="robot0_link3_vis_1" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97.obj" />
+    <mesh name="robot0_link3_vis_2" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9.obj" />
+    <mesh name="robot0_link3_vis_3" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483.obj" />
+    <mesh name="robot0_link4_vis_0" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9.obj" />
+    <mesh name="robot0_link4_vis_1" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2.obj" />
+    <mesh name="robot0_link4_vis_2" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94.obj" />
+    <mesh name="robot0_link4_vis_3" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992.obj" />
+    <mesh name="robot0_link5_vis_0" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d.obj" />
+    <mesh name="robot0_link5_vis_1" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876.obj" />
+    <mesh name="robot0_link5_vis_2" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49.obj" />
+    <mesh name="robot0_link6_vis_0" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0.obj" />
+    <mesh name="robot0_link6_vis_1" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590.obj" />
+    <mesh name="robot0_link6_vis_2" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf.obj" />
+    <mesh name="robot0_link6_vis_3" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211.obj" />
+    <mesh name="robot0_link6_vis_4" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1.obj" />
+    <mesh name="robot0_link6_vis_5" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de.obj" />
+    <mesh name="robot0_link6_vis_6" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce.obj" />
+    <mesh name="robot0_link6_vis_7" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51.obj" />
+    <mesh name="robot0_link6_vis_8" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f.obj" />
+    <mesh name="robot0_link6_vis_9" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc.obj" />
+    <mesh name="robot0_link6_vis_10" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757.obj" />
+    <mesh name="robot0_link6_vis_11" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb.obj" />
+    <mesh name="robot0_link6_vis_12" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907.obj" />
+    <mesh name="robot0_link6_vis_13" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554.obj" />
+    <mesh name="robot0_link6_vis_14" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14.obj" />
+    <mesh name="robot0_link6_vis_15" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc.obj" />
+    <mesh name="robot0_link6_vis_16" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58.obj" />
+    <mesh name="robot0_link7_vis_0" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac.obj" />
+    <mesh name="robot0_link7_vis_1" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116.obj" />
+    <mesh name="robot0_link7_vis_2" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671.obj" />
+    <mesh name="robot0_link7_vis_3" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b.obj" />
+    <mesh name="robot0_link7_vis_4" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59.obj" />
+    <mesh name="robot0_link7_vis_5" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d.obj" />
+    <mesh name="robot0_link7_vis_6" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b.obj" />
+    <mesh name="robot0_link7_vis_7" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229.obj" />
+    <mesh name="fixed_mount0_pedestal" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/f96ff12bfb347c77580e4392556b15e47ef7228711c45b0f1193b100af22866a.stl" />
+    <mesh name="gripper0_right_hand" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed.stl" />
+    <mesh name="gripper0_right_hand_vis" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1.stl" />
+    <mesh name="gripper0_right_finger" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8.stl" />
+    <mesh name="gripper0_right_finger_vis" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4.stl" />
+    <mesh name="gripper0_right_finger_vis2" file="../../../../../../../splits/horizonlogic_20261203/single_arm_initial_states/assets/8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27.stl" />
+    <mesh name="water_bottle_body0" vertex="0.030488 0.0126286 0.003 0.0126286 0.030488 0.003 0.0277164 0.0114805 0.003 0.0114805 0.0277164 0.003 0.030488 0.0126286 0.12 0.0126286 0.030488 0.12 0.0277164 0.0114805 0.12 0.0114805 0.0277164 0.12" />
+    <mesh name="water_bottle_body1" vertex="0.0126286 0.030488 0.003 -0.0126286 0.030488 0.003 0.0114805 0.0277164 0.003 -0.0114805 0.0277164 0.003 0.0126286 0.030488 0.12 -0.0126286 0.030488 0.12 0.0114805 0.0277164 0.12 -0.0114805 0.0277164 0.12" />
+    <mesh name="water_bottle_body2" vertex="-0.0126286 0.030488 0.003 -0.030488 0.0126286 0.003 -0.0114805 0.0277164 0.003 -0.0277164 0.0114805 0.003 -0.0126286 0.030488 0.12 -0.030488 0.0126286 0.12 -0.0114805 0.0277164 0.12 -0.0277164 0.0114805 0.12" />
+    <mesh name="water_bottle_body3" vertex="-0.030488 0.0126286 0.003 -0.030488 -0.0126286 0.003 -0.0277164 0.0114805 0.003 -0.0277164 -0.0114805 0.003 -0.030488 0.0126286 0.12 -0.030488 -0.0126286 0.12 -0.0277164 0.0114805 0.12 -0.0277164 -0.0114805 0.12" />
+    <mesh name="water_bottle_body4" vertex="-0.030488 -0.0126286 0.003 -0.0126286 -0.030488 0.003 -0.0277164 -0.0114805 0.003 -0.0114805 -0.0277164 0.003 -0.030488 -0.0126286 0.12 -0.0126286 -0.030488 0.12 -0.0277164 -0.0114805 0.12 -0.0114805 -0.0277164 0.12" />
+    <mesh name="water_bottle_body5" vertex="-0.0126286 -0.030488 0.003 0.0126286 -0.030488 0.003 -0.0114805 -0.0277164 0.003 0.0114805 -0.0277164 0.003 -0.0126286 -0.030488 0.12 0.0126286 -0.030488 0.12 -0.0114805 -0.0277164 0.12 0.0114805 -0.0277164 0.12" />
+    <mesh name="water_bottle_body6" vertex="0.0126286 -0.030488 0.003 0.030488 -0.0126286 0.003 0.0114805 -0.0277164 0.003 0.0277164 -0.0114805 0.003 0.0126286 -0.030488 0.12 0.030488 -0.0126286 0.12 0.0114805 -0.0277164 0.12 0.0277164 -0.0114805 0.12" />
+    <mesh name="water_bottle_body7" vertex="0.030488 -0.0126286 0.003 0.030488 0.0126286 0.003 0.0277164 -0.0114805 0.003 0.0277164 0.0114805 0.003 0.030488 -0.0126286 0.12 0.030488 0.0126286 0.12 0.0277164 -0.0114805 0.12 0.0277164 0.0114805 0.12" />
+    <mesh name="water_bottle_shoulder0" vertex="0.030488 0.0126286 0.12 0.0126286 0.030488 0.12 0.0277164 0.0114805 0.12 0.0114805 0.0277164 0.12 0.0203253 0.00841904 0.143 0.00841904 0.0203253 0.143 0.0175537 0.00727099 0.143 0.00727099 0.0175537 0.143" />
+    <mesh name="water_bottle_shoulder1" vertex="0.0126286 0.030488 0.12 -0.0126286 0.030488 0.12 0.0114805 0.0277164 0.12 -0.0114805 0.0277164 0.12 0.00841904 0.0203253 0.143 -0.00841904 0.0203253 0.143 0.00727099 0.0175537 0.143 -0.00727099 0.0175537 0.143" />
+    <mesh name="water_bottle_shoulder2" vertex="-0.0126286 0.030488 0.12 -0.030488 0.0126286 0.12 -0.0114805 0.0277164 0.12 -0.0277164 0.0114805 0.12 -0.00841904 0.0203253 0.143 -0.0203253 0.00841904 0.143 -0.00727099 0.0175537 0.143 -0.0175537 0.00727099 0.143" />
+    <mesh name="water_bottle_shoulder3" vertex="-0.030488 0.0126286 0.12 -0.030488 -0.0126286 0.12 -0.0277164 0.0114805 0.12 -0.0277164 -0.0114805 0.12 -0.0203253 0.00841904 0.143 -0.0203253 -0.00841904 0.143 -0.0175537 0.00727099 0.143 -0.0175537 -0.00727099 0.143" />
+    <mesh name="water_bottle_shoulder4" vertex="-0.030488 -0.0126286 0.12 -0.0126286 -0.030488 0.12 -0.0277164 -0.0114805 0.12 -0.0114805 -0.0277164 0.12 -0.0203253 -0.00841904 0.143 -0.00841904 -0.0203253 0.143 -0.0175537 -0.00727099 0.143 -0.00727099 -0.0175537 0.143" />
+    <mesh name="water_bottle_shoulder5" vertex="-0.0126286 -0.030488 0.12 0.0126286 -0.030488 0.12 -0.0114805 -0.0277164 0.12 0.0114805 -0.0277164 0.12 -0.00841904 -0.0203253 0.143 0.00841904 -0.0203253 0.143 -0.00727099 -0.0175537 0.143 0.00727099 -0.0175537 0.143" />
+    <mesh name="water_bottle_shoulder6" vertex="0.0126286 -0.030488 0.12 0.030488 -0.0126286 0.12 0.0114805 -0.0277164 0.12 0.0277164 -0.0114805 0.12 0.00841904 -0.0203253 0.143 0.0203253 -0.00841904 0.143 0.00727099 -0.0175537 0.143 0.0175537 -0.00727099 0.143" />
+    <mesh name="water_bottle_shoulder7" vertex="0.030488 -0.0126286 0.12 0.030488 0.0126286 0.12 0.0277164 -0.0114805 0.12 0.0277164 0.0114805 0.12 0.0203253 -0.00841904 0.143 0.0203253 0.00841904 0.143 0.0175537 -0.00727099 0.143 0.0175537 0.00727099 0.143" />
+    <mesh name="water_bottle_neck0" vertex="0.0203253 0.00841904 0.143 0.00841904 0.0203253 0.143 0.0175537 0.00727099 0.143 0.00727099 0.0175537 0.143 0.0203253 0.00841904 0.169 0.00841904 0.0203253 0.169 0.0175537 0.00727099 0.169 0.00727099 0.0175537 0.169" />
+    <mesh name="water_bottle_neck1" vertex="0.00841904 0.0203253 0.143 -0.00841904 0.0203253 0.143 0.00727099 0.0175537 0.143 -0.00727099 0.0175537 0.143 0.00841904 0.0203253 0.169 -0.00841904 0.0203253 0.169 0.00727099 0.0175537 0.169 -0.00727099 0.0175537 0.169" />
+    <mesh name="water_bottle_neck2" vertex="-0.00841904 0.0203253 0.143 -0.0203253 0.00841904 0.143 -0.00727099 0.0175537 0.143 -0.0175537 0.00727099 0.143 -0.00841904 0.0203253 0.169 -0.0203253 0.00841904 0.169 -0.00727099 0.0175537 0.169 -0.0175537 0.00727099 0.169" />
+    <mesh name="water_bottle_neck3" vertex="-0.0203253 0.00841904 0.143 -0.0203253 -0.00841904 0.143 -0.0175537 0.00727099 0.143 -0.0175537 -0.00727099 0.143 -0.0203253 0.00841904 0.169 -0.0203253 -0.00841904 0.169 -0.0175537 0.00727099 0.169 -0.0175537 -0.00727099 0.169" />
+    <mesh name="water_bottle_neck4" vertex="-0.0203253 -0.00841904 0.143 -0.00841904 -0.0203253 0.143 -0.0175537 -0.00727099 0.143 -0.00727099 -0.0175537 0.143 -0.0203253 -0.00841904 0.169 -0.00841904 -0.0203253 0.169 -0.0175537 -0.00727099 0.169 -0.00727099 -0.0175537 0.169" />
+    <mesh name="water_bottle_neck5" vertex="-0.00841904 -0.0203253 0.143 0.00841904 -0.0203253 0.143 -0.00727099 -0.0175537 0.143 0.00727099 -0.0175537 0.143 -0.00841904 -0.0203253 0.169 0.00841904 -0.0203253 0.169 -0.00727099 -0.0175537 0.169 0.00727099 -0.0175537 0.169" />
+    <mesh name="water_bottle_neck6" vertex="0.00841904 -0.0203253 0.143 0.0203253 -0.00841904 0.143 0.00727099 -0.0175537 0.143 0.0175537 -0.00727099 0.143 0.00841904 -0.0203253 0.169 0.0203253 -0.00841904 0.169 0.00727099 -0.0175537 0.169 0.0175537 -0.00727099 0.169" />
+    <mesh name="water_bottle_neck7" vertex="0.0203253 -0.00841904 0.143 0.0203253 0.00841904 0.143 0.0175537 -0.00727099 0.143 0.0175537 0.00727099 0.143 0.0203253 -0.00841904 0.169 0.0203253 0.00841904 0.169 0.0175537 -0.00727099 0.169 0.0175537 0.00727099 0.169" />
+    <mesh name="water_bottle_lip0" vertex="0.0221731 0.0091844 0.167 0.0091844 0.0221731 0.167 0.0184776 0.00765367 0.167 0.00765367 0.0184776 0.167 0.0221731 0.0091844 0.173 0.0091844 0.0221731 0.173 0.0184776 0.00765367 0.173 0.00765367 0.0184776 0.173" />
+    <mesh name="water_bottle_lip1" vertex="0.0091844 0.0221731 0.167 -0.0091844 0.0221731 0.167 0.00765367 0.0184776 0.167 -0.00765367 0.0184776 0.167 0.0091844 0.0221731 0.173 -0.0091844 0.0221731 0.173 0.00765367 0.0184776 0.173 -0.00765367 0.0184776 0.173" />
+    <mesh name="water_bottle_lip2" vertex="-0.0091844 0.0221731 0.167 -0.0221731 0.0091844 0.167 -0.00765367 0.0184776 0.167 -0.0184776 0.00765367 0.167 -0.0091844 0.0221731 0.173 -0.0221731 0.0091844 0.173 -0.00765367 0.0184776 0.173 -0.0184776 0.00765367 0.173" />
+    <mesh name="water_bottle_lip3" vertex="-0.0221731 0.0091844 0.167 -0.0221731 -0.0091844 0.167 -0.0184776 0.00765367 0.167 -0.0184776 -0.00765367 0.167 -0.0221731 0.0091844 0.173 -0.0221731 -0.0091844 0.173 -0.0184776 0.00765367 0.173 -0.0184776 -0.00765367 0.173" />
+    <mesh name="water_bottle_lip4" vertex="-0.0221731 -0.0091844 0.167 -0.0091844 -0.0221731 0.167 -0.0184776 -0.00765367 0.167 -0.00765367 -0.0184776 0.167 -0.0221731 -0.0091844 0.173 -0.0091844 -0.0221731 0.173 -0.0184776 -0.00765367 0.173 -0.00765367 -0.0184776 0.173" />
+    <mesh name="water_bottle_lip5" vertex="-0.0091844 -0.0221731 0.167 0.0091844 -0.0221731 0.167 -0.00765367 -0.0184776 0.167 0.00765367 -0.0184776 0.167 -0.0091844 -0.0221731 0.173 0.0091844 -0.0221731 0.173 -0.00765367 -0.0184776 0.173 0.00765367 -0.0184776 0.173" />
+    <mesh name="water_bottle_lip6" vertex="0.0091844 -0.0221731 0.167 0.0221731 -0.0091844 0.167 0.00765367 -0.0184776 0.167 0.0184776 -0.00765367 0.167 0.0091844 -0.0221731 0.173 0.0221731 -0.0091844 0.173 0.00765367 -0.0184776 0.173 0.0184776 -0.00765367 0.173" />
+    <mesh name="water_bottle_lip7" vertex="0.0221731 -0.0091844 0.167 0.0221731 0.0091844 0.167 0.0184776 -0.00765367 0.167 0.0184776 0.00765367 0.167 0.0221731 -0.0091844 0.173 0.0221731 0.0091844 0.173 0.0184776 -0.00765367 0.173 0.0184776 0.00765367 0.173" />
+    <mesh name="water_bottle_stripe0.040" vertex="0.03095 0.0128199 0.04 0.0128199 0.03095 0.04 0.0300261 0.0124372 0.04 0.0124372 0.0300261 0.04 0.03095 0.0128199 0.042 0.0128199 0.03095 0.042 0.0300261 0.0124372 0.042 0.0124372 0.0300261 0.042" />
+    <mesh name="water_bottle_stripe0.041" vertex="0.0128199 0.03095 0.04 -0.0128199 0.03095 0.04 0.0124372 0.0300261 0.04 -0.0124372 0.0300261 0.04 0.0128199 0.03095 0.042 -0.0128199 0.03095 0.042 0.0124372 0.0300261 0.042 -0.0124372 0.0300261 0.042" />
+    <mesh name="water_bottle_stripe0.042" vertex="-0.0128199 0.03095 0.04 -0.03095 0.0128199 0.04 -0.0124372 0.0300261 0.04 -0.0300261 0.0124372 0.04 -0.0128199 0.03095 0.042 -0.03095 0.0128199 0.042 -0.0124372 0.0300261 0.042 -0.0300261 0.0124372 0.042" />
+    <mesh name="water_bottle_stripe0.043" vertex="-0.03095 0.0128199 0.04 -0.03095 -0.0128199 0.04 -0.0300261 0.0124372 0.04 -0.0300261 -0.0124372 0.04 -0.03095 0.0128199 0.042 -0.03095 -0.0128199 0.042 -0.0300261 0.0124372 0.042 -0.0300261 -0.0124372 0.042" />
+    <mesh name="water_bottle_stripe0.044" vertex="-0.03095 -0.0128199 0.04 -0.0128199 -0.03095 0.04 -0.0300261 -0.0124372 0.04 -0.0124372 -0.0300261 0.04 -0.03095 -0.0128199 0.042 -0.0128199 -0.03095 0.042 -0.0300261 -0.0124372 0.042 -0.0124372 -0.0300261 0.042" />
+    <mesh name="water_bottle_stripe0.045" vertex="-0.0128199 -0.03095 0.04 0.0128199 -0.03095 0.04 -0.0124372 -0.0300261 0.04 0.0124372 -0.0300261 0.04 -0.0128199 -0.03095 0.042 0.0128199 -0.03095 0.042 -0.0124372 -0.0300261 0.042 0.0124372 -0.0300261 0.042" />
+    <mesh name="water_bottle_stripe0.046" vertex="0.0128199 -0.03095 0.04 0.03095 -0.0128199 0.04 0.0124372 -0.0300261 0.04 0.0300261 -0.0124372 0.04 0.0128199 -0.03095 0.042 0.03095 -0.0128199 0.042 0.0124372 -0.0300261 0.042 0.0300261 -0.0124372 0.042" />
+    <mesh name="water_bottle_stripe0.047" vertex="0.03095 -0.0128199 0.04 0.03095 0.0128199 0.04 0.0300261 -0.0124372 0.04 0.0300261 0.0124372 0.04 0.03095 -0.0128199 0.042 0.03095 0.0128199 0.042 0.0300261 -0.0124372 0.042 0.0300261 0.0124372 0.042" />
+    <mesh name="water_bottle_stripe0.0820" vertex="0.03095 0.0128199 0.082 0.0128199 0.03095 0.082 0.0300261 0.0124372 0.082 0.0124372 0.0300261 0.082 0.03095 0.0128199 0.084 0.0128199 0.03095 0.084 0.0300261 0.0124372 0.084 0.0124372 0.0300261 0.084" />
+    <mesh name="water_bottle_stripe0.0821" vertex="0.0128199 0.03095 0.082 -0.0128199 0.03095 0.082 0.0124372 0.0300261 0.082 -0.0124372 0.0300261 0.082 0.0128199 0.03095 0.084 -0.0128199 0.03095 0.084 0.0124372 0.0300261 0.084 -0.0124372 0.0300261 0.084" />
+    <mesh name="water_bottle_stripe0.0822" vertex="-0.0128199 0.03095 0.082 -0.03095 0.0128199 0.082 -0.0124372 0.0300261 0.082 -0.0300261 0.0124372 0.082 -0.0128199 0.03095 0.084 -0.03095 0.0128199 0.084 -0.0124372 0.0300261 0.084 -0.0300261 0.0124372 0.084" />
+    <mesh name="water_bottle_stripe0.0823" vertex="-0.03095 0.0128199 0.082 -0.03095 -0.0128199 0.082 -0.0300261 0.0124372 0.082 -0.0300261 -0.0124372 0.082 -0.03095 0.0128199 0.084 -0.03095 -0.0128199 0.084 -0.0300261 0.0124372 0.084 -0.0300261 -0.0124372 0.084" />
+    <mesh name="water_bottle_stripe0.0824" vertex="-0.03095 -0.0128199 0.082 -0.0128199 -0.03095 0.082 -0.0300261 -0.0124372 0.082 -0.0124372 -0.0300261 0.082 -0.03095 -0.0128199 0.084 -0.0128199 -0.03095 0.084 -0.0300261 -0.0124372 0.084 -0.0124372 -0.0300261 0.084" />
+    <mesh name="water_bottle_stripe0.0825" vertex="-0.0128199 -0.03095 0.082 0.0128199 -0.03095 0.082 -0.0124372 -0.0300261 0.082 0.0124372 -0.0300261 0.082 -0.0128199 -0.03095 0.084 0.0128199 -0.03095 0.084 -0.0124372 -0.0300261 0.084 0.0124372 -0.0300261 0.084" />
+    <mesh name="water_bottle_stripe0.0826" vertex="0.0128199 -0.03095 0.082 0.03095 -0.0128199 0.082 0.0124372 -0.0300261 0.082 0.0300261 -0.0124372 0.082 0.0128199 -0.03095 0.084 0.03095 -0.0128199 0.084 0.0124372 -0.0300261 0.084 0.0300261 -0.0124372 0.084" />
+    <mesh name="water_bottle_stripe0.0827" vertex="0.03095 -0.0128199 0.082 0.03095 0.0128199 0.082 0.0300261 -0.0124372 0.082 0.0300261 0.0124372 0.082 0.03095 -0.0128199 0.084 0.03095 0.0128199 0.084 0.0300261 -0.0124372 0.084 0.0300261 0.0124372 0.084" />
+    <mesh name="spare_cup_wall0" vertex="0.0267925 0.0110978 0.003 0.0110978 0.0267925 0.003 0.0240209 0.00994977 0.003 0.00994977 0.0240209 0.003 0.0323358 0.0133939 0.07 0.0133939 0.0323358 0.07 0.0295641 0.0122459 0.07 0.0122459 0.0295641 0.07" />
+    <mesh name="spare_cup_wall1" vertex="0.0110978 0.0267925 0.003 -0.0110978 0.0267925 0.003 0.00994977 0.0240209 0.003 -0.00994977 0.0240209 0.003 0.0133939 0.0323358 0.07 -0.0133939 0.0323358 0.07 0.0122459 0.0295641 0.07 -0.0122459 0.0295641 0.07" />
+    <mesh name="spare_cup_wall2" vertex="-0.0110978 0.0267925 0.003 -0.0267925 0.0110978 0.003 -0.00994977 0.0240209 0.003 -0.0240209 0.00994977 0.003 -0.0133939 0.0323358 0.07 -0.0323358 0.0133939 0.07 -0.0122459 0.0295641 0.07 -0.0295641 0.0122459 0.07" />
+    <mesh name="spare_cup_wall3" vertex="-0.0267925 0.0110978 0.003 -0.0267925 -0.0110978 0.003 -0.0240209 0.00994977 0.003 -0.0240209 -0.00994977 0.003 -0.0323358 0.0133939 0.07 -0.0323358 -0.0133939 0.07 -0.0295641 0.0122459 0.07 -0.0295641 -0.0122459 0.07" />
+    <mesh name="spare_cup_wall4" vertex="-0.0267925 -0.0110978 0.003 -0.0110978 -0.0267925 0.003 -0.0240209 -0.00994977 0.003 -0.00994977 -0.0240209 0.003 -0.0323358 -0.0133939 0.07 -0.0133939 -0.0323358 0.07 -0.0295641 -0.0122459 0.07 -0.0122459 -0.0295641 0.07" />
+    <mesh name="spare_cup_wall5" vertex="-0.0110978 -0.0267925 0.003 0.0110978 -0.0267925 0.003 -0.00994977 -0.0240209 0.003 0.00994977 -0.0240209 0.003 -0.0133939 -0.0323358 0.07 0.0133939 -0.0323358 0.07 -0.0122459 -0.0295641 0.07 0.0122459 -0.0295641 0.07" />
+    <mesh name="spare_cup_wall6" vertex="0.0110978 -0.0267925 0.003 0.0267925 -0.0110978 0.003 0.00994977 -0.0240209 0.003 0.0240209 -0.00994977 0.003 0.0133939 -0.0323358 0.07 0.0323358 -0.0133939 0.07 0.0122459 -0.0295641 0.07 0.0295641 -0.0122459 0.07" />
+    <mesh name="spare_cup_wall7" vertex="0.0267925 -0.0110978 0.003 0.0267925 0.0110978 0.003 0.0240209 -0.00994977 0.003 0.0240209 0.00994977 0.003 0.0323358 -0.0133939 0.07 0.0323358 0.0133939 0.07 0.0295641 -0.0122459 0.07 0.0295641 0.0122459 0.07" />
+    <mesh name="spare_cup_rim0" vertex="0.0323358 0.0133939 0.067 0.0133939 0.0323358 0.067 0.0295641 0.0122459 0.067 0.0122459 0.0295641 0.067 0.0323358 0.0133939 0.072 0.0133939 0.0323358 0.072 0.0295641 0.0122459 0.072 0.0122459 0.0295641 0.072" />
+    <mesh name="spare_cup_rim1" vertex="0.0133939 0.0323358 0.067 -0.0133939 0.0323358 0.067 0.0122459 0.0295641 0.067 -0.0122459 0.0295641 0.067 0.0133939 0.0323358 0.072 -0.0133939 0.0323358 0.072 0.0122459 0.0295641 0.072 -0.0122459 0.0295641 0.072" />
+    <mesh name="spare_cup_rim2" vertex="-0.0133939 0.0323358 0.067 -0.0323358 0.0133939 0.067 -0.0122459 0.0295641 0.067 -0.0295641 0.0122459 0.067 -0.0133939 0.0323358 0.072 -0.0323358 0.0133939 0.072 -0.0122459 0.0295641 0.072 -0.0295641 0.0122459 0.072" />
+    <mesh name="spare_cup_rim3" vertex="-0.0323358 0.0133939 0.067 -0.0323358 -0.0133939 0.067 -0.0295641 0.0122459 0.067 -0.0295641 -0.0122459 0.067 -0.0323358 0.0133939 0.072 -0.0323358 -0.0133939 0.072 -0.0295641 0.0122459 0.072 -0.0295641 -0.0122459 0.072" />
+    <mesh name="spare_cup_rim4" vertex="-0.0323358 -0.0133939 0.067 -0.0133939 -0.0323358 0.067 -0.0295641 -0.0122459 0.067 -0.0122459 -0.0295641 0.067 -0.0323358 -0.0133939 0.072 -0.0133939 -0.0323358 0.072 -0.0295641 -0.0122459 0.072 -0.0122459 -0.0295641 0.072" />
+    <mesh name="spare_cup_rim5" vertex="-0.0133939 -0.0323358 0.067 0.0133939 -0.0323358 0.067 -0.0122459 -0.0295641 0.067 0.0122459 -0.0295641 0.067 -0.0133939 -0.0323358 0.072 0.0133939 -0.0323358 0.072 -0.0122459 -0.0295641 0.072 0.0122459 -0.0295641 0.072" />
+    <mesh name="spare_cup_rim6" vertex="0.0133939 -0.0323358 0.067 0.0323358 -0.0133939 0.067 0.0122459 -0.0295641 0.067 0.0295641 -0.0122459 0.067 0.0133939 -0.0323358 0.072 0.0323358 -0.0133939 0.072 0.0122459 -0.0295641 0.072 0.0295641 -0.0122459 0.072" />
+    <mesh name="spare_cup_rim7" vertex="0.0323358 -0.0133939 0.067 0.0323358 0.0133939 0.067 0.0295641 -0.0122459 0.067 0.0295641 0.0122459 0.067 0.0323358 -0.0133939 0.072 0.0323358 0.0133939 0.072 0.0295641 -0.0122459 0.072 0.0295641 0.0122459 0.072" />
+    <mesh name="primary_cup_wall0" vertex="0.0267925 0.0110978 0.003 0.0110978 0.0267925 0.003 0.0240209 0.00994977 0.003 0.00994977 0.0240209 0.003 0.0323358 0.0133939 0.07 0.0133939 0.0323358 0.07 0.0295641 0.0122459 0.07 0.0122459 0.0295641 0.07" />
+    <mesh name="primary_cup_wall1" vertex="0.0110978 0.0267925 0.003 -0.0110978 0.0267925 0.003 0.00994977 0.0240209 0.003 -0.00994977 0.0240209 0.003 0.0133939 0.0323358 0.07 -0.0133939 0.0323358 0.07 0.0122459 0.0295641 0.07 -0.0122459 0.0295641 0.07" />
+    <mesh name="primary_cup_wall2" vertex="-0.0110978 0.0267925 0.003 -0.0267925 0.0110978 0.003 -0.00994977 0.0240209 0.003 -0.0240209 0.00994977 0.003 -0.0133939 0.0323358 0.07 -0.0323358 0.0133939 0.07 -0.0122459 0.0295641 0.07 -0.0295641 0.0122459 0.07" />
+    <mesh name="primary_cup_wall3" vertex="-0.0267925 0.0110978 0.003 -0.0267925 -0.0110978 0.003 -0.0240209 0.00994977 0.003 -0.0240209 -0.00994977 0.003 -0.0323358 0.0133939 0.07 -0.0323358 -0.0133939 0.07 -0.0295641 0.0122459 0.07 -0.0295641 -0.0122459 0.07" />
+    <mesh name="primary_cup_wall4" vertex="-0.0267925 -0.0110978 0.003 -0.0110978 -0.0267925 0.003 -0.0240209 -0.00994977 0.003 -0.00994977 -0.0240209 0.003 -0.0323358 -0.0133939 0.07 -0.0133939 -0.0323358 0.07 -0.0295641 -0.0122459 0.07 -0.0122459 -0.0295641 0.07" />
+    <mesh name="primary_cup_wall5" vertex="-0.0110978 -0.0267925 0.003 0.0110978 -0.0267925 0.003 -0.00994977 -0.0240209 0.003 0.00994977 -0.0240209 0.003 -0.0133939 -0.0323358 0.07 0.0133939 -0.0323358 0.07 -0.0122459 -0.0295641 0.07 0.0122459 -0.0295641 0.07" />
+    <mesh name="primary_cup_wall6" vertex="0.0110978 -0.0267925 0.003 0.0267925 -0.0110978 0.003 0.00994977 -0.0240209 0.003 0.0240209 -0.00994977 0.003 0.0133939 -0.0323358 0.07 0.0323358 -0.0133939 0.07 0.0122459 -0.0295641 0.07 0.0295641 -0.0122459 0.07" />
+    <mesh name="primary_cup_wall7" vertex="0.0267925 -0.0110978 0.003 0.0267925 0.0110978 0.003 0.0240209 -0.00994977 0.003 0.0240209 0.00994977 0.003 0.0323358 -0.0133939 0.07 0.0323358 0.0133939 0.07 0.0295641 -0.0122459 0.07 0.0295641 0.0122459 0.07" />
+    <mesh name="primary_cup_rim0" vertex="0.0323358 0.0133939 0.067 0.0133939 0.0323358 0.067 0.0295641 0.0122459 0.067 0.0122459 0.0295641 0.067 0.0323358 0.0133939 0.072 0.0133939 0.0323358 0.072 0.0295641 0.0122459 0.072 0.0122459 0.0295641 0.072" />
+    <mesh name="primary_cup_rim1" vertex="0.0133939 0.0323358 0.067 -0.0133939 0.0323358 0.067 0.0122459 0.0295641 0.067 -0.0122459 0.0295641 0.067 0.0133939 0.0323358 0.072 -0.0133939 0.0323358 0.072 0.0122459 0.0295641 0.072 -0.0122459 0.0295641 0.072" />
+    <mesh name="primary_cup_rim2" vertex="-0.0133939 0.0323358 0.067 -0.0323358 0.0133939 0.067 -0.0122459 0.0295641 0.067 -0.0295641 0.0122459 0.067 -0.0133939 0.0323358 0.072 -0.0323358 0.0133939 0.072 -0.0122459 0.0295641 0.072 -0.0295641 0.0122459 0.072" />
+    <mesh name="primary_cup_rim3" vertex="-0.0323358 0.0133939 0.067 -0.0323358 -0.0133939 0.067 -0.0295641 0.0122459 0.067 -0.0295641 -0.0122459 0.067 -0.0323358 0.0133939 0.072 -0.0323358 -0.0133939 0.072 -0.0295641 0.0122459 0.072 -0.0295641 -0.0122459 0.072" />
+    <mesh name="primary_cup_rim4" vertex="-0.0323358 -0.0133939 0.067 -0.0133939 -0.0323358 0.067 -0.0295641 -0.0122459 0.067 -0.0122459 -0.0295641 0.067 -0.0323358 -0.0133939 0.072 -0.0133939 -0.0323358 0.072 -0.0295641 -0.0122459 0.072 -0.0122459 -0.0295641 0.072" />
+    <mesh name="primary_cup_rim5" vertex="-0.0133939 -0.0323358 0.067 0.0133939 -0.0323358 0.067 -0.0122459 -0.0295641 0.067 0.0122459 -0.0295641 0.067 -0.0133939 -0.0323358 0.072 0.0133939 -0.0323358 0.072 -0.0122459 -0.0295641 0.072 0.0122459 -0.0295641 0.072" />
+    <mesh name="primary_cup_rim6" vertex="0.0133939 -0.0323358 0.067 0.0323358 -0.0133939 0.067 0.0122459 -0.0295641 0.067 0.0295641 -0.0122459 0.067 0.0133939 -0.0323358 0.072 0.0323358 -0.0133939 0.072 0.0122459 -0.0295641 0.072 0.0295641 -0.0122459 0.072" />
+    <mesh name="primary_cup_rim7" vertex="0.0323358 -0.0133939 0.067 0.0323358 0.0133939 0.067 0.0295641 -0.0122459 0.067 0.0295641 0.0122459 0.067 0.0323358 -0.0133939 0.072 0.0323358 0.0133939 0.072 0.0295641 -0.0122459 0.072 0.0295641 0.0122459 0.072" />
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="3 3 0.125" type="plane" group="1" material="floorplane" />
+    <geom name="wall_leftcorner_visual" size="1.06 1.5 0.01" pos="-1.25 2.25 1.5" quat="0.653281 0.653281 0.270598 0.270598" type="box" contype="0" conaffinity="0" group="1" material="walls_mat" />
+    <geom name="wall_rightcorner_visual" size="1.06 1.5 0.01" pos="-1.25 -2.25 1.5" quat="0.653281 0.653281 -0.270598 -0.270598" type="box" contype="0" conaffinity="0" group="1" material="walls_mat" />
+    <geom name="wall_left_visual" size="1.75 1.5 0.01" pos="1.25 3 1.5" quat="0.707107 0.707107 0 0" type="box" contype="0" conaffinity="0" group="1" material="walls_mat" />
+    <geom name="wall_right_visual" size="1.75 1.5 0.01" pos="1.25 -3 1.5" quat="0.707107 -0.707107 0 0" type="box" contype="0" conaffinity="0" group="1" material="walls_mat" />
+    <geom name="wall_rear_visual" size="1.5 1.5 0.01" pos="-2 0 1.5" quat="0.5 0.5 0.5 0.5" type="box" contype="0" conaffinity="0" group="1" material="walls_mat" />
+    <geom name="wall_front_visual" size="3 1.5 0.01" pos="3 0 1.5" quat="0.5 0.5 -0.5 -0.5" type="box" contype="0" conaffinity="0" group="1" material="walls_mat" />
+    <camera name="frontview" pos="1.6 0 1.45" quat="0.560842 0.430646 0.430646 0.560842" />
+    <camera name="birdview" pos="-0.2 0 3" quat="0.707107 0 0 0.707107" />
+    <camera name="agentview" pos="0.5 0 1.35" quat="0.653098 0.271041 0.271041 0.653098" />
+    <camera name="sideview" pos="-0.0565177 1.27612 1.48796" quat="0.00990507 0.00687796 0.591223 0.806418" />
+    <light pos="1 1 1.5" dir="-0.19245 -0.19245 -0.96225" type="directional" castshadow="false" />
+    <body name="table" pos="0 0 0.775">
+      <geom name="table_collision" size="0.45 0.5 0.025" type="box" rgba="0.5 0.5 0 1" />
+      <geom name="table_visual" size="0.45 0.5 0.025" type="box" contype="0" conaffinity="0" group="1" material="table_ceramic" />
+      <geom name="table_leg1_visual" size="0.025 0.3875" pos="0.35 0.4 -0.3875" type="cylinder" contype="0" conaffinity="0" group="1" material="table_legs_metal" />
+      <geom name="table_leg2_visual" size="0.025 0.3875" pos="-0.35 0.4 -0.3875" type="cylinder" contype="0" conaffinity="0" group="1" material="table_legs_metal" />
+      <geom name="table_leg3_visual" size="0.025 0.3875" pos="-0.35 -0.4 -0.3875" type="cylinder" contype="0" conaffinity="0" group="1" material="table_legs_metal" />
+      <geom name="table_leg4_visual" size="0.025 0.3875" pos="0.35 -0.4 -0.3875" type="cylinder" contype="0" conaffinity="0" group="1" material="table_legs_metal" />
+      <site name="table_top" pos="0 0 0.025" size="0.001" rgba="0 0 0 0" />
+    </body>
+    <body name="left_eef_target" pos="0 0 -1" mocap="true">
+      <geom name="left_eef_target_box" size="0.05 0.05 0.05" type="box" contype="0" conaffinity="0" group="2" rgba="0.898 0.42 0.435 0.5" />
+      <geom name="left_eef_target_sphere" size="0.01" contype="0" conaffinity="0" group="2" rgba="0.898 0.42 0.435 0.8" />
+    </body>
+    <body name="right_eef_target" pos="0 0 -1" mocap="true">
+      <geom name="right_eef_target_box" size="0.05 0.05 0.05" type="box" contype="0" conaffinity="0" group="2" rgba="0.208 0.314 0.439 0.5" />
+      <geom name="right_eef_target_sphere" size="0.01" contype="0" conaffinity="0" group="2" rgba="0.208 0.314 0.439 0.8" />
+    </body>
+    <body name="robot0_base" pos="-0.61 0 0.912">
+      <inertial pos="0 0 0" mass="0" diaginertia="0 0 0" />
+      <camera name="robot0_robotview" pos="1 0 0.4" quat="0.653098 0.271041 0.271041 0.653098" />
+      <body name="robot0_link0">
+        <inertial pos="0 0 0.05" mass="4" diaginertia="0.4 0.4 0.4" />
+        <geom name="robot0_g0_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell010_001" mesh="robot0_link0_vis_0" />
+        <geom name="robot0_g1_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell009_001" mesh="robot0_link0_vis_1" />
+        <geom name="robot0_g2_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell003_001" mesh="robot0_link0_vis_2" />
+        <geom name="robot0_g3_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_001" mesh="robot0_link0_vis_3" />
+        <geom name="robot0_g4_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell002_001" mesh="robot0_link0_vis_4" />
+        <geom name="robot0_g5_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell001_001" mesh="robot0_link0_vis_5" />
+        <geom name="robot0_g6_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face636_001" mesh="robot0_link0_vis_6" />
+        <geom name="robot0_g7_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature018_001" mesh="robot0_link0_vis_7" />
+        <geom name="robot0_g8_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature019_001" mesh="robot0_link0_vis_8" />
+        <geom name="robot0_g9_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature023_001" mesh="robot0_link0_vis_9" />
+        <geom name="robot0_g10_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature022_001" mesh="robot0_link0_vis_10" />
+        <geom name="robot0_g11_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature017_001" mesh="robot0_link0_vis_11" />
+        <geom name="robot0_link0_collision" type="mesh" rgba="0 0.5 0 1" mesh="robot0_link0" />
+        <site name="robot0_right_center" pos="0 0 0" size="0.01" group="2" rgba="1 0.3 0.3 -1" />
+        <body name="robot0_link1" pos="0 0 0.333">
+          <inertial pos="0 0 -0.07" mass="3" diaginertia="0.3 0.3 0.3" />
+          <joint name="robot0_joint1" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="5" damping="0.1" frictionloss="0.1" />
+          <geom name="robot0_g12_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_001" mesh="robot0_link1_vis" />
+          <geom name="robot0_link1_collision" type="mesh" rgba="0 0.5 0 1" mesh="robot0_link1" />
+          <body name="robot0_link2" quat="0.707107 -0.707107 0 0">
+            <inertial pos="0 -0.1 0" mass="3" diaginertia="0.3 0.3 0.3" />
+            <joint name="robot0_joint2" pos="0 0 0" axis="0 0 1" limited="true" range="-1.7628 1.7628" armature="2.5" damping="0.1" frictionloss="0.1" />
+            <geom name="robot0_g13_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature024" mesh="robot0_link2_vis" />
+            <geom name="robot0_link2_collision" type="mesh" rgba="0 0.5 0 1" mesh="robot0_link2" />
+            <body name="robot0_link3" pos="0 -0.316 0" quat="0.707107 0.707107 0 0">
+              <inertial pos="0.04 0 -0.05" mass="2" diaginertia="0.2 0.2 0.2" />
+              <joint name="robot0_joint3" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="1.66667" damping="0.1" frictionloss="0.1" />
+              <geom name="robot0_g14_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature003_004_001_002" mesh="robot0_link3_vis_0" />
+              <geom name="robot0_g15_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_007_001_002" mesh="robot0_link3_vis_1" />
+              <geom name="robot0_g16_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_010_001_002" mesh="robot0_link3_vis_2" />
+              <geom name="robot0_g17_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_001_001_001_002" mesh="robot0_link3_vis_3" />
+              <geom name="robot0_link3_collision" type="mesh" rgba="0 0.5 0 1" mesh="robot0_link3" />
+              <body name="robot0_link4" pos="0.0825 0 0" quat="0.707107 0.707107 0 0">
+                <inertial pos="-0.04 0.05 0" mass="2" diaginertia="0.2 0.2 0.2" />
+                <joint name="robot0_joint4" pos="0 0 0" axis="0 0 1" limited="true" range="-3.0718 -0.0698" armature="1.25" damping="0.1" frictionloss="0.1" />
+                <geom name="robot0_g18_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_001_003_001" mesh="robot0_link4_vis_0" />
+                <geom name="robot0_g19_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature003_001_003_001" mesh="robot0_link4_vis_1" />
+                <geom name="robot0_g20_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_001_003_001" mesh="robot0_link4_vis_2" />
+                <geom name="robot0_g21_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_002_003_001" mesh="robot0_link4_vis_3" />
+                <geom name="robot0_link4_collision" type="mesh" rgba="0 0.5 0 1" mesh="robot0_link4" />
+                <body name="robot0_link5" pos="-0.0825 0.384 0" quat="0.707107 -0.707107 0 0">
+                  <inertial pos="0 0 -0.15" mass="2" diaginertia="0.2 0.2 0.2" />
+                  <joint name="robot0_joint5" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="1" damping="0.1" frictionloss="0.1" />
+                  <geom name="robot0_g22_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell001_001_001_003" mesh="robot0_link5_vis_0" />
+                  <geom name="robot0_g23_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_001_001_003" mesh="robot0_link5_vis_1" />
+                  <geom name="robot0_g24_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_002_004_003" mesh="robot0_link5_vis_2" />
+                  <geom name="robot0_link5_collision" type="mesh" rgba="0 0.5 0 1" mesh="robot0_link5" />
+                  <body name="robot0_link6" quat="0.707107 0.707107 0 0">
+                    <inertial pos="0.06 0 0" mass="1.5" diaginertia="0.1 0.1 0.1" />
+                    <joint name="robot0_joint6" pos="0 0 0" axis="0 0 1" limited="true" range="-0.0175 3.7525" armature="0.833333" damping="0.01" frictionloss="0.1" />
+                    <geom name="robot0_g25_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell006_003_002_001" mesh="robot0_link6_vis_0" />
+                    <geom name="robot0_g26_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell011_002_002_001" mesh="robot0_link6_vis_1" />
+                    <geom name="robot0_g27_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell007_002_002_001" mesh="robot0_link6_vis_2" />
+                    <geom name="robot0_g28_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell005_001_001_002_001" mesh="robot0_link6_vis_3" />
+                    <geom name="robot0_g29_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell004_001_001_002_001" mesh="robot0_link6_vis_4" />
+                    <geom name="robot0_g30_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell003_002_001_002_001" mesh="robot0_link6_vis_5" />
+                    <geom name="robot0_g31_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell002_002_001_002_001" mesh="robot0_link6_vis_6" />
+                    <geom name="robot0_g32_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Union001_001_001_002_001" mesh="robot0_link6_vis_7" />
+                    <geom name="robot0_g33_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Union_001_001_002_001" mesh="robot0_link6_vis_8" />
+                    <geom name="robot0_g34_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face539_002_001_002_001" mesh="robot0_link6_vis_9" />
+                    <geom name="robot0_g35_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_003_001_002_001" mesh="robot0_link6_vis_10" />
+                    <geom name="robot0_g36_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face374_002_001_002_001" mesh="robot0_link6_vis_11" />
+                    <geom name="robot0_g37_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face065_002_001_002_001" mesh="robot0_link6_vis_12" />
+                    <geom name="robot0_g38_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face064_002_001_002_001" mesh="robot0_link6_vis_13" />
+                    <geom name="robot0_g39_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_006_001_002_001" mesh="robot0_link6_vis_14" />
+                    <geom name="robot0_g40_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_009_001_002_001" mesh="robot0_link6_vis_15" />
+                    <geom name="robot0_g41_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell012_002_002_001" mesh="robot0_link6_vis_16" />
+                    <geom name="robot0_link6_collision" type="mesh" rgba="0 0.5 0 1" mesh="robot0_link6" />
+                    <body name="robot0_link7" pos="0.088 0 0" quat="0.707107 0.707107 0 0">
+                      <inertial pos="0 0 0.08" mass="0.5" diaginertia="0.05 0.05 0.05" />
+                      <joint name="robot0_joint7" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="0.714286" damping="0.01" frictionloss="0.1" />
+                      <geom name="robot0_g42_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring004_004_002" mesh="robot0_link7_vis_0" />
+                      <geom name="robot0_g43_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring001_004_002" mesh="robot0_link7_vis_1" />
+                      <geom name="robot0_g44_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring007_004_001" mesh="robot0_link7_vis_2" />
+                      <geom name="robot0_g45_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring006_004_001" mesh="robot0_link7_vis_3" />
+                      <geom name="robot0_g46_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring005_004_001" mesh="robot0_link7_vis_4" />
+                      <geom name="robot0_g47_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring003_004_001" mesh="robot0_link7_vis_5" />
+                      <geom name="robot0_g48_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring002_004_001" mesh="robot0_link7_vis_6" />
+                      <geom name="robot0_g49_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring_004_001" mesh="robot0_link7_vis_7" />
+                      <geom name="robot0_link7_collision" type="mesh" rgba="0 0.5 0 1" mesh="robot0_link7" />
+                      <body name="robot0_right_hand" pos="0 0 0.1065" quat="0.923785 0 0 -0.382911">
+                        <inertial pos="0 0 0" mass="0.5" diaginertia="0.05 0.05 0.05" />
+                        <camera name="robot0_eye_in_hand" pos="0.05 0 0" quat="0 0.707107 0.707107 0" fovy="75" />
+                        <body name="gripper0_right_right_gripper" quat="0.707107 0 0 -0.707107">
+                          <inertial pos="0 0 0.17" quat="0.707107 0.707107 0 0" mass="0.3" diaginertia="0.09 0.07 0.05" />
+                          <geom name="gripper0_right_hand_visual" quat="0.707107 0 0 0.707107" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" mesh="gripper0_right_hand_vis" />
+                          <geom name="gripper0_right_hand_collision" quat="0.707107 0 0 0.707107" type="mesh" rgba="0 0 0.5 1" mesh="gripper0_right_hand" />
+                          <site name="gripper0_right_ft_frame" pos="0 0 0" size="0.01" group="1" rgba="1 0 0 -1" />
+                          <body name="gripper0_right_eef" pos="0 0 0.097">
+                            <site name="gripper0_right_grip_site" pos="0 0 0" size="0.01" group="1" rgba="1 0 0 -0.5" />
+                            <site name="gripper0_right_ee_x" pos="0.1 0 0" quat="0.707105 0 0.707108 0" size="0.005 0.1" group="1" type="cylinder" rgba="1 0 0 0" />
+                            <site name="gripper0_right_ee_y" pos="0 0.1 0" quat="0.707105 0.707108 0 0" size="0.005 0.1" group="1" type="cylinder" rgba="0 1 0 0" />
+                            <site name="gripper0_right_ee_z" pos="0 0 0.1" size="0.005 0.1" group="1" type="cylinder" rgba="0 0 1 0" />
+                            <site name="gripper0_right_grip_site_cylinder" pos="0 0 0" size="0.005 10" group="1" type="cylinder" rgba="0 1 0 -0.3" />
+                          </body>
+                          <body name="gripper0_right_leftfinger" pos="0 0 0.0524" quat="0.707107 0 0 0.707107">
+                            <inertial pos="0 0 0.05" mass="0.1" diaginertia="0.01 0.01 0.005" />
+                            <joint name="gripper0_right_finger_joint1" pos="0 0 0" axis="0 1 0" type="slide" limited="true" range="0 0.04" armature="1" damping="100" frictionloss="1" />
+                            <geom name="gripper0_right_finger1_visual" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.499 0.499 0.499 1" mesh="gripper0_right_finger_vis" />
+                            <geom name="gripper0_right_finger1_collision" type="mesh" contype="0" condim="4" rgba="0 0 0.5 1" mesh="gripper0_right_finger" />
+                            <body name="gripper0_right_finger_joint1_tip" pos="0 0.0085 0.056">
+                              <inertial pos="0 0 0" quat="0 0 0 1" mass="0.01" diaginertia="0.01 0.01 0.01" />
+                              <geom name="gripper0_right_finger1_pad_collision" size="0.008 0.004 0.008" pos="0 -0.005 -0.015" quat="0 0 0 1" type="box" friction="2 0.05" solref="0.01 0.5" rgba="0 0 0.5 1" />
+                            </body>
+                          </body>
+                          <body name="gripper0_right_rightfinger" pos="0 0 0.0524" quat="0.707107 0 0 0.707107">
+                            <inertial pos="0 0 0.05" mass="0.1" diaginertia="0.01 0.01 0.005" />
+                            <joint name="gripper0_right_finger_joint2" pos="0 0 0" axis="0 1 0" type="slide" limited="true" range="-0.04 0" armature="1" damping="100" frictionloss="1" />
+                            <geom name="gripper0_right_finger2_visual" quat="0 0 0 1" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.499 0.499 0.499 1" mesh="gripper0_right_finger_vis" />
+                            <geom name="gripper0_right_finger2_collision" quat="0 0 0 1" type="mesh" contype="0" condim="4" rgba="0 0 0.5 1" mesh="gripper0_right_finger" />
+                            <body name="gripper0_right_finger_joint2_tip" pos="0 -0.0085 0.056">
+                              <inertial pos="0 0 0" quat="0 0 0 1" mass="0.01" diaginertia="0.01 0.01 0.01" />
+                              <geom name="gripper0_right_finger2_pad_collision" size="0.008 0.004 0.008" pos="0 0.005 -0.015" quat="0 0 0 1" type="box" friction="2 0.05" solref="0.01 0.5" rgba="0 0 0.5 1" />
+                            </body>
+                          </body>
+                        </body>
+                      <camera name="wrist_lower" pos="-0.085 0 0.065" xyaxes="0.0 1.0 0.0 0.8889745564266028 0.0 -0.4579565896743106" fovy="85" /></body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="fixed_mount0_base" pos="0 0 0.01">
+        <body name="fixed_mount0_controller_box">
+          <inertial pos="-0.325 0 -0.38" mass="46.64" diaginertia="1.71363 1.27988 0.809981" />
+          <geom name="fixed_mount0_controller_box_col" size="0.11 0.2 0.265" pos="-0.325 0 -0.38" type="box" rgba="0.5 0.5 0 1" />
+        </body>
+        <body name="fixed_mount0_pedestal_feet">
+          <inertial pos="-0.1225 0 -0.758" mass="167.09" diaginertia="8.16095 9.59375 15.0785" />
+          <geom name="fixed_mount0_pedestal_feet_col" size="0.385 0.35 0.155" pos="-0.1225 0 -0.758" type="box" rgba="0.5 0.5 0 1" />
+        </body>
+        <body name="fixed_mount0_torso">
+          <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-08 1e-08 1e-08" />
+          <geom name="fixed_mount0_torso_vis" size="0.05 0.05 0.05" pos="0 0 -0.05" type="box" contype="0" conaffinity="0" group="1" rgba="0.2 0.2 0.2 1" />
+        </body>
+        <body name="fixed_mount0_pedestal">
+          <inertial pos="0 0 0" quat="0.659267 -0.259505 -0.260945 0.655692" mass="60.864" diaginertia="6.0869 5.81635 4.20915" />
+          <geom name="fixed_mount0_pedestal_vis" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.2 0.2 0.2 1" mesh="fixed_mount0_pedestal" />
+          <geom name="fixed_mount0_pedestal_col" size="0.18 0.31" pos="-0.02 0 -0.29" type="cylinder" rgba="0.5 0.5 0 1" />
+        </body>
+      </body>
+    </body>
+    <body name="water_bottle_main">
+      <joint name="water_bottle_joint0" type="free" />
+      <geom name="water_bottle_base" size="0.032 0.002" pos="0 0 0.002" type="cylinder" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="water_bottle_body0" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_body0" />
+      <geom name="water_bottle_body1" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_body1" />
+      <geom name="water_bottle_body2" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_body2" />
+      <geom name="water_bottle_body3" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_body3" />
+      <geom name="water_bottle_body4" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_body4" />
+      <geom name="water_bottle_body5" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_body5" />
+      <geom name="water_bottle_body6" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_body6" />
+      <geom name="water_bottle_body7" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_body7" />
+      <geom name="water_bottle_shoulder0" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_shoulder0" />
+      <geom name="water_bottle_shoulder1" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_shoulder1" />
+      <geom name="water_bottle_shoulder2" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_shoulder2" />
+      <geom name="water_bottle_shoulder3" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_shoulder3" />
+      <geom name="water_bottle_shoulder4" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_shoulder4" />
+      <geom name="water_bottle_shoulder5" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_shoulder5" />
+      <geom name="water_bottle_shoulder6" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_shoulder6" />
+      <geom name="water_bottle_shoulder7" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_shoulder7" />
+      <geom name="water_bottle_neck0" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_neck0" />
+      <geom name="water_bottle_neck1" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_neck1" />
+      <geom name="water_bottle_neck2" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_neck2" />
+      <geom name="water_bottle_neck3" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_neck3" />
+      <geom name="water_bottle_neck4" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_neck4" />
+      <geom name="water_bottle_neck5" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_neck5" />
+      <geom name="water_bottle_neck6" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_neck6" />
+      <geom name="water_bottle_neck7" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_neck7" />
+      <geom name="water_bottle_lip0" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_lip0" />
+      <geom name="water_bottle_lip1" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_lip1" />
+      <geom name="water_bottle_lip2" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_lip2" />
+      <geom name="water_bottle_lip3" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_lip3" />
+      <geom name="water_bottle_lip4" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_lip4" />
+      <geom name="water_bottle_lip5" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_lip5" />
+      <geom name="water_bottle_lip6" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_lip6" />
+      <geom name="water_bottle_lip7" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_lip7" />
+      <geom name="water_bottle_stripe0.040" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.040" />
+      <geom name="water_bottle_stripe0.041" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.041" />
+      <geom name="water_bottle_stripe0.042" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.042" />
+      <geom name="water_bottle_stripe0.043" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.043" />
+      <geom name="water_bottle_stripe0.044" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.044" />
+      <geom name="water_bottle_stripe0.045" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.045" />
+      <geom name="water_bottle_stripe0.046" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.046" />
+      <geom name="water_bottle_stripe0.047" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.047" />
+      <geom name="water_bottle_stripe0.0820" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.0820" />
+      <geom name="water_bottle_stripe0.0821" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.0821" />
+      <geom name="water_bottle_stripe0.0822" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.0822" />
+      <geom name="water_bottle_stripe0.0823" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.0823" />
+      <geom name="water_bottle_stripe0.0824" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.0824" />
+      <geom name="water_bottle_stripe0.0825" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.0825" />
+      <geom name="water_bottle_stripe0.0826" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.0826" />
+      <geom name="water_bottle_stripe0.0827" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="water_bottle_stripe0.0827" />
+      <geom name="water_bottle_liquid_surface" size="0.027 0.0006" pos="0 0 0.0580516" type="cylinder" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.12 0.47 0.91 0.85" />
+      <geom name="water_bottle_base_visual" size="0.032 0.002" pos="0 0 0.002" type="cylinder" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.19 0.49 0.61 0.65" />
+      <geom name="water_bottle_body0_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_body0" />
+      <geom name="water_bottle_body1_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_body1" />
+      <geom name="water_bottle_body2_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_body2" />
+      <geom name="water_bottle_body3_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_body3" />
+      <geom name="water_bottle_body4_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_body4" />
+      <geom name="water_bottle_body5_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_body5" />
+      <geom name="water_bottle_body6_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_body6" />
+      <geom name="water_bottle_body7_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_body7" />
+      <geom name="water_bottle_shoulder0_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_shoulder0" />
+      <geom name="water_bottle_shoulder1_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_shoulder1" />
+      <geom name="water_bottle_shoulder2_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_shoulder2" />
+      <geom name="water_bottle_shoulder3_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_shoulder3" />
+      <geom name="water_bottle_shoulder4_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_shoulder4" />
+      <geom name="water_bottle_shoulder5_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_shoulder5" />
+      <geom name="water_bottle_shoulder6_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_shoulder6" />
+      <geom name="water_bottle_shoulder7_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_shoulder7" />
+      <geom name="water_bottle_neck0_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_neck0" />
+      <geom name="water_bottle_neck1_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_neck1" />
+      <geom name="water_bottle_neck2_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_neck2" />
+      <geom name="water_bottle_neck3_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_neck3" />
+      <geom name="water_bottle_neck4_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_neck4" />
+      <geom name="water_bottle_neck5_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_neck5" />
+      <geom name="water_bottle_neck6_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_neck6" />
+      <geom name="water_bottle_neck7_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.25 0.65 0.78 0.38" mesh="water_bottle_neck7" />
+      <geom name="water_bottle_lip0_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.16 0.4 0.5 1" mesh="water_bottle_lip0" />
+      <geom name="water_bottle_lip1_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.16 0.4 0.5 1" mesh="water_bottle_lip1" />
+      <geom name="water_bottle_lip2_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.16 0.4 0.5 1" mesh="water_bottle_lip2" />
+      <geom name="water_bottle_lip3_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.16 0.4 0.5 1" mesh="water_bottle_lip3" />
+      <geom name="water_bottle_lip4_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.16 0.4 0.5 1" mesh="water_bottle_lip4" />
+      <geom name="water_bottle_lip5_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.16 0.4 0.5 1" mesh="water_bottle_lip5" />
+      <geom name="water_bottle_lip6_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.16 0.4 0.5 1" mesh="water_bottle_lip6" />
+      <geom name="water_bottle_lip7_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.16 0.4 0.5 1" mesh="water_bottle_lip7" />
+      <geom name="water_bottle_stripe0.040_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.040" />
+      <geom name="water_bottle_stripe0.041_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.041" />
+      <geom name="water_bottle_stripe0.042_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.042" />
+      <geom name="water_bottle_stripe0.043_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.043" />
+      <geom name="water_bottle_stripe0.044_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.044" />
+      <geom name="water_bottle_stripe0.045_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.045" />
+      <geom name="water_bottle_stripe0.046_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.046" />
+      <geom name="water_bottle_stripe0.047_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.047" />
+      <geom name="water_bottle_stripe0.0820_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.0820" />
+      <geom name="water_bottle_stripe0.0821_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.0821" />
+      <geom name="water_bottle_stripe0.0822_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.0822" />
+      <geom name="water_bottle_stripe0.0823_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.0823" />
+      <geom name="water_bottle_stripe0.0824_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.0824" />
+      <geom name="water_bottle_stripe0.0825_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.0825" />
+      <geom name="water_bottle_stripe0.0826_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.0826" />
+      <geom name="water_bottle_stripe0.0827_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.13 0.42 0.53 1" mesh="water_bottle_stripe0.0827" />
+      <site name="water_bottle_grasp" pos="0 0 0.1" size="0.002" rgba="0 0 0 0" />
+      <site name="water_bottle_mouth" pos="0 0 0.173" size="0.002" rgba="0 0 0 0" />
+      <site name="water_bottle_bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="water_bottle_top_site" pos="0 0 0.173" size="0.001" rgba="0 0 0 0" />
+      <site name="water_bottle_horizontal_radius_site" pos="0.036 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="water_bottle_default_site" pos="0 0 0" size="0.002" rgba="1 0 0 0" />
+    </body>
+    <body name="spare_cup_main">
+      <joint name="spare_cup_joint0" type="free" />
+      <geom name="spare_cup_base" size="0.029 0.002" pos="0 0 0.002" type="cylinder" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="spare_cup_wall0" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_wall0" />
+      <geom name="spare_cup_wall1" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_wall1" />
+      <geom name="spare_cup_wall2" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_wall2" />
+      <geom name="spare_cup_wall3" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_wall3" />
+      <geom name="spare_cup_wall4" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_wall4" />
+      <geom name="spare_cup_wall5" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_wall5" />
+      <geom name="spare_cup_wall6" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_wall6" />
+      <geom name="spare_cup_wall7" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_wall7" />
+      <geom name="spare_cup_rim0" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_rim0" />
+      <geom name="spare_cup_rim1" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_rim1" />
+      <geom name="spare_cup_rim2" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_rim2" />
+      <geom name="spare_cup_rim3" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_rim3" />
+      <geom name="spare_cup_rim4" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_rim4" />
+      <geom name="spare_cup_rim5" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_rim5" />
+      <geom name="spare_cup_rim6" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_rim6" />
+      <geom name="spare_cup_rim7" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="spare_cup_rim7" />
+      <geom name="spare_cup_handle_top" size="0.012 0.006 0.004" pos="0.044 0 0.058" type="box" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="spare_cup_handle_outer" size="0.004 0.006 0.02" pos="0.053 0 0.038" type="box" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="spare_cup_handle_bottom" size="0.012 0.006 0.004" pos="0.043 0 0.018" type="box" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="spare_cup_liquid_surface" size="0.027 0.0006" pos="0 0 0.005" type="cylinder" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.12 0.47 0.91 0" />
+      <geom name="spare_cup_base_visual" size="0.029 0.002" pos="0 0 0.002" type="cylinder" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" />
+      <geom name="spare_cup_wall0_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="spare_cup_wall0" />
+      <geom name="spare_cup_wall1_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="spare_cup_wall1" />
+      <geom name="spare_cup_wall2_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="spare_cup_wall2" />
+      <geom name="spare_cup_wall3_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="spare_cup_wall3" />
+      <geom name="spare_cup_wall4_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="spare_cup_wall4" />
+      <geom name="spare_cup_wall5_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="spare_cup_wall5" />
+      <geom name="spare_cup_wall6_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="spare_cup_wall6" />
+      <geom name="spare_cup_wall7_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="spare_cup_wall7" />
+      <geom name="spare_cup_rim0_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="spare_cup_rim0" />
+      <geom name="spare_cup_rim1_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="spare_cup_rim1" />
+      <geom name="spare_cup_rim2_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="spare_cup_rim2" />
+      <geom name="spare_cup_rim3_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="spare_cup_rim3" />
+      <geom name="spare_cup_rim4_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="spare_cup_rim4" />
+      <geom name="spare_cup_rim5_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="spare_cup_rim5" />
+      <geom name="spare_cup_rim6_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="spare_cup_rim6" />
+      <geom name="spare_cup_rim7_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="spare_cup_rim7" />
+      <geom name="spare_cup_handle_top_visual" size="0.012 0.006 0.004" pos="0.044 0 0.058" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" />
+      <geom name="spare_cup_handle_outer_visual" size="0.004 0.006 0.02" pos="0.053 0 0.038" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" />
+      <geom name="spare_cup_handle_bottom_visual" size="0.012 0.006 0.004" pos="0.043 0 0.018" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" />
+      <site name="spare_cup_grasp" pos="0 0 0.04" size="0.002" rgba="0 0 0 0" />
+      <site name="spare_cup_bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="spare_cup_top_site" pos="0 0 0.072" size="0.001" rgba="0 0 0 0" />
+      <site name="spare_cup_horizontal_radius_site" pos="0.058 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="spare_cup_default_site" pos="0 0 0" size="0.002" rgba="1 0 0 0" />
+    </body>
+    <body name="target_mat_main" pos="-0.222187 -0.0219701 0.8">
+      <geom name="target_mat_base" size="0.08 0.08 0.003" pos="0 0 0.003" type="box" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="target_mat_border0-1" size="0.001 0.072 0.0002" pos="-0.072 0 0.0062" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.82 0.87 0.84 1" />
+      <geom name="target_mat_border01" size="0.001 0.072 0.0002" pos="0.072 0 0.0062" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.82 0.87 0.84 1" />
+      <geom name="target_mat_border1-1" size="0.072 0.001 0.0002" pos="0 -0.072 0.0062" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.82 0.87 0.84 1" />
+      <geom name="target_mat_border11" size="0.072 0.001 0.0002" pos="0 0.072 0.0062" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.82 0.87 0.84 1" />
+      <geom name="target_mat_base_visual" size="0.08 0.08 0.003" pos="0 0 0.003" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.22 0.42 0.39 1" />
+      <site name="target_mat_bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="target_mat_top_site" pos="0 0 0.006" size="0.001" rgba="0 0 0 0" />
+      <site name="target_mat_horizontal_radius_site" pos="0.1136 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="target_mat_default_site" pos="0 0 0" size="0.002" rgba="1 0 0 0" />
+    </body>
+    <body name="spare_station_main" pos="-0.176368 0.223553 0.8">
+      <geom name="spare_station_base" size="0.062 0.062 0.003" pos="0 0 0.003" type="box" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="spare_station_border0-1" size="0.001 0.054 0.0002" pos="-0.054 0 0.0062" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.82 0.87 0.84 1" />
+      <geom name="spare_station_border01" size="0.001 0.054 0.0002" pos="0.054 0 0.0062" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.82 0.87 0.84 1" />
+      <geom name="spare_station_border1-1" size="0.054 0.001 0.0002" pos="0 -0.054 0.0062" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.82 0.87 0.84 1" />
+      <geom name="spare_station_border11" size="0.054 0.001 0.0002" pos="0 0.054 0.0062" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.82 0.87 0.84 1" />
+      <geom name="spare_station_base_visual" size="0.062 0.062 0.003" pos="0 0 0.003" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.43 0.49 0.56 1" />
+      <site name="spare_station_bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="spare_station_top_site" pos="0 0 0.006" size="0.001" rgba="0 0 0 0" />
+      <site name="spare_station_horizontal_radius_site" pos="0.08804 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="spare_station_default_site" pos="0 0 0" size="0.002" rgba="1 0 0 0" />
+    </body>
+    <body name="primary_cup_main">
+      <joint name="primary_cup_joint0" type="free" />
+      <geom name="primary_cup_base" size="0.029 0.002" pos="0 0 0.002" type="cylinder" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="primary_cup_wall0" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_wall0" />
+      <geom name="primary_cup_wall1" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_wall1" />
+      <geom name="primary_cup_wall2" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_wall2" />
+      <geom name="primary_cup_wall3" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_wall3" />
+      <geom name="primary_cup_wall4" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_wall4" />
+      <geom name="primary_cup_wall5" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_wall5" />
+      <geom name="primary_cup_wall6" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_wall6" />
+      <geom name="primary_cup_wall7" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_wall7" />
+      <geom name="primary_cup_rim0" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_rim0" />
+      <geom name="primary_cup_rim1" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_rim1" />
+      <geom name="primary_cup_rim2" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_rim2" />
+      <geom name="primary_cup_rim3" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_rim3" />
+      <geom name="primary_cup_rim4" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_rim4" />
+      <geom name="primary_cup_rim5" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_rim5" />
+      <geom name="primary_cup_rim6" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_rim6" />
+      <geom name="primary_cup_rim7" type="mesh" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" mesh="primary_cup_rim7" />
+      <geom name="primary_cup_handle_top" size="0.012 0.006 0.004" pos="0.044 0 0.058" type="box" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="primary_cup_handle_outer" size="0.004 0.006 0.02" pos="0.053 0 0.038" type="box" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="primary_cup_handle_bottom" size="0.012 0.006 0.004" pos="0.043 0 0.018" type="box" friction="0.8 0.004" solref="0.008" density="450" rgba="0.5 0 0 1" />
+      <geom name="primary_cup_liquid_surface" size="0.027 0.0006" pos="0 0 0.005" type="cylinder" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.12 0.47 0.91 0" />
+      <geom name="primary_cup_base_visual" size="0.029 0.002" pos="0 0 0.002" type="cylinder" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" />
+      <geom name="primary_cup_wall0_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="primary_cup_wall0" />
+      <geom name="primary_cup_wall1_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="primary_cup_wall1" />
+      <geom name="primary_cup_wall2_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="primary_cup_wall2" />
+      <geom name="primary_cup_wall3_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="primary_cup_wall3" />
+      <geom name="primary_cup_wall4_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="primary_cup_wall4" />
+      <geom name="primary_cup_wall5_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="primary_cup_wall5" />
+      <geom name="primary_cup_wall6_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="primary_cup_wall6" />
+      <geom name="primary_cup_wall7_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.91 0.87 0.76 1" mesh="primary_cup_wall7" />
+      <geom name="primary_cup_rim0_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="primary_cup_rim0" />
+      <geom name="primary_cup_rim1_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="primary_cup_rim1" />
+      <geom name="primary_cup_rim2_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="primary_cup_rim2" />
+      <geom name="primary_cup_rim3_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="primary_cup_rim3" />
+      <geom name="primary_cup_rim4_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="primary_cup_rim4" />
+      <geom name="primary_cup_rim5_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="primary_cup_rim5" />
+      <geom name="primary_cup_rim6_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="primary_cup_rim6" />
+      <geom name="primary_cup_rim7_visual" type="mesh" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" mesh="primary_cup_rim7" />
+      <geom name="primary_cup_handle_top_visual" size="0.012 0.006 0.004" pos="0.044 0 0.058" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" />
+      <geom name="primary_cup_handle_outer_visual" size="0.004 0.006 0.02" pos="0.053 0 0.038" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" />
+      <geom name="primary_cup_handle_bottom_visual" size="0.012 0.006 0.004" pos="0.043 0 0.018" type="box" contype="0" conaffinity="0" group="1" friction="0.8 0.004" solref="0.008" mass="0" rgba="0.1 0.34 0.48 1" />
+      <site name="primary_cup_grasp" pos="0 0 0.04" size="0.002" rgba="0 0 0 0" />
+      <site name="primary_cup_bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="primary_cup_top_site" pos="0 0 0.072" size="0.001" rgba="0 0 0 0" />
+      <site name="primary_cup_horizontal_radius_site" pos="0.058 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="primary_cup_default_site" pos="0 0 0" size="0.002" rgba="1 0 0 0" />
+    </body>
+  <camera name="ego" pos="-0.76 -0.6375 1.7875" xyaxes="0.6629103673197868 -0.7486987677964652 0.0 0.47434978664598415 0.41999720692613174 0.7736889724451017" fovy="66" /></worldbody>
+
+  <actuator>
+    <general name="robot0_torq_j1" joint="robot0_joint1" ctrllimited="true" ctrlrange="-80 80" />
+    <general name="robot0_torq_j2" joint="robot0_joint2" ctrllimited="true" ctrlrange="-80 80" />
+    <general name="robot0_torq_j3" joint="robot0_joint3" ctrllimited="true" ctrlrange="-80 80" />
+    <general name="robot0_torq_j4" joint="robot0_joint4" ctrllimited="true" ctrlrange="-80 80" />
+    <general name="robot0_torq_j5" joint="robot0_joint5" ctrllimited="true" ctrlrange="-80 80" />
+    <general name="robot0_torq_j6" joint="robot0_joint6" ctrllimited="true" ctrlrange="-12 12" />
+    <general name="robot0_torq_j7" joint="robot0_joint7" ctrllimited="true" ctrlrange="-12 12" />
+    <general name="gripper0_right_gripper_finger_joint1" joint="gripper0_right_finger_joint1" ctrllimited="true" ctrlrange="0 0.04" forcelimited="true" forcerange="-20 20" biastype="affine" gainprm="1000" biasprm="0 -1000" />
+    <general name="gripper0_right_gripper_finger_joint2" joint="gripper0_right_finger_joint2" ctrllimited="true" ctrlrange="-0.04 0" forcelimited="true" forcerange="-20 20" biastype="affine" gainprm="1000" biasprm="0 -1000" />
+  </actuator>
+
+  <sensor>
+    <force site="gripper0_right_ft_frame" name="gripper0_right_force_ee" />
+    <torque site="gripper0_right_ft_frame" name="gripper0_right_torque_ee" />
+  </sensor>
+</mujoco>
