@@ -1,4 +1,4 @@
-"""Portable frozen Category 1 scenes. Policy inputs exclude evaluator state."""
+"""Portable single-arm evaluation runtime."""
 from .scene import TestScene
-
-__all__ = ['TestScene']
+from .heldout import HeldoutScene
+__all__ = ["TestScene", "HeldoutScene"]

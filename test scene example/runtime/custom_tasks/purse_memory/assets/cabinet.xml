@@ -1,0 +1,21 @@
+<mujoco model="cabinet">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="base" type="box" pos="0.0 0.0 0.0051" size="0.102 0.2975 0.0051" rgba="0.68 0.58 0.43 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="back" type="box" pos="0.09860000000000001 0.0 0.022099999999999998" size="0.0034 0.2975 0.011899999999999999" rgba="0.68 0.58 0.43 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="divider_0" type="box" pos="0.0 -0.2975 0.022099999999999998" size="0.102 0.0034 0.011899999999999999" rgba="0.68 0.58 0.43 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="divider_1" type="box" pos="0.0 -0.09775 0.022099999999999998" size="0.102 0.0034 0.011899999999999999" rgba="0.68 0.58 0.43 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="divider_2" type="box" pos="0.0 0.09775 0.022099999999999998" size="0.102 0.0034 0.011899999999999999" rgba="0.68 0.58 0.43 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="divider_3" type="box" pos="0.0 0.2975 0.022099999999999998" size="0.102 0.0034 0.011899999999999999" rgba="0.68 0.58 0.43 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="slot_0" type="box" pos="-0.0085 -0.1955 0.010454999999999999" size="0.0765 0.0765 0.00025499999999999996" rgba="0.38 0.35 0.29 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+        <geom name="slot_1" type="box" pos="-0.0085 0.0 0.010454999999999999" size="0.0765 0.0765 0.00025499999999999996" rgba="0.38 0.35 0.29 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+        <geom name="slot_2" type="box" pos="-0.0085 0.1955 0.010454999999999999" size="0.0765 0.0765 0.00025499999999999996" rgba="0.38 0.35 0.29 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+        <site name="bottom_site" pos="0.0 0.0 0.0" size="0.00085" rgba="0 0 0 0" />
+        <site name="top_site" pos="0.0 0.0 0.034" size="0.00085" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.3145 0.0 0.0" size="0.00085" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

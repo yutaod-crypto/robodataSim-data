@@ -1,0 +1,31 @@
+<mujoco model="vegetable_strip_right">
+  <compiler angle="radian" />
+  <asset>
+    <mesh name="portion" vertex="0.0011 -0.02592 0 0.0708536 -0.02592 0 0.0775736 -0.02304 0 0.0802616 -0.01824 0 0.0802616 0.01824 0 0.0775736 0.02304 0 0.0708536 0.02592 0 0.0011 0.02592 0 0.0011 -0.027 0.002 0.07376 -0.027 0.002 0.08076 -0.024 0.002 0.08356 -0.019 0.002 0.08356 0.019 0.002 0.08076 0.024 0.002 0.07376 0.027 0.002 0.0011 0.027 0.002 0.0011 -0.027 0.009 0.07376 -0.027 0.009 0.08076 -0.024 0.009 0.08356 -0.019 0.009 0.08356 0.019 0.009 0.08076 0.024 0.009 0.07376 0.027 0.009 0.0011 0.027 0.009 0.0011 -0.02592 0.012 0.0708536 -0.02592 0.012 0.0775736 -0.02304 0.012 0.0802616 -0.01824 0.012 0.0802616 0.01824 0.012 0.0775736 0.02304 0.012 0.0708536 0.02592 0.012 0.0011 0.02592 0.012" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="leaf_stack" type="mesh" pos="0 0 0" rgba="0.2 0.44 0.065 1" group="0" friction="1.4 .005 .0001" solref=".008 1" density="250" mesh="portion" />
+        <geom name="cut_face" type="box" pos="0.001156 0 0.006" rgba="0.52 0.69 0.18 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="7e-05 0.023 0.004" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold0" type="ellipsoid" pos="0.00516 0 0.012" rgba="0.26 0.54 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold1" type="ellipsoid" pos="0.0137 0 0.012" rgba="0.278 0.558 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold2" type="ellipsoid" pos="0.02224 0 0.012" rgba="0.296 0.576 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold3" type="ellipsoid" pos="0.03078 0 0.012" rgba="0.26 0.54 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold4" type="ellipsoid" pos="0.03932 0 0.012" rgba="0.278 0.558 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold5" type="ellipsoid" pos="0.04786 0 0.012" rgba="0.296 0.576 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold6" type="ellipsoid" pos="0.0564 0 0.012" rgba="0.26 0.54 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold7" type="ellipsoid" pos="0.06494 0 0.012" rgba="0.278 0.558 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold8" type="ellipsoid" pos="0.07348 0 0.012" rgba="0.296 0.576 0.08 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0056 0.02592 0.0012" contype="0" conaffinity="0" mass="0" />
+        <geom name="vein0" type="capsule" pos="0.04156 -0.018 0.013" rgba="0.56 0.72 0.2 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.00055 0.024" contype="0" conaffinity="0" mass="0" euler="0 1.570796 0" />
+        <geom name="vein1" type="capsule" pos="0.04156 -0.006 0.013" rgba="0.56 0.72 0.2 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.00055 0.024" contype="0" conaffinity="0" mass="0" euler="0 1.570796 0" />
+        <geom name="vein2" type="capsule" pos="0.04156 0.006 0.013" rgba="0.56 0.72 0.2 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.00055 0.024" contype="0" conaffinity="0" mass="0" euler="0 1.570796 0" />
+        <geom name="vein3" type="capsule" pos="0.04156 0.018 0.013" rgba="0.56 0.72 0.2 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.00055 0.024" contype="0" conaffinity="0" mass="0" euler="0 1.570796 0" />
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.012" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.1 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="grasp" pos="0.04233 0 0.01" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

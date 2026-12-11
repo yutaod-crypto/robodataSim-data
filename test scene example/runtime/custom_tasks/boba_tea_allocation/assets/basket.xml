@@ -1,0 +1,18 @@
+<mujoco model="cup_basket">
+  <compiler angle="radian" autolimits="true" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="floor" type="box" pos="0 0 0.002" rgba="0.7 0.59 0.43 1" group="0" friction="1.1 .004 .0001" solref=".008 1" size="0.047 0.117 0.002" density="650" />
+        <geom name="side-1" type="box" pos="-0.046 0 0.011" rgba="0.7 0.59 0.43 1" group="0" friction="1.1 .004 .0001" solref=".008 1" size="0.002 0.117 0.007" density="650" />
+        <geom name="end-1" type="box" pos="0 -0.116 0.011" rgba="0.7 0.59 0.43 1" group="0" friction="1.1 .004 .0001" solref=".008 1" size="0.044 0.002 0.007" density="650" />
+        <geom name="side1" type="box" pos="0.046 0 0.011" rgba="0.7 0.59 0.43 1" group="0" friction="1.1 .004 .0001" solref=".008 1" size="0.002 0.117 0.007" density="650" />
+        <geom name="end1" type="box" pos="0 0.116 0.011" rgba="0.7 0.59 0.43 1" group="0" friction="1.1 .004 .0001" solref=".008 1" size="0.044 0.002 0.007" density="650" />
+        <site name="bottom_site" pos="0 0 0" size=".0015" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.018" size=".0015" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.129 0 0" size=".0015" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

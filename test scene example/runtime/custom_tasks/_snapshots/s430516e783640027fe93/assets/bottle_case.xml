@@ -1,0 +1,23 @@
+<mujoco model="bottle_case">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="case_floor" type="box" pos="0 0 0.003" rgba="0.2 0.28 0.26 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.08 0.033 0.003" />
+        <geom name="case_x-1" type="box" pos="-0.08 0 0.025" rgba="0.2 0.28 0.26 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.003 0.033 0.025" />
+        <geom name="case_y-1" type="box" pos="0 -0.033 0.025" rgba="0.2 0.28 0.26 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.08 0.003 0.025" />
+        <geom name="case_x1" type="box" pos="0.08 0 0.025" rgba="0.2 0.28 0.26 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.003 0.033 0.025" />
+        <geom name="case_y1" type="box" pos="0 0.033 0.025" rgba="0.2 0.28 0.26 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.08 0.003 0.025" />
+        <body name="inner_lid" pos="0.08 0 0.054">
+          <joint name="inner_hinge" type="hinge" axis="0 1 0" range="0 2.45" damping=".018" frictionloss="0.025" armature=".00006" />
+          <geom name="inner_panel" type="box" pos="-0.08 0 0" rgba="0.13 0.43 0.3 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.08 0.033 0.0025" mass=".025" />
+          <geom name="inner_handle" type="box" pos="-0.169 0 0" rgba="0.9 0.89 0.79 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.014 0.012 0.006" mass=".002" />
+        </body>
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.2" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.085 0 0" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

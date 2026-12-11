@@ -19,6 +19,13 @@ last-ten split, per-task robot/time limits, and VLA, WAM, CaP-Agent0 and ASPIRE
 settings. That proposal is not the split used by the current trained checkpoints;
 it remains pending development validation, not completed benchmark results.
 
+## Single-arm evaluation runtime
+
+The [all-20-task evaluation guide](docs/SINGLE_ARM_EVALUATION.md) provides
+installation, native environments/controllers, current scoring, context restoration,
+three-camera observations and a bounded policy runner for all **200 selected
+single-arm test starts**. No training recordings are needed.
+
 ## Test scene examples
 
 The [single-arm test initial states](docs/SINGLE_ARM_INITIAL_STATES.md) provide

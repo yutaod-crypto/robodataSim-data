@@ -1,0 +1,47 @@
+<mujoco model="sauce_bottle">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="bottom" type="cylinder" pos="0 0 0.003" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.014 0.003" density="400" mass=".012" />
+        <geom name="wall0" type="box" pos="0.013 0 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 0" />
+        <geom name="wall1" type="box" pos="0.01255704 0.003364648 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 0.2617994" />
+        <geom name="wall2" type="box" pos="0.01125833 0.0065 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 0.5235988" />
+        <geom name="wall3" type="box" pos="0.009192388 0.009192388 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 0.7853982" />
+        <geom name="wall4" type="box" pos="0.0065 0.01125833 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 1.047198" />
+        <geom name="wall5" type="box" pos="0.003364648 0.01255704 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 1.308997" />
+        <geom name="wall6" type="box" pos="7.960204e-19 0.013 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 1.570796" />
+        <geom name="wall7" type="box" pos="-0.003364648 0.01255704 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 1.832596" />
+        <geom name="wall8" type="box" pos="-0.0065 0.01125833 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 2.094395" />
+        <geom name="wall9" type="box" pos="-0.009192388 0.009192388 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 2.356194" />
+        <geom name="wall10" type="box" pos="-0.01125833 0.0065 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 2.617994" />
+        <geom name="wall11" type="box" pos="-0.01255704 0.003364648 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 2.879793" />
+        <geom name="wall12" type="box" pos="-0.013 1.592041e-18 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 3.141593" />
+        <geom name="wall13" type="box" pos="-0.01255704 -0.003364648 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 3.403392" />
+        <geom name="wall14" type="box" pos="-0.01125833 -0.0065 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 3.665191" />
+        <geom name="wall15" type="box" pos="-0.009192388 -0.009192388 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 3.926991" />
+        <geom name="wall16" type="box" pos="-0.0065 -0.01125833 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 4.18879" />
+        <geom name="wall17" type="box" pos="-0.003364648 -0.01255704 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 4.45059" />
+        <geom name="wall18" type="box" pos="-2.388061e-18 -0.013 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 4.712389" />
+        <geom name="wall19" type="box" pos="0.003364648 -0.01255704 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 4.974188" />
+        <geom name="wall20" type="box" pos="0.0065 -0.01125833 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 5.235988" />
+        <geom name="wall21" type="box" pos="0.009192388 -0.009192388 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 5.497787" />
+        <geom name="wall22" type="box" pos="0.01125833 -0.0065 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 5.759587" />
+        <geom name="wall23" type="box" pos="0.01255704 -0.003364648 0.034" rgba="0.75 0.84 0.87 0.24" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.001 0.00185 0.028" density="400" mass=".001" euler="0 0 6.021386" />
+        <geom name="shoulder" type="cylinder" pos="0 0 0.066" rgba="0.88 0.89 0.86 1" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.014 0.004" density="400" mass=".006" />
+        <geom name="neck" type="cylinder" pos="0 0 0.077" rgba="0.88 0.89 0.86 1" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.005 0.007" density="400" mass=".004" />
+        <geom name="nozzle" type="cylinder" pos="0 0 0.089" rgba="0.91 0.68 0.21 1" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.0025 0.005" density="400" mass=".002" />
+        <geom name="liquid" type="cylinder" pos="0 0 0.019" rgba="0.88 0.34 0.055 0.93" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0118 0.015" contype="0" conaffinity="0" mass="0" />
+        <geom name="mark4" type="box" pos="0.0141 0 0.01484194" rgba="0.15 0.22 0.24 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0003 0.007 0.00045" contype="0" conaffinity="0" mass="0" />
+        <geom name="mark8" type="box" pos="0.0141 0 0.02368388" rgba="0.15 0.22 0.24 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0003 0.007 0.00045" contype="0" conaffinity="0" mass="0" />
+        <geom name="mark12" type="box" pos="0.0141 0 0.03252582" rgba="0.15 0.22 0.24 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0003 0.007 0.00045" contype="0" conaffinity="0" mass="0" />
+        <site name="mouth" pos="0 0 .094" size=".001" rgba="0 0 0 0" />
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.094" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.016 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="grasp" pos="0 0 0.045" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

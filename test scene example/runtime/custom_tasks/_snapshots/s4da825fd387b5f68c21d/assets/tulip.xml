@@ -1,0 +1,25 @@
+<mujoco model="tulip">
+  <compiler angle="radian" />
+  <asset>
+    <mesh name="stem_octagon" vertex="0.0055432772 0.0022961006 0 0.0022961006 0.0055432772 0 -0.0022961006 0.0055432772 0 -0.0055432772 0.0022961006 0 -0.0055432772 -0.0022961006 0 -0.0022961006 -0.0055432772 0 0.0022961006 -0.0055432772 0 0.0055432772 -0.0022961006 0 0.0055432772 0.0022961006 0.18 0.0022961006 0.0055432772 0.18 -0.0022961006 0.0055432772 0.18 -0.0055432772 0.0022961006 0.18 -0.0055432772 -0.0022961006 0.18 -0.0022961006 -0.0055432772 0.18 0.0022961006 -0.0055432772 0.18 0.0055432772 -0.0022961006 0.18" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="stem" type="mesh" pos="0 0 0" size="1" rgba="0.16 0.34 0.11 1" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" mesh="stem_octagon" mass=".025" />
+        <geom name="grasp" type="cylinder" pos="0 0 0.127" size="0.008 0.022" rgba="0.19 0.38 0.12 1" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" mass=".004" />
+        <geom name="g3" type="ellipsoid" pos="0.009 0 0.088" size="0.018 0.006 0.004" rgba="0.23 0.48 0.16 1" group="1" contype="0" conaffinity="0" density="0" friction="1.2 .005 .0001" solref=".01 1" euler="0 -0.4 0" />
+        <geom name="g4" type="ellipsoid" pos="-0.01 0 0.075" size="0.018 0.006 0.004" rgba="0.26 0.51 0.18 1" group="1" contype="0" conaffinity="0" density="0" friction="1.2 .005 .0001" solref=".01 1" euler="0 0.4 0" />
+        <geom name="g5" type="ellipsoid" pos="0 0 0.187" size="0.014 0.014 0.018" rgba="0.85 0.22 0.42 1" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" mass=".007" />
+        <geom name="g6" type="ellipsoid" pos="0.008 0 0.195" size="0.006 0.006 0.014" rgba="0.97 0.39 0.55 1" group="1" contype="0" conaffinity="0" density="0" friction="1.2 .005 .0001" solref=".01 1" />
+        <geom name="g7" type="ellipsoid" pos="0.002472136 0.0076084521 0.195" size="0.006 0.006 0.014" rgba="0.97 0.39 0.55 1" group="1" contype="0" conaffinity="0" density="0" friction="1.2 .005 .0001" solref=".01 1" />
+        <geom name="g8" type="ellipsoid" pos="-0.006472136 0.004702282 0.195" size="0.006 0.006 0.014" rgba="0.97 0.39 0.55 1" group="1" contype="0" conaffinity="0" density="0" friction="1.2 .005 .0001" solref=".01 1" />
+        <geom name="g9" type="ellipsoid" pos="-0.006472136 -0.004702282 0.195" size="0.006 0.006 0.014" rgba="0.97 0.39 0.55 1" group="1" contype="0" conaffinity="0" density="0" friction="1.2 .005 .0001" solref=".01 1" />
+        <geom name="g10" type="ellipsoid" pos="0.002472136 -0.0076084521 0.195" size="0.006 0.006 0.014" rgba="0.97 0.39 0.55 1" group="1" contype="0" conaffinity="0" density="0" friction="1.2 .005 .0001" solref=".01 1" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.22" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.1 0 0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

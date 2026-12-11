@@ -1,0 +1,16 @@
+<mujoco model="return_tray">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="base" type="box" pos="0 0 0.002" rgba="0.5 0.37 0.24 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.18 0.065 0.002" />
+        <geom name="side-1" type="box" pos="0 -0.065 0.008" rgba="0.65 0.5 0.33 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.18 0.002 0.006" />
+        <geom name="side1" type="box" pos="0 0.065 0.008" rgba="0.65 0.5 0.33 1" group="0" density="450" friction=".8 .004 .0001" solref=".008 1" size="0.18 0.002 0.006" />
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.014" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.145 0 0" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

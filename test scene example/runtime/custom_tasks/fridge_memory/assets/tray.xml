@@ -1,0 +1,27 @@
+<mujoco model="tray">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="support-0.12" type="box" pos="0.0 -0.12 -0.04" size="0.06 0.012 0.04" group="0" friction="1 .005 .0001" mass="0.1" rgba="0.42 0.58 0.51 1.0" />
+        <geom name="support-0.12_visual" type="box" pos="0.0 -0.12 -0.04" size="0.06 0.012 0.04" group="1" friction="1 .005 .0001" mass="0" rgba="0.42 0.58 0.51 1.0" contype="0" conaffinity="0" />
+        <geom name="support0.12" type="box" pos="0.0 0.12 -0.04" size="0.06 0.012 0.04" group="0" friction="1 .005 .0001" mass="0.1" rgba="0.42 0.58 0.51 1.0" />
+        <geom name="support0.12_visual" type="box" pos="0.0 0.12 -0.04" size="0.06 0.012 0.04" group="1" friction="1 .005 .0001" mass="0" rgba="0.42 0.58 0.51 1.0" contype="0" conaffinity="0" />
+        <geom name="base" type="box" pos="0.0 0.0 0.004" size="0.075 0.16 0.004" group="0" friction="1 .005 .0001" mass="0.4" rgba="0.66 0.76 0.7 1.0" />
+        <geom name="base_visual" type="box" pos="0.0 0.0 0.004" size="0.075 0.16 0.004" group="1" friction="1 .005 .0001" mass="0" rgba="0.66 0.76 0.7 1.0" contype="0" conaffinity="0" />
+        <geom name="end-0.16" type="box" pos="0.0 -0.16 0.012" size="0.078 0.004 0.012" group="0" friction="1 .005 .0001" mass="0.03" rgba="0.42 0.58 0.51 1.0" />
+        <geom name="end-0.16_visual" type="box" pos="0.0 -0.16 0.012" size="0.078 0.004 0.012" group="1" friction="1 .005 .0001" mass="0" rgba="0.42 0.58 0.51 1.0" contype="0" conaffinity="0" />
+        <geom name="end0.16" type="box" pos="0.0 0.16 0.012" size="0.078 0.004 0.012" group="0" friction="1 .005 .0001" mass="0.03" rgba="0.42 0.58 0.51 1.0" />
+        <geom name="end0.16_visual" type="box" pos="0.0 0.16 0.012" size="0.078 0.004 0.012" group="1" friction="1 .005 .0001" mass="0" rgba="0.42 0.58 0.51 1.0" contype="0" conaffinity="0" />
+        <geom name="rim-0.075" type="box" pos="-0.075 0.0 0.012" size="0.003 0.16 0.012" group="0" friction="1 .005 .0001" mass="0.03" rgba="0.42 0.58 0.51 1.0" />
+        <geom name="rim-0.075_visual" type="box" pos="-0.075 0.0 0.012" size="0.003 0.16 0.012" group="1" friction="1 .005 .0001" mass="0" rgba="0.42 0.58 0.51 1.0" contype="0" conaffinity="0" />
+        <geom name="rim0.075" type="box" pos="0.075 0.0 0.012" size="0.003 0.16 0.012" group="0" friction="1 .005 .0001" mass="0.03" rgba="0.42 0.58 0.51 1.0" />
+        <geom name="rim0.075_visual" type="box" pos="0.075 0.0 0.012" size="0.003 0.16 0.012" group="1" friction="1 .005 .0001" mass="0" rgba="0.42 0.58 0.51 1.0" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0.0 0.0 0.0" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0.0 0.0 0.34" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.2 0.0 0.0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

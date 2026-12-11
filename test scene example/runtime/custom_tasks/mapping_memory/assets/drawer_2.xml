@@ -1,0 +1,36 @@
+<mujoco model="ingredient_drawer">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="floor_back" type="box" pos="0.065 0 0.004" size="0.015 0.073 0.004" rgba="0.25 0.31 0.37 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+        <geom name="floor_side-1" type="box" pos="-0.015 -0.0405 0.004" size="0.065 0.0325 0.004" rgba="0.25 0.31 0.37 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+        <geom name="floor_side1" type="box" pos="-0.015 0.0405 0.004" size="0.065 0.0325 0.004" rgba="0.25 0.31 0.37 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+        <geom name="roof" type="box" pos="0 0 0.08" size="0.08 0.073 0.004" rgba="0.25 0.31 0.37 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+        <geom name="back" type="box" pos="0.077 0 0.042" size="0.003 0.073 0.034" rgba="0.25 0.31 0.37 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+        <geom name="side-1" type="box" pos="0 -0.07 0.042" size="0.08 0.003 0.034" rgba="0.25 0.31 0.37 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+        <geom name="side1" type="box" pos="0 0.07 0.042" size="0.08 0.003 0.034" rgba="0.25 0.31 0.37 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+        <body name="drawer">
+          <joint name="drawer_slide" type="slide" axis="-1 0 0" range="0 .190" damping=".35" frictionloss=".12" armature=".001" />
+          <geom name="deck" type="box" pos="0 0 0.012" size="0.072 0.064 0.004" rgba="0.56 0.6 0.62 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+          <geom name="detent_cam" type="sphere" pos="0.045 0 0.0113" size="0.0045" rgba="0.35 0.37 0.39 1" group="0" friction=".15 .001 .0001" density="250" solref=".004 1" />
+          <geom name="front" type="box" pos="-0.077 0 0.042" size="0.003 0.067 0.033" rgba="0.25 0.31 0.37 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+          <geom name="handle_post-1" type="box" pos="-0.091 -0.027 0.043" size="0.011 0.004 0.004" rgba="0.56 0.6 0.62 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+          <geom name="handle_post1" type="box" pos="-0.091 0.027 0.043" size="0.011 0.004 0.004" rgba="0.56 0.6 0.62 1" group="0" friction="1.2 .006 .0001" density="250" solref=".008 1" />
+          <geom name="handle" type="box" pos="-0.102 0 0.043" size="0.004 0.031 0.004" rgba="0.83 0.73 0.46 1" group="0" friction="2 .006 .001" density="250" solref=".008 1" />
+          <site name="drawer_grip" pos="-0.102 0 0.043" size=".002" rgba="0 0 0 0" />
+          <geom name="stripe0" type="box" pos="-0.0803 -0.012 0.06" size="0.0003 0.003 0.006" rgba="0.92 0.92 0.86 1" group="1" friction="1.2 .006 .0001" contype="0" conaffinity="0" mass="0" />
+          <geom name="stripe1" type="box" pos="-0.0803 0.0 0.06" size="0.0003 0.003 0.006" rgba="0.92 0.92 0.86 1" group="1" friction="1.2 .006 .0001" contype="0" conaffinity="0" mass="0" />
+          <geom name="stripe2" type="box" pos="-0.0803 0.012 0.06" size="0.0003 0.003 0.006" rgba="0.92 0.92 0.86 1" group="1" friction="1.2 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        </body>
+        <body name="detent_plunger" pos=".040 0 .0055">
+          <joint name="detent_spring" type="slide" axis="0 0 1" range="-.0024 0" stiffness="2400" springref="0" damping="2.0" armature=".00001" />
+          <geom name="detent_ball" type="sphere" pos="0 0 0" size="0.003" rgba="0.35 0.37 0.39 1" group="0" friction=".15 .001 .0001" density="250" solref=".004 1" mass=".001" />
+        </body>
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.084" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.24 0 0" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,216 @@
+{
+  "title": "Task 34 \u00b7 Assemble and display a picture frame",
+  "task_id": 34,
+  "mechanism_version": "passive_detents_v1",
+  "parts": {
+    "frame": {
+      "initial": [
+        -0.14,
+        0,
+        0.811
+      ],
+      "fixed": false,
+      "target": [
+        -0.14,
+        0,
+        0.811
+      ],
+      "xy_jitter": [
+        0.003,
+        0.003
+      ],
+      "yaw_jitter": 0.015
+    },
+    "front": {
+      "initial": [
+        -0.2,
+        0.3,
+        0.893
+      ],
+      "fixed": false,
+      "target": [
+        -0.14,
+        0,
+        0.822
+      ],
+      "initial_quat": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0,
+        0.0
+      ],
+      "xy_jitter": [
+        0.004,
+        0.0004
+      ],
+      "yaw_jitter": 0.006,
+      "grasp_position": [
+        -0.2,
+        0.3,
+        0.973
+      ],
+      "grasp_closing_axis": [
+        0,
+        1,
+        0
+      ],
+      "grasp_local": [
+        0,
+        0.08,
+        0
+      ]
+    },
+    "picture": {
+      "initial": [
+        -0.3,
+        -0.27,
+        0.892
+      ],
+      "fixed": false,
+      "target": [
+        -0.14,
+        0,
+        0.829
+      ],
+      "initial_quat": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0,
+        0.0
+      ],
+      "xy_jitter": [
+        0.004,
+        0.0004
+      ],
+      "yaw_jitter": 0.006,
+      "grasp_position": [
+        -0.3,
+        -0.27,
+        0.972
+      ],
+      "grasp_closing_axis": [
+        0,
+        1,
+        0
+      ],
+      "grasp_local": [
+        0,
+        0.08,
+        0
+      ]
+    },
+    "backing": {
+      "initial": [
+        -0.02,
+        -0.31,
+        0.893
+      ],
+      "fixed": false,
+      "target": [
+        -0.14,
+        0,
+        0.837
+      ],
+      "initial_quat": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0,
+        0.0
+      ],
+      "xy_jitter": [
+        0.004,
+        0.0004
+      ],
+      "yaw_jitter": 0.006,
+      "grasp_position": [
+        -0.02,
+        -0.31,
+        0.958
+      ],
+      "grasp_closing_axis": [
+        0,
+        1,
+        0
+      ],
+      "grasp_local": [
+        0,
+        0.065,
+        0
+      ]
+    },
+    "supports": {
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "fixed": true
+    }
+  },
+  "stages": [
+    {
+      "label": "Randomized starting layout \u2014 picture face visible",
+      "installed": []
+    },
+    {
+      "label": "1 \u00b7 Clear front seated in the face-down frame",
+      "installed": [
+        "frame",
+        "front"
+      ]
+    },
+    {
+      "label": "2 \u00b7 Picture faces the transparent front",
+      "installed": [
+        "frame",
+        "front",
+        "picture"
+      ]
+    },
+    {
+      "label": "3 \u00b7 Backing fitted with stand folded",
+      "installed": [
+        "frame",
+        "front",
+        "picture",
+        "backing"
+      ]
+    },
+    {
+      "label": "4 \u00b7 Both retaining tabs closed",
+      "installed": [
+        "frame",
+        "front",
+        "picture",
+        "backing"
+      ],
+      "joints": {
+        "frame_clip_slide_-1": 0.032,
+        "frame_clip_slide_1": 0.032
+      }
+    }
+  ],
+  "instruction": "Place the clear panel, picture facing the front, and backing into the frame. Close both retaining tabs, unfold the stand, then turn the frame upright.",
+  "reference": "https://www.ikea.com/us/en/assembly_instructions/roedalm-frame-black__AA-1410940-1-1.pdf",
+  "adaptations": [
+    "Rigid graspable picture tile instead of paper",
+    "Two large sliding retainers instead of small frame fasteners",
+    "Thicker acrylic edge for side pinch",
+    "Vertical low-guide staging",
+    "12 mm cavity clearance per edge",
+    "Raised rear lifting bar with an open withdrawal route; task adaptation, not a manufacturer feature"
+  ],
+  "locking": {
+    "type": "Physical spring-loaded ball/cam detents; no scripted latch forces or welds",
+    "slider_spring_N_per_m": 4000,
+    "stand_spring_N_per_m": 9000,
+    "slider_cam_crossing_m": 0.026,
+    "stand_cam_crossing_rad": -0.68
+  },
+  "unverified": [
+    "Broad layout and size coverage",
+    "Repeated success rate over unseen seeds",
+    "Wrist-camera inspection coverage",
+    "Adversarial sequence bypass audit"
+  ]
+}

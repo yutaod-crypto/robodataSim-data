@@ -71,12 +71,11 @@ order. Readable body poses use world metres and **wxyz** quaternions.
 stain opacity and liquid amounts. The loader restores stain opacity; liquid
 transfer and other semantic updates require the task environment below.
 
-**For scored benchmark rollouts, use the matching native task environment and
-controller.** This addition supplies reset data, assets and a physics loader;
-it does not add a replacement environment or scorer for all 20 tasks. As with
-the dual-arm source contract, the LeRobot dataset alone is not a full simulator
-evaluation installation. The existing portable `test scene example` runtime
-only covers four Category 1 tasks, not all 20 tasks.
+**For scored benchmark rollouts, use the [all-20-task evaluation runtime](SINGLE_ARM_EVALUATION.md).**
+It bundles the native custom environments, controllers, context restoration and
+published scoring. The physics-only loader below remains useful for inspecting
+reset files; use `HeldoutScene` for actual policy evaluation. The older 80 Category
+1 examples are separate development starts, not the selected held-out split.
 
 Integration order for an existing task environment:
 

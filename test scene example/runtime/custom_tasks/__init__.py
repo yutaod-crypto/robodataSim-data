@@ -1,1 +1,1 @@
-"""Frozen Category 1 runtime subset."""
+"""Portable frozen single-arm task environments for HorizonLogic."""

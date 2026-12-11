@@ -1,0 +1,24 @@
+<mujoco model="vegetable_large">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="portion" type="box" pos="0 0 0.006" rgba="0.21 0.48 0.065 1" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.021 0.0135 0.006" density="250" />
+        <geom name="leaf_fold0" type="ellipsoid" pos="-0.019 0 0.012" rgba="0.3 0.6 0.1 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0036 0.01377 0.0013" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold1" type="ellipsoid" pos="-0.0136 0 0.012" rgba="0.36 0.6 0.1 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0036 0.01377 0.0013" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold2" type="ellipsoid" pos="-0.0082 0 0.012" rgba="0.3 0.6 0.1 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0036 0.01377 0.0013" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold3" type="ellipsoid" pos="-0.0028 0 0.012" rgba="0.36 0.6 0.1 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0036 0.01377 0.0013" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold4" type="ellipsoid" pos="0.0026 0 0.012" rgba="0.3 0.6 0.1 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0036 0.01377 0.0013" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold5" type="ellipsoid" pos="0.008 0 0.012" rgba="0.36 0.6 0.1 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0036 0.01377 0.0013" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold6" type="ellipsoid" pos="0.0134 0 0.012" rgba="0.3 0.6 0.1 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0036 0.01377 0.0013" contype="0" conaffinity="0" mass="0" />
+        <geom name="leaf_fold7" type="ellipsoid" pos="0.0188 0 0.012" rgba="0.36 0.6 0.1 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0036 0.01377 0.0013" contype="0" conaffinity="0" mass="0" />
+        <geom name="vein" type="capsule" pos="0 0 0.013" rgba="0.63 0.77 0.22 1" group="1" friction="1.4 .005 .0001" solref=".008 1" size="0.0006 0.018" contype="0" conaffinity="0" mass="0" euler="0 1.570796 0" />
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.012" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.028 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="grasp" pos="0 0 0.01" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,17 @@
+<mujoco model="tray">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="base" type="box" pos="0.0 0.0 0.00255" size="0.04675 0.0425 0.00255" rgba="0.74 0.77 0.8 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="edge_x-1" type="box" pos="-0.044199999999999996 0.0 0.007649999999999999" size="0.00255 0.0425 0.0051" rgba="0.4 0.43 0.46 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="edge_y-1" type="box" pos="0.0 -0.03995 0.007649999999999999" size="0.0425 0.00255 0.0051" rgba="0.4 0.43 0.46 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="edge_x1" type="box" pos="0.044199999999999996 0.0 0.007649999999999999" size="0.00255 0.0425 0.0051" rgba="0.4 0.43 0.46 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="edge_y1" type="box" pos="0.0 0.03995 0.007649999999999999" size="0.0425 0.00255 0.0051" rgba="0.4 0.43 0.46 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <site name="bottom_site" pos="0.0 0.0 0.0" size="0.00085" rgba="0 0 0 0" />
+        <site name="top_site" pos="0.0 0.0 0.01275" size="0.00085" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.068 0.0 0.0" size="0.00085" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

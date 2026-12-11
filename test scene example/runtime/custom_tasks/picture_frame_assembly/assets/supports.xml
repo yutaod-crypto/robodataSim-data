@@ -1,0 +1,52 @@
+<mujoco model="supports">
+  <compiler angle="radian" />
+  <asset>
+    <texture name="oak" type="2d" file="portable_bf7b040138b2311d.png" />
+    <material name="oak" texture="oak" texrepeat="1 1" specular=".12" shininess=".15" />
+    <texture name="picture" type="2d" file="portable_326da9a32027a8ed.png" />
+    <material name="picture" texture="picture" texrepeat="1 1" specular=".12" shininess=".15" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="frame_batten-1" type="box" pos="-0.262 0.0 0.804" size="0.007 0.065 0.004" group="0" friction="1 .005 .0001" mass="0.02" rgba="0.34 0.36 0.37 1.0" />
+        <geom name="frame_batten-1_visual" type="box" pos="-0.262 0.0 0.804" size="0.007 0.065 0.004" group="1" friction="1 .005 .0001" mass="0" rgba="0.34 0.36 0.37 1.0" contype="0" conaffinity="0" />
+        <geom name="frame_batten1" type="box" pos="-0.018000000000000016 0.0 0.804" size="0.007 0.065 0.004" group="0" friction="1 .005 .0001" mass="0.02" rgba="0.34 0.36 0.37 1.0" />
+        <geom name="frame_batten1_visual" type="box" pos="-0.018000000000000016 0.0 0.804" size="0.007 0.065 0.004" group="1" friction="1 .005 .0001" mass="0" rgba="0.34 0.36 0.37 1.0" contype="0" conaffinity="0" />
+        <geom name="front_rack_base" type="box" pos="-0.2 0.3 0.805" size="0.119 0.04 0.005" group="0" friction="1 .005 .0001" mass="0.02" rgba="0.34 0.36 0.37 1.0" />
+        <geom name="front_rack_base_visual" type="box" pos="-0.2 0.3 0.805" size="0.119 0.04 0.005" group="1" friction="1 .005 .0001" mass="0" rgba="0.34 0.36 0.37 1.0" contype="0" conaffinity="0" />
+        <geom name="front_guide-1_-0.045" type="box" pos="-0.245 0.293 0.8275" size="0.014 0.002 0.0175" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="front_guide-1_-0.045_visual" type="box" pos="-0.245 0.293 0.8275" size="0.014 0.002 0.0175" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="front_guide-1_0.045" type="box" pos="-0.15500000000000003 0.293 0.8275" size="0.014 0.002 0.0175" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="front_guide-1_0.045_visual" type="box" pos="-0.15500000000000003 0.293 0.8275" size="0.014 0.002 0.0175" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="front_guide1_-0.045" type="box" pos="-0.245 0.307 0.8275" size="0.014 0.002 0.0175" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="front_guide1_-0.045_visual" type="box" pos="-0.245 0.307 0.8275" size="0.014 0.002 0.0175" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="front_guide1_0.045" type="box" pos="-0.15500000000000003 0.307 0.8275" size="0.014 0.002 0.0175" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="front_guide1_0.045_visual" type="box" pos="-0.15500000000000003 0.307 0.8275" size="0.014 0.002 0.0175" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="picture_rack_base" type="box" pos="-0.3 -0.27 0.805" size="0.118 0.04 0.005" group="0" friction="1 .005 .0001" mass="0.02" rgba="0.34 0.36 0.37 1.0" />
+        <geom name="picture_rack_base_visual" type="box" pos="-0.3 -0.27 0.805" size="0.118 0.04 0.005" group="1" friction="1 .005 .0001" mass="0" rgba="0.34 0.36 0.37 1.0" contype="0" conaffinity="0" />
+        <geom name="picture_guide-1_-0.045" type="box" pos="-0.345 -0.278 0.8275" size="0.014 0.002 0.0175" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="picture_guide-1_-0.045_visual" type="box" pos="-0.345 -0.278 0.8275" size="0.014 0.002 0.0175" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="picture_guide-1_0.045" type="box" pos="-0.255 -0.278 0.8275" size="0.014 0.002 0.0175" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="picture_guide-1_0.045_visual" type="box" pos="-0.255 -0.278 0.8275" size="0.014 0.002 0.0175" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="picture_guide1_-0.045" type="box" pos="-0.345 -0.262 0.8275" size="0.014 0.002 0.0175" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="picture_guide1_-0.045_visual" type="box" pos="-0.345 -0.262 0.8275" size="0.014 0.002 0.0175" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="picture_guide1_0.045" type="box" pos="-0.255 -0.262 0.8275" size="0.014 0.002 0.0175" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="picture_guide1_0.045_visual" type="box" pos="-0.255 -0.262 0.8275" size="0.014 0.002 0.0175" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="backing_rack_base" type="box" pos="-0.02 -0.31 0.805" size="0.119 0.04 0.005" group="0" friction="1 .005 .0001" mass="0.02" rgba="0.34 0.36 0.37 1.0" />
+        <geom name="backing_rack_base_visual" type="box" pos="-0.02 -0.31 0.805" size="0.119 0.04 0.005" group="1" friction="1 .005 .0001" mass="0" rgba="0.34 0.36 0.37 1.0" contype="0" conaffinity="0" />
+        <geom name="backing_guide-1_-0.045" type="box" pos="-0.065 -0.318 0.8425" size="0.014 0.002 0.0325" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="backing_guide-1_-0.045_visual" type="box" pos="-0.065 -0.318 0.8425" size="0.014 0.002 0.0325" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="backing_guide-1_0.045" type="box" pos="0.024999999999999998 -0.318 0.8425" size="0.014 0.002 0.0325" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="backing_guide-1_0.045_visual" type="box" pos="0.024999999999999998 -0.318 0.8425" size="0.014 0.002 0.0325" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="backing_guide1_-0.045" type="box" pos="-0.065 -0.302 0.8425" size="0.014 0.002 0.0325" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="backing_guide1_-0.045_visual" type="box" pos="-0.065 -0.302 0.8425" size="0.014 0.002 0.0325" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+        <geom name="backing_guide1_0.045" type="box" pos="0.024999999999999998 -0.302 0.8425" size="0.014 0.002 0.0325" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.44 0.46 0.47 1.0" />
+        <geom name="backing_guide1_0.045_visual" type="box" pos="0.024999999999999998 -0.302 0.8425" size="0.014 0.002 0.0325" group="1" friction="1 .005 .0001" mass="0" rgba="0.44 0.46 0.47 1.0" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0.0 0.0 -0.01" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0.0 0.0 0.2" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.2 0.0 0.0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

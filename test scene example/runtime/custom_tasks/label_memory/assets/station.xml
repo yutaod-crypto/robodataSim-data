@@ -1,0 +1,42 @@
+<mujoco model="test_station">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="foot" type="box" pos="0 0 0.008" size="0.096 0.068 0.008" rgba="0.12 0.16 0.21 1" group="0" friction="1.5 .006 .0001" density="350" solref=".008 1" />
+        <geom name="blue_housing" type="box" pos="0 0 0.024" size="0.09 0.062 0.016" rgba="0.12 0.33 0.52 1" group="0" friction="1.5 .006 .0001" density="350" solref=".008 1" />
+        <body name="platter" pos="-.021 0 .052">
+          <joint name="scale_slide" type="slide" axis="0 0 1" range="-.005 0" stiffness="450" springref="0" damping="2.5" armature=".00005" />
+          <geom name="weighing_surface" type="box" pos="0 0 0" size="0.052 0.044 0.004" rgba="0.69 0.73 0.76 1" group="0" friction="1.5 .006 .0001" density="350" solref=".008 1" mass=".025" />
+          <site name="weighing_center" pos="0 0 .004" size=".002" rgba="0 0 0 0" />
+        </body>
+        <geom name="display_bezel" type="box" pos="0.064 0 0.0408" size="0.02 0.039 0.001" rgba="0.12 0.16 0.19 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="display_glass" type="box" pos="0.064 0 0.042" size="0.017 0.035 0.0003" rgba="0.055 0.16 0.14 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_0_0" type="box" pos="0.064 -0.011 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_0_1" type="box" pos="0.064 -0.016 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_0_2" type="box" pos="0.064 -0.021 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_0_3" type="box" pos="0.061 -0.0135 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_0_4" type="box" pos="0.067 -0.0135 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_0_5" type="box" pos="0.061 -0.0185 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_0_6" type="box" pos="0.067 -0.0185 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_1_0" type="box" pos="0.064 0.005 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_1_1" type="box" pos="0.064 0.0 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_1_2" type="box" pos="0.064 -0.005 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_1_3" type="box" pos="0.061 0.0025 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_1_4" type="box" pos="0.067 0.0025 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_1_5" type="box" pos="0.061 -0.0025 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_1_6" type="box" pos="0.067 -0.0025 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_2_0" type="box" pos="0.064 0.021 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_2_1" type="box" pos="0.064 0.016 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_2_2" type="box" pos="0.064 0.011 0.0425" size="0.003 0.0006 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_2_3" type="box" pos="0.061 0.0185 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_2_4" type="box" pos="0.067 0.0185 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_2_5" type="box" pos="0.061 0.0135 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_2_6" type="box" pos="0.067 0.0135 0.0425" size="0.0006 0.0025 0.00015" rgba="0.52 0.76 0.65 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.056" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.12 0 0" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,30 @@
+<mujoco model="shelf">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="glass" type="box" pos="-0.014 0.0 0.003" size="0.101 0.155 0.003" group="0" friction="1 .005 .0001" mass="0.2" rgba="0.67 0.86 0.84 0.58" />
+        <geom name="glass_visual" type="box" pos="-0.014 0.0 0.003" size="0.101 0.155 0.003" group="1" friction="1 .005 .0001" mass="0" rgba="0.67 0.86 0.84 0.58" contype="0" conaffinity="0" />
+        <geom name="side_frame-0.16" type="box" pos="-0.014 -0.16 0.003" size="0.106 0.005 0.003" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="side_frame-0.16_visual" type="box" pos="-0.014 -0.16 0.003" size="0.106 0.005 0.003" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="side_frame0.16" type="box" pos="-0.014 0.16 0.003" size="0.106 0.005 0.003" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="side_frame0.16_visual" type="box" pos="-0.014 0.16 0.003" size="0.106 0.005 0.003" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="end_frame-0.119" type="box" pos="-0.119 0.0 0.003" size="0.005 0.165 0.003" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="end_frame-0.119_visual" type="box" pos="-0.119 0.0 0.003" size="0.005 0.165 0.003" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="end_frame0.091" type="box" pos="0.091 0.0 0.003" size="0.005 0.165 0.003" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="end_frame0.091_visual" type="box" pos="0.091 0.0 0.003" size="0.005 0.165 0.003" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="grip_support-0.016" type="box" pos="-0.1 -0.016 0.019" size="0.006 0.004 0.016" group="0" friction="1 .005 .0001" mass="0.006" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="grip_support-0.016_visual" type="box" pos="-0.1 -0.016 0.019" size="0.006 0.004 0.016" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="grip_support0.016" type="box" pos="-0.1 0.016 0.019" size="0.006 0.004 0.016" group="0" friction="1 .005 .0001" mass="0.006" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="grip_support0.016_visual" type="box" pos="-0.1 0.016 0.019" size="0.006 0.004 0.016" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="front_grip" type="box" pos="-0.1 0.0 0.035" size="0.018 0.02 0.014" group="0" friction="2 .025 .0003" mass="0.02" rgba="0.97 0.975 0.94 1.0" condim="4" />
+        <geom name="front_grip_visual" type="box" pos="-0.1 0.0 0.035" size="0.018 0.02 0.014" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <site name="grasp" pos="-0.1 0.0 0.035" size=".003" rgba="0 0 0 0" />
+      </body>
+      <site name="bottom_site" pos="0.0 0.0 0.0" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0.0 0.0 0.34" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.2 0.0 0.0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

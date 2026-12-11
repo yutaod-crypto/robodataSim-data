@@ -1,0 +1,42 @@
+<mujoco model="sauce">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="floor" type="cylinder" pos="0 0 0.004" size="0.028 0.004" rgba="0.81 0.85 0.84 1" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" mass=".04" />
+        <geom name="wall0" type="box" pos="0.027 0 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 0" />
+        <geom name="wall1" type="box" pos="0.026079997 0.0069881142 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 0.26179939" />
+        <geom name="wall2" type="box" pos="0.023382686 0.0135 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 0.52359878" />
+        <geom name="wall3" type="box" pos="0.019091883 0.019091883 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 0.78539816" />
+        <geom name="wall4" type="box" pos="0.0135 0.023382686 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 1.0471976" />
+        <geom name="wall5" type="box" pos="0.0069881142 0.026079997 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 1.3089969" />
+        <geom name="wall6" type="box" pos="1.6532732e-18 0.027 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 1.5707963" />
+        <geom name="wall7" type="box" pos="-0.0069881142 0.026079997 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 1.8325957" />
+        <geom name="wall8" type="box" pos="-0.0135 0.023382686 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 2.0943951" />
+        <geom name="wall9" type="box" pos="-0.019091883 0.019091883 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 2.3561945" />
+        <geom name="wall10" type="box" pos="-0.023382686 0.0135 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 2.6179939" />
+        <geom name="wall11" type="box" pos="-0.026079997 0.0069881142 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 2.8797933" />
+        <geom name="wall12" type="box" pos="-0.027 3.3065464e-18 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 3.1415927" />
+        <geom name="wall13" type="box" pos="-0.026079997 -0.0069881142 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 3.403392" />
+        <geom name="wall14" type="box" pos="-0.023382686 -0.0135 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 3.6651914" />
+        <geom name="wall15" type="box" pos="-0.019091883 -0.019091883 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 3.9269908" />
+        <geom name="wall16" type="box" pos="-0.0135 -0.023382686 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 4.1887902" />
+        <geom name="wall17" type="box" pos="-0.0069881142 -0.026079997 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 4.4505896" />
+        <geom name="wall18" type="box" pos="-4.9598195e-18 -0.027 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 4.712389" />
+        <geom name="wall19" type="box" pos="0.0069881142 -0.026079997 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 4.9741884" />
+        <geom name="wall20" type="box" pos="0.0135 -0.023382686 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 5.2359878" />
+        <geom name="wall21" type="box" pos="0.019091883 -0.019091883 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 5.4977871" />
+        <geom name="wall22" type="box" pos="0.023382686 -0.0135 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 5.7595865" />
+        <geom name="wall23" type="box" pos="0.026079997 -0.0069881142 0.056" size="0.002 0.0036434829 0.048" rgba="0.74 0.85 0.85 0.35" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" euler="0 0 6.0213859" />
+        <geom name="grip_-0.027" type="box" pos="0 -0.027 0.055" size="0.016 0.003 0.022" rgba="0.66 0.76 0.76 0.5" group="0" contype="1" conaffinity="1" density="450" friction="2.5 .015 .006" solref=".01 1" mass=".005" condim="6" />
+        <geom name="grip_0.027" type="box" pos="0 0.027 0.055" size="0.016 0.003 0.022" rgba="0.66 0.76 0.76 0.5" group="0" contype="1" conaffinity="1" density="450" friction="2.5 .015 .006" solref=".01 1" mass=".005" condim="6" />
+        <geom name="spout" type="box" pos="0.032 0 0.102" size="0.012 0.012 0.003" rgba="0.79 0.85 0.85 1" group="0" contype="1" conaffinity="1" density="450" friction="1.2 .005 .0001" solref=".01 1" mass=".008" />
+        <geom name="liquid" type="cylinder" pos="0 0 0.009" size="0.023 0.001" rgba="0.66 0.1 0.045 0.95" group="1" contype="0" conaffinity="0" density="0" friction="1.2 .005 .0001" solref=".01 1" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.22" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.1 0 0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

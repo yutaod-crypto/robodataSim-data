@@ -1,0 +1,28 @@
+<mujoco model="cookie_scrap_a">
+  <compiler angle="radian" />
+  <asset>
+    <mesh name="baked_edge0" vertex="-0.021 -0.014 0.0 0.012 -0.014 0.0 0.021 -0.005 0.0 0.016 0.005 0.0 0.006 0.004 0.0 -0.021 0.004 0.0 -0.021 -0.014 0.02 0.012 -0.014 0.02 0.021 -0.005 0.02 0.016 0.005 0.02 0.006 0.004 0.02 -0.021 0.004 0.02" face="0 1 7 0 7 6 1 2 8 1 8 7 2 3 9 2 9 8 3 4 10 3 10 9 4 5 11 4 11 10 5 0 6 5 6 11 0 2 1 6 7 8 0 3 2 6 8 9 0 4 3 6 9 10 0 5 4 6 10 11" />
+    <mesh name="crumb_face0" vertex="-0.01974 -0.01316 0.02 0.01128 -0.01316 0.02 0.01974 -0.0047 0.02 0.01504 0.0047 0.02 0.00564 0.00376 0.02 -0.01974 0.00376 0.02 -0.01974 -0.01316 0.0205 0.01128 -0.01316 0.0205 0.01974 -0.0047 0.0205 0.01504 0.0047 0.0205 0.00564 0.00376 0.0205 -0.01974 0.00376 0.0205" face="0 1 7 0 7 6 1 2 8 1 8 7 2 3 9 2 9 8 3 4 10 3 10 9 4 5 11 4 11 10 5 0 6 5 6 11 0 2 1 6 7 8 0 3 2 6 8 9 0 4 3 6 9 10 0 5 4 6 10 11" />
+    <mesh name="baked_edge1" vertex="-0.021 0.004 0.0 0.006 0.004 0.0 0.003 0.014 0.0 -0.021 0.014 0.0 -0.021 0.004 0.02 0.006 0.004 0.02 0.003 0.014 0.02 -0.021 0.014 0.02" face="0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7 0 2 1 4 5 6 0 3 2 4 6 7" />
+    <mesh name="crumb_face1" vertex="-0.01974 0.00376 0.02 0.00564 0.00376 0.02 0.00282 0.01316 0.02 -0.01974 0.01316 0.02 -0.01974 0.00376 0.0205 0.00564 0.00376 0.0205 0.00282 0.01316 0.0205 -0.01974 0.01316 0.0205" face="0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7 0 2 1 4 5 6 0 3 2 4 6 7" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="baked_edge0" type="mesh" mesh="baked_edge0" rgba="0.65 0.36 0.12 1.0" group="0" mass="0.008" contype="1" conaffinity="1" friction="1.1 .005 .0001" />
+        <geom name="baked_edge0_visual" type="mesh" mesh="baked_edge0" rgba="0.65 0.36 0.12 1.0" group="1" mass="0" contype="0" conaffinity="0" friction="1.1 .005 .0001" />
+        <geom name="crumb_face0" type="mesh" mesh="crumb_face0" rgba="0.87 0.65 0.34 1.0" group="1" mass="0" contype="0" conaffinity="0" friction="1.1 .005 .0001" />
+        <geom name="baked_edge1" type="mesh" mesh="baked_edge1" rgba="0.65 0.36 0.12 1.0" group="0" mass="0.008" contype="1" conaffinity="1" friction="1.1 .005 .0001" />
+        <geom name="baked_edge1_visual" type="mesh" mesh="baked_edge1" rgba="0.65 0.36 0.12 1.0" group="1" mass="0" contype="0" conaffinity="0" friction="1.1 .005 .0001" />
+        <geom name="crumb_face1" type="mesh" mesh="crumb_face1" rgba="0.87 0.65 0.34 1.0" group="1" mass="0" contype="0" conaffinity="0" friction="1.1 .005 .0001" />
+        <geom name="pore0" type="cylinder" pos="-0.011 -0.005 0.0206" size="0.0012 0.0002" rgba="0.48 0.29 0.11 1.0" group="1" mass="0" contype="0" conaffinity="0" friction="1 .005 .0001" />
+        <geom name="pore1" type="cylinder" pos="0.002 -0.007 0.0206" size="0.0012 0.0002" rgba="0.48 0.29 0.11 1.0" group="1" mass="0" contype="0" conaffinity="0" friction="1 .005 .0001" />
+        <geom name="pore2" type="cylinder" pos="-0.008 0.006 0.0206" size="0.0012 0.0002" rgba="0.48 0.29 0.11 1.0" group="1" mass="0" contype="0" conaffinity="0" friction="1 .005 .0001" />
+        <site name="grasp" pos="-0.008 0.0 0.018" size=".002" rgba="0 0 0 0" />
+      </body>
+      <site name="bottom_site" pos="0.0 0.0 0.0" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0.0 0.0 0.15" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.18 0.0 0.0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

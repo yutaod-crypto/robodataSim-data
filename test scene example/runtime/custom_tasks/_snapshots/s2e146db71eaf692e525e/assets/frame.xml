@@ -1,0 +1,66 @@
+<mujoco model="frame">
+  <compiler angle="radian" />
+  <asset>
+    <texture name="oak" type="2d" file="portable_bf7b040138b2311d.png" />
+    <material name="oak" texture="oak" texrepeat="1 1" specular=".12" shininess=".15" />
+    <texture name="picture" type="2d" file="portable_326da9a32027a8ed.png" />
+    <material name="picture" texture="picture" texrepeat="1 1" specular=".12" shininess=".15" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="long_edge-1" type="box" pos="0.0 -0.102 0.016" size="0.129 0.007 0.016" group="0" friction="1 .005 .0001" mass="0.08" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="long_edge-1_visual" type="box" pos="0.0 -0.102 0.016" size="0.129 0.007 0.016" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <geom name="short_edge-1" type="box" pos="-0.122 0.0 0.016" size="0.007 0.095 0.016" group="0" friction="1 .005 .0001" mass="0.06" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="short_edge-1_visual" type="box" pos="-0.122 0.0 0.016" size="0.007 0.095 0.016" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <geom name="front_lip_y-1" type="box" pos="0.0 -0.086 0.004" size="0.115 0.011 0.004" group="0" friction="1 .005 .0001" mass="0.01" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="front_lip_y-1_visual" type="box" pos="0.0 -0.086 0.004" size="0.115 0.011 0.004" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <geom name="front_lip_x-1" type="box" pos="-0.106 0.0 0.004" size="0.011 0.075 0.004" group="0" friction="1 .005 .0001" mass="0.01" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="front_lip_x-1_visual" type="box" pos="-0.106 0.0 0.004" size="0.011 0.075 0.004" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <body name="clip_-1" pos="-0.136 0 .036">
+          <joint name="clip_slide_-1" type="slide" axis="1 0 0" limited="true" range="0 .032" damping="2" frictionloss="1.5" solreffriction=".004 1" solimpfriction=".999 .9999 .001" solreflimit=".004 1" solimplimit=".99 .999 .001" />
+          <geom name="retaining_tab-1" type="box" pos="0.0 0.0 0.0" size="0.015 0.022 0.003" group="0" friction="1 .005 .0001" mass="0.025" rgba="0.65 0.47 0.22 1.0" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+          <geom name="retaining_tab-1_visual" type="box" pos="0.0 0.0 0.0" size="0.015 0.022 0.003" group="1" friction="1 .005 .0001" mass="0" rgba="0.65 0.47 0.22 1.0" contype="0" conaffinity="0" />
+          <geom name="pinch_ridge-1" type="box" pos="0.0 0.0 0.009" size="0.006 0.013 0.006" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.72 0.54 0.28 1.0" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+          <geom name="pinch_ridge-1_visual" type="box" pos="0.0 0.0 0.009" size="0.006 0.013 0.006" group="1" friction="1 .005 .0001" mass="0" rgba="0.72 0.54 0.28 1.0" contype="0" conaffinity="0" />
+          <geom name="clip_cam-1" type="sphere" pos="0 0.03 0" size="0.004" mass=".001" group="0" rgba=".48 .50 .52 1" friction=".12 .001 .0001" solref=".004 1" solimp=".95 .99 .001" priority="1" />
+          <geom name="clip_cam-1_visual" type="sphere" pos="0 0.03 0" size="0.004" mass="0" group="1" rgba=".48 .50 .52 1" friction=".12 .001 .0001" solref=".004 1" solimp=".95 .99 .001" priority="2" contype="0" conaffinity="0" />
+        </body>
+        <body name="clip_detent-1" pos="-0.11000000000000001 0.03 0.0405">
+          <joint name="clip_detent-1_spring" type="slide" axis="0 0 1" limited="true" range="0 .004" stiffness="4000" springref="0" damping="2.5" armature=".02" solreflimit=".004 1" solimplimit=".99 .999 .001" />
+          <geom name="clip_detent-1_ball" type="sphere" pos="0 0 0" size="0.003" mass=".001" group="0" rgba=".48 .50 .52 1" friction=".12 .001 .0001" solref=".004 1" solimp=".95 .99 .001" priority="1" />
+          <geom name="clip_detent-1_ball_visual" type="sphere" pos="0 0 0" size="0.003" mass="0" group="1" rgba=".48 .50 .52 1" friction=".12 .001 .0001" solref=".004 1" solimp=".95 .99 .001" priority="2" contype="0" conaffinity="0" />
+        </body>
+        <geom name="long_edge1" type="box" pos="0.0 0.102 0.016" size="0.129 0.007 0.016" group="0" friction="1 .005 .0001" mass="0.08" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="long_edge1_visual" type="box" pos="0.0 0.102 0.016" size="0.129 0.007 0.016" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <geom name="short_edge1" type="box" pos="0.122 0.0 0.016" size="0.007 0.095 0.016" group="0" friction="1 .005 .0001" mass="0.06" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="short_edge1_visual" type="box" pos="0.122 0.0 0.016" size="0.007 0.095 0.016" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <geom name="front_lip_y1" type="box" pos="0.0 0.086 0.004" size="0.115 0.011 0.004" group="0" friction="1 .005 .0001" mass="0.01" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="front_lip_y1_visual" type="box" pos="0.0 0.086 0.004" size="0.115 0.011 0.004" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <geom name="front_lip_x1" type="box" pos="0.106 0.0 0.004" size="0.011 0.075 0.004" group="0" friction="1 .005 .0001" mass="0.01" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="front_lip_x1_visual" type="box" pos="0.106 0.0 0.004" size="0.011 0.075 0.004" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <body name="clip_1" pos="0.136 0 .036">
+          <joint name="clip_slide_1" type="slide" axis="-1 0 0" limited="true" range="0 .032" damping="2" frictionloss="1.5" solreffriction=".004 1" solimpfriction=".999 .9999 .001" solreflimit=".004 1" solimplimit=".99 .999 .001" />
+          <geom name="retaining_tab1" type="box" pos="0.0 0.0 0.0" size="0.015 0.022 0.003" group="0" friction="1 .005 .0001" mass="0.025" rgba="0.65 0.47 0.22 1.0" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+          <geom name="retaining_tab1_visual" type="box" pos="0.0 0.0 0.0" size="0.015 0.022 0.003" group="1" friction="1 .005 .0001" mass="0" rgba="0.65 0.47 0.22 1.0" contype="0" conaffinity="0" />
+          <geom name="pinch_ridge1" type="box" pos="0.0 0.0 0.009" size="0.006 0.013 0.006" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.72 0.54 0.28 1.0" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+          <geom name="pinch_ridge1_visual" type="box" pos="0.0 0.0 0.009" size="0.006 0.013 0.006" group="1" friction="1 .005 .0001" mass="0" rgba="0.72 0.54 0.28 1.0" contype="0" conaffinity="0" />
+          <geom name="clip_cam1" type="sphere" pos="0 0.03 0" size="0.004" mass=".001" group="0" rgba=".48 .50 .52 1" friction=".12 .001 .0001" solref=".004 1" solimp=".95 .99 .001" priority="1" />
+          <geom name="clip_cam1_visual" type="sphere" pos="0 0.03 0" size="0.004" mass="0" group="1" rgba=".48 .50 .52 1" friction=".12 .001 .0001" solref=".004 1" solimp=".95 .99 .001" priority="2" contype="0" conaffinity="0" />
+        </body>
+        <body name="clip_detent1" pos="0.11000000000000001 0.03 0.0405">
+          <joint name="clip_detent1_spring" type="slide" axis="0 0 1" limited="true" range="0 .004" stiffness="4000" springref="0" damping="2.5" armature=".02" solreflimit=".004 1" solimplimit=".99 .999 .001" />
+          <geom name="clip_detent1_ball" type="sphere" pos="0 0 0" size="0.003" mass=".001" group="0" rgba=".48 .50 .52 1" friction=".12 .001 .0001" solref=".004 1" solimp=".95 .99 .001" priority="1" />
+          <geom name="clip_detent1_ball_visual" type="sphere" pos="0 0 0" size="0.003" mass="0" group="1" rgba=".48 .50 .52 1" friction=".12 .001 .0001" solref=".004 1" solimp=".95 .99 .001" priority="2" contype="0" conaffinity="0" />
+        </body>
+        <geom name="lifting_post_0.1" type="box" pos="-0.122 0.1 0.069" size="0.007 0.004 0.041" group="0" friction="1 .005 .0001" mass="0.008" material="oak" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="lifting_post_0.1_visual" type="box" pos="-0.122 0.1 0.069" size="0.007 0.004 0.041" group="1" friction="1 .005 .0001" mass="0" material="oak" contype="0" conaffinity="0" />
+        <geom name="lifting_tab" type="box" pos="-0.122 0.07 0.11" size="0.015 0.031 0.015" group="0" friction="2 .015 .008" mass="0.025" material="oak" condim="6" priority="1" solref=".004 1" solimp=".95 .99 .001" />
+        <geom name="lifting_tab_visual" type="box" pos="-0.122 0.07 0.11" size="0.015 0.031 0.015" group="1" friction="2 .015 .008" mass="0" material="oak" condim="6" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0.0 0.0 -0.01" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0.0 0.0 0.2" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.2 0.0 0.0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

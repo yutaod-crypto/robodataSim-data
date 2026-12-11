@@ -1,0 +1,59 @@
+<mujoco model="seat">
+  <compiler angle="radian" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="plank" type="box" pos="0 0 0.03" size="0.132 0.072 0.006" rgba=".79 .56 .31 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".140" />
+        <geom name="wallx-0.09-1" type="box" pos="-0.111 0 0.013" size="0.003 0.023 0.011" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".002" />
+        <geom name="wally-0.09-1" type="box" pos="-0.09 -0.023 0.013" size="0.018 0.003 0.011" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".002" />
+        <geom name="lip-0.09-1" type="box" pos="-0.1045 0 0.008" size="0.0035 0.02 0.0007" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" />
+        <geom name="lead-0.09-1" type="box" pos="-0.1045 0 0.0045" size="0.0007 0.02 0.00495" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" euler="0 0.7853981634 0" />
+        <geom name="guide-0.09-1" type="box" pos="-0.103 0 0.0215" size="0.0025 0.02 0.0025" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" />
+        <geom name="wallx-0.091" type="box" pos="-0.06899999999999999 0 0.013" size="0.003 0.023 0.011" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".002" />
+        <geom name="wally-0.091" type="box" pos="-0.09 0.023 0.013" size="0.018 0.003 0.011" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".002" />
+        <geom name="lip-0.091" type="box" pos="-0.0755 0 0.008" size="0.0035 0.02 0.0007" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" />
+        <geom name="lead-0.091" type="box" pos="-0.0755 0 0.0045" size="0.0007 0.02 0.00495" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" euler="0 -0.7853981634 0" />
+        <geom name="guide-0.091" type="box" pos="-0.077 0 0.0215" size="0.0025 0.02 0.0025" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" />
+        <geom name="wallx0.09-1" type="box" pos="0.06899999999999999 0 0.013" size="0.003 0.023 0.011" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".002" />
+        <geom name="wally0.09-1" type="box" pos="0.09 -0.023 0.013" size="0.018 0.003 0.011" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".002" />
+        <geom name="lip0.09-1" type="box" pos="0.0755 0 0.008" size="0.0035 0.02 0.0007" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" />
+        <geom name="lead0.09-1" type="box" pos="0.0755 0 0.0045" size="0.0007 0.02 0.00495" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" euler="0 0.7853981634 0" />
+        <geom name="guide0.09-1" type="box" pos="0.077 0 0.0215" size="0.0025 0.02 0.0025" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" />
+        <geom name="wallx0.091" type="box" pos="0.111 0 0.013" size="0.003 0.023 0.011" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".002" />
+        <geom name="wally0.091" type="box" pos="0.09 0.023 0.013" size="0.018 0.003 0.011" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".002" />
+        <geom name="lip0.091" type="box" pos="0.1045 0 0.008" size="0.0035 0.02 0.0007" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" />
+        <geom name="lead0.091" type="box" pos="0.1045 0 0.0045" size="0.0007 0.02 0.00495" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" euler="0 -0.7853981634 0" />
+        <geom name="guide0.091" type="box" pos="0.103 0 0.0215" size="0.0025 0.02 0.0025" rgba=".045 .050 .056 1" group="0" density="500" friction="1 .005 .0001" solref=".006 1" mass=".001" />
+        <geom name="plank_surface" pos="0 0 0.03" group="1" contype="0" conaffinity="0" mass="0" type="mesh" mesh="seat_plank_rounded" material="oakfinish" />
+        <geom name="wallx-0.09-1_surface" pos="-0.111 0 0.013" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.003 0.023 0.011" />
+        <geom name="wally-0.09-1_surface" pos="-0.09 -0.023 0.013" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.018 0.003 0.011" />
+        <geom name="lip-0.09-1_surface" pos="-0.1045 0 0.008" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.0035 0.02 0.0007" />
+        <geom name="lead-0.09-1_surface" pos="-0.1045 0 0.0045" group="1" contype="0" conaffinity="0" mass="0" euler="0 0.7853981634 0" type="box" rgba=".045 .050 .056 1" size="0.0007 0.02 0.00495" />
+        <geom name="guide-0.09-1_surface" pos="-0.103 0 0.0215" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.0025 0.02 0.0025" />
+        <geom name="wallx-0.091_surface" pos="-0.06899999999999999 0 0.013" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.003 0.023 0.011" />
+        <geom name="wally-0.091_surface" pos="-0.09 0.023 0.013" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.018 0.003 0.011" />
+        <geom name="lip-0.091_surface" pos="-0.0755 0 0.008" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.0035 0.02 0.0007" />
+        <geom name="lead-0.091_surface" pos="-0.0755 0 0.0045" group="1" contype="0" conaffinity="0" mass="0" euler="0 -0.7853981634 0" type="box" rgba=".045 .050 .056 1" size="0.0007 0.02 0.00495" />
+        <geom name="guide-0.091_surface" pos="-0.077 0 0.0215" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.0025 0.02 0.0025" />
+        <geom name="wallx0.09-1_surface" pos="0.06899999999999999 0 0.013" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.003 0.023 0.011" />
+        <geom name="wally0.09-1_surface" pos="0.09 -0.023 0.013" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.018 0.003 0.011" />
+        <geom name="lip0.09-1_surface" pos="0.0755 0 0.008" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.0035 0.02 0.0007" />
+        <geom name="lead0.09-1_surface" pos="0.0755 0 0.0045" group="1" contype="0" conaffinity="0" mass="0" euler="0 0.7853981634 0" type="box" rgba=".045 .050 .056 1" size="0.0007 0.02 0.00495" />
+        <geom name="guide0.09-1_surface" pos="0.077 0 0.0215" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.0025 0.02 0.0025" />
+        <geom name="wallx0.091_surface" pos="0.111 0 0.013" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.003 0.023 0.011" />
+        <geom name="wally0.091_surface" pos="0.09 0.023 0.013" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.018 0.003 0.011" />
+        <geom name="lip0.091_surface" pos="0.1045 0 0.008" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.0035 0.02 0.0007" />
+        <geom name="lead0.091_surface" pos="0.1045 0 0.0045" group="1" contype="0" conaffinity="0" mass="0" euler="0 -0.7853981634 0" type="box" rgba=".045 .050 .056 1" size="0.0007 0.02 0.00495" />
+        <geom name="guide0.091_surface" pos="0.103 0 0.0215" group="1" contype="0" conaffinity="0" mass="0" type="box" rgba=".045 .050 .056 1" size="0.0025 0.02 0.0025" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 .115" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos=".145 0 0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <asset>
+    <texture name="oaktex" type="2d" file="oak_grain.png" />
+    <material name="oakfinish" texture="oaktex" texuniform="false" specular=".13" shininess=".17" rgba="1 1 1 1" />
+    <mesh name="seat_plank_rounded" file="seat_plank_rounded.obj" />
+  </asset>
+</mujoco>

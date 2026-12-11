@@ -1,0 +1,111 @@
+<mujoco model="fridge">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="side_-0.202" type="box" pos="0.0 -0.202 0.248" size="0.13 0.01 0.216" group="0" friction="1 .005 .0001" mass="1.0" rgba="0.91 0.94 0.91 1.0" />
+        <geom name="side_-0.202_visual" type="box" pos="0.0 -0.202 0.248" size="0.13 0.01 0.216" group="1" friction="1 .005 .0001" mass="0" rgba="0.91 0.94 0.91 1.0" contype="0" conaffinity="0" />
+        <geom name="liner_-0.202" type="box" pos="-0.004 -0.19 0.25" size="0.12 0.002 0.204" group="0" friction="1 .005 .0001" mass="0.1" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="liner_-0.202_visual" type="box" pos="-0.004 -0.19 0.25" size="0.12 0.002 0.204" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="front_bead-0.202" type="capsule" pos="-0.13 -0.202 0.248" size="0.007 0.209" rgba="0.91 0.94 0.91 1.0" mass="0.05" group="0" friction=".9 .005 .0001" />
+        <geom name="front_bead-0.202_visual" type="capsule" pos="-0.13 -0.202 0.248" size="0.007 0.209" rgba="0.91 0.94 0.91 1.0" mass="0" group="1" friction=".9 .005 .0001" contype="0" conaffinity="0" />
+        <geom name="side_0.202" type="box" pos="0.0 0.202 0.248" size="0.13 0.01 0.216" group="0" friction="1 .005 .0001" mass="1.0" rgba="0.91 0.94 0.91 1.0" />
+        <geom name="side_0.202_visual" type="box" pos="0.0 0.202 0.248" size="0.13 0.01 0.216" group="1" friction="1 .005 .0001" mass="0" rgba="0.91 0.94 0.91 1.0" contype="0" conaffinity="0" />
+        <geom name="liner_0.202" type="box" pos="-0.004 0.19 0.25" size="0.12 0.002 0.204" group="0" friction="1 .005 .0001" mass="0.1" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="liner_0.202_visual" type="box" pos="-0.004 0.19 0.25" size="0.12 0.002 0.204" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="front_bead0.202" type="capsule" pos="-0.13 0.202 0.248" size="0.007 0.209" rgba="0.91 0.94 0.91 1.0" mass="0.05" group="0" friction=".9 .005 .0001" />
+        <geom name="front_bead0.202_visual" type="capsule" pos="-0.13 0.202 0.248" size="0.007 0.209" rgba="0.91 0.94 0.91 1.0" mass="0" group="1" friction=".9 .005 .0001" contype="0" conaffinity="0" />
+        <geom name="back" type="box" pos="0.121 0.0 0.248" size="0.01 0.192 0.216" group="0" friction="1 .005 .0001" mass="1.0" rgba="0.91 0.94 0.91 1.0" />
+        <geom name="back_visual" type="box" pos="0.121 0.0 0.248" size="0.01 0.192 0.216" group="1" friction="1 .005 .0001" mass="0" rgba="0.91 0.94 0.91 1.0" contype="0" conaffinity="0" />
+        <geom name="roof" type="box" pos="0.0 0.0 0.458" size="0.13 0.212 0.009" group="0" friction="1 .005 .0001" mass="0.7" rgba="0.91 0.94 0.91 1.0" />
+        <geom name="roof_visual" type="box" pos="0.0 0.0 0.458" size="0.13 0.212 0.009" group="1" friction="1 .005 .0001" mass="0" rgba="0.91 0.94 0.91 1.0" contype="0" conaffinity="0" />
+        <geom name="plinth" type="box" pos="0.0 0.0 0.042" size="0.13 0.212 0.011" group="0" friction="1 .005 .0001" mass="0.7" rgba="0.91 0.94 0.91 1.0" />
+        <geom name="plinth_visual" type="box" pos="0.0 0.0 0.042" size="0.13 0.212 0.011" group="1" friction="1 .005 .0001" mass="0" rgba="0.91 0.94 0.91 1.0" contype="0" conaffinity="0" />
+        <geom name="bottom_liner" type="box" pos="-0.006 0.0 0.061" size="0.12 0.19 0.008" group="0" friction="1 .005 .0001" mass="0.2" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="bottom_liner_visual" type="box" pos="-0.006 0.0 0.061" size="0.12 0.19 0.008" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="foot-0.09-0.17" type="cylinder" pos="-0.09 -0.17 0.016" size="0.013 0.016" rgba="0.22 0.3 0.3 1.0" mass="0.05" group="0" friction=".9 .005 .0001" />
+        <geom name="foot-0.09-0.17_visual" type="cylinder" pos="-0.09 -0.17 0.016" size="0.013 0.016" rgba="0.22 0.3 0.3 1.0" mass="0" group="1" friction=".9 .005 .0001" contype="0" conaffinity="0" />
+        <geom name="foot-0.090.17" type="cylinder" pos="-0.09 0.17 0.016" size="0.013 0.016" rgba="0.22 0.3 0.3 1.0" mass="0.05" group="0" friction=".9 .005 .0001" />
+        <geom name="foot-0.090.17_visual" type="cylinder" pos="-0.09 0.17 0.016" size="0.013 0.016" rgba="0.22 0.3 0.3 1.0" mass="0" group="1" friction=".9 .005 .0001" contype="0" conaffinity="0" />
+        <geom name="foot0.09-0.17" type="cylinder" pos="0.09 -0.17 0.016" size="0.013 0.016" rgba="0.22 0.3 0.3 1.0" mass="0.05" group="0" friction=".9 .005 .0001" />
+        <geom name="foot0.09-0.17_visual" type="cylinder" pos="0.09 -0.17 0.016" size="0.013 0.016" rgba="0.22 0.3 0.3 1.0" mass="0" group="1" friction=".9 .005 .0001" contype="0" conaffinity="0" />
+        <geom name="foot0.090.17" type="cylinder" pos="0.09 0.17 0.016" size="0.013 0.016" rgba="0.22 0.3 0.3 1.0" mass="0.05" group="0" friction=".9 .005 .0001" />
+        <geom name="foot0.090.17_visual" type="cylinder" pos="0.09 0.17 0.016" size="0.013 0.016" rgba="0.22 0.3 0.3 1.0" mass="0" group="1" friction=".9 .005 .0001" contype="0" conaffinity="0" />
+        <geom name="shelf_ledge-0.16" type="box" pos="-0.015 -0.16 0.209" size="0.112 0.03 0.005" group="0" friction="1 .005 .0001" mass="0.035" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="shelf_ledge-0.16_visual" type="box" pos="-0.015 -0.16 0.209" size="0.112 0.03 0.005" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="shelf_side_guide-0.16" type="box" pos="-0.01 -0.17300000000000001 0.212" size="0.107 0.003 0.002" group="0" friction="1 .005 .0001" mass="0.025" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="shelf_side_guide-0.16_visual" type="box" pos="-0.01 -0.17300000000000001 0.212" size="0.107 0.003 0.002" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="shelf_ledge0.16" type="box" pos="-0.015 0.16 0.209" size="0.112 0.03 0.005" group="0" friction="1 .005 .0001" mass="0.035" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="shelf_ledge0.16_visual" type="box" pos="-0.015 0.16 0.209" size="0.112 0.03 0.005" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="shelf_side_guide0.16" type="box" pos="-0.01 0.17300000000000001 0.212" size="0.107 0.003 0.002" group="0" friction="1 .005 .0001" mass="0.025" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="shelf_side_guide0.16_visual" type="box" pos="-0.01 0.17300000000000001 0.212" size="0.107 0.003 0.002" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="shelf_backstop" type="box" pos="0.113 0.0 0.212" size="0.004 0.177 0.002" group="0" friction="1 .005 .0001" mass="0.03" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="shelf_backstop_visual" type="box" pos="0.113 0.0 0.212" size="0.004 0.177 0.002" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="cooling_box" type="box" pos="0.07 0.075 0.421" size="0.03 0.077 0.023" group="0" friction="1 .005 .0001" mass="0.2" rgba="0.97 0.975 0.94 1.0" />
+        <geom name="cooling_box_visual" type="box" pos="0.07 0.075 0.421" size="0.03 0.077 0.023" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+        <geom name="thermostat" type="cylinder" pos="0.083 -0.125 0.404" size="0.012 0.004" rgba="0.43 0.5 0.51 1.0" mass="0.02" group="0" friction=".9 .005 .0001" quat="0.70710678 0 0.70710678 0" />
+        <geom name="thermostat_visual" type="cylinder" pos="0.083 -0.125 0.404" size="0.012 0.004" rgba="0.43 0.5 0.51 1.0" mass="0" group="1" friction=".9 .005 .0001" quat="0.70710678 0 0.70710678 0" contype="0" conaffinity="0" />
+        <geom name="light" type="box" pos="0.052 -0.187 0.385" size="0.032 0.002 0.006" group="0" friction="1 .005 .0001" mass="0.01" rgba="1.0 0.94 0.7 1.0" />
+        <geom name="light_visual" type="box" pos="0.052 -0.187 0.385" size="0.032 0.002 0.006" group="1" friction="1 .005 .0001" mass="0" rgba="1.0 0.94 0.7 1.0" contype="0" conaffinity="0" />
+        <geom name="hinge_mount0.02" type="box" pos="-0.142 0.2 0.02" size="0.02 0.009 0.006" group="0" friction="1 .005 .0001" mass="0.025" rgba="0.43 0.5 0.51 1.0" />
+        <geom name="hinge_mount0.02_visual" type="box" pos="-0.142 0.2 0.02" size="0.02 0.009 0.006" group="1" friction="1 .005 .0001" mass="0" rgba="0.43 0.5 0.51 1.0" contype="0" conaffinity="0" />
+        <geom name="hinge_mount0.48" type="box" pos="-0.142 0.2 0.48" size="0.02 0.009 0.006" group="0" friction="1 .005 .0001" mass="0.025" rgba="0.43 0.5 0.51 1.0" />
+        <geom name="hinge_mount0.48_visual" type="box" pos="-0.142 0.2 0.48" size="0.02 0.009 0.006" group="1" friction="1 .005 .0001" mass="0" rgba="0.43 0.5 0.51 1.0" contype="0" conaffinity="0" />
+        <body name="door" pos="-.160 .217 .042">
+          <joint name="door_hinge" type="hinge" axis="0 0 1" range="-2.25 .015" damping=".06" frictionloss=".035" />
+          <geom name="door_panel" type="box" pos="-0.007 -0.212 0.205" size="0.01 0.208 0.214" group="0" friction="1 .005 .0001" mass="0.43" rgba="0.91 0.94 0.91 1.0" />
+          <geom name="door_panel_visual" type="box" pos="-0.007 -0.212 0.205" size="0.01 0.208 0.214" group="1" friction="1 .005 .0001" mass="0" rgba="0.91 0.94 0.91 1.0" contype="0" conaffinity="0" />
+          <geom name="door_liner" type="box" pos="0.005 -0.212 0.205" size="0.003 0.191 0.195" group="0" friction="1 .005 .0001" mass="0.05" rgba="0.97 0.975 0.94 1.0" />
+          <geom name="door_liner_visual" type="box" pos="0.005 -0.212 0.205" size="0.003 0.191 0.195" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+          <geom name="door_edge-0.404" type="capsule" pos="-0.007 -0.404 0.205" size="0.006 0.207" rgba="0.91 0.94 0.91 1.0" mass="0.012" group="0" friction=".9 .005 .0001" />
+          <geom name="door_edge-0.404_visual" type="capsule" pos="-0.007 -0.404 0.205" size="0.006 0.207" rgba="0.91 0.94 0.91 1.0" mass="0" group="1" friction=".9 .005 .0001" contype="0" conaffinity="0" />
+          <geom name="gasket_v-0.404" type="box" pos="0.011 -0.404 0.205" size="0.0025 0.0025 0.194" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.58 0.65 0.62 1.0" />
+          <geom name="gasket_v-0.404_visual" type="box" pos="0.011 -0.404 0.205" size="0.0025 0.0025 0.194" group="1" friction="1 .005 .0001" mass="0" rgba="0.58 0.65 0.62 1.0" contype="0" conaffinity="0" />
+          <geom name="door_edge-0.02" type="capsule" pos="-0.007 -0.02 0.205" size="0.006 0.207" rgba="0.91 0.94 0.91 1.0" mass="0.012" group="0" friction=".9 .005 .0001" />
+          <geom name="door_edge-0.02_visual" type="capsule" pos="-0.007 -0.02 0.205" size="0.006 0.207" rgba="0.91 0.94 0.91 1.0" mass="0" group="1" friction=".9 .005 .0001" contype="0" conaffinity="0" />
+          <geom name="gasket_v-0.02" type="box" pos="0.011 -0.02 0.205" size="0.0025 0.0025 0.194" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.58 0.65 0.62 1.0" />
+          <geom name="gasket_v-0.02_visual" type="box" pos="0.011 -0.02 0.205" size="0.0025 0.0025 0.194" group="1" friction="1 .005 .0001" mass="0" rgba="0.58 0.65 0.62 1.0" contype="0" conaffinity="0" />
+          <geom name="gasket_h0.012" type="box" pos="0.011 -0.212 0.012" size="0.0025 0.19 0.0025" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.58 0.65 0.62 1.0" />
+          <geom name="gasket_h0.012_visual" type="box" pos="0.011 -0.212 0.012" size="0.0025 0.19 0.0025" group="1" friction="1 .005 .0001" mass="0" rgba="0.58 0.65 0.62 1.0" contype="0" conaffinity="0" />
+          <geom name="gasket_h0.398" type="box" pos="0.011 -0.212 0.398" size="0.0025 0.19 0.0025" group="0" friction="1 .005 .0001" mass="0.008" rgba="0.58 0.65 0.62 1.0" />
+          <geom name="gasket_h0.398_visual" type="box" pos="0.011 -0.212 0.398" size="0.0025 0.19 0.0025" group="1" friction="1 .005 .0001" mass="0" rgba="0.58 0.65 0.62 1.0" contype="0" conaffinity="0" />
+          <geom name="pocket_base0.335" type="box" pos="0.021 -0.212 0.335" size="0.01 0.156 0.002" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.97 0.975 0.94 1.0" />
+          <geom name="pocket_base0.335_visual" type="box" pos="0.021 -0.212 0.335" size="0.01 0.156 0.002" group="1" friction="1 .005 .0001" mass="0" rgba="0.97 0.975 0.94 1.0" contype="0" conaffinity="0" />
+          <geom name="pocket_guard0.335" type="box" pos="0.032 -0.212 0.35200000000000004" size="0.002 0.156 0.016" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.78 0.88 0.85 0.5" />
+          <geom name="pocket_guard0.335_visual" type="box" pos="0.032 -0.212 0.35200000000000004" size="0.002 0.156 0.016" group="1" friction="1 .005 .0001" mass="0" rgba="0.78 0.88 0.85 0.5" contype="0" conaffinity="0" />
+          <geom name="handle_mount-0.075" type="box" pos="-0.06 -0.075 0.275" size="0.043 0.006 0.006" group="0" friction="1 .005 .0001" mass="0.012" rgba="0.43 0.5 0.51 1.0" />
+          <geom name="handle_mount-0.075_visual" type="box" pos="-0.06 -0.075 0.275" size="0.043 0.006 0.006" group="1" friction="1 .005 .0001" mass="0" rgba="0.43 0.5 0.51 1.0" contype="0" conaffinity="0" />
+          <geom name="handle_mount-0.295" type="box" pos="-0.06 -0.295 0.275" size="0.043 0.006 0.006" group="0" friction="1 .005 .0001" mass="0.012" rgba="0.43 0.5 0.51 1.0" />
+          <geom name="handle_mount-0.295_visual" type="box" pos="-0.06 -0.295 0.275" size="0.043 0.006 0.006" group="1" friction="1 .005 .0001" mass="0" rgba="0.43 0.5 0.51 1.0" contype="0" conaffinity="0" />
+          <geom name="handle" type="box" pos="-0.1 -0.185 0.275" size="0.009 0.11 0.009" group="0" friction="1 .005 .0001" mass="0.035" rgba="0.43 0.5 0.51 1.0" />
+          <geom name="handle_visual" type="box" pos="-0.1 -0.185 0.275" size="0.009 0.11 0.009" group="1" friction="1 .005 .0001" mass="0" rgba="0.43 0.5 0.51 1.0" contype="0" conaffinity="0" />
+          <site name="handle_grasp" pos="-0.1 -0.155 0.275" size=".003" rgba="0 0 0 0" />
+        </body>
+        <body name="drawer" pos="0.0 0.0 0.075">
+          <joint name="drawer_slide" type="slide" axis="-1 0 0" range="0 .15" damping="1.2" frictionloss=".35" />
+          <geom name="drawer_floor" type="box" pos="-0.011 0.0 0.0" size="0.112 0.177 0.003" group="0" friction="1 .005 .0001" mass="0.18" rgba="0.75 0.87 0.85 0.75" />
+          <geom name="drawer_floor_visual" type="box" pos="-0.011 0.0 0.0" size="0.112 0.177 0.003" group="1" friction="1 .005 .0001" mass="0" rgba="0.75 0.87 0.85 0.75" contype="0" conaffinity="0" />
+          <geom name="drawer_side-0.177" type="box" pos="-0.011 -0.177 0.011" size="0.112 0.003 0.012" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.79 0.9 0.87 0.42" />
+          <geom name="drawer_side-0.177_visual" type="box" pos="-0.011 -0.177 0.011" size="0.112 0.003 0.012" group="1" friction="1 .005 .0001" mass="0" rgba="0.79 0.9 0.87 0.42" contype="0" conaffinity="0" />
+          <geom name="drawer_side0.177" type="box" pos="-0.011 0.177 0.011" size="0.112 0.003 0.012" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.79 0.9 0.87 0.42" />
+          <geom name="drawer_side0.177_visual" type="box" pos="-0.011 0.177 0.011" size="0.112 0.003 0.012" group="1" friction="1 .005 .0001" mass="0" rgba="0.79 0.9 0.87 0.42" contype="0" conaffinity="0" />
+          <geom name="drawer_back" type="box" pos="0.101 0.0 0.011" size="0.003 0.177 0.012" group="0" friction="1 .005 .0001" mass="0.015" rgba="0.79 0.9 0.87 0.42" />
+          <geom name="drawer_back_visual" type="box" pos="0.101 0.0 0.011" size="0.003 0.177 0.012" group="1" friction="1 .005 .0001" mass="0" rgba="0.79 0.9 0.87 0.42" contype="0" conaffinity="0" />
+          <geom name="drawer_front" type="box" pos="-0.126 0.0 0.011" size="0.004 0.18 0.012" group="0" friction="1 .005 .0001" mass="0.025" rgba="0.85 0.94 0.9 0.7" />
+          <geom name="drawer_front_visual" type="box" pos="-0.126 0.0 0.011" size="0.004 0.18 0.012" group="1" friction="1 .005 .0001" mass="0" rgba="0.85 0.94 0.9 0.7" contype="0" conaffinity="0" />
+          <geom name="drawer_handle_mount-0.016" type="box" pos="-0.139 -0.016 0.026" size="0.012 0.004 0.005" group="0" friction="1 .005 .0001" mass="0.01" rgba="0.43 0.5 0.51 1.0" />
+          <geom name="drawer_handle_mount-0.016_visual" type="box" pos="-0.139 -0.016 0.026" size="0.012 0.004 0.005" group="1" friction="1 .005 .0001" mass="0" rgba="0.43 0.5 0.51 1.0" contype="0" conaffinity="0" />
+          <geom name="drawer_handle_mount0.016" type="box" pos="-0.139 0.016 0.026" size="0.012 0.004 0.005" group="0" friction="1 .005 .0001" mass="0.01" rgba="0.43 0.5 0.51 1.0" />
+          <geom name="drawer_handle_mount0.016_visual" type="box" pos="-0.139 0.016 0.026" size="0.012 0.004 0.005" group="1" friction="1 .005 .0001" mass="0" rgba="0.43 0.5 0.51 1.0" contype="0" conaffinity="0" />
+          <geom name="drawer_handle" type="box" pos="-0.151 0.0 0.026" size="0.007 0.022 0.007" group="0" friction="1 .005 .0001" mass="0.025" rgba="0.43 0.5 0.51 1.0" />
+          <geom name="drawer_handle_visual" type="box" pos="-0.151 0.0 0.026" size="0.007 0.022 0.007" group="1" friction="1 .005 .0001" mass="0" rgba="0.43 0.5 0.51 1.0" contype="0" conaffinity="0" />
+          <site name="drawer_grasp" pos="-0.151 0.0 0.026" size=".003" rgba="0 0 0 0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0.0 0.0 0.0" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0.0 0.0 0.34" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.2 0.0 0.0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

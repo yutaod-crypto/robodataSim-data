@@ -1,0 +1,44 @@
+<mujoco model="purse">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="floor" type="box" pos="0.0 0.0 0.0034" size="0.059500000000000004 0.04675 0.0034" rgba="0.24 0.3 0.61 1" group="0" friction="2 .01 .001" density="180" solref=".006 1" condim="4" />
+        <geom name="wall_-1" type="box" pos="0.0 -0.04505 0.0357" size="0.059500000000000004 0.0034 0.0255" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="wall_1" type="box" pos="0.0 0.04505 0.0357" size="0.059500000000000004 0.0034 0.0255" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="back" type="box" pos="0.057800000000000004 0.0 0.0357" size="0.0034 0.04165 0.0255" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="roof" type="box" pos="0.0 0.0 0.06375" size="0.06119999999999999 0.04845 0.00255" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="top_handle_leg-0.023" type="box" pos="-0.019549999999999998 0.0 0.07225000000000001" size="0.00425 0.0051 0.0085" rgba="0.78 0.7 0.51 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="top_handle_leg0.023" type="box" pos="0.019549999999999998 0.0 0.07225000000000001" size="0.00425 0.0051 0.0085" rgba="0.78 0.7 0.51 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+        <geom name="top_handle_bar" type="box" pos="0.0 0.0 0.08075" size="0.023799999999999998 0.0051 0.0034" rgba="0.78 0.7 0.51 1" group="0" friction="2 .006 .001" density="180" solref=".006 1" condim="4" />
+        <site name="carry_grip" pos="0.0 0.0 0.08075" size="0.0017" rgba="0 0 0 0" />
+        <body name="drawer" pos="0.0 0.0 0.0">
+          <joint name="drawer_slide" type="slide" axis="-1 0 0" range="0.0 0.10625" damping=".25" frictionloss=".035" armature=".001" />
+          <geom name="deck" type="box" pos="0.0 0.0 0.0102" size="0.0527 0.0408 0.00255" rgba="0.24 0.3 0.61 1" group="0" friction="2 .01 .001" density="180" solref=".006 1" condim="4" />
+          <geom name="detent_cam" type="sphere" pos="0.03825 0.0 0.0085" size="0.0046749999999999995" rgba="0.35 0.37 0.39 1" group="0" friction=".15 .001 .0001" density="180" solref=".004 1" />
+          <geom name="fascia" type="box" pos="-0.057800000000000004 0.0 0.03315" size="0.00255 0.04165 0.0255" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+          <geom name="carry_mount" type="box" pos="-0.06545 0.0 0.05355" size="0.007649999999999999 0.015299999999999998 0.023799999999999998" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+          <geom name="carry_stem-1" type="box" pos="-0.0765 -0.019549999999999998 0.07735" size="0.01785 0.00425 0.0051" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+          <geom name="carry_post-1" type="box" pos="-0.08925 -0.019549999999999998 0.08754999999999999" size="0.00425 0.00425 0.0102" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+          <geom name="carry_stem1" type="box" pos="-0.0765 0.019549999999999998 0.07735" size="0.01785 0.00425 0.0051" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+          <geom name="carry_post1" type="box" pos="-0.08925 0.019549999999999998 0.08754999999999999" size="0.00425 0.00425 0.0102" rgba="0.24 0.3 0.61 1" group="0" friction=".9 .004 .0001" density="180" solref=".006 1" />
+          <geom name="carry_tab" type="box" pos="-0.08925 0.0 0.09860000000000001" size="0.0085 0.023799999999999998 0.0051" rgba="0.2 0.21 0.22 1" group="0" friction="2 .006 .001" density="180" solref=".006 1" condim="4" />
+          <site name="drawer_grip" pos="-0.08925 0.0 0.09860000000000001" size="0.0017" rgba="0 0 0 0" />
+          <geom name="front_badge_0" type="box" pos="-0.06069 -0.011049999999999999 0.024650000000000002" size="0.00034 0.00255 0.0085" rgba="0.93 0.88 0.73 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+          <geom name="front_badge_1" type="box" pos="-0.06069 0.0 0.024650000000000002" size="0.00034 0.00255 0.0085" rgba="0.93 0.88 0.73 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+          <geom name="front_badge_2" type="box" pos="-0.06069 0.011049999999999999 0.024650000000000002" size="0.00034 0.00255 0.0085" rgba="0.93 0.88 0.73 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+        </body>
+        <body name="detent_plunger" pos="0.034 0.0 0.0034">
+          <joint name="detent_spring" type="slide" axis="0 0 1" range="-0.00425 0.0" stiffness="600" springref="0" damping=".08" armature=".00001" />
+          <geom name="detent_ball" type="sphere" pos="0.0 0.0 0.0" size="0.00255" rgba="0.35 0.37 0.39 1" group="0" friction=".15 .001 .0001" density="180" solref=".004 1" mass="0.000614125" />
+        </body>
+        <geom name="badge_0" type="box" pos="-0.011049999999999999 0.015299999999999998 0.06663999999999999" size="0.00255 0.009349999999999999 0.00034" rgba="0.93 0.88 0.73 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+        <geom name="badge_1" type="box" pos="0.0 0.015299999999999998 0.06663999999999999" size="0.00255 0.009349999999999999 0.00034" rgba="0.93 0.88 0.73 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+        <geom name="badge_2" type="box" pos="0.011049999999999999 0.015299999999999998 0.06663999999999999" size="0.00255 0.009349999999999999 0.00034" rgba="0.93 0.88 0.73 1" group="1" friction=".9 .004 .0001" contype="0" conaffinity="0" mass="0.0" />
+        <site name="bottom_site" pos="0.0 0.0 0.0" size="0.00085" rgba="0 0 0 0" />
+        <site name="top_site" pos="0.0 0.0 0.1105" size="0.00085" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.1785 0.0 0.0" size="0.00085" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

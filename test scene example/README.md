@@ -1,4 +1,14 @@
-# HorizonLogic Category 1: portable single-arm test scenes
+# HorizonLogic single-arm evaluation runtime
+
+**All 20 tasks are now available through `HeldoutScene` and the `single_arm` CLI.**
+See the [all-20-task guide](../docs/SINGLE_ARM_EVALUATION.md) for the selected 200
+held-out starts, installation, policies, recording and scoring. The runtime and
+constructor snapshots are in `runtime/custom_tasks/`.
+
+The section below documents the original 80 Category 1 **development examples**.
+Their `TestScene` API and example IDs remain separate from the held-out evaluator.
+
+## Legacy Category 1 development examples
 
 This package contains **80 frozen initial states: 20 each for battery orientation,
 dishwasher loading, delivery-box packing V2, and filter installation**. It includes
@@ -173,7 +183,7 @@ this fixed collection and are not included as a regeneration tool.
 
 For the measured release checks and their limits, see `validation/release-check.json`.
 Training datasets and website videos are separate and are not replaced by this
-package. Other task categories and dual-arm evaluation scenes are not included.
+package. The legacy example collection covers Category 1 only. All 20 single-arm selected tasks use the new HeldoutScene API; dual-arm environments are outside this runtime release.
 
 ## Attribution
 

@@ -1,0 +1,27 @@
+<mujoco model="sorting_tray">
+  <compiler angle="radian" autolimits="true" />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="base" type="box" pos="0 0 0.003" size="0.071 0.091 0.003" rgba="0.24 0.29 0.34 1" group="0" friction="1.5 .006 .0001" density="350" solref=".008 1" />
+        <geom name="liner" type="box" pos="0 0 0.0063" size="0.062 0.082 0.0003" rgba="0.82 0.83 0.79 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        <geom name="wallx-1" type="box" pos="-0.068 0 0.011" size="0.003 0.091 0.008" rgba="0.6 0.29 0.73 1" group="0" friction="1.5 .006 .0001" density="350" solref=".008 1" />
+        <geom name="wally-1" type="box" pos="0 -0.088 0.011" size="0.065 0.003 0.008" rgba="0.6 0.29 0.73 1" group="0" friction="1.5 .006 .0001" density="350" solref=".008 1" />
+        <geom name="wallx1" type="box" pos="0.068 0 0.011" size="0.003 0.091 0.008" rgba="0.6 0.29 0.73 1" group="0" friction="1.5 .006 .0001" density="350" solref=".008 1" />
+        <geom name="wally1" type="box" pos="0 0.088 0.011" size="0.065 0.003 0.008" rgba="0.6 0.29 0.73 1" group="0" friction="1.5 .006 .0001" density="350" solref=".008 1" />
+        <body name="legend" pos="0 .067 0">
+          <geom name="legend_white" type="box" pos="0 0 0.007" size="0.02 0.014 0.00025" rgba="0.96 0.96 0.91 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+          <geom name="legend_ink" type="box" pos="0 0 0.0073" size="0.009 0.009 0.0001" rgba="0.6 0.29 0.73 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+          <geom name="legend_barcode0" type="box" pos="0.014 -0.009 0.0073" size="0.002 0.0006 0.0001" rgba="0.17 0.2 0.22 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+          <geom name="legend_barcode1" type="box" pos="0.014 -0.004999999999999999 0.0073" size="0.002 0.0006 0.0001" rgba="0.17 0.2 0.22 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+          <geom name="legend_barcode2" type="box" pos="0.014 -0.0009999999999999992 0.0073" size="0.002 0.0006 0.0001" rgba="0.17 0.2 0.22 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+          <geom name="legend_barcode3" type="box" pos="0.014 0.003000000000000001 0.0073" size="0.002 0.0006 0.0001" rgba="0.17 0.2 0.22 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+          <geom name="legend_barcode4" type="box" pos="0.014 0.007000000000000001 0.0073" size="0.002 0.0006 0.0001" rgba="0.17 0.2 0.22 1" group="1" friction="1.5 .006 .0001" contype="0" conaffinity="0" mass="0" />
+        </body>
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.019" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.1 0 0" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

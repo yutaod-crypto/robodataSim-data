@@ -1,0 +1,42 @@
+{
+  "scope": "Diagnostic runner integration; no policy/model evaluation; overridden tiny budgets",
+  "passed": true,
+  "rows": [
+    {
+      "case": "hold",
+      "passed": true,
+      "termination_reason": "step_budget",
+      "executed_actions": 3,
+      "boundaries": 4,
+      "video_frames": {
+        "robot0_eye_in_hand": 4,
+        "wrist_lower": 4,
+        "ego": 4
+      }
+    },
+    {
+      "case": "timeout",
+      "passed": true,
+      "termination_reason": "wall_timeout",
+      "executed_actions": 0,
+      "boundaries": 1,
+      "video_frames": {
+        "robot0_eye_in_hand": 1,
+        "wrist_lower": 1,
+        "ego": 1
+      }
+    },
+    {
+      "case": "invalid",
+      "passed": true,
+      "termination_reason": "policy_error",
+      "executed_actions": 0,
+      "boundaries": 1,
+      "video_frames": {
+        "robot0_eye_in_hand": 1,
+        "wrist_lower": 1,
+        "ego": 1
+      }
+    }
+  ]
+}

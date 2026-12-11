@@ -1,0 +1,20 @@
+<mujoco model="shelf">
+  <compiler angle="radian" />
+  <asset>
+    <texture name="oak" type="2d" file="portable_bf7b040138b2311d.png" />
+    <material name="oak" texture="oak" texrepeat="1 1" specular=".12" shininess=".15" />
+    <texture name="picture" type="2d" file="portable_326da9a32027a8ed.png" />
+    <material name="picture" texture="picture" texrepeat="1 1" specular=".12" shininess=".15" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="panel" type="box" pos="0.0 0.0 0.0" size="0.076 0.115 0.004" group="0" friction="1 .005 .008" mass="0.19" material="oak" condim="6" />
+        <geom name="panel_visual" type="box" pos="0.0 0.0 0.0" size="0.076 0.115 0.004" group="1" friction="1 .005 .008" mass="0" material="oak" condim="6" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0.0 0.0 -0.01" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0.0 0.0 0.2" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.2 0.0 0.0" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

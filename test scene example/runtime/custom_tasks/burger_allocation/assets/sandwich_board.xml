@@ -1,0 +1,15 @@
+<mujoco model="sandwich_board">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="deck" type="box" pos="0 0 0.003" rgba="0.58 0.38 0.21 1" group="0" friction="1.4 .005 .0001" solref=".008 1" size="0.1 0.11 0.003" density="400" />
+        <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="top_site" pos="0 0 0.006" size=".001" rgba="0 0 0 0" />
+        <site name="horizontal_radius_site" pos="0.15 0 0" size=".001" rgba="0 0 0 0" />
+        <site name="grasp" pos="0 0 0.007" size=".001" rgba="0 0 0 0" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>
