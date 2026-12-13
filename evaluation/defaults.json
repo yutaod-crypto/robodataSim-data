@@ -1,5 +1,5 @@
 {
-  "protocol": "single_arm_scoring_v3",
+  "protocol": "single_arm_scoring_v4",
   "tasks": {
     "battery_orientation": "battery_main_axis_v2",
     "delivery_box": "original",
@@ -7,7 +7,7 @@
     "filter_installation": "original",
     "fridge_memory": "original",
     "label_memory": "supported_placement_v2",
-    "mapping_memory": "supported_placement_v2",
+    "mapping_memory": "mapping_free_choice_v1",
     "purse_memory": "supported_placement_v2",
     "connector_recovery": "supported_placement_v2",
     "lunchbox_cleanup": "original",
@@ -25,6 +25,12 @@
   "scorer_sha256": "e4c87115a80de2ffe1af277effb33232e4a18f78fdc1a8f12b7d0cea3bf4f347",
   "scorer_sha256_by_profile": {
     "supported_placement_v2": "e4c87115a80de2ffe1af277effb33232e4a18f78fdc1a8f12b7d0cea3bf4f347",
-    "battery_main_axis_v2": "7a08a9b3baf09fc81edc98980390ec05a71e3855b58a82cb05c51a7ff089f296"
+    "battery_main_axis_v2": "7a08a9b3baf09fc81edc98980390ec05a71e3855b58a82cb05c51a7ff089f296",
+    "mapping_free_choice_v1": "207669dbcb502cf37c87fcae0d17c4fba10778eb2711f3e719e4920fcc843916"
+  },
+  "profile_dependencies": {
+    "mapping_free_choice_v1": [
+      "supported_placement_v2"
+    ]
   }
 }

@@ -14,11 +14,13 @@ class DefaultRulesTest(unittest.TestCase):
             calls.append(task)
             env.evaluation_scoring_profile = profile
         module.apply = apply
-        with patch.dict(sys.modules, {'evaluation.supported_placement_v2.placement_rules_v2': module}):
+        mapping = ModuleType('mapping_fixture')
+        mapping.apply = lambda env: setattr(env, 'evaluation_scoring_profile', 'mapping_free_choice_v1')
+        with patch.dict(sys.modules, {'evaluation.supported_placement_v2.placement_rules_v2': module, 'evaluation.mapping_free_choice_v1': mapping}):
             for task, expected in DEFAULTS['tasks'].items():
                 env = configure(SimpleNamespace(), task)
                 self.assertEqual(env.evaluation_scoring_profile, expected)
-                self.assertEqual(env.evaluation_protocol, 'single_arm_scoring_v3')
+                self.assertEqual(env.evaluation_protocol, 'single_arm_scoring_v4')
         self.assertEqual(len(DEFAULTS['tasks']), 20)
         self.assertEqual(len(calls), 8)
 

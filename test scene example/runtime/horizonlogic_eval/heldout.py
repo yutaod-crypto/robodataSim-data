@@ -142,6 +142,10 @@ class HeldoutScene:
             from evaluation.supported_placement_v2.placement_rules_v2 import apply
             apply(e,self.task,self.profile)
             self.instruction=e.evaluation_instruction
+        elif self.profile=='mapping_free_choice_v1':
+            from evaluation import configure
+            configure(e,self.task,profile=self.profile)
+            self.instruction=e.evaluation_instruction
         elif self.profile=='battery_main_axis_v2':
             from evaluation.battery_main_axis_v2 import apply
             apply(e);self.instruction=e.evaluation_instruction
@@ -153,13 +157,17 @@ class HeldoutScene:
             for i in range(m.nmat):m.mat_shininess[i]=.15
         self.joints=[m.joint(n).id for n in ROBOT_JOINTS]
         self.qpos=m.jnt_qposadr[self.joints];self.qvel=m.jnt_dofadr[self.joints]
-        if self.render_enabled:self.renderer=mujoco.Renderer(m,height=self.height,width=self.width)
+        if self.render_enabled:
+            m.vis.global_.offwidth=max(m.vis.global_.offwidth,self.width)
+            m.vis.global_.offheight=max(m.vis.global_.offheight,self.height)
+            self.renderer=mujoco.Renderer(m,height=self.height,width=self.width)
         self.steps=0;self.finished=False;self.started=None
         return self.observation(),self.info('reset')
 
     def observation(self):
         if self.closed:raise RuntimeError('Scene is closed')
         d=self.env.sim.data._data
+        if self.profile=='mapping_free_choice_v1':self.instruction=self.env.instruction()
         obs={'task':self.instruction,'observation.state':d.qpos[self.qpos].astype(np.float32).copy(),
              'observation.velocity':d.qvel[self.qvel].astype(np.float32).copy()}
         if self.renderer:

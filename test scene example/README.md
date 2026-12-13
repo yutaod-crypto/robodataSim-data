@@ -201,3 +201,7 @@ there is no separate battery roll/upright requirement. The other three Category 
 tasks retain native checks. The loader records the selected task profile and
 protocol in output, and provides the revised battery instruction in observations.
 See [the battery rule](../evaluation/battery_main_axis_v2/README.md).
+
+## Mapping-memory rule update (2026-12-13)
+
+The current mapping-memory default is `mapping_free_choice_v1`: freely choose packing order and one ingredient per drawer, then retrieve from memory without searching in bread–filling–filling–bread order. See [the complete rules](../evaluation/mapping_free_choice_v1/README.md) and [ten-reset loader/replay validation](../evaluation/mapping_free_choice_v1/validation.json). Historical validation reports retain their original scoring version. The runtime now accommodates requested camera sizes above the source XML framebuffer size, including 800×512.

@@ -8,7 +8,7 @@ import mujoco
 import numpy as np
 
 PACKAGE = Path(__file__).resolve().parents[2]
-SCORING_PROTOCOL = 'single_arm_scoring_v3'
+SCORING_PROTOCOL = json.loads((PACKAGE.parent / 'evaluation/defaults.json').read_text())['protocol']
 SCORING_PROFILES = {task: 'original' for task in ('dishwasher', 'delivery_box', 'filter_installation')}
 SCORING_PROFILES['battery_orientation'] = 'battery_main_axis_v2'
 TASKS = ('battery_orientation', 'dishwasher', 'delivery_box', 'filter_installation')

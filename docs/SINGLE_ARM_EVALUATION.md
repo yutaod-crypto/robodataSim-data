@@ -167,3 +167,7 @@ compatibility with the selected states, rather than silently swapping in a newer
 asset variant. Public task modules are also included for inspection. The package
 preserves the existing robosuite license and custom-content attribution; it does
 not grant a new license to third-party assets.
+
+## Mapping-memory scoring update (2026-12-13)
+
+Current evaluation uses [`mapping_free_choice_v1`](../evaluation/mapping_free_choice_v1/README.md): choose any one-ingredient-per-drawer assignment and any packing order; close all drawers, then retrieve from memory in bread–filling–filling–bread order without searching. Stable supported stacking remains required. The published loader applies this version automatically; historical training trajectories and reports are unchanged.

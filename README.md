@@ -142,3 +142,5 @@ The current release is `single_arm_scoring_v3`. [Battery main-axis v2](evaluatio
 environment, then deliver `env.evaluation_instruction` for revised tasks. The extension
 requires the corresponding original task environments; it is not a standalone
 release of Category 2–5 simulation assets.
+
+Mapping-memory evaluation now uses freely chosen drawer assignments: [rules and version compatibility](evaluation/mapping_free_choice_v1/README.md).

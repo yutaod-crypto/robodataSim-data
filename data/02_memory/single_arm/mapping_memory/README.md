@@ -73,3 +73,7 @@ This campaign does not use the separate proposed last-ten split. Metadata such a
 `meta/info.json`'s `train: 0:50` describes the stored dataset; loaders must explicitly
 apply these episode lists. This annotation does not change trajectories or claim
 completed policy evaluation. Normalize using the 40 training episodes only.
+
+## Mapping-memory scoring update (2026-12-13)
+
+Current evaluation uses [`mapping_free_choice_v1`](../../../../evaluation/mapping_free_choice_v1/README.md): choose any one-ingredient-per-drawer assignment and any packing order; close all drawers, then retrieve from memory in bread–filling–filling–bread order without searching. Stable supported stacking remains required. The published loader applies this version automatically; historical training trajectories and reports are unchanged.
