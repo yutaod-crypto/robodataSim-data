@@ -1,0 +1,7 @@
+{
+  "task": "dishwasher",
+  "scene": "Extend the dishwasher rack, load the two large containers in the lower rack and the small container on the upper shelf, then retract the rack and close the door.\nScored requirements: Place one large vessel in each lower bay, with its full footprint contained.",
+  "objective_and_rules": "Keep large vessels within about 5.7 degrees of upright and the small vessel within about 11.5 degrees; all must be resting and nearly stationary. Return the rack fully inward and close the door.",
+  "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
+  "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
+}

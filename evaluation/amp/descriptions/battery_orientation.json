@@ -1,0 +1,7 @@
+{
+  "task": "battery_orientation",
+  "scene": "Orient the battery so its terminals match the compartment, insert it fully, then place the lid to close the compartment.\nScored requirements: Match terminal polarity, keep the battery right side up and fully seated, and place the lid level over the compartment.",
+  "objective_and_rules": "Insertion tolerances and terminal alignment remain required.",
+  "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
+  "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
+}

@@ -1,0 +1,7 @@
+{
+  "task": "flower_vase_allocation",
+  "scene": "Pour water from the shared jug into both vases to approximately their marked levels.",
+  "objective_and_rules": "Distribute the available flowers between the vases according to their opening sizes, placing each stem inside and leaving both arrangements supported.\nScored requirements: Use vase CAPACITY rather than mouth width alone to determine proportional allocation of each flower type and water. Use all flowers. Stems must pass through the opening, extend at least 45 percent of the interior depth, contact the vase, and be released; flower heads stay above the rim. Keep water within the scored marked levels and avoid spills.",
+  "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
+  "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
+}

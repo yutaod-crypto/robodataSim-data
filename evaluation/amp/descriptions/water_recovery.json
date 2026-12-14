@@ -1,0 +1,7 @@
+{
+  "task": "water_recovery",
+  "scene": "Scene: a water bottle, a target mat, a spare-cup station and possibly a tipped or upside-down cup.",
+  "objective_and_rules": "Right the existing cup; fetch the spare only when the primary cup is absent. Place the chosen cup upright within 10 degrees, released and settled with its center of mass over the physical mat and supported by it; exact centering is unnecessary. Recover the cup before pouring. Transfer at least 60 ml, spill no more than 10 ml, leave the filled cup supported on the mat and return the bottle upright. Fetching an unnecessary spare or pouring before recovery permanently fails the task.",
+  "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
+  "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
+}

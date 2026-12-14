@@ -1,0 +1,7 @@
+{
+  "task": "purse_memory",
+  "scene": "Scene: three identifiable purses, a gold key fob, a cabinet with three assigned bays and a silver tray.",
+  "objective_and_rules": "Follow the initial target cue: put the fob in the indicated purse, with that purse open, and release it. Close all three purses, then move them to the cabinet bays shown by the destination assignment. Each purse must fit inside its bay, rest upright on the cabinet floor, settle and be released; no fixed horizontal heading or exact center is required. Keep the purses closed and the fob inside during rearrangement. Then open the remembered purse first, retrieve the fob and place it fully inside the silver tray, released. Opening a wrong purse first, opening purses during rearrangement or losing the fob during rearrangement fails the task.",
+  "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
+  "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
+}

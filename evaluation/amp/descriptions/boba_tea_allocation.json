@@ -1,0 +1,7 @@
+{
+  "task": "boba_tea_allocation",
+  "scene": "Make two cups of boba milk tea from the shared limited ingredients.",
+  "objective_and_rules": "Add pearls first, then milk and tea in similar proportions. Inspect the cups and fill each approximately to its marked 75% level, reserving enough ingredients for both.\nScored requirements: Retrieve both cups. Add toppings before liquids. Each cup needs 8\u201312 ml toppings, 97.5\u2013127.5 ml total contents, and milk fraction 35\u201345 percent of milk plus tea. Keep each ingredient amount and total amount within 20 percent relative difference between cups. Leave cups upright and released on their own mats, within 2.3 cm of each mat center. Return source containers upright on the table. Total spill must stay at most 8 ml and each ingredient spill at most 5 percent of its initial supply.",
+  "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
+  "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
+}

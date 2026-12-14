@@ -1,0 +1,7 @@
+{
+  "task": "bench_assembly",
+  "scene": "Scene: a tabletop, two leg frames, assembly supports and a green destination region.",
+  "objective_and_rules": "Turn the tabletop over to expose its underside clips. Install and release both leg frames into their matching sockets while the underside is exposed. Keep both frames correctly connected while turning the assembled bench upright. Place it with all four foot footprints inside the marked green region, supported by the table, settled and fully released. The tabletop need not be centered on one target point. Turning over before both frames are installed, or losing a connection at turnover, permanently fails the task.",
+  "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
+  "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
+}

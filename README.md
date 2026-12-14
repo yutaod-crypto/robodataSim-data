@@ -26,6 +26,15 @@ installation, native environments/controllers, current scoring, context restorat
 three-camera observations and a bounded policy runner for all **200 selected
 single-arm test starts**. No training recordings are needed.
 
+## AMP agent evaluation
+
+The [portable AMP setup](evaluation/amp/README.md) includes the simulator adapter,
+account/API transports, caching/context settings, descriptions, recordings and a
+configurable **150-call** limit. Label memory has campaign-parity validation;
+the shared bridge has bounded checks across all 20 single-arm tasks.
+The [dual-arm adaptation guide](evaluation/amp/DUAL_ARM.md) explains how to extend
+this setup; dual-arm execution is not yet validated by this package.
+
 ## Test scene examples
 
 The [single-arm test initial states](docs/SINGLE_ARM_INITIAL_STATES.md) provide
