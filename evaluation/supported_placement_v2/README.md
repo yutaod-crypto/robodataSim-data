@@ -2,6 +2,8 @@
 
 This default evaluator revision removes unnecessary centering and heading requirements in eight single-arm HorizonLogic tasks. It replaces pose proxies with region membership and physical support while retaining native memory, ordering, insertion, quantity and closure requirements.
 
+**Historical protocol ID: `supported_placement_v2`.** Current defaults extend this version with [surface placement v3](../surface_placement_v3/README.md). In particular, v2 changed connector table staging but retained the damaged-part discard-center circle; the newer profile corrects that separate omission.
+
 **Protocol ID: `supported_placement_v2`.** Original task source, recorded trajectories, historical results are unchanged. The current aggregate release is `single_arm_scoring_v3`; its separate [battery amendment](../battery_main_axis_v2/README.md) applies to Category 1 battery. Do not combine success rates from different scoring versions.
 
 | Task | Revised placement rule | Retained requirements |

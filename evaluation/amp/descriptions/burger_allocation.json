@@ -1,7 +1,7 @@
 {
   "task": "burger_allocation",
   "scene": "Make two sandwiches.",
-  "objective_and_rules": "Distribute the six ready-cut cucumber slices, meat and limited sauce in proportion to the bread sizes. Cut only the meat. Inspect the sauce and add matching bread tops.\nScored requirements: Use all six precut cucumber slices and all bread and meat; cut the meat into two portions. Build one supported sandwich on each plate, with fillings between matching bread slices and sauce allocated in proportion to bread area. Bottom bread must contact its plate within 2.5 cm of the plate center. Keep ingredients supported with adequate overlap and release all food. Minimize sauce spill (at most 0.6 ml).",
+  "objective_and_rules": "Distribute the six ready-cut cucumber slices, meat and limited sauce in proportion to the bread sizes. Cut only the meat. Inspect the sauce and add matching bread tops.\nScored requirements: Use all six precut cucumber slices and all bread and meat; cut the meat into two portions. Build one supported sandwich on each plate, with fillings between matching bread slices and sauce allocated in proportion to bread area. Bottom bread must be physically supported on its plate with its center of mass over the plate floor; no plate-center target. Keep ingredients supported with adequate overlap and release all food. Minimize sauce spill (at most 0.6 ml).",
   "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
   "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
 }

@@ -32,6 +32,7 @@ def make_scene(task,start,**unused):
             del enhanced
             e.reset_from_xml_string(xml);e.sim.reset();e.sim.set_state_from_flattened(wrapper.arrays['state']);e.sim.forward()
             restore_context(e,name,wrapper.context,wrapper.arrays)
+            if hasattr(e, 'evaluation_after_restore'):e.evaluation_after_restore()
             # Reapply wrappers after model reload; published scoring only.
             from evaluation import configure
             if not hasattr(e,'evaluation_scoring_profile'):configure(e,name,profile=wrapper.profile)

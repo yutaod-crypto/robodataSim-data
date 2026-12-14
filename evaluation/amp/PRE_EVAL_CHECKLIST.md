@@ -134,3 +134,14 @@ must communicate those assignments and all other rules explicitly. The temporary
 | Ready to run? State evidence or unresolved blocker | |
 
 Do not mark an item complete without evidence. Report missing information plainly.
+
+## Placement-rule review follow-up — 2026-12-14
+
+A native rule or a rule already described to the model is not automatically reasonable.
+For each effective checker (including selected overrides and history gates), record:
+condition, source, physical/task justification, public wording, and decision.
+Test off-center/rotated but physically supported states as well as invalid states.
+A successful reset/adapter test is not approval of scoring semantics. Keep unresolved
+questions visible; report them before the affected trial. See the 20-task review in
+`evaluation/RULE_REVIEW_20261214.md`; only its three requested fridge amendments
+are approved in this revision. Do not silently change other tasks or mix rule versions.

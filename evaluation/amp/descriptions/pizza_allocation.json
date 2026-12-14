@@ -1,7 +1,7 @@
 {
   "task": "pizza_allocation",
   "scene": "Pour the shared tomato sauce onto both pizza bases and spread it with the brush.",
-  "objective_and_rules": "Pour cheese onto both pizzas, allocating sauce and cheese in proportion to pizza size. Inspect the coverage and leave the tools and containers safely parked.\nScored requirements: Allocate sauce and cheese in proportion to pizza base area, spread sauce across each base and keep toppings supported on the pizzas. Avoid spills and conserve the shared ingredients. Return the sauce container, brush and cheese container released, supported on the table and upright within about 26 degrees.",
+  "objective_and_rules": "Pour cheese onto both pizzas, allocating sauce and cheese in proportion to pizza size. Inspect the coverage and leave the tools and containers safely parked.\nScored requirements: Allocate sauce and cheese in proportion to pizza base area, spread sauce across each base and keep toppings supported on the pizzas. Avoid spills and conserve the shared ingredients. Return the sauce and cheese containers released, supported on the table and upright within about 26 degrees. Leave the brush released and supported on the table in any orientation.",
   "observation_rules": "Use the three RGB-D cameras and robot state. Do not access demonstrations, hidden simulator object poses or prior episode programs.",
   "termination_rules": "Success is decided by the published evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call and wall-time limits apply."
 }

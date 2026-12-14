@@ -142,7 +142,7 @@ class HeldoutScene:
             from evaluation.supported_placement_v2.placement_rules_v2 import apply
             apply(e,self.task,self.profile)
             self.instruction=e.evaluation_instruction
-        elif self.profile=='mapping_free_choice_v1':
+        elif self.profile in ('mapping_free_choice_v1','fridge_contact_v3','surface_placement_v3'):
             from evaluation import configure
             configure(e,self.task,profile=self.profile)
             self.instruction=e.evaluation_instruction

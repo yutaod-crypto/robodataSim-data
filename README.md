@@ -146,10 +146,6 @@ running `git lfs pull`. See the [dual-arm dataset guide](docs/DUAL_ARM_DATASETS.
 
 ## Versioned single-arm evaluation rules
 
-The current release is `single_arm_scoring_v3`. [Battery main-axis v2](evaluation/battery_main_axis_v2/README.md) requires the battery inside, correct main-axis polarity, and the cap on; there is no independent battery roll/upright gate. [Supported placement v2](evaluation/supported_placement_v2/README.md) continues to apply to eight other single-arm tasks. All other task rules, datasets, and historical results remain unchanged. Use
-`from evaluation import configure; configure(env, task)` after restoring a fresh
-environment, then deliver `env.evaluation_instruction` for revised tasks. The extension
-requires the corresponding original task environments; it is not a standalone
-release of Category 2–5 simulation assets.
+The current default is `single_arm_scoring_v6`. [Surface placement v3](evaluation/surface_placement_v3/README.md) removes unnecessary centering in boba, burger, lunchbox and connector discard, and removes brush orientation in pizza. [Fridge contact v3](evaluation/fridge_contact_v3/README.md) removes staging orientation/point targets, cleaning-pad centering/flatness and sponge-return orientation. [Mapping free choice](evaluation/mapping_free_choice_v1/README.md), [battery main-axis v2](evaluation/battery_main_axis_v2/README.md), and the other [supported placement](evaluation/supported_placement_v2/README.md) amendments remain active. See the [20-task rule review](evaluation/RULE_REVIEW_20261214.md) for restrictions still under review.
 
-Mapping-memory evaluation now uses freely chosen drawer assignments: [rules and version compatibility](evaluation/mapping_free_choice_v1/README.md).
+Use `from evaluation import configure; configure(env, task)` after restoring a fresh environment, then deliver `env.evaluation_instruction` for revised tasks. The portable task runtime is in [test scene example](test%20scene%20example/README.md). Record the rule profile with each result; do not mix historical and revised scores. Training trajectories and historical trial evidence are unchanged.
