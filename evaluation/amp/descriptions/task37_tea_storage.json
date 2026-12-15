@@ -1,0 +1,7 @@
+{
+  "task": "task37_tea_storage",
+  "scene": "Scene: two cups and saucers, a teapot and lid, a tray, a cabinet with a door, and a door prop.",
+  "objective_and_rules": "Place each cup on its saucer, close the teapot, and arrange them securely on the tray: the two cup-and-saucer sets side by side on the side away from the front grasping edge, and the teapot toward the front. One hand opens and supports the door while the other places the prop. Once the prop supports the door, grasp the tray from the front with both hands and carry it into the cabinet. Release only after the shelf supports the tray, keeping the wrists outside the cabinet opening at release. Support the door again before removing the prop, return the prop, and then close the door. During transport keep tea-item tilt below 12 degrees and tray tilt below 5 degrees. Finish with the tea set settled on the tray and the door closed.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply. Lifting before loading the tea set or establishing prop support, releasing the tray before shelf support, or removing the prop without renewed door support records a process violation."
+}

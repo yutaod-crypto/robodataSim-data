@@ -1,0 +1,7 @@
+{
+  "task": "task29_cake_decoration",
+  "scene": "Scene: three cake layers, filling fruit and top-decoration fruit, a cream dispenser, a cake board, and a box. Initial cream stock is 99.6 ml, of which 0.6 ml is unusable residual material.",
+  "objective_and_rules": "Make a three-layer fruit and cream cake. Each of the two fillings has four cream dollops and four fruit slices. The top has six dollops, with two portions each of strawberry, blueberry, and kiwi. Make each dollop with 6.6 ml of cream; the limited stock cannot be replenished. Cooperate to hold and operate the dispenser, and park it securely before placing fruit and stacking the next cake layer. Dollops and fruit must be supported by their corresponding cake layer. Both fillings and the top decoration must be complete and the stack stable. Uniform spreading and side coating are not required. Together support the cake board to place the cake in the box, close the front panel and lid, and leave it settled for delivery.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply."
+}

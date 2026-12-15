@@ -25,3 +25,11 @@ To provide your own description:
 The loader rejects empty fields, missing fields, mismatched tasks, and obvious template placeholders. This checks formatting, **not semantic agreement with the checker**; the researcher must perform that review. The supplied non-label descriptions are starting points and require task-specific review. They do not grant a validated campaign claim for other tasks.
 
 Do not include: hidden labels/assignments, exact simulator object coordinates, demonstrations, expert action sequences, previous successful programs, private debugging conclusions, credentials or API keys. Explain requirements, not a solution program.
+
+## Dual-arm tasks
+
+The twenty `descriptions/task*.json` files contain the English translation of the user-approved dual-arm descriptions. They use the same four task fields as the single-arm files. The policy assigns work between arms; required cooperation, support, and handoffs still apply.
+
+For `task31_repair_kit`, append only the `public_order_text` from the `public_order_variants` entry matching the selected `episode_NNN`. The five variants cover the ten held-out repair-kit cases. Do not append the legacy scene instruction or orders for another case.
+
+Robot/controller interface documentation is supplied separately by the dual-arm adapter. These files are task descriptions, not a new evaluator. Existing native checkers still contain some fixed-arm and preset-sequence restrictions; updating descriptions does not claim those scorer restrictions have been changed or validated against free arm assignment.

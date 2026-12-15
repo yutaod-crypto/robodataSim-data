@@ -1,0 +1,7 @@
+{
+  "task": "task16_batch_delivery",
+  "scene": "Scene: two kits to assemble, parts, blank cards, lids, a tray, and a destination-notice screen. Each kit contains three parts and one blank card.",
+  "objective_and_rules": "Assemble two kits, placing all three parts and a blank card in each before closing its lid. During assembly, watch for and remember the briefly displayed destination. Only after both kits are complete and closed may they be loaded onto the tray. Deliver the complete batch together to the announced destination. Contents must remain complete, lids closed, and the tray supported and released at the destination. Do not split the batch into separate deliveries. The first destination choice must be correct.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself. The destination notice does not reappear after it disappears, and the answer is not shown again at delivery.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply. Closing an incomplete kit, loading before both lids are closed, or choosing the wrong first destination cannot be repaired for the corresponding process or first-choice score by later correction."
+}

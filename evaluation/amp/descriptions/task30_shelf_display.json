@@ -1,0 +1,7 @@
+{
+  "task": "task30_shelf_display",
+  "scene": "Scene: a vase, an owl sculpture, a spiral tower ornament, three bases and top panels, eleven shared riser frames, and corresponding display bays.",
+  "objective_and_rules": "Allocate the eleven shared riser frames to build a rack for each artwork. Each artwork must fit upright, its top panel must rest securely on the frame structure, and the complete rack must fit its assigned bay. Complete the base, frames, artwork, and top panel at the assembly area before both hands carry the rack by its base handles. Deliver the spiral tower first, then the vase, then the owl. Release each complete rack only after it is supported and settled. Artwork must not tip and the rack must not come apart during transport.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply. Transporting an incomplete rack, transporting without both hands holding it, or violating delivery order records a process violation."
+}

@@ -1,0 +1,7 @@
+{
+  "task": "task7_breakfast_table",
+  "scene": "Scene: a folding breakfast table, adjustment shims, two plates, two full water cups, two spoons, and two forks.",
+  "objective_and_rules": "Unfold the table. Before serving, physically press and release each of its four corners to check for rocking or tilt. Each effective corner press must exceed 1 N for at least 0.7 seconds. The range of table-foot movement under load must not exceed 1 mm, and released table tilt must not exceed 0.5 degrees. If unstable, adjust with shims and repeat all four corner checks. Once stable, place the two plates, two full cups, two spoons, and two forks. All items must be supported by the tabletop and released, with final tilt below 2 degrees. Cumulative spill must not exceed 0.05 ml per cup.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply. Picking up a plate to begin serving before table stability is established violates the required order; checking afterward does not erase that violation."
+}

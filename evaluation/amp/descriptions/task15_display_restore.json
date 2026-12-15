@@ -1,0 +1,7 @@
+{
+  "task": "task15_display_restore",
+  "scene": "Scene: six displayed objects, their old pads, replacement pads, and a shared staging mat.",
+  "objective_and_rules": "Remember the identity, original position, and orientation of each of the six objects. Move all objects to the shared staging mat before removing any old pad. Recycle all old pads before installing new ones, and install all new pads before replacing any object. Restore each object directly from memory to its original slot, position, and orientation. Its first return slot must be correct. Final position error must be below 12 mm and orientation error below 0.15 radians. Release the objects and leave the display stable, with position changes below 3 mm over the final approximately one second.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply. Skipping a prerequisite stage or choosing a wrong first return slot is not erased by correcting the final state."
+}

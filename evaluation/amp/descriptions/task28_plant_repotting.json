@@ -1,0 +1,7 @@
+{
+  "task": "task28_plant_repotting",
+  "scene": "Scene: three differently sized pots, matching seedlings, and a spouted cup containing a limited soil supply. This version uses dry-soil transplanting.",
+  "objective_and_rules": "Transplant each seedling into its corresponding pot. Allocate the shared cup’s soil across all three pots without replenishment. Keep the pots in place. Add base soil before inserting each seedling, support it upright while backfilling, and release only after the root ball is adequately supported. Finish with seedlings upright and root balls firmly supported by soil, not merely leaning against pot walls. Keep seedling tilt below 8 degrees throughout and pot displacement below 2 mm. Avoid spilling soil outside the pots and park the cup securely. This version does not require watering.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply."
+}

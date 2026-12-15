@@ -1,0 +1,7 @@
+{
+  "task": "task6_tool_retrieval",
+  "scene": "Scene: two drawers, ten tools, and two sorting mats. Tools may obstruct each other and require cooperation to remove.",
+  "objective_and_rules": "Open both drawers, cooperate to clear tool blockages, and remove all ten tools. Place each tool on the sorting mat corresponding to its original drawer. On each mat, the placement order along the positive Y direction of the shared coordinate frame is spatula, ladle, skimmer, rice paddle, then fork. Tools must be fully outside the drawers, supported by their corresponding mats, and released. Relative to each assigned placement location, X error must be below 30 mm and Y error below 25 mm. Close both emptied drawers, with no more than 2 mm of remaining opening.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself. Use tool shape, original drawer, and mat markings to identify the assigned locations. Placement on an arbitrary mat does not complete sorting.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply."
+}

@@ -1,0 +1,7 @@
+{
+  "task": "task5_toolbox_sorting",
+  "scene": "Scene: a toolbox with a separate lid, a hammer, a wrench, a screwdriver, and pliers. The box has matching tool-shaped cutouts.",
+  "objective_and_rules": "Use both hands to remove the lid. Return the hammer, wrench, screwdriver, and pliers to their matching cutouts. Choose the tool order yourself and avoid interfering with the other arm in confined areas. All four tools must be in the correct cutouts, supported and released before both hands close the lid flat. A closed lid does not replace correct tool placement.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply."
+}

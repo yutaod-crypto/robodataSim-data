@@ -1,0 +1,7 @@
+{
+  "task": "task8_vacuum_dustcup",
+  "scene": "Scene: a vacuum body, a removable dust cup with a bottom lid and mounting latch, sixteen debris pieces, and a waste bin.",
+  "objective_and_rules": "Use one hand to stabilize the vacuum body while the other grasps the upper dust-cup shell and removes it. Cooperate to open the bottom lid and empty all sixteen debris pieces into the bin. The hand holding the dust cup must keep the same grasp from removal through reinstallation. Close the bottom lid after emptying, stabilize the body, reinstall the cup, close the mounting latch, and release both hands. All debris must be in the bin, with none left in the cup or elsewhere. Installed cup position error must be below 7 mm and orientation error below 0.08 radians. Both lids and the mounting latch must have closure-angle errors below 0.06 radians.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply."
+}

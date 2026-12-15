@@ -1,0 +1,7 @@
+{
+  "task": "task23_candy_packing",
+  "scene": "Scene: twenty-four candies, a source area, a scoop, three packing boxes, and lids.",
+  "objective_and_rules": "Use the scoop to pack exactly three candies into each box. The scoop-holding hand must keep the same grasp throughout; the other hand handles excess candies in the suspended scoop and the lids. Before pouring, account for candies already in the box. If short, you may pour and scoop more. If the load would overfill the box, first return the excess from the suspended scoop to the source and release it, then pour. Do not directly add candies to a box with the free hand, or overfill first and remove candies afterward. Close each box only when correct, and do not change a completed box’s contents. Finish with three candies in each box, fifteen at the source, none in the scoop, and none on or off the table. Keep holding the scoop at the end.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply. Overfilling, closing before the correct count, losing the scoop grasp, or dropping candy records a process violation; restoring the count afterward does not erase it."
+}

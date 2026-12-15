@@ -1,0 +1,7 @@
+{
+  "task": "task13_container_transfer",
+  "scene": "Scene: red and white blocks, three identical opaque containers, and a finish area. An initial presentation shows the blocks being organized.",
+  "objective_and_rules": "Watch the initial organization of the red and white blocks and remember which container actually receives the red block. After taking control, select that container directly from memory and carry it to the finish area with both hands. The entire container must be inside the finish area, upright, stable, and released, with no block falling out. The first selection must be correct. Do not try containers in turn or switch containers to search for the answer.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself. The environment performs the initial presentation automatically. Observe and retain that history; control of the arms is handed over afterward. The current image after the red block is concealed cannot replace the earlier observation.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply. A wrong first selection or switching to another container cannot be repaired for the first-choice memory score by eventually transferring the correct container."
+}

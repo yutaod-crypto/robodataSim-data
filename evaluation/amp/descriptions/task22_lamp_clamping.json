@@ -1,0 +1,7 @@
+{
+  "task": "task22_lamp_clamping",
+  "scene": "Scene: a table edge, a clamp with a tightening handle, and a lamp to insert into it.",
+  "objective_and_rules": "Mount the clamp on the table edge. One hand stabilizes it while the other turns the handle. Physically test for looseness, adjust and retest if necessary, and install the lamp only after stability is confirmed. During the test, release the tightening hand and use the supporting hand to apply a 12 N lateral test force for at least 0.25 seconds. Clamp horizontal displacement must be below 3.5 mm. After passing the test, cooperate to stabilize the clamp and insert the lamp. Horizontal and vertical mating errors must each be below 3 mm and lamp tilt below 6 degrees. Finish with the clamp secure, the lamp stable, and both hands released.",
+  "observation_rules": "Use the public RGB-D cameras, robot state, and visible task feedback. Do not access demonstrations, hidden object poses, hidden answers, or programs from previous cases. Assign work between the two arms yourself. Use the public force-test control interface. The test direction is positive Y in the shared coordinate frame. Interface instructions are provided separately; the interface supplies no hidden stability answer.",
+  "termination_rules": "Success is decided by the evaluator. A false intermediate success check is not itself a permanent failure. The declared control-step, model-call, and wall-time limits apply. Seating the lamp before passing the stability test violates the installation prerequisite."
+}
