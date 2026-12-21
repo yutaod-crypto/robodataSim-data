@@ -1,0 +1,371 @@
+<mujoco model="HorizonLogic shared background">
+  <compiler angle="radian" />
+  <option impratio="20" density="1.2" viscosity="2e-05" cone="elliptic" timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" />
+  <size njmax="5000" nconmax="5000" />
+  <visual>
+    <map znear="0.001" />
+    <global offwidth="1600" offheight="1000" />
+    <headlight ambient="0.3 0.3 0.3" diffuse="0.25 0.25 0.25" specular=".12 .12 .12" active="1" />
+    <quality shadowsize="4096" offsamples="4" />
+  </visual>
+  <asset>
+    <texture type="skybox" colorspace="auto" builtin="gradient" rgb1="0.9 0.9 1" rgb2="0.2 0.3 0.4" width="256" height="1536" />
+    <material name="robot0_Face636_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Part__Feature017_001" shininess="0.45" />
+    <material name="robot0_Part__Feature018_001" shininess="0.45" />
+    <material name="robot0_Part__Feature019_001" shininess="0.45" />
+    <material name="robot0_Part__Feature022_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Part__Feature023_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell001_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell002_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell003_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell009_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell010_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature_001" shininess="0.45" />
+    <material name="robot0_Part__Feature024" shininess="0.45" />
+    <material name="robot0_Part__Feature001_010_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature002_007_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature003_004_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature_001_001_001_002" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature001_001_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature002_001_003_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature003_001_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature_002_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature_002_004_003" shininess="0.45" />
+    <material name="robot0_Shell001_001_001_003" shininess="0.45" rgba="0.25 0.25 0.25 1" />
+    <material name="robot0_Shell_001_001_003" shininess="0.45" />
+    <material name="robot0_Face064_002_001_002_001" shininess="0.45" rgba="1 0 0 1" />
+    <material name="robot0_Face065_002_001_002_001" shininess="0.45" rgba="0 1 0 1" />
+    <material name="robot0_Face374_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Face539_002_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature001_009_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature002_006_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell002_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell003_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell004_001_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell005_001_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell006_003_002_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell007_002_002_001" shininess="0.45" rgba="0.25 0.25 0.25 1" />
+    <material name="robot0_Shell011_002_002_001" shininess="0.45" />
+    <material name="robot0_Shell012_002_002_001" shininess="0.45" />
+    <material name="robot0_Shell_003_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Union001_001_001_002_001" shininess="0.45" rgba="0.039216 0.541176 0.780392 1" />
+    <material name="robot0_Union_001_001_002_001" shininess="0.45" rgba="0.039216 0.541176 0.780392 1" />
+    <material name="robot0_Part__Mirroring001_004_002" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring002_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring003_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring004_004_002" shininess="0.45" />
+    <material name="robot0_Part__Mirroring005_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring006_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring007_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring_004_001" shininess="0.45" rgba="0.898039 0.917647 0.929412 1" />
+    <mesh name="robot0_link0" file="assets/robot/1bc4579f46_link0.stl" />
+    <mesh name="robot0_link1" file="assets/robot/3ed3d416de_link1.stl" />
+    <mesh name="robot0_link2" file="assets/robot/dec5a5e049_link2.stl" />
+    <mesh name="robot0_link3" file="assets/robot/b277efb255_link3.stl" />
+    <mesh name="robot0_link4" file="assets/robot/1b6b13de11_link4.stl" />
+    <mesh name="robot0_link5" file="assets/robot/3f38d9e972_link5.stl" />
+    <mesh name="robot0_link6" file="assets/robot/ddb90613eb_link6.stl" />
+    <mesh name="robot0_link7" file="assets/robot/756874cb72_link7.stl" />
+    <mesh name="robot0_link0_vis_0" file="assets/robot/c19d99e86d_link0_vis_0.obj" />
+    <mesh name="robot0_link0_vis_1" file="assets/robot/bbb3cd8b38_link0_vis_1.obj" />
+    <mesh name="robot0_link0_vis_2" file="assets/robot/c57717a466_link0_vis_2.obj" />
+    <mesh name="robot0_link0_vis_3" file="assets/robot/0515597262_link0_vis_3.obj" />
+    <mesh name="robot0_link0_vis_4" file="assets/robot/bbb2d03c56_link0_vis_4.obj" />
+    <mesh name="robot0_link0_vis_5" file="assets/robot/7654eb77af_link0_vis_5.obj" />
+    <mesh name="robot0_link0_vis_6" file="assets/robot/b891d58e8e_link0_vis_6.obj" />
+    <mesh name="robot0_link0_vis_7" file="assets/robot/a940a4a828_link0_vis_7.obj" />
+    <mesh name="robot0_link0_vis_8" file="assets/robot/d062c3b382_link0_vis_8.obj" />
+    <mesh name="robot0_link0_vis_9" file="assets/robot/88ca9cc644_link0_vis_9.obj" />
+    <mesh name="robot0_link0_vis_10" file="assets/robot/80ea2b2b5f_link0_vis_10.obj" />
+    <mesh name="robot0_link0_vis_11" file="assets/robot/bf709e8da6_link0_vis_11.obj" />
+    <mesh name="robot0_link1_vis" file="assets/robot/9a347cb9bc_link1_vis.obj" />
+    <mesh name="robot0_link2_vis" file="assets/robot/03cf269114_link2_vis.obj" />
+    <mesh name="robot0_link3_vis_0" file="assets/robot/240b1ff2d4_link3_vis_0.obj" />
+    <mesh name="robot0_link3_vis_1" file="assets/robot/826849cb96_link3_vis_1.obj" />
+    <mesh name="robot0_link3_vis_2" file="assets/robot/dd5249339a_link3_vis_2.obj" />
+    <mesh name="robot0_link3_vis_3" file="assets/robot/c868071f44_link3_vis_3.obj" />
+    <mesh name="robot0_link4_vis_0" file="assets/robot/6719db3477_link4_vis_0.obj" />
+    <mesh name="robot0_link4_vis_1" file="assets/robot/383b1ff6a3_link4_vis_1.obj" />
+    <mesh name="robot0_link4_vis_2" file="assets/robot/237245dc98_link4_vis_2.obj" />
+    <mesh name="robot0_link4_vis_3" file="assets/robot/af17b60d84_link4_vis_3.obj" />
+    <mesh name="robot0_link5_vis_0" file="assets/robot/9ac1e49eed_link5_vis_0.obj" />
+    <mesh name="robot0_link5_vis_1" file="assets/robot/98d679ff0a_link5_vis_1.obj" />
+    <mesh name="robot0_link5_vis_2" file="assets/robot/d6fdc1ba45_link5_vis_2.obj" />
+    <mesh name="robot0_link6_vis_0" file="assets/robot/55442104f5_link6_vis_0.obj" />
+    <mesh name="robot0_link6_vis_1" file="assets/robot/e05eb4f70c_link6_vis_1.obj" />
+    <mesh name="robot0_link6_vis_2" file="assets/robot/9e5e42424b_link6_vis_2.obj" />
+    <mesh name="robot0_link6_vis_3" file="assets/robot/9ea0b23a08_link6_vis_3.obj" />
+    <mesh name="robot0_link6_vis_4" file="assets/robot/c35f10bdbe_link6_vis_4.obj" />
+    <mesh name="robot0_link6_vis_5" file="assets/robot/e401a16513_link6_vis_5.obj" />
+    <mesh name="robot0_link6_vis_6" file="assets/robot/f9bcffb4a9_link6_vis_6.obj" />
+    <mesh name="robot0_link6_vis_7" file="assets/robot/7f1b2cd69d_link6_vis_7.obj" />
+    <mesh name="robot0_link6_vis_8" file="assets/robot/04b15a136a_link6_vis_8.obj" />
+    <mesh name="robot0_link6_vis_9" file="assets/robot/c6682f4980_link6_vis_9.obj" />
+    <mesh name="robot0_link6_vis_10" file="assets/robot/957008ce28_link6_vis_10.obj" />
+    <mesh name="robot0_link6_vis_11" file="assets/robot/bb5ea7dd68_link6_vis_11.obj" />
+    <mesh name="robot0_link6_vis_12" file="assets/robot/5c9e307064_link6_vis_12.obj" />
+    <mesh name="robot0_link6_vis_13" file="assets/robot/9f656cf840_link6_vis_13.obj" />
+    <mesh name="robot0_link6_vis_14" file="assets/robot/0cbf5944fe_link6_vis_14.obj" />
+    <mesh name="robot0_link6_vis_15" file="assets/robot/217d0471f9_link6_vis_15.obj" />
+    <mesh name="robot0_link6_vis_16" file="assets/robot/63b175748b_link6_vis_16.obj" />
+    <mesh name="robot0_link7_vis_0" file="assets/robot/ab3f2ed4a4_link7_vis_0.obj" />
+    <mesh name="robot0_link7_vis_1" file="assets/robot/09465f0453_link7_vis_1.obj" />
+    <mesh name="robot0_link7_vis_2" file="assets/robot/b5bab14bbc_link7_vis_2.obj" />
+    <mesh name="robot0_link7_vis_3" file="assets/robot/f2f79c5a15_link7_vis_3.obj" />
+    <mesh name="robot0_link7_vis_4" file="assets/robot/d26ac16efe_link7_vis_4.obj" />
+    <mesh name="robot0_link7_vis_5" file="assets/robot/67c924f373_link7_vis_5.obj" />
+    <mesh name="robot0_link7_vis_6" file="assets/robot/ff1e5769db_link7_vis_6.obj" />
+    <mesh name="robot0_link7_vis_7" file="assets/robot/f2bdfb8c18_link7_vis_7.obj" />
+    <mesh name="fixed_mount0_pedestal" file="assets/robot/5ff229ef3f_pedestal.stl" />
+    <mesh name="gripper0_right_hand" file="assets/robot/df4d9af891_hand.stl" />
+    <mesh name="gripper0_right_hand_vis" file="assets/robot/31e52df6d0_hand_vis.stl" />
+    <mesh name="gripper0_right_finger" file="assets/robot/e45e826583_finger.stl" />
+    <mesh name="gripper0_right_finger_vis" file="assets/robot/5cf9c69e8c_finger_vis.stl" />
+    <texture name="shared_oak" type="2d" file="assets/oak.png" />
+    <texture name="shared_plaster" type="2d" file="assets/plaster.png" />
+    <texture name="shared_concrete" type="2d" file="assets/concrete.png" />
+    <material name="wood" rgba="0.95 0.91 0.83 1.0" specular="0.18" shininess="0.28" texture="shared_oak" texrepeat="2 2" texuniform="true" />
+    <material name="wall" rgba="0.95 0.95 0.95 1.0" specular="0.04" shininess="0.28" texture="shared_plaster" texrepeat="2 2" texuniform="true" />
+    <material name="floor" rgba="0.85 0.85 0.85 1.0" specular="0.08" shininess="0.28" texture="shared_concrete" texrepeat="2 2" texuniform="true" />
+    <material name="sage" rgba="0.3 0.43 0.4 1.0" specular="0.2" shininess="0.28" />
+    <material name="cream" rgba="0.79 0.78 0.71 1.0" specular="0.15" shininess="0.28" />
+    <material name="metal" rgba="0.6 0.64 0.67 1.0" specular="0.48" shininess="0.28" />
+    <material name="dark" rgba="0.1 0.13 0.15 1.0" specular="0.15" shininess="0.28" />
+    <material name="glass" rgba="0.65 0.79 0.85 1.0" specular="0.35" shininess="0.28" />
+  </asset>
+  <worldbody>
+    <body name="robot0_base" pos="-.76 0 .912">
+      <inertial pos="0 0 0" mass="0" diaginertia="0 0 0" />
+      <camera name="robot0_robotview" pos="1 0 0.4" quat="0.653098 0.271041 0.271041 0.653098" />
+      <body name="robot0_link0">
+        <inertial pos="0 0 0.05" mass="4" diaginertia="0.4 0.4 0.4" />
+        <geom name="robot0_g0_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell010_001" mesh="robot0_link0_vis_0" />
+        <geom name="robot0_g1_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell009_001" mesh="robot0_link0_vis_1" />
+        <geom name="robot0_g2_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell003_001" mesh="robot0_link0_vis_2" />
+        <geom name="robot0_g3_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_001" mesh="robot0_link0_vis_3" />
+        <geom name="robot0_g4_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell002_001" mesh="robot0_link0_vis_4" />
+        <geom name="robot0_g5_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell001_001" mesh="robot0_link0_vis_5" />
+        <geom name="robot0_g6_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face636_001" mesh="robot0_link0_vis_6" />
+        <geom name="robot0_g7_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature018_001" mesh="robot0_link0_vis_7" />
+        <geom name="robot0_g8_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature019_001" mesh="robot0_link0_vis_8" />
+        <geom name="robot0_g9_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature023_001" mesh="robot0_link0_vis_9" />
+        <geom name="robot0_g10_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature022_001" mesh="robot0_link0_vis_10" />
+        <geom name="robot0_g11_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature017_001" mesh="robot0_link0_vis_11" />
+        <geom name="robot0_link0_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link0" group="3" />
+        <site name="robot0_right_center" pos="0 0 0" size="0.01" group="2" rgba="1 0.3 0.3 -1" />
+        <body name="robot0_link1" pos="0 0 0.333">
+          <inertial pos="0 0 -0.07" mass="3" diaginertia="0.3 0.3 0.3" />
+          <joint name="robot0_joint1" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="5" damping="0.1" frictionloss="0.1" />
+          <geom name="robot0_g12_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_001" mesh="robot0_link1_vis" />
+          <geom name="robot0_link1_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link1" group="3" />
+          <body name="robot0_link2" quat="0.707107 -0.707107 0 0">
+            <inertial pos="0 -0.1 0" mass="3" diaginertia="0.3 0.3 0.3" />
+            <joint name="robot0_joint2" pos="0 0 0" axis="0 0 1" limited="true" range="-1.7628 1.7628" armature="2.5" damping="0.1" frictionloss="0.1" />
+            <geom name="robot0_g13_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature024" mesh="robot0_link2_vis" />
+            <geom name="robot0_link2_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link2" group="3" />
+            <body name="robot0_link3" pos="0 -0.316 0" quat="0.707107 0.707107 0 0">
+              <inertial pos="0.04 0 -0.05" mass="2" diaginertia="0.2 0.2 0.2" />
+              <joint name="robot0_joint3" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="1.66667" damping="0.1" frictionloss="0.1" />
+              <geom name="robot0_g14_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature003_004_001_002" mesh="robot0_link3_vis_0" />
+              <geom name="robot0_g15_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_007_001_002" mesh="robot0_link3_vis_1" />
+              <geom name="robot0_g16_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_010_001_002" mesh="robot0_link3_vis_2" />
+              <geom name="robot0_g17_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_001_001_001_002" mesh="robot0_link3_vis_3" />
+              <geom name="robot0_link3_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link3" group="3" />
+              <body name="robot0_link4" pos="0.0825 0 0" quat="0.707107 0.707107 0 0">
+                <inertial pos="-0.04 0.05 0" mass="2" diaginertia="0.2 0.2 0.2" />
+                <joint name="robot0_joint4" pos="0 0 0" axis="0 0 1" limited="true" range="-3.0718 -0.0698" armature="1.25" damping="0.1" frictionloss="0.1" />
+                <geom name="robot0_g18_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_001_003_001" mesh="robot0_link4_vis_0" />
+                <geom name="robot0_g19_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature003_001_003_001" mesh="robot0_link4_vis_1" />
+                <geom name="robot0_g20_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_001_003_001" mesh="robot0_link4_vis_2" />
+                <geom name="robot0_g21_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_002_003_001" mesh="robot0_link4_vis_3" />
+                <geom name="robot0_link4_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link4" group="3" />
+                <body name="robot0_link5" pos="-0.0825 0.384 0" quat="0.707107 -0.707107 0 0">
+                  <inertial pos="0 0 -0.15" mass="2" diaginertia="0.2 0.2 0.2" />
+                  <joint name="robot0_joint5" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="1" damping="0.1" frictionloss="0.1" />
+                  <geom name="robot0_g22_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell001_001_001_003" mesh="robot0_link5_vis_0" />
+                  <geom name="robot0_g23_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_001_001_003" mesh="robot0_link5_vis_1" />
+                  <geom name="robot0_g24_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_002_004_003" mesh="robot0_link5_vis_2" />
+                  <geom name="robot0_link5_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link5" group="3" />
+                  <body name="robot0_link6" quat="0.707107 0.707107 0 0">
+                    <inertial pos="0.06 0 0" mass="1.5" diaginertia="0.1 0.1 0.1" />
+                    <joint name="robot0_joint6" pos="0 0 0" axis="0 0 1" limited="true" range="-0.0175 3.7525" armature="0.833333" damping="0.01" frictionloss="0.1" />
+                    <geom name="robot0_g25_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell006_003_002_001" mesh="robot0_link6_vis_0" />
+                    <geom name="robot0_g26_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell011_002_002_001" mesh="robot0_link6_vis_1" />
+                    <geom name="robot0_g27_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell007_002_002_001" mesh="robot0_link6_vis_2" />
+                    <geom name="robot0_g28_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell005_001_001_002_001" mesh="robot0_link6_vis_3" />
+                    <geom name="robot0_g29_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell004_001_001_002_001" mesh="robot0_link6_vis_4" />
+                    <geom name="robot0_g30_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell003_002_001_002_001" mesh="robot0_link6_vis_5" />
+                    <geom name="robot0_g31_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell002_002_001_002_001" mesh="robot0_link6_vis_6" />
+                    <geom name="robot0_g32_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Union001_001_001_002_001" mesh="robot0_link6_vis_7" />
+                    <geom name="robot0_g33_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Union_001_001_002_001" mesh="robot0_link6_vis_8" />
+                    <geom name="robot0_g34_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face539_002_001_002_001" mesh="robot0_link6_vis_9" />
+                    <geom name="robot0_g35_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_003_001_002_001" mesh="robot0_link6_vis_10" />
+                    <geom name="robot0_g36_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face374_002_001_002_001" mesh="robot0_link6_vis_11" />
+                    <geom name="robot0_g37_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face065_002_001_002_001" mesh="robot0_link6_vis_12" />
+                    <geom name="robot0_g38_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face064_002_001_002_001" mesh="robot0_link6_vis_13" />
+                    <geom name="robot0_g39_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_006_001_002_001" mesh="robot0_link6_vis_14" />
+                    <geom name="robot0_g40_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_009_001_002_001" mesh="robot0_link6_vis_15" />
+                    <geom name="robot0_g41_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell012_002_002_001" mesh="robot0_link6_vis_16" />
+                    <geom name="robot0_link6_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link6" group="3" />
+                    <body name="robot0_link7" pos="0.088 0 0" quat="0.707107 0.707107 0 0">
+                      <inertial pos="0 0 0.08" mass="0.5" diaginertia="0.05 0.05 0.05" />
+                      <joint name="robot0_joint7" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="0.714286" damping="0.01" frictionloss="0.1" />
+                      <geom name="robot0_g42_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring004_004_002" mesh="robot0_link7_vis_0" />
+                      <geom name="robot0_g43_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring001_004_002" mesh="robot0_link7_vis_1" />
+                      <geom name="robot0_g44_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring007_004_001" mesh="robot0_link7_vis_2" />
+                      <geom name="robot0_g45_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring006_004_001" mesh="robot0_link7_vis_3" />
+                      <geom name="robot0_g46_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring005_004_001" mesh="robot0_link7_vis_4" />
+                      <geom name="robot0_g47_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring003_004_001" mesh="robot0_link7_vis_5" />
+                      <geom name="robot0_g48_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring002_004_001" mesh="robot0_link7_vis_6" />
+                      <geom name="robot0_g49_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring_004_001" mesh="robot0_link7_vis_7" />
+                      <geom name="robot0_link7_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link7" group="3" />
+                      <body name="robot0_right_hand" pos="0 0 0.1065" quat="0.923785 0 0 -0.382911">
+                        <inertial pos="0 0 0" mass="0.5" diaginertia="0.05 0.05 0.05" />
+                        <camera name="robot0_eye_in_hand" pos="0.05 0 0" quat="0 0.707107 0.707107 0" fovy="75" />
+                        <body name="gripper0_right_right_gripper" quat="0.707107 0 0 -0.707107">
+                          <inertial pos="0 0 0.17" quat="0.707107 0.707107 0 0" mass="0.3" diaginertia="0.09 0.07 0.05" />
+                          <geom name="gripper0_right_hand_visual" quat="0.707107 0 0 0.707107" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" mesh="gripper0_right_hand_vis" />
+                          <geom name="gripper0_right_hand_collision" quat="0.707107 0 0 0.707107" type="mesh" rgba="0 0 0 0" mesh="gripper0_right_hand" group="3" />
+                          <site name="gripper0_right_ft_frame" pos="0 0 0" size="0.01" group="1" rgba="1 0 0 -1" />
+                          <body name="gripper0_right_eef" pos="0 0 0.097">
+                            <site name="gripper0_right_grip_site" pos="0 0 0" size="0.01" group="1" rgba="1 0 0 -0.5" />
+                            <site name="gripper0_right_ee_x" pos="0.1 0 0" quat="0.707105 0 0.707108 0" size="0.005 0.1" group="1" type="cylinder" rgba="1 0 0 0" />
+                            <site name="gripper0_right_ee_y" pos="0 0.1 0" quat="0.707105 0.707108 0 0" size="0.005 0.1" group="1" type="cylinder" rgba="0 1 0 0" />
+                            <site name="gripper0_right_ee_z" pos="0 0 0.1" size="0.005 0.1" group="1" type="cylinder" rgba="0 0 1 0" />
+                            <site name="gripper0_right_grip_site_cylinder" pos="0 0 0" size="0.005 10" group="1" type="cylinder" rgba="0 1 0 -0.3" />
+                          </body>
+                          <body name="gripper0_right_leftfinger" pos="0 0 0.0524" quat="0.707107 0 0 0.707107">
+                            <inertial pos="0 0 0.05" mass="0.1" diaginertia="0.01 0.01 0.005" />
+                            <joint name="gripper0_right_finger_joint1" pos="0 0 0" axis="0 1 0" type="slide" limited="true" range="0 0.04" armature="1" damping="100" frictionloss="1" />
+                            <geom name="gripper0_right_finger1_visual" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.499 0.499 0.499 1" mesh="gripper0_right_finger_vis" />
+                            <geom name="gripper0_right_finger1_collision" type="mesh" contype="0" condim="4" rgba="0 0 0 0" mesh="gripper0_right_finger" group="3" />
+                            <body name="gripper0_right_finger_joint1_tip" pos="0 0.0085 0.056">
+                              <inertial pos="0 0 0" quat="0 0 0 1" mass="0.01" diaginertia="0.01 0.01 0.01" />
+                              <geom name="gripper0_right_finger1_pad_collision" size="0.008 0.004 0.008" pos="0 -0.005 -0.015" quat="0 0 0 1" type="box" friction="2 0.05" solref="0.01 0.5" rgba="0 0 0 0" group="3" />
+                            </body>
+                          </body>
+                          <body name="gripper0_right_rightfinger" pos="0 0 0.0524" quat="0.707107 0 0 0.707107">
+                            <inertial pos="0 0 0.05" mass="0.1" diaginertia="0.01 0.01 0.005" />
+                            <joint name="gripper0_right_finger_joint2" pos="0 0 0" axis="0 1 0" type="slide" limited="true" range="-0.04 0" armature="1" damping="100" frictionloss="1" />
+                            <geom name="gripper0_right_finger2_visual" quat="0 0 0 1" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.499 0.499 0.499 1" mesh="gripper0_right_finger_vis" />
+                            <geom name="gripper0_right_finger2_collision" quat="0 0 0 1" type="mesh" contype="0" condim="4" rgba="0 0 0 0" mesh="gripper0_right_finger" group="3" />
+                            <body name="gripper0_right_finger_joint2_tip" pos="0 -0.0085 0.056">
+                              <inertial pos="0 0 0" quat="0 0 0 1" mass="0.01" diaginertia="0.01 0.01 0.01" />
+                              <geom name="gripper0_right_finger2_pad_collision" size="0.008 0.004 0.008" pos="0 0.005 -0.015" quat="0 0 0 1" type="box" friction="2 0.05" solref="0.01 0.5" rgba="0 0 0 0" group="3" />
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="fixed_mount0_base" pos="0 0 0.01">
+        <body name="fixed_mount0_controller_box">
+          <inertial pos="-0.325 0 -0.38" mass="46.64" diaginertia="1.71363 1.27988 0.809981" />
+          <geom name="fixed_mount0_controller_box_col" size="0.11 0.2 0.265" pos="-0.325 0 -0.38" type="box" rgba="0 0 0 0" group="3" />
+        </body>
+        <body name="fixed_mount0_pedestal_feet">
+          <inertial pos="-0.1225 0 -0.758" mass="167.09" diaginertia="8.16095 9.59375 15.0785" />
+          <geom name="fixed_mount0_pedestal_feet_col" size="0.385 0.35 0.155" pos="-0.1225 0 -0.758" type="box" rgba="0 0 0 0" group="3" />
+        </body>
+        <body name="fixed_mount0_torso">
+          <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-08 1e-08 1e-08" />
+          <geom name="fixed_mount0_torso_vis" size="0.05 0.05 0.05" pos="0 0 -0.05" type="box" contype="0" conaffinity="0" group="1" rgba="0.2 0.2 0.2 1" />
+        </body>
+        <body name="fixed_mount0_pedestal">
+          <inertial pos="0 0 0" quat="0.659267 -0.259505 -0.260945 0.655692" mass="60.864" diaginertia="6.0869 5.81635 4.20915" />
+          <geom name="fixed_mount0_pedestal_vis" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.2 0.2 0.2 1" mesh="fixed_mount0_pedestal" />
+          <geom name="fixed_mount0_pedestal_col" size="0.18 0.31" pos="-0.02 0 -0.29" type="cylinder" rgba="0 0 0 0" group="3" />
+        </body>
+      </body>
+    </body>
+    <light name="warm_key" pos="-1.3 -1.5 2.8" dir="0.3 0.5 -1.0" directional="true" diffuse="0.7 0.67 0.62" ambient="0.24 0.24 0.24" castshadow="true" />
+    <light name="window_fill" pos="1.0 -0.5 2.5" dir="-0.5 0.4 -1.0" directional="true" diffuse="0.45 0.48 0.52" castshadow="false" />
+    <light name="back_fill" pos="-0.5 1.5 2.4" dir="0.0 -0.5 -1.0" directional="true" diffuse="0.25 0.25 0.25" castshadow="false" />
+    <geom name="floor" type="box" pos="0.0 0.0 -0.045" size="8.0 8.0 0.045" material="floor" />
+    <geom name="rear_wall" type="box" pos="0.0 1.8 2.0" size="5.0 0.055 2.0" material="wall" />
+    <geom name="side_wall" type="box" pos="-2.4 0.0 2.0" size="0.055 5.0 2.0" material="wall" />
+    <geom name="skirting" type="box" pos="0.0 1.73 0.06" size="2.7 0.025 0.06" material="cream" />
+    <geom name="robot_pedestal" type="box" pos="-0.76 0.0 0.42" size="0.105 0.12 0.42" material="dark" />
+    <geom name="robot_mount_plate" type="box" pos="-0.76 0.0 0.886" size="0.16 0.16 0.026" material="metal" />
+    <geom name="pedestal_foot" type="box" pos="-0.76 0.0 0.025" size="0.3 0.27 0.025" material="dark" />
+    <geom name="task_worktop_top" type="box" pos="0.18 0.0 0.815" size="0.63 0.5 0.025" material="wood" />
+    <geom name="task_worktop_leg-0.56-0.43" type="box" pos="-0.38 -0.43 0.395" size="0.027 0.027 0.395" material="dark" />
+    <geom name="task_worktop_leg-0.560.43" type="box" pos="-0.38 0.43 0.395" size="0.027 0.027 0.395" material="dark" />
+    <geom name="task_worktop_leg0.56-0.43" type="box" pos="0.74 -0.43 0.395" size="0.027 0.027 0.395" material="dark" />
+    <geom name="task_worktop_leg0.560.43" type="box" pos="0.74 0.43 0.395" size="0.027 0.027 0.395" material="dark" />
+    <geom name="task_worktop_apron-0.44" type="box" pos="0.18 -0.44 0.74" size="0.59 0.025 0.05" material="dark" />
+    <geom name="task_worktop_apron0.44" type="box" pos="0.18 0.44 0.74" size="0.59 0.025 0.05" material="dark" />
+    <geom name="entry_dresser_body" type="box" pos="0.25 1.35 0.495" size="0.65 0.275 0.435" material="cream" />
+    <geom name="entry_dresser_plinth" type="box" pos="0.25 1.35 0.04" size="0.625 0.25 0.04" material="dark" />
+    <geom name="entry_dresser_top" type="box" pos="0.25 1.35 0.95" size="0.675 0.3 0.025" material="wood" />
+    <geom name="entry_dresser_front0" type="box" pos="0.25 1.063 0.24375" size="0.635 0.018 0.08675" material="cream" />
+    <geom name="entry_dresser_inset0" type="box" pos="0.25 1.043 0.24375" size="0.6 0.004 0.05175" material="cream" />
+    <geom name="entry_dresser_handle0" type="capsule" fromto="0.185 1.017 0.2905 0.315 1.017 0.2905" size="0.006" material="metal" />
+    <geom name="entry_dresser_front1" type="box" pos="0.25 1.063 0.43125" size="0.635 0.018 0.08675" material="cream" />
+    <geom name="entry_dresser_inset1" type="box" pos="0.25 1.043 0.43125" size="0.6 0.004 0.05175" material="cream" />
+    <geom name="entry_dresser_handle1" type="capsule" fromto="0.185 1.017 0.478 0.315 1.017 0.478" size="0.006" material="metal" />
+    <geom name="entry_dresser_front2" type="box" pos="0.25 1.063 0.61875" size="0.635 0.018 0.08675" material="cream" />
+    <geom name="entry_dresser_inset2" type="box" pos="0.25 1.043 0.61875" size="0.6 0.004 0.05175" material="cream" />
+    <geom name="entry_dresser_handle2" type="capsule" fromto="0.185 1.017 0.6655 0.315 1.017 0.6655" size="0.006" material="metal" />
+    <geom name="entry_dresser_front3" type="box" pos="0.25 1.063 0.80625" size="0.635 0.018 0.08675" material="cream" />
+    <geom name="entry_dresser_inset3" type="box" pos="0.25 1.043 0.80625" size="0.6 0.004 0.05175" material="cream" />
+    <geom name="entry_dresser_handle3" type="capsule" fromto="0.185 1.017 0.853 0.315 1.017 0.853" size="0.006" material="metal" />
+    <geom name="storage_cubbies_upright-0.46" type="box" pos="-1.63 1.4 0.97" size="0.025 0.2 0.97" material="wood" />
+    <geom name="storage_cubbies_upright0.46" type="box" pos="-0.71 1.4 0.97" size="0.025 0.2 0.97" material="wood" />
+    <geom name="storage_cubbies_back" type="box" pos="-1.17 1.59 0.97" size="0.46 0.012 0.97" material="cream" />
+    <geom name="storage_cubbies_shelf0" type="box" pos="-1.17 1.4 0.08" size="0.46 0.21 0.018" material="wood" />
+    <geom name="storage_cubbies_shelf1" type="box" pos="-1.17 1.4 0.5325" size="0.46 0.21 0.018" material="wood" />
+    <geom name="storage_cubbies_shelf2" type="box" pos="-1.17 1.4 0.985" size="0.46 0.21 0.018" material="wood" />
+    <geom name="storage_cubbies_shelf3" type="box" pos="-1.17 1.4 1.4375" size="0.46 0.21 0.018" material="wood" />
+    <geom name="storage_cubbies_shelf4" type="box" pos="-1.17 1.4 1.89" size="0.46 0.21 0.018" material="wood" />
+    <geom name="cubby_divider0.31" type="box" pos="-1.17 1.4 0.31" size="0.018 0.2 0.21" material="wood" />
+    <geom name="cubby_divider0.77" type="box" pos="-1.17 1.4 0.77" size="0.018 0.2 0.21" material="wood" />
+    <geom name="cubby_divider1.23" type="box" pos="-1.17 1.4 1.23" size="0.018 0.2 0.21" material="wood" />
+    <geom name="cubby_divider1.69" type="box" pos="-1.17 1.4 1.69" size="0.018 0.2 0.21" material="wood" />
+    <geom name="mirror_frame" type="box" pos="0.3 1.7 1.69" size="0.49 0.03 0.51" material="wood" />
+    <geom name="mirror_panel" type="box" pos="0.3 1.66 1.69" size="0.45 0.008 0.47" material="glass" />
+    <geom name="coat_rail" type="box" pos="1.63 1.71 1.72" size="0.4 0.03 0.055" material="wood" />
+    <geom name="hook0" type="capsule" fromto="1.34 1.67 1.72 1.34 1.57 1.65" size="0.009" material="metal" />
+    <geom name="hook_tip0" type="capsule" fromto="1.34 1.57 1.65 1.34 1.55 1.7" size="0.009" material="metal" />
+    <geom name="hook1" type="capsule" fromto="1.53 1.67 1.72 1.53 1.57 1.65" size="0.009" material="metal" />
+    <geom name="hook_tip1" type="capsule" fromto="1.53 1.57 1.65 1.53 1.55 1.7" size="0.009" material="metal" />
+    <geom name="hook2" type="capsule" fromto="1.72 1.67 1.72 1.72 1.57 1.65" size="0.009" material="metal" />
+    <geom name="hook_tip2" type="capsule" fromto="1.72 1.57 1.65 1.72 1.55 1.7" size="0.009" material="metal" />
+    <geom name="hook3" type="capsule" fromto="1.91 1.67 1.72 1.91 1.57 1.65" size="0.009" material="metal" />
+    <geom name="hook_tip3" type="capsule" fromto="1.91 1.57 1.65 1.91 1.55 1.7" size="0.009" material="metal" />
+    <geom name="entry_bench_top" type="box" pos="1.5 1.15 0.445" size="0.48 0.25 0.025" material="wood" />
+    <geom name="entry_bench_leg-0.41-0.18" type="box" pos="1.09 0.97 0.21" size="0.027 0.027 0.21" material="dark" />
+    <geom name="entry_bench_leg-0.410.18" type="box" pos="1.09 1.33 0.21" size="0.027 0.027 0.21" material="dark" />
+    <geom name="entry_bench_leg0.41-0.18" type="box" pos="1.91 0.97 0.21" size="0.027 0.027 0.21" material="dark" />
+    <geom name="entry_bench_leg0.410.18" type="box" pos="1.91 1.33 0.21" size="0.027 0.027 0.21" material="dark" />
+    <geom name="entry_bench_apron-0.19" type="box" pos="1.5 0.96 0.37" size="0.44 0.025 0.05" material="dark" />
+    <geom name="entry_bench_apron0.19" type="box" pos="1.5 1.34 0.37" size="0.44 0.025 0.05" material="dark" />
+    <geom name="bench_cushion" type="box" pos="1.5 1.15 0.5" size="0.46 0.235 0.03" material="sage" />
+    <camera name="overview" pos="2.5 -3.1 2.3" xyaxes="0.8144867 0.5801823 -0.0 -0.1616418 0.2269202 0.9604057" fovy="46" />
+    <camera name="task_camera" pos="1.45 -1.8 1.85" xyaxes="0.7787539 0.6273295 -0.0 -0.2276211 0.2825641 0.931851" fovy="53" />
+    <camera name="side_camera" pos="-1.8 -1.6 1.8" xyaxes="0.6643638 -0.7474093 0.0 0.2356164 0.2094368 0.9490106" fovy="55" />
+  </worldbody>
+  <actuator>
+    <position name="robot0_joint1_position" joint="robot0_joint1" kp="500" kv="50" ctrllimited="true" ctrlrange="-2.8973 2.8973" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint2_position" joint="robot0_joint2" kp="500" kv="50" ctrllimited="true" ctrlrange="-1.7628 1.7628" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint3_position" joint="robot0_joint3" kp="500" kv="50" ctrllimited="true" ctrlrange="-2.8973 2.8973" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint4_position" joint="robot0_joint4" kp="500" kv="50" ctrllimited="true" ctrlrange="-3.0718 -0.0698" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint5_position" joint="robot0_joint5" kp="500" kv="50" ctrllimited="true" ctrlrange="-2.8973 2.8973" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint6_position" joint="robot0_joint6" kp="500" kv="50" ctrllimited="true" ctrlrange="-0.0175 3.7525" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint7_position" joint="robot0_joint7" kp="500" kv="50" ctrllimited="true" ctrlrange="-2.8973 2.8973" forcelimited="true" forcerange="-87 87" />
+    <position name="gripper0_right_finger_joint1_position" joint="gripper0_right_finger_joint1" kp="500" kv="40" ctrllimited="true" ctrlrange="0 0.04" forcelimited="true" forcerange="-40 40" />
+    <position name="gripper0_right_finger_joint2_position" joint="gripper0_right_finger_joint2" kp="500" kv="40" ctrllimited="true" ctrlrange="-0.04 0" forcelimited="true" forcerange="-40 40" />
+  </actuator>
+  <sensor>
+    <force site="gripper0_right_ft_frame" name="gripper0_right_force_ee" />
+    <torque site="gripper0_right_ft_frame" name="gripper0_right_torque_ee" />
+  </sensor>
+</mujoco>

@@ -1,0 +1,557 @@
+<mujoco model="HorizonLogic shared background">
+  <compiler angle="radian" />
+  <option impratio="20" density="1.2" viscosity="2e-05" cone="elliptic" timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" />
+  <size njmax="5000" nconmax="5000" />
+  <visual>
+    <map znear="0.001" shadowclip=".8" zfar="10" />
+    <global offwidth="1600" offheight="1000" />
+    <headlight ambient=".22 .22 .22" diffuse=".16 .16 .16" specular=".12 .12 .12" active="1" />
+    <quality shadowsize="8192" offsamples="4" />
+  </visual>
+  <asset>
+    <texture type="skybox" colorspace="auto" builtin="gradient" rgb1="0.9 0.9 1" rgb2="0.2 0.3 0.4" width="256" height="1536" />
+    <material name="robot0_Face636_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Part__Feature017_001" shininess="0.45" />
+    <material name="robot0_Part__Feature018_001" shininess="0.45" />
+    <material name="robot0_Part__Feature019_001" shininess="0.45" />
+    <material name="robot0_Part__Feature022_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Part__Feature023_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell001_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell002_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell003_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell009_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell010_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature_001" shininess="0.45" />
+    <material name="robot0_Part__Feature024" shininess="0.45" />
+    <material name="robot0_Part__Feature001_010_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature002_007_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature003_004_001_002" shininess="0.45" />
+    <material name="robot0_Part__Feature_001_001_001_002" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature001_001_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature002_001_003_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature003_001_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature_002_003_001" shininess="0.45" />
+    <material name="robot0_Part__Feature_002_004_003" shininess="0.45" />
+    <material name="robot0_Shell001_001_001_003" shininess="0.45" rgba="0.25 0.25 0.25 1" />
+    <material name="robot0_Shell_001_001_003" shininess="0.45" />
+    <material name="robot0_Face064_002_001_002_001" shininess="0.45" rgba="1 0 0 1" />
+    <material name="robot0_Face065_002_001_002_001" shininess="0.45" rgba="0 1 0 1" />
+    <material name="robot0_Face374_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Face539_002_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature001_009_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Feature002_006_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Shell002_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell003_002_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell004_001_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell005_001_001_002_001" shininess="0.45" />
+    <material name="robot0_Shell006_003_002_001" shininess="0.45" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="robot0_Shell007_002_002_001" shininess="0.45" rgba="0.25 0.25 0.25 1" />
+    <material name="robot0_Shell011_002_002_001" shininess="0.45" />
+    <material name="robot0_Shell012_002_002_001" shininess="0.45" />
+    <material name="robot0_Shell_003_001_002_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Union001_001_001_002_001" shininess="0.45" rgba="0.039216 0.541176 0.780392 1" />
+    <material name="robot0_Union_001_001_002_001" shininess="0.45" rgba="0.039216 0.541176 0.780392 1" />
+    <material name="robot0_Part__Mirroring001_004_002" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring002_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring003_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring004_004_002" shininess="0.45" />
+    <material name="robot0_Part__Mirroring005_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring006_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring007_004_001" shininess="0.45" rgba="0.25098 0.25098 0.25098 1" />
+    <material name="robot0_Part__Mirroring_004_001" shininess="0.45" rgba="0.898039 0.917647 0.929412 1" />
+    <mesh name="robot0_link0" file="assets/robot/1bc4579f46_link0.stl" />
+    <mesh name="robot0_link1" file="assets/robot/3ed3d416de_link1.stl" />
+    <mesh name="robot0_link2" file="assets/robot/dec5a5e049_link2.stl" />
+    <mesh name="robot0_link3" file="assets/robot/b277efb255_link3.stl" />
+    <mesh name="robot0_link4" file="assets/robot/1b6b13de11_link4.stl" />
+    <mesh name="robot0_link5" file="assets/robot/3f38d9e972_link5.stl" />
+    <mesh name="robot0_link6" file="assets/robot/ddb90613eb_link6.stl" />
+    <mesh name="robot0_link7" file="assets/robot/756874cb72_link7.stl" />
+    <mesh name="robot0_link0_vis_0" file="assets/robot/c19d99e86d_link0_vis_0.obj" />
+    <mesh name="robot0_link0_vis_1" file="assets/robot/bbb3cd8b38_link0_vis_1.obj" />
+    <mesh name="robot0_link0_vis_2" file="assets/robot/c57717a466_link0_vis_2.obj" />
+    <mesh name="robot0_link0_vis_3" file="assets/robot/0515597262_link0_vis_3.obj" />
+    <mesh name="robot0_link0_vis_4" file="assets/robot/bbb2d03c56_link0_vis_4.obj" />
+    <mesh name="robot0_link0_vis_5" file="assets/robot/7654eb77af_link0_vis_5.obj" />
+    <mesh name="robot0_link0_vis_6" file="assets/robot/b891d58e8e_link0_vis_6.obj" />
+    <mesh name="robot0_link0_vis_7" file="assets/robot/a940a4a828_link0_vis_7.obj" />
+    <mesh name="robot0_link0_vis_8" file="assets/robot/d062c3b382_link0_vis_8.obj" />
+    <mesh name="robot0_link0_vis_9" file="assets/robot/88ca9cc644_link0_vis_9.obj" />
+    <mesh name="robot0_link0_vis_10" file="assets/robot/80ea2b2b5f_link0_vis_10.obj" />
+    <mesh name="robot0_link0_vis_11" file="assets/robot/bf709e8da6_link0_vis_11.obj" />
+    <mesh name="robot0_link1_vis" file="assets/robot/9a347cb9bc_link1_vis.obj" />
+    <mesh name="robot0_link2_vis" file="assets/robot/03cf269114_link2_vis.obj" />
+    <mesh name="robot0_link3_vis_0" file="assets/robot/240b1ff2d4_link3_vis_0.obj" />
+    <mesh name="robot0_link3_vis_1" file="assets/robot/826849cb96_link3_vis_1.obj" />
+    <mesh name="robot0_link3_vis_2" file="assets/robot/dd5249339a_link3_vis_2.obj" />
+    <mesh name="robot0_link3_vis_3" file="assets/robot/c868071f44_link3_vis_3.obj" />
+    <mesh name="robot0_link4_vis_0" file="assets/robot/6719db3477_link4_vis_0.obj" />
+    <mesh name="robot0_link4_vis_1" file="assets/robot/383b1ff6a3_link4_vis_1.obj" />
+    <mesh name="robot0_link4_vis_2" file="assets/robot/237245dc98_link4_vis_2.obj" />
+    <mesh name="robot0_link4_vis_3" file="assets/robot/af17b60d84_link4_vis_3.obj" />
+    <mesh name="robot0_link5_vis_0" file="assets/robot/9ac1e49eed_link5_vis_0.obj" />
+    <mesh name="robot0_link5_vis_1" file="assets/robot/98d679ff0a_link5_vis_1.obj" />
+    <mesh name="robot0_link5_vis_2" file="assets/robot/d6fdc1ba45_link5_vis_2.obj" />
+    <mesh name="robot0_link6_vis_0" file="assets/robot/55442104f5_link6_vis_0.obj" />
+    <mesh name="robot0_link6_vis_1" file="assets/robot/e05eb4f70c_link6_vis_1.obj" />
+    <mesh name="robot0_link6_vis_2" file="assets/robot/9e5e42424b_link6_vis_2.obj" />
+    <mesh name="robot0_link6_vis_3" file="assets/robot/9ea0b23a08_link6_vis_3.obj" />
+    <mesh name="robot0_link6_vis_4" file="assets/robot/c35f10bdbe_link6_vis_4.obj" />
+    <mesh name="robot0_link6_vis_5" file="assets/robot/e401a16513_link6_vis_5.obj" />
+    <mesh name="robot0_link6_vis_6" file="assets/robot/f9bcffb4a9_link6_vis_6.obj" />
+    <mesh name="robot0_link6_vis_7" file="assets/robot/7f1b2cd69d_link6_vis_7.obj" />
+    <mesh name="robot0_link6_vis_8" file="assets/robot/04b15a136a_link6_vis_8.obj" />
+    <mesh name="robot0_link6_vis_9" file="assets/robot/c6682f4980_link6_vis_9.obj" />
+    <mesh name="robot0_link6_vis_10" file="assets/robot/957008ce28_link6_vis_10.obj" />
+    <mesh name="robot0_link6_vis_11" file="assets/robot/bb5ea7dd68_link6_vis_11.obj" />
+    <mesh name="robot0_link6_vis_12" file="assets/robot/5c9e307064_link6_vis_12.obj" />
+    <mesh name="robot0_link6_vis_13" file="assets/robot/9f656cf840_link6_vis_13.obj" />
+    <mesh name="robot0_link6_vis_14" file="assets/robot/0cbf5944fe_link6_vis_14.obj" />
+    <mesh name="robot0_link6_vis_15" file="assets/robot/217d0471f9_link6_vis_15.obj" />
+    <mesh name="robot0_link6_vis_16" file="assets/robot/63b175748b_link6_vis_16.obj" />
+    <mesh name="robot0_link7_vis_0" file="assets/robot/ab3f2ed4a4_link7_vis_0.obj" />
+    <mesh name="robot0_link7_vis_1" file="assets/robot/09465f0453_link7_vis_1.obj" />
+    <mesh name="robot0_link7_vis_2" file="assets/robot/b5bab14bbc_link7_vis_2.obj" />
+    <mesh name="robot0_link7_vis_3" file="assets/robot/f2f79c5a15_link7_vis_3.obj" />
+    <mesh name="robot0_link7_vis_4" file="assets/robot/d26ac16efe_link7_vis_4.obj" />
+    <mesh name="robot0_link7_vis_5" file="assets/robot/67c924f373_link7_vis_5.obj" />
+    <mesh name="robot0_link7_vis_6" file="assets/robot/ff1e5769db_link7_vis_6.obj" />
+    <mesh name="robot0_link7_vis_7" file="assets/robot/f2bdfb8c18_link7_vis_7.obj" />
+    <mesh name="fixed_mount0_pedestal" file="assets/robot/5ff229ef3f_pedestal.stl" />
+    <mesh name="gripper0_right_hand" file="assets/robot/df4d9af891_hand.stl" />
+    <mesh name="gripper0_right_hand_vis" file="assets/robot/31e52df6d0_hand_vis.stl" />
+    <mesh name="gripper0_right_finger" file="assets/robot/e45e826583_finger.stl" />
+    <mesh name="gripper0_right_finger_vis" file="assets/robot/5cf9c69e8c_finger_vis.stl" />
+    <texture name="shared_oak" type="2d" file="assets/oak.png" />
+    <texture name="shared_plaster" type="2d" file="assets/plaster.png" />
+    <texture name="shared_concrete" type="2d" file="assets/concrete.png" />
+    <texture name="shared_cardboard" type="2d" file="assets/cardboard.png" />
+    <material name="wood" rgba="1 1 1 1" specular="0.18" shininess="0.2" texture="real_wood" texrepeat="2 2" texuniform="false" />
+    <material name="wall" rgba="1 1 1 1" specular="0.04" shininess="0.03" texture="real_wall" texrepeat="2 2" texuniform="false" />
+    <material name="floor" rgba="1 1 1 1" specular="0.08" shininess="0.06" texture="real_floor" texrepeat="2 2" texuniform="false" />
+    <material name="kraft" rgba="1 1 1 1" specular="0.04" shininess="0.03" texture="real_kraft" texrepeat="2 2" texuniform="false" />
+    <material name="cream" rgba="0.79 0.78 0.71 1.0" specular="0.15" shininess="0.28" />
+    <material name="metal" rgba="1 1 1 1" specular="0.48" shininess="0.45" texture="real_metal" texuniform="false" />
+    <material name="dark" rgba="0.1 0.13 0.15 1.0" specular="0.15" shininess="0.28" />
+    <material name="blue" rgba="1 1 1 1" specular="0.24" shininess="0.25" texture="real_blue" texuniform="false" />
+    <material name="rubber" rgba="0.16 0.2 0.2 1.0" specular="0.03" shininess="0.28" />
+    <material name="glass" rgba="0.65 0.79 0.85 1.0" specular="0.35" shininess="0.28" />
+    <texture name="real_wood" type="cube" file="assets/derived/wood.png" colorspace="sRGB" />
+    <texture name="real_wall" type="cube" file="assets/derived/plaster.png" colorspace="sRGB" />
+    <texture name="real_floor" type="cube" file="assets/derived/floor.png" colorspace="sRGB" />
+    <texture name="real_blue" type="cube" file="assets/derived/blue.png" colorspace="sRGB" />
+    <texture name="real_metal" type="cube" file="assets/derived/steel.png" colorspace="sRGB" />
+    <texture name="real_kraft" type="cube" file="assets/derived/cardboard.png" colorspace="sRGB" />
+  </asset>
+  <worldbody>
+    <body name="robot0_base" pos="-.76 0 .912">
+      <inertial pos="0 0 0" mass="0" diaginertia="0 0 0" />
+      <camera name="robot0_robotview" pos="1 0 0.4" quat="0.653098 0.271041 0.271041 0.653098" />
+      <body name="robot0_link0">
+        <inertial pos="0 0 0.05" mass="4" diaginertia="0.4 0.4 0.4" />
+        <geom name="robot0_g0_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell010_001" mesh="robot0_link0_vis_0" />
+        <geom name="robot0_g1_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell009_001" mesh="robot0_link0_vis_1" />
+        <geom name="robot0_g2_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell003_001" mesh="robot0_link0_vis_2" />
+        <geom name="robot0_g3_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_001" mesh="robot0_link0_vis_3" />
+        <geom name="robot0_g4_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell002_001" mesh="robot0_link0_vis_4" />
+        <geom name="robot0_g5_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell001_001" mesh="robot0_link0_vis_5" />
+        <geom name="robot0_g6_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face636_001" mesh="robot0_link0_vis_6" />
+        <geom name="robot0_g7_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature018_001" mesh="robot0_link0_vis_7" />
+        <geom name="robot0_g8_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature019_001" mesh="robot0_link0_vis_8" />
+        <geom name="robot0_g9_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature023_001" mesh="robot0_link0_vis_9" />
+        <geom name="robot0_g10_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature022_001" mesh="robot0_link0_vis_10" />
+        <geom name="robot0_g11_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature017_001" mesh="robot0_link0_vis_11" />
+        <geom name="robot0_link0_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link0" group="3" />
+        <site name="robot0_right_center" pos="0 0 0" size="0.01" group="2" rgba="1 0.3 0.3 -1" />
+        <body name="robot0_link1" pos="0 0 0.333">
+          <inertial pos="0 0 -0.07" mass="3" diaginertia="0.3 0.3 0.3" />
+          <joint name="robot0_joint1" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="5" damping="0.1" frictionloss="0.1" />
+          <geom name="robot0_g12_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_001" mesh="robot0_link1_vis" />
+          <geom name="robot0_link1_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link1" group="3" />
+          <body name="robot0_link2" quat="0.707107 -0.707107 0 0">
+            <inertial pos="0 -0.1 0" mass="3" diaginertia="0.3 0.3 0.3" />
+            <joint name="robot0_joint2" pos="0 0 0" axis="0 0 1" limited="true" range="-1.7628 1.7628" armature="2.5" damping="0.1" frictionloss="0.1" />
+            <geom name="robot0_g13_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature024" mesh="robot0_link2_vis" />
+            <geom name="robot0_link2_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link2" group="3" />
+            <body name="robot0_link3" pos="0 -0.316 0" quat="0.707107 0.707107 0 0">
+              <inertial pos="0.04 0 -0.05" mass="2" diaginertia="0.2 0.2 0.2" />
+              <joint name="robot0_joint3" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="1.66667" damping="0.1" frictionloss="0.1" />
+              <geom name="robot0_g14_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature003_004_001_002" mesh="robot0_link3_vis_0" />
+              <geom name="robot0_g15_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_007_001_002" mesh="robot0_link3_vis_1" />
+              <geom name="robot0_g16_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_010_001_002" mesh="robot0_link3_vis_2" />
+              <geom name="robot0_g17_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_001_001_001_002" mesh="robot0_link3_vis_3" />
+              <geom name="robot0_link3_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link3" group="3" />
+              <body name="robot0_link4" pos="0.0825 0 0" quat="0.707107 0.707107 0 0">
+                <inertial pos="-0.04 0.05 0" mass="2" diaginertia="0.2 0.2 0.2" />
+                <joint name="robot0_joint4" pos="0 0 0" axis="0 0 1" limited="true" range="-3.0718 -0.0698" armature="1.25" damping="0.1" frictionloss="0.1" />
+                <geom name="robot0_g18_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_001_003_001" mesh="robot0_link4_vis_0" />
+                <geom name="robot0_g19_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature003_001_003_001" mesh="robot0_link4_vis_1" />
+                <geom name="robot0_g20_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_001_003_001" mesh="robot0_link4_vis_2" />
+                <geom name="robot0_g21_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_002_003_001" mesh="robot0_link4_vis_3" />
+                <geom name="robot0_link4_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link4" group="3" />
+                <body name="robot0_link5" pos="-0.0825 0.384 0" quat="0.707107 -0.707107 0 0">
+                  <inertial pos="0 0 -0.15" mass="2" diaginertia="0.2 0.2 0.2" />
+                  <joint name="robot0_joint5" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="1" damping="0.1" frictionloss="0.1" />
+                  <geom name="robot0_g22_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell001_001_001_003" mesh="robot0_link5_vis_0" />
+                  <geom name="robot0_g23_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_001_001_003" mesh="robot0_link5_vis_1" />
+                  <geom name="robot0_g24_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature_002_004_003" mesh="robot0_link5_vis_2" />
+                  <geom name="robot0_link5_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link5" group="3" />
+                  <body name="robot0_link6" quat="0.707107 0.707107 0 0">
+                    <inertial pos="0.06 0 0" mass="1.5" diaginertia="0.1 0.1 0.1" />
+                    <joint name="robot0_joint6" pos="0 0 0" axis="0 0 1" limited="true" range="-0.0175 3.7525" armature="0.833333" damping="0.01" frictionloss="0.1" />
+                    <geom name="robot0_g25_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell006_003_002_001" mesh="robot0_link6_vis_0" />
+                    <geom name="robot0_g26_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell011_002_002_001" mesh="robot0_link6_vis_1" />
+                    <geom name="robot0_g27_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell007_002_002_001" mesh="robot0_link6_vis_2" />
+                    <geom name="robot0_g28_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell005_001_001_002_001" mesh="robot0_link6_vis_3" />
+                    <geom name="robot0_g29_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell004_001_001_002_001" mesh="robot0_link6_vis_4" />
+                    <geom name="robot0_g30_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell003_002_001_002_001" mesh="robot0_link6_vis_5" />
+                    <geom name="robot0_g31_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell002_002_001_002_001" mesh="robot0_link6_vis_6" />
+                    <geom name="robot0_g32_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Union001_001_001_002_001" mesh="robot0_link6_vis_7" />
+                    <geom name="robot0_g33_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Union_001_001_002_001" mesh="robot0_link6_vis_8" />
+                    <geom name="robot0_g34_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face539_002_001_002_001" mesh="robot0_link6_vis_9" />
+                    <geom name="robot0_g35_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell_003_001_002_001" mesh="robot0_link6_vis_10" />
+                    <geom name="robot0_g36_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face374_002_001_002_001" mesh="robot0_link6_vis_11" />
+                    <geom name="robot0_g37_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face065_002_001_002_001" mesh="robot0_link6_vis_12" />
+                    <geom name="robot0_g38_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Face064_002_001_002_001" mesh="robot0_link6_vis_13" />
+                    <geom name="robot0_g39_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature002_006_001_002_001" mesh="robot0_link6_vis_14" />
+                    <geom name="robot0_g40_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Feature001_009_001_002_001" mesh="robot0_link6_vis_15" />
+                    <geom name="robot0_g41_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Shell012_002_002_001" mesh="robot0_link6_vis_16" />
+                    <geom name="robot0_link6_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link6" group="3" />
+                    <body name="robot0_link7" pos="0.088 0 0" quat="0.707107 0.707107 0 0">
+                      <inertial pos="0 0 0.08" mass="0.5" diaginertia="0.05 0.05 0.05" />
+                      <joint name="robot0_joint7" pos="0 0 0" axis="0 0 1" limited="true" range="-2.8973 2.8973" armature="0.714286" damping="0.01" frictionloss="0.1" />
+                      <geom name="robot0_g42_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring004_004_002" mesh="robot0_link7_vis_0" />
+                      <geom name="robot0_g43_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring001_004_002" mesh="robot0_link7_vis_1" />
+                      <geom name="robot0_g44_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring007_004_001" mesh="robot0_link7_vis_2" />
+                      <geom name="robot0_g45_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring006_004_001" mesh="robot0_link7_vis_3" />
+                      <geom name="robot0_g46_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring005_004_001" mesh="robot0_link7_vis_4" />
+                      <geom name="robot0_g47_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring003_004_001" mesh="robot0_link7_vis_5" />
+                      <geom name="robot0_g48_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring002_004_001" mesh="robot0_link7_vis_6" />
+                      <geom name="robot0_g49_vis" type="mesh" contype="0" conaffinity="0" group="1" material="robot0_Part__Mirroring_004_001" mesh="robot0_link7_vis_7" />
+                      <geom name="robot0_link7_collision" type="mesh" rgba="0 0 0 0" mesh="robot0_link7" group="3" />
+                      <body name="robot0_right_hand" pos="0 0 0.1065" quat="0.923785 0 0 -0.382911">
+                        <inertial pos="0 0 0" mass="0.5" diaginertia="0.05 0.05 0.05" />
+                        <camera name="robot0_eye_in_hand" pos="0.05 0 0" quat="0 0.707107 0.707107 0" fovy="75" />
+                        <body name="gripper0_right_right_gripper" quat="0.707107 0 0 -0.707107">
+                          <inertial pos="0 0 0.17" quat="0.707107 0.707107 0 0" mass="0.3" diaginertia="0.09 0.07 0.05" />
+                          <geom name="gripper0_right_hand_visual" quat="0.707107 0 0 0.707107" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" mesh="gripper0_right_hand_vis" />
+                          <geom name="gripper0_right_hand_collision" quat="0.707107 0 0 0.707107" type="mesh" rgba="0 0 0 0" mesh="gripper0_right_hand" group="3" />
+                          <site name="gripper0_right_ft_frame" pos="0 0 0" size="0.01" group="1" rgba="1 0 0 -1" />
+                          <body name="gripper0_right_eef" pos="0 0 0.097">
+                            <site name="gripper0_right_grip_site" pos="0 0 0" size="0.01" group="1" rgba="1 0 0 -0.5" />
+                            <site name="gripper0_right_ee_x" pos="0.1 0 0" quat="0.707105 0 0.707108 0" size="0.005 0.1" group="1" type="cylinder" rgba="1 0 0 0" />
+                            <site name="gripper0_right_ee_y" pos="0 0.1 0" quat="0.707105 0.707108 0 0" size="0.005 0.1" group="1" type="cylinder" rgba="0 1 0 0" />
+                            <site name="gripper0_right_ee_z" pos="0 0 0.1" size="0.005 0.1" group="1" type="cylinder" rgba="0 0 1 0" />
+                            <site name="gripper0_right_grip_site_cylinder" pos="0 0 0" size="0.005 10" group="1" type="cylinder" rgba="0 1 0 -0.3" />
+                          </body>
+                          <body name="gripper0_right_leftfinger" pos="0 0 0.0524" quat="0.707107 0 0 0.707107">
+                            <inertial pos="0 0 0.05" mass="0.1" diaginertia="0.01 0.01 0.005" />
+                            <joint name="gripper0_right_finger_joint1" pos="0 0 0" axis="0 1 0" type="slide" limited="true" range="0 0.04" armature="1" damping="100" frictionloss="1" />
+                            <geom name="gripper0_right_finger1_visual" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.499 0.499 0.499 1" mesh="gripper0_right_finger_vis" />
+                            <geom name="gripper0_right_finger1_collision" type="mesh" contype="0" condim="4" rgba="0 0 0 0" mesh="gripper0_right_finger" group="3" />
+                            <body name="gripper0_right_finger_joint1_tip" pos="0 0.0085 0.056">
+                              <inertial pos="0 0 0" quat="0 0 0 1" mass="0.01" diaginertia="0.01 0.01 0.01" />
+                              <geom name="gripper0_right_finger1_pad_collision" size="0.008 0.004 0.008" pos="0 -0.005 -0.015" quat="0 0 0 1" type="box" friction="2 0.05" solref="0.01 0.5" rgba="0 0 0 0" group="3" />
+                            </body>
+                          </body>
+                          <body name="gripper0_right_rightfinger" pos="0 0 0.0524" quat="0.707107 0 0 0.707107">
+                            <inertial pos="0 0 0.05" mass="0.1" diaginertia="0.01 0.01 0.005" />
+                            <joint name="gripper0_right_finger_joint2" pos="0 0 0" axis="0 1 0" type="slide" limited="true" range="-0.04 0" armature="1" damping="100" frictionloss="1" />
+                            <geom name="gripper0_right_finger2_visual" quat="0 0 0 1" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.499 0.499 0.499 1" mesh="gripper0_right_finger_vis" />
+                            <geom name="gripper0_right_finger2_collision" quat="0 0 0 1" type="mesh" contype="0" condim="4" rgba="0 0 0 0" mesh="gripper0_right_finger" group="3" />
+                            <body name="gripper0_right_finger_joint2_tip" pos="0 -0.0085 0.056">
+                              <inertial pos="0 0 0" quat="0 0 0 1" mass="0.01" diaginertia="0.01 0.01 0.01" />
+                              <geom name="gripper0_right_finger2_pad_collision" size="0.008 0.004 0.008" pos="0 0.005 -0.015" quat="0 0 0 1" type="box" friction="2 0.05" solref="0.01 0.5" rgba="0 0 0 0" group="3" />
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="fixed_mount0_base" pos="0 0 0.01">
+        <body name="fixed_mount0_controller_box">
+          <inertial pos="-0.325 0 -0.38" mass="46.64" diaginertia="1.71363 1.27988 0.809981" />
+          <geom name="fixed_mount0_controller_box_col" size="0.11 0.2 0.265" pos="-0.325 0 -0.38" type="box" rgba="0 0 0 0" group="3" />
+        </body>
+        <body name="fixed_mount0_pedestal_feet">
+          <inertial pos="-0.1225 0 -0.758" mass="167.09" diaginertia="8.16095 9.59375 15.0785" />
+          <geom name="fixed_mount0_pedestal_feet_col" size="0.385 0.35 0.155" pos="-0.1225 0 -0.758" type="box" rgba="0 0 0 0" group="3" />
+        </body>
+        <body name="fixed_mount0_torso">
+          <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-08 1e-08 1e-08" />
+          <geom name="fixed_mount0_torso_vis" size="0.05 0.05 0.05" pos="0 0 -0.05" type="box" contype="0" conaffinity="0" group="1" rgba="0.2 0.2 0.2 1" />
+        </body>
+        <body name="fixed_mount0_pedestal">
+          <inertial pos="0 0 0" quat="0.659267 -0.259505 -0.260945 0.655692" mass="60.864" diaginertia="6.0869 5.81635 4.20915" />
+          <geom name="fixed_mount0_pedestal_vis" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.2 0.2 0.2 1" mesh="fixed_mount0_pedestal" />
+          <geom name="fixed_mount0_pedestal_col" size="0.18 0.31" pos="-0.02 0 -0.29" type="cylinder" rgba="0 0 0 0" group="3" />
+        </body>
+      </body>
+    </body>
+    <light name="warm_key" pos="-1.3 -1.5 2.8" dir="0.3 0.5 -1.0" directional="true" diffuse=".53 .51 .48" ambient=".20 .20 .20" castshadow="true" />
+    <light name="window_fill" pos="1.0 -0.5 2.5" dir="-0.5 0.4 -1.0" directional="true" diffuse=".34 .37 .41" castshadow="false" />
+    <light name="back_fill" pos="-0.5 1.5 2.4" dir="0.0 -0.5 -1.0" directional="true" diffuse="0.25 0.25 0.25" castshadow="false" />
+    <geom name="floor" type="box" pos="0.0 0.0 -0.045" size="8.0 8.0 0.045" material="floor" />
+    <geom name="rear_wall" type="box" pos="0.0 1.8 2.0" size="5.0 0.055 2.0" material="wall" />
+    <geom name="side_wall" type="box" pos="-2.4 0.0 2.0" size="0.055 5.0 2.0" material="wall" />
+    <geom name="skirting" type="box" pos="0.0 1.73 0.06" size="2.7 0.025 0.06" material="cream" />
+    <geom name="window_glass" type="box" pos="0.9 1.735 1.85" size="0.64 0.012 0.49" material="glass" />
+    <geom name="window_vertical0.24" type="box" pos="0.24 1.7 1.85" size="0.025 0.027 0.51" material="cream" />
+    <geom name="window_vertical0.9" type="box" pos="0.9 1.7 1.85" size="0.025 0.027 0.51" material="cream" />
+    <geom name="window_vertical1.56" type="box" pos="1.56 1.7 1.85" size="0.025 0.027 0.51" material="cream" />
+    <geom name="window_horizontal1.34" type="box" pos="0.9 1.7 1.34" size="0.68 0.03 0.025" material="cream" />
+    <geom name="window_horizontal2.36" type="box" pos="0.9 1.7 2.36" size="0.68 0.03 0.025" material="cream" />
+    <geom name="window_sill" type="box" pos="0.9 1.64 1.32" size="0.71 0.1 0.027" material="wood" />
+    <geom name="robot_pedestal" type="box" pos="-0.76 0.0 0.42" size="0.105 0.12 0.42" material="dark" />
+    <geom name="robot_mount_plate" type="box" pos="-0.76 0.0 0.886" size="0.16 0.16 0.026" material="metal" />
+    <geom name="pedestal_foot" type="box" pos="-0.76 0.0 0.025" size="0.3 0.27 0.025" material="dark" />
+    <geom name="task_worktop_top" type="box" pos="0.18 0.0 0.815" size="0.63 0.5 0.025" material="wood" />
+    <geom name="task_worktop_leg-0.56-0.43" type="box" pos="-0.38 -0.43 0.395" size="0.027 0.027 0.395" material="dark" />
+    <geom name="task_worktop_leg-0.560.43" type="box" pos="-0.38 0.43 0.395" size="0.027 0.027 0.395" material="dark" />
+    <geom name="task_worktop_leg0.56-0.43" type="box" pos="0.74 -0.43 0.395" size="0.027 0.027 0.395" material="dark" />
+    <geom name="task_worktop_leg0.560.43" type="box" pos="0.74 0.43 0.395" size="0.027 0.027 0.395" material="dark" />
+    <geom name="task_worktop_apron-0.44" type="box" pos="0.18 -0.44 0.74" size="0.59 0.025 0.05" material="dark" />
+    <geom name="task_worktop_apron0.44" type="box" pos="0.18 0.44 0.74" size="0.59 0.025 0.05" material="dark" />
+    <geom name="rear_drawers_body" type="box" pos="-0.9 1.35 0.48" size="0.4 0.3 0.42" material="blue" />
+    <geom name="rear_drawers_plinth" type="box" pos="-0.9 1.35 0.04" size="0.375 0.275 0.04" material="dark" />
+    <geom name="rear_drawers_top" type="box" pos="-0.9 1.35 0.92" size="0.425 0.325 0.025" material="wood" />
+    <geom name="rear_drawers_front0" type="box" pos="-0.9 1.038 0.24" size="0.385 0.018 0.083" material="blue" />
+    <geom name="rear_drawers_inset0" type="box" pos="-0.9 1.018 0.24" size="0.35 0.004 0.048" material="blue" />
+    <geom name="rear_drawers_handle0" type="capsule" fromto="-0.965 0.992 0.283 -0.835 0.992 0.283" size="0.006" material="metal" />
+    <geom name="rear_drawers_front1" type="box" pos="-0.9 1.038 0.42" size="0.385 0.018 0.083" material="blue" />
+    <geom name="rear_drawers_inset1" type="box" pos="-0.9 1.018 0.42" size="0.35 0.004 0.048" material="blue" />
+    <geom name="rear_drawers_handle1" type="capsule" fromto="-0.965 0.992 0.463 -0.835 0.992 0.463" size="0.006" material="metal" />
+    <geom name="rear_drawers_front2" type="box" pos="-0.9 1.038 0.6" size="0.385 0.018 0.083" material="blue" />
+    <geom name="rear_drawers_inset2" type="box" pos="-0.9 1.018 0.6" size="0.35 0.004 0.048" material="blue" />
+    <geom name="rear_drawers_handle2" type="capsule" fromto="-0.965 0.992 0.643 -0.835 0.992 0.643" size="0.006" material="metal" />
+    <geom name="rear_drawers_front3" type="box" pos="-0.9 1.038 0.78" size="0.385 0.018 0.083" material="blue" />
+    <geom name="rear_drawers_inset3" type="box" pos="-0.9 1.018 0.78" size="0.35 0.004 0.048" material="blue" />
+    <geom name="rear_drawers_handle3" type="capsule" fromto="-0.965 0.992 0.823 -0.835 0.992 0.823" size="0.006" material="metal" />
+    <geom name="rear_cupboard_body" type="box" pos="-0.07 1.35 0.48" size="0.4 0.3 0.42" material="blue" />
+    <geom name="rear_cupboard_plinth" type="box" pos="-0.07 1.35 0.04" size="0.375 0.275 0.04" material="dark" />
+    <geom name="rear_cupboard_top" type="box" pos="-0.07 1.35 0.92" size="0.425 0.325 0.025" material="wood" />
+    <geom name="rear_cupboard_front0" type="box" pos="-0.27 1.038 0.4968" size="0.188 0.018 0.355" material="blue" />
+    <geom name="rear_cupboard_inset0" type="box" pos="-0.27 1.018 0.4968" size="0.153 0.004 0.32" material="blue" />
+    <geom name="rear_cupboard_handle0" type="capsule" fromto="-0.335 0.992 0.8118 -0.205 0.992 0.8118" size="0.006" material="metal" />
+    <geom name="rear_cupboard_front1" type="box" pos="0.13 1.038 0.4968" size="0.188 0.018 0.355" material="blue" />
+    <geom name="rear_cupboard_inset1" type="box" pos="0.13 1.018 0.4968" size="0.153 0.004 0.32" material="blue" />
+    <geom name="rear_cupboard_handle1" type="capsule" fromto="0.065 0.992 0.8118 0.195 0.992 0.8118" size="0.006" material="metal" />
+    <geom name="pegboard" type="box" pos="-0.85 1.7 1.6" size="0.55 0.025 0.45" material="wood" />
+    <geom name="peg_hole_0_0" type="cylinder" pos="-1.33 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_1" type="cylinder" pos="-1.33 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_2" type="cylinder" pos="-1.33 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_3" type="cylinder" pos="-1.33 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_4" type="cylinder" pos="-1.33 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_5" type="cylinder" pos="-1.33 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_6" type="cylinder" pos="-1.33 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_7" type="cylinder" pos="-1.33 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_8" type="cylinder" pos="-1.33 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_9" type="cylinder" pos="-1.33 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_0_10" type="cylinder" pos="-1.33 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_0" type="cylinder" pos="-1.261 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_1" type="cylinder" pos="-1.261 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_2" type="cylinder" pos="-1.261 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_3" type="cylinder" pos="-1.261 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_4" type="cylinder" pos="-1.261 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_5" type="cylinder" pos="-1.261 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_6" type="cylinder" pos="-1.261 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_7" type="cylinder" pos="-1.261 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_8" type="cylinder" pos="-1.261 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_9" type="cylinder" pos="-1.261 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_1_10" type="cylinder" pos="-1.261 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_0" type="cylinder" pos="-1.192 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_1" type="cylinder" pos="-1.192 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_2" type="cylinder" pos="-1.192 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_3" type="cylinder" pos="-1.192 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_4" type="cylinder" pos="-1.192 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_5" type="cylinder" pos="-1.192 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_6" type="cylinder" pos="-1.192 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_7" type="cylinder" pos="-1.192 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_8" type="cylinder" pos="-1.192 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_9" type="cylinder" pos="-1.192 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_2_10" type="cylinder" pos="-1.192 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_0" type="cylinder" pos="-1.123 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_1" type="cylinder" pos="-1.123 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_2" type="cylinder" pos="-1.123 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_3" type="cylinder" pos="-1.123 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_4" type="cylinder" pos="-1.123 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_5" type="cylinder" pos="-1.123 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_6" type="cylinder" pos="-1.123 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_7" type="cylinder" pos="-1.123 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_8" type="cylinder" pos="-1.123 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_9" type="cylinder" pos="-1.123 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_3_10" type="cylinder" pos="-1.123 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_0" type="cylinder" pos="-1.054 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_1" type="cylinder" pos="-1.054 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_2" type="cylinder" pos="-1.054 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_3" type="cylinder" pos="-1.054 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_4" type="cylinder" pos="-1.054 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_5" type="cylinder" pos="-1.054 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_6" type="cylinder" pos="-1.054 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_7" type="cylinder" pos="-1.054 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_8" type="cylinder" pos="-1.054 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_9" type="cylinder" pos="-1.054 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_4_10" type="cylinder" pos="-1.054 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_0" type="cylinder" pos="-0.985 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_1" type="cylinder" pos="-0.985 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_2" type="cylinder" pos="-0.985 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_3" type="cylinder" pos="-0.985 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_4" type="cylinder" pos="-0.985 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_5" type="cylinder" pos="-0.985 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_6" type="cylinder" pos="-0.985 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_7" type="cylinder" pos="-0.985 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_8" type="cylinder" pos="-0.985 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_9" type="cylinder" pos="-0.985 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_5_10" type="cylinder" pos="-0.985 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_0" type="cylinder" pos="-0.916 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_1" type="cylinder" pos="-0.916 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_2" type="cylinder" pos="-0.916 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_3" type="cylinder" pos="-0.916 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_4" type="cylinder" pos="-0.916 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_5" type="cylinder" pos="-0.916 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_6" type="cylinder" pos="-0.916 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_7" type="cylinder" pos="-0.916 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_8" type="cylinder" pos="-0.916 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_9" type="cylinder" pos="-0.916 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_6_10" type="cylinder" pos="-0.916 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_0" type="cylinder" pos="-0.847 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_1" type="cylinder" pos="-0.847 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_2" type="cylinder" pos="-0.847 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_3" type="cylinder" pos="-0.847 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_4" type="cylinder" pos="-0.847 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_5" type="cylinder" pos="-0.847 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_6" type="cylinder" pos="-0.847 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_7" type="cylinder" pos="-0.847 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_8" type="cylinder" pos="-0.847 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_9" type="cylinder" pos="-0.847 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_7_10" type="cylinder" pos="-0.847 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_0" type="cylinder" pos="-0.778 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_1" type="cylinder" pos="-0.778 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_2" type="cylinder" pos="-0.778 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_3" type="cylinder" pos="-0.778 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_4" type="cylinder" pos="-0.778 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_5" type="cylinder" pos="-0.778 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_6" type="cylinder" pos="-0.778 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_7" type="cylinder" pos="-0.778 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_8" type="cylinder" pos="-0.778 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_9" type="cylinder" pos="-0.778 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_8_10" type="cylinder" pos="-0.778 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_0" type="cylinder" pos="-0.709 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_1" type="cylinder" pos="-0.709 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_2" type="cylinder" pos="-0.709 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_3" type="cylinder" pos="-0.709 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_4" type="cylinder" pos="-0.709 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_5" type="cylinder" pos="-0.709 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_6" type="cylinder" pos="-0.709 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_7" type="cylinder" pos="-0.709 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_8" type="cylinder" pos="-0.709 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_9" type="cylinder" pos="-0.709 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_9_10" type="cylinder" pos="-0.709 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_0" type="cylinder" pos="-0.64 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_1" type="cylinder" pos="-0.64 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_2" type="cylinder" pos="-0.64 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_3" type="cylinder" pos="-0.64 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_4" type="cylinder" pos="-0.64 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_5" type="cylinder" pos="-0.64 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_6" type="cylinder" pos="-0.64 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_7" type="cylinder" pos="-0.64 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_8" type="cylinder" pos="-0.64 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_9" type="cylinder" pos="-0.64 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_10_10" type="cylinder" pos="-0.64 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_0" type="cylinder" pos="-0.571 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_1" type="cylinder" pos="-0.571 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_2" type="cylinder" pos="-0.571 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_3" type="cylinder" pos="-0.571 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_4" type="cylinder" pos="-0.571 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_5" type="cylinder" pos="-0.571 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_6" type="cylinder" pos="-0.571 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_7" type="cylinder" pos="-0.571 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_8" type="cylinder" pos="-0.571 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_9" type="cylinder" pos="-0.571 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_11_10" type="cylinder" pos="-0.571 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_0" type="cylinder" pos="-0.502 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_1" type="cylinder" pos="-0.502 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_2" type="cylinder" pos="-0.502 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_3" type="cylinder" pos="-0.502 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_4" type="cylinder" pos="-0.502 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_5" type="cylinder" pos="-0.502 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_6" type="cylinder" pos="-0.502 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_7" type="cylinder" pos="-0.502 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_8" type="cylinder" pos="-0.502 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_9" type="cylinder" pos="-0.502 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_12_10" type="cylinder" pos="-0.502 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_0" type="cylinder" pos="-0.433 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_1" type="cylinder" pos="-0.433 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_2" type="cylinder" pos="-0.433 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_3" type="cylinder" pos="-0.433 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_4" type="cylinder" pos="-0.433 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_5" type="cylinder" pos="-0.433 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_6" type="cylinder" pos="-0.433 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_7" type="cylinder" pos="-0.433 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_8" type="cylinder" pos="-0.433 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_9" type="cylinder" pos="-0.433 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_13_10" type="cylinder" pos="-0.433 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_0" type="cylinder" pos="-0.364 1.672 1.22" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_1" type="cylinder" pos="-0.364 1.672 1.295" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_2" type="cylinder" pos="-0.364 1.672 1.37" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_3" type="cylinder" pos="-0.364 1.672 1.445" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_4" type="cylinder" pos="-0.364 1.672 1.52" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_5" type="cylinder" pos="-0.364 1.672 1.595" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_6" type="cylinder" pos="-0.364 1.672 1.67" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_7" type="cylinder" pos="-0.364 1.672 1.745" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_8" type="cylinder" pos="-0.364 1.672 1.82" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_9" type="cylinder" pos="-0.364 1.672 1.895" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="peg_hole_14_10" type="cylinder" pos="-0.364 1.672 1.97" size=".005 .001" quat=".7071068 .7071068 0 0" material="dark" contype="0" conaffinity="0" />
+    <geom name="task_mat" type="box" pos="0.2 0.0 0.844" size="0.4 0.3 0.004" material="rubber" />
+    <geom name="supply_shelf_upright-0.385" type="box" pos="1.755 1.36 1.05" size="0.025 0.2 1.05" material="metal" />
+    <geom name="supply_shelf_upright0.385" type="box" pos="2.525 1.36 1.05" size="0.025 0.2 1.05" material="metal" />
+    <geom name="supply_shelf_back" type="box" pos="2.14 1.55 1.05" size="0.385 0.012 1.05" material="cream" />
+    <geom name="supply_shelf_shelf0" type="box" pos="2.14 1.36 0.08" size="0.385 0.21 0.018" material="metal" />
+    <geom name="supply_shelf_shelf1" type="box" pos="2.14 1.36 0.5725" size="0.385 0.21 0.018" material="metal" />
+    <geom name="supply_shelf_shelf2" type="box" pos="2.14 1.36 1.065" size="0.385 0.21 0.018" material="metal" />
+    <geom name="supply_shelf_shelf3" type="box" pos="2.14 1.36 1.5575" size="0.385 0.21 0.018" material="metal" />
+    <geom name="supply_shelf_shelf4" type="box" pos="2.14 1.36 2.05" size="0.385 0.21 0.018" material="metal" />
+    <geom name="folded_carton0_0" type="box" pos="2.14 1.35 0.12" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="folded_carton1_0" type="box" pos="2.14 1.35 0.136" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="folded_carton2_0" type="box" pos="2.14 1.35 0.152" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="folded_carton0_1" type="box" pos="2.14 1.35 0.61" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="folded_carton1_1" type="box" pos="2.14 1.35 0.626" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="folded_carton2_1" type="box" pos="2.14 1.35 0.642" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="folded_carton0_2" type="box" pos="2.14 1.35 1.1" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="folded_carton1_2" type="box" pos="2.14 1.35 1.116" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="folded_carton2_2" type="box" pos="2.14 1.35 1.132" size="0.31 0.16 0.006" material="kraft" />
+    <geom name="printer_body" type="box" pos="-0.85 1.26 1.02" size="0.13 0.12 0.1" material="cream" />
+    <geom name="printer_slot" type="box" pos="-0.85 1.131 1.01" size="0.1 0.004 0.012" material="dark" />
+    <geom name="label_strip" type="box" pos="-0.85 1.06 0.93" size="0.065 0.12 0.002" material="cream" />
+    <geom name="roll_stand-0.26" type="box" pos="-0.26 1.3 1.09" size="0.02 0.06 0.17" material="metal" />
+    <geom name="roll_stand0.23" type="box" pos="0.23 1.3 1.09" size="0.02 0.06 0.17" material="metal" />
+    <geom name="packing_paper_roll" type="cylinder" pos="-0.015 1.3 1.15" size=".10 .25" quat=".7071068 0 .7071068 0" material="kraft" />
+    <camera name="overview" pos="2.5 -3.1 2.3" xyaxes="0.8144867 0.5801823 -0.0 -0.1616418 0.2269202 0.9604057" fovy="50" />
+    <camera name="task_camera" pos="1.45 -1.8 1.85" xyaxes="0.7787539 0.6273295 -0.0 -0.2276211 0.2825641 0.931851" fovy="53" />
+    <camera name="side_camera" pos="-1.8 -1.6 1.8" xyaxes="0.6643638 -0.7474093 0.0 0.2356164 0.2094368 0.9490106" fovy="55" />
+    <camera name="material_detail" pos="0.95 -0.65 1.55" xyaxes="0.9284767 0.3713907 -0.0 -0.1511828 0.377957 0.913396" fovy="52" />
+  </worldbody>
+  <actuator>
+    <position name="robot0_joint1_position" joint="robot0_joint1" kp="500" kv="50" ctrllimited="true" ctrlrange="-2.8973 2.8973" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint2_position" joint="robot0_joint2" kp="500" kv="50" ctrllimited="true" ctrlrange="-1.7628 1.7628" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint3_position" joint="robot0_joint3" kp="500" kv="50" ctrllimited="true" ctrlrange="-2.8973 2.8973" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint4_position" joint="robot0_joint4" kp="500" kv="50" ctrllimited="true" ctrlrange="-3.0718 -0.0698" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint5_position" joint="robot0_joint5" kp="500" kv="50" ctrllimited="true" ctrlrange="-2.8973 2.8973" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint6_position" joint="robot0_joint6" kp="500" kv="50" ctrllimited="true" ctrlrange="-0.0175 3.7525" forcelimited="true" forcerange="-87 87" />
+    <position name="robot0_joint7_position" joint="robot0_joint7" kp="500" kv="50" ctrllimited="true" ctrlrange="-2.8973 2.8973" forcelimited="true" forcerange="-87 87" />
+    <position name="gripper0_right_finger_joint1_position" joint="gripper0_right_finger_joint1" kp="500" kv="40" ctrllimited="true" ctrlrange="0 0.04" forcelimited="true" forcerange="-40 40" />
+    <position name="gripper0_right_finger_joint2_position" joint="gripper0_right_finger_joint2" kp="500" kv="40" ctrllimited="true" ctrlrange="-0.04 0" forcelimited="true" forcerange="-40 40" />
+  </actuator>
+  <sensor>
+    <force site="gripper0_right_ft_frame" name="gripper0_right_force_ee" />
+    <torque site="gripper0_right_ft_frame" name="gripper0_right_torque_ee" />
+  </sensor>
+  <statistic center="0 .5 1" extent="5" />
+</mujoco>

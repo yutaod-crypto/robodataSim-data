@@ -1,0 +1,2356 @@
+{
+  "home_storage": {
+    "units": {
+      "length": "m",
+      "mass": "kg",
+      "time": "s",
+      "angles": "rad"
+    },
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "nq": 9,
+    "nv": 9,
+    "nu": 9,
+    "cameras": [
+      {
+        "name": "overview",
+        "parent_body": "world",
+        "local_position_m": [
+          2.5,
+          -3.1,
+          2.3
+        ],
+        "local_quaternion_wxyz": [
+          0.7615792912581543,
+          0.5720492248699217,
+          0.18291279134727437,
+          0.24351504720242195
+        ],
+        "world_position_m": [
+          2.5,
+          -3.1,
+          2.3
+        ],
+        "world_rotation_matrix": [
+          [
+            0.8144866650951015,
+            -0.16164179310022894,
+            0.5572103759852315
+          ],
+          [
+            0.580182275136237,
+            0.2269202122234481,
+            -0.7822376524447064
+          ],
+          [
+            0.0,
+            0.9604057205201396,
+            0.2786051901745406
+          ]
+        ],
+        "vertical_fov_deg": 46.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "task_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          1.45,
+          -1.8,
+          1.85
+        ],
+        "local_quaternion_wxyz": [
+          0.7784856030266948,
+          0.5322942117715908,
+          0.1877290992934326,
+          0.2745556833742487
+        ],
+        "world_position_m": [
+          1.45,
+          -1.8,
+          1.85
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7787539240107516,
+            -0.22762106760203973,
+            0.5845776042764246
+          ],
+          [
+            0.6273295193419933,
+            0.2825640976827203,
+            -0.7256825785857708
+          ],
+          [
+            0.0,
+            0.9318509431687332,
+            0.3628413147858748
+          ]
+        ],
+        "vertical_fov_deg": 53.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "side_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "local_quaternion_wxyz": [
+          0.7397710384250547,
+          0.5337796585816842,
+          -0.2397023358148673,
+          -0.3322060760986072
+        ],
+        "world_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "world_rotation_matrix": [
+          [
+            0.664363826416126,
+            0.23561640582817456,
+            -0.7092993835147022
+          ],
+          [
+            -0.7474093297181429,
+            0.2094367981751742,
+            -0.6304883198128319
+          ],
+          [
+            0.0,
+            0.9490106094637427,
+            0.31524413257863454
+          ]
+        ],
+        "vertical_fov_deg": 55.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_robotview",
+        "parent_body": "robot0_base",
+        "local_position_m": [
+          1.0,
+          0.0,
+          0.4
+        ],
+        "local_quaternion_wxyz": [
+          0.653097855479257,
+          0.27104094002271223,
+          0.27104094002271223,
+          0.653097855479257
+        ],
+        "world_position_m": [
+          0.24,
+          0.0,
+          1.312
+        ],
+        "world_rotation_matrix": [
+          [
+            0.0,
+            -0.706147235326418,
+            0.7080650267036611
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7080650267036611,
+            0.706147235326418
+          ]
+        ],
+        "vertical_fov_deg": 45.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_eye_in_hand",
+        "parent_body": "robot0_right_hand",
+        "local_position_m": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "local_quaternion_wxyz": [
+          0.0,
+          0.7071067811865475,
+          0.7071067811865475,
+          0.0
+        ],
+        "world_position_m": [
+          -0.4500000017344034,
+          -0.049999999933420324,
+          1.596999999044903
+        ],
+        "world_rotation_matrix": [
+          [
+            -0.9999999999999979,
+            3.6277579638563283e-10,
+            -1.5315863823701212e-08
+          ],
+          [
+            -3.627758223997692e-10,
+            -0.9999999999999981,
+            1.6985092492778888e-09
+          ],
+          [
+            -1.5315863823085035e-08,
+            1.6985092548341135e-09,
+            0.9999999999999979
+          ]
+        ],
+        "vertical_fov_deg": 75.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      }
+    ],
+    "joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7",
+      "gripper0_right_finger_joint1",
+      "gripper0_right_finger_joint2"
+    ],
+    "free_bodies": [],
+    "actuator_control_ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        0.0,
+        0.04
+      ],
+      [
+        -0.04,
+        0.0
+      ]
+    ]
+  },
+  "kitchen_dining": {
+    "units": {
+      "length": "m",
+      "mass": "kg",
+      "time": "s",
+      "angles": "rad"
+    },
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "nq": 16,
+    "nv": 15,
+    "nu": 9,
+    "cameras": [
+      {
+        "name": "overview",
+        "parent_body": "world",
+        "local_position_m": [
+          -3.05,
+          -3.5,
+          2.45
+        ],
+        "local_quaternion_wxyz": [
+          0.7823137429308781,
+          0.5678711635455947,
+          -0.15035144040705967,
+          -0.20712796431765243
+        ],
+        "world_position_m": [
+          -3.05,
+          -3.5,
+          2.45
+        ],
+        "world_rotation_matrix": [
+          [
+            0.8689849015302953,
+            0.15331761125256582,
+            -0.47048799239958283
+          ],
+          [
+            -0.4948386008714183,
+            0.2692406960219953,
+            -0.8262228553442519
+          ],
+          [
+            -2.7755575615628914e-17,
+            0.9507908064792163,
+            0.3098335719617894
+          ]
+        ],
+        "vertical_fov_deg": 46.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "task_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.4,
+          -1.5,
+          1.95
+        ],
+        "local_quaternion_wxyz": [
+          0.7944918505019395,
+          0.49912524016666066,
+          -0.18401448012198776,
+          -0.29290845877169835
+        ],
+        "world_position_m": [
+          -1.4,
+          -1.5,
+          1.95
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7606866117708457,
+            0.28173422370433465,
+            -0.5847920193250815
+          ],
+          [
+            -0.649119310044456,
+            0.3301572588171232,
+            -0.6853030758560569
+          ],
+          [
+            1.1102230246251565e-16,
+            0.900900666912884,
+            0.4340253314680157
+          ]
+        ],
+        "vertical_fov_deg": 53.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "side_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "local_quaternion_wxyz": [
+          0.7397710384250547,
+          0.5337796585816842,
+          -0.2397023358148673,
+          -0.3322060760986072
+        ],
+        "world_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "world_rotation_matrix": [
+          [
+            0.664363826416126,
+            0.23561640582817456,
+            -0.7092993835147022
+          ],
+          [
+            -0.7474093297181429,
+            0.2094367981751742,
+            -0.6304883198128319
+          ],
+          [
+            0.0,
+            0.9490106094637427,
+            0.31524413257863454
+          ]
+        ],
+        "vertical_fov_deg": 55.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "counter_detail",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.4,
+          -1.8,
+          1.6
+        ],
+        "local_quaternion_wxyz": [
+          0.772291670387566,
+          0.5246071389303241,
+          -0.201310646690086,
+          -0.29635611882082397
+        ],
+        "world_position_m": [
+          -1.4,
+          -1.8,
+          1.6
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7432941487333542,
+            0.24652871927482156,
+            -0.6218821423963505
+          ],
+          [
+            -0.6689647288600189,
+            0.2739208012415948,
+            -0.6909801633827156
+          ],
+          [
+            0.0,
+            0.9296187311042517,
+            0.3685227466251181
+          ]
+        ],
+        "vertical_fov_deg": 49.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_robotview",
+        "parent_body": "robot0_base",
+        "local_position_m": [
+          1.0,
+          0.0,
+          0.4
+        ],
+        "local_quaternion_wxyz": [
+          0.653097855479257,
+          0.27104094002271223,
+          0.27104094002271223,
+          0.653097855479257
+        ],
+        "world_position_m": [
+          0.24,
+          0.0,
+          1.312
+        ],
+        "world_rotation_matrix": [
+          [
+            0.0,
+            -0.706147235326418,
+            0.7080650267036611
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7080650267036611,
+            0.706147235326418
+          ]
+        ],
+        "vertical_fov_deg": 45.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_eye_in_hand",
+        "parent_body": "robot0_right_hand",
+        "local_position_m": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "local_quaternion_wxyz": [
+          0.0,
+          0.7071067811865475,
+          0.7071067811865475,
+          0.0
+        ],
+        "world_position_m": [
+          -0.4500000017344034,
+          -0.049999999933420324,
+          1.596999999044903
+        ],
+        "world_rotation_matrix": [
+          [
+            -0.9999999999999979,
+            3.6277579638563283e-10,
+            -1.5315863823701212e-08
+          ],
+          [
+            -3.627758223997692e-10,
+            -0.9999999999999981,
+            1.6985092492778888e-09
+          ],
+          [
+            -1.5315863823085035e-08,
+            1.6985092548341135e-09,
+            0.9999999999999979
+          ]
+        ],
+        "vertical_fov_deg": 75.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      }
+    ],
+    "joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7",
+      "gripper0_right_finger_joint1",
+      "gripper0_right_finger_joint2",
+      "side_cutting_board_free"
+    ],
+    "free_bodies": [
+      "side_cutting_board"
+    ],
+    "actuator_control_ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        0.0,
+        0.04
+      ],
+      [
+        -0.04,
+        0.0
+      ]
+    ]
+  },
+  "kitchen_dining_without_boards": {
+    "units": {
+      "length": "m",
+      "mass": "kg",
+      "time": "s",
+      "angles": "rad"
+    },
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "nq": 9,
+    "nv": 9,
+    "nu": 9,
+    "cameras": [
+      {
+        "name": "overview",
+        "parent_body": "world",
+        "local_position_m": [
+          -3.05,
+          -3.5,
+          2.45
+        ],
+        "local_quaternion_wxyz": [
+          0.7823137429308781,
+          0.5678711635455947,
+          -0.15035144040705967,
+          -0.20712796431765243
+        ],
+        "world_position_m": [
+          -3.05,
+          -3.5,
+          2.45
+        ],
+        "world_rotation_matrix": [
+          [
+            0.8689849015302953,
+            0.15331761125256582,
+            -0.47048799239958283
+          ],
+          [
+            -0.4948386008714183,
+            0.2692406960219953,
+            -0.8262228553442519
+          ],
+          [
+            -2.7755575615628914e-17,
+            0.9507908064792163,
+            0.3098335719617894
+          ]
+        ],
+        "vertical_fov_deg": 46.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "task_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.4,
+          -1.5,
+          1.95
+        ],
+        "local_quaternion_wxyz": [
+          0.7944918505019395,
+          0.49912524016666066,
+          -0.18401448012198776,
+          -0.29290845877169835
+        ],
+        "world_position_m": [
+          -1.4,
+          -1.5,
+          1.95
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7606866117708457,
+            0.28173422370433465,
+            -0.5847920193250815
+          ],
+          [
+            -0.649119310044456,
+            0.3301572588171232,
+            -0.6853030758560569
+          ],
+          [
+            1.1102230246251565e-16,
+            0.900900666912884,
+            0.4340253314680157
+          ]
+        ],
+        "vertical_fov_deg": 53.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "side_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "local_quaternion_wxyz": [
+          0.7397710384250547,
+          0.5337796585816842,
+          -0.2397023358148673,
+          -0.3322060760986072
+        ],
+        "world_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "world_rotation_matrix": [
+          [
+            0.664363826416126,
+            0.23561640582817456,
+            -0.7092993835147022
+          ],
+          [
+            -0.7474093297181429,
+            0.2094367981751742,
+            -0.6304883198128319
+          ],
+          [
+            0.0,
+            0.9490106094637427,
+            0.31524413257863454
+          ]
+        ],
+        "vertical_fov_deg": 55.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "counter_detail",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.4,
+          -1.8,
+          1.6
+        ],
+        "local_quaternion_wxyz": [
+          0.772291670387566,
+          0.5246071389303241,
+          -0.201310646690086,
+          -0.29635611882082397
+        ],
+        "world_position_m": [
+          -1.4,
+          -1.8,
+          1.6
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7432941487333542,
+            0.24652871927482156,
+            -0.6218821423963505
+          ],
+          [
+            -0.6689647288600189,
+            0.2739208012415948,
+            -0.6909801633827156
+          ],
+          [
+            0.0,
+            0.9296187311042517,
+            0.3685227466251181
+          ]
+        ],
+        "vertical_fov_deg": 49.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_robotview",
+        "parent_body": "robot0_base",
+        "local_position_m": [
+          1.0,
+          0.0,
+          0.4
+        ],
+        "local_quaternion_wxyz": [
+          0.653097855479257,
+          0.27104094002271223,
+          0.27104094002271223,
+          0.653097855479257
+        ],
+        "world_position_m": [
+          0.24,
+          0.0,
+          1.312
+        ],
+        "world_rotation_matrix": [
+          [
+            0.0,
+            -0.706147235326418,
+            0.7080650267036611
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7080650267036611,
+            0.706147235326418
+          ]
+        ],
+        "vertical_fov_deg": 45.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_eye_in_hand",
+        "parent_body": "robot0_right_hand",
+        "local_position_m": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "local_quaternion_wxyz": [
+          0.0,
+          0.7071067811865475,
+          0.7071067811865475,
+          0.0
+        ],
+        "world_position_m": [
+          -0.4500000017344034,
+          -0.049999999933420324,
+          1.596999999044903
+        ],
+        "world_rotation_matrix": [
+          [
+            -0.9999999999999979,
+            3.6277579638563283e-10,
+            -1.5315863823701212e-08
+          ],
+          [
+            -3.627758223997692e-10,
+            -0.9999999999999981,
+            1.6985092492778888e-09
+          ],
+          [
+            -1.5315863823085035e-08,
+            1.6985092548341135e-09,
+            0.9999999999999979
+          ]
+        ],
+        "vertical_fov_deg": 75.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      }
+    ],
+    "joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7",
+      "gripper0_right_finger_joint1",
+      "gripper0_right_finger_joint2"
+    ],
+    "free_bodies": [],
+    "actuator_control_ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        0.0,
+        0.04
+      ],
+      [
+        -0.04,
+        0.0
+      ]
+    ]
+  },
+  "kitchen_prep": {
+    "units": {
+      "length": "m",
+      "mass": "kg",
+      "time": "s",
+      "angles": "rad"
+    },
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "nq": 23,
+    "nv": 21,
+    "nu": 9,
+    "cameras": [
+      {
+        "name": "overview",
+        "parent_body": "world",
+        "local_position_m": [
+          -3.05,
+          -3.5,
+          2.45
+        ],
+        "local_quaternion_wxyz": [
+          0.7823137429308781,
+          0.5678711635455947,
+          -0.15035144040705967,
+          -0.20712796431765243
+        ],
+        "world_position_m": [
+          -3.05,
+          -3.5,
+          2.45
+        ],
+        "world_rotation_matrix": [
+          [
+            0.8689849015302953,
+            0.15331761125256582,
+            -0.47048799239958283
+          ],
+          [
+            -0.4948386008714183,
+            0.2692406960219953,
+            -0.8262228553442519
+          ],
+          [
+            -2.7755575615628914e-17,
+            0.9507908064792163,
+            0.3098335719617894
+          ]
+        ],
+        "vertical_fov_deg": 46.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "task_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.4,
+          -1.5,
+          1.95
+        ],
+        "local_quaternion_wxyz": [
+          0.7944918505019395,
+          0.49912524016666066,
+          -0.18401448012198776,
+          -0.29290845877169835
+        ],
+        "world_position_m": [
+          -1.4,
+          -1.5,
+          1.95
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7606866117708457,
+            0.28173422370433465,
+            -0.5847920193250815
+          ],
+          [
+            -0.649119310044456,
+            0.3301572588171232,
+            -0.6853030758560569
+          ],
+          [
+            1.1102230246251565e-16,
+            0.900900666912884,
+            0.4340253314680157
+          ]
+        ],
+        "vertical_fov_deg": 53.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "side_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "local_quaternion_wxyz": [
+          0.7397710384250547,
+          0.5337796585816842,
+          -0.2397023358148673,
+          -0.3322060760986072
+        ],
+        "world_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "world_rotation_matrix": [
+          [
+            0.664363826416126,
+            0.23561640582817456,
+            -0.7092993835147022
+          ],
+          [
+            -0.7474093297181429,
+            0.2094367981751742,
+            -0.6304883198128319
+          ],
+          [
+            0.0,
+            0.9490106094637427,
+            0.31524413257863454
+          ]
+        ],
+        "vertical_fov_deg": 55.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "counter_detail",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.4,
+          -1.8,
+          1.6
+        ],
+        "local_quaternion_wxyz": [
+          0.772291670387566,
+          0.5246071389303241,
+          -0.201310646690086,
+          -0.29635611882082397
+        ],
+        "world_position_m": [
+          -1.4,
+          -1.8,
+          1.6
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7432941487333542,
+            0.24652871927482156,
+            -0.6218821423963505
+          ],
+          [
+            -0.6689647288600189,
+            0.2739208012415948,
+            -0.6909801633827156
+          ],
+          [
+            0.0,
+            0.9296187311042517,
+            0.3685227466251181
+          ]
+        ],
+        "vertical_fov_deg": 49.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_robotview",
+        "parent_body": "robot0_base",
+        "local_position_m": [
+          1.0,
+          0.0,
+          0.4
+        ],
+        "local_quaternion_wxyz": [
+          0.653097855479257,
+          0.27104094002271223,
+          0.27104094002271223,
+          0.653097855479257
+        ],
+        "world_position_m": [
+          0.24,
+          0.0,
+          1.312
+        ],
+        "world_rotation_matrix": [
+          [
+            0.0,
+            -0.706147235326418,
+            0.7080650267036611
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7080650267036611,
+            0.706147235326418
+          ]
+        ],
+        "vertical_fov_deg": 45.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_eye_in_hand",
+        "parent_body": "robot0_right_hand",
+        "local_position_m": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "local_quaternion_wxyz": [
+          0.0,
+          0.7071067811865475,
+          0.7071067811865475,
+          0.0
+        ],
+        "world_position_m": [
+          -0.4500000017344034,
+          -0.049999999933420324,
+          1.596999999044903
+        ],
+        "world_rotation_matrix": [
+          [
+            -0.9999999999999979,
+            3.6277579638563283e-10,
+            -1.5315863823701212e-08
+          ],
+          [
+            -3.627758223997692e-10,
+            -0.9999999999999981,
+            1.6985092492778888e-09
+          ],
+          [
+            -1.5315863823085035e-08,
+            1.6985092548341135e-09,
+            0.9999999999999979
+          ]
+        ],
+        "vertical_fov_deg": 75.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      }
+    ],
+    "joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7",
+      "gripper0_right_finger_joint1",
+      "gripper0_right_finger_joint2",
+      "side_cutting_board_free",
+      "prep_cutting_board_free"
+    ],
+    "free_bodies": [
+      "side_cutting_board",
+      "prep_cutting_board"
+    ],
+    "actuator_control_ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        0.0,
+        0.04
+      ],
+      [
+        -0.04,
+        0.0
+      ]
+    ]
+  },
+  "kitchen_prep_without_boards": {
+    "units": {
+      "length": "m",
+      "mass": "kg",
+      "time": "s",
+      "angles": "rad"
+    },
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "nq": 9,
+    "nv": 9,
+    "nu": 9,
+    "cameras": [
+      {
+        "name": "overview",
+        "parent_body": "world",
+        "local_position_m": [
+          -3.05,
+          -3.5,
+          2.45
+        ],
+        "local_quaternion_wxyz": [
+          0.7823137429308781,
+          0.5678711635455947,
+          -0.15035144040705967,
+          -0.20712796431765243
+        ],
+        "world_position_m": [
+          -3.05,
+          -3.5,
+          2.45
+        ],
+        "world_rotation_matrix": [
+          [
+            0.8689849015302953,
+            0.15331761125256582,
+            -0.47048799239958283
+          ],
+          [
+            -0.4948386008714183,
+            0.2692406960219953,
+            -0.8262228553442519
+          ],
+          [
+            -2.7755575615628914e-17,
+            0.9507908064792163,
+            0.3098335719617894
+          ]
+        ],
+        "vertical_fov_deg": 46.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "task_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.4,
+          -1.5,
+          1.95
+        ],
+        "local_quaternion_wxyz": [
+          0.7944918505019395,
+          0.49912524016666066,
+          -0.18401448012198776,
+          -0.29290845877169835
+        ],
+        "world_position_m": [
+          -1.4,
+          -1.5,
+          1.95
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7606866117708457,
+            0.28173422370433465,
+            -0.5847920193250815
+          ],
+          [
+            -0.649119310044456,
+            0.3301572588171232,
+            -0.6853030758560569
+          ],
+          [
+            1.1102230246251565e-16,
+            0.900900666912884,
+            0.4340253314680157
+          ]
+        ],
+        "vertical_fov_deg": 53.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "side_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "local_quaternion_wxyz": [
+          0.7397710384250547,
+          0.5337796585816842,
+          -0.2397023358148673,
+          -0.3322060760986072
+        ],
+        "world_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "world_rotation_matrix": [
+          [
+            0.664363826416126,
+            0.23561640582817456,
+            -0.7092993835147022
+          ],
+          [
+            -0.7474093297181429,
+            0.2094367981751742,
+            -0.6304883198128319
+          ],
+          [
+            0.0,
+            0.9490106094637427,
+            0.31524413257863454
+          ]
+        ],
+        "vertical_fov_deg": 55.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "counter_detail",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.4,
+          -1.8,
+          1.6
+        ],
+        "local_quaternion_wxyz": [
+          0.772291670387566,
+          0.5246071389303241,
+          -0.201310646690086,
+          -0.29635611882082397
+        ],
+        "world_position_m": [
+          -1.4,
+          -1.8,
+          1.6
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7432941487333542,
+            0.24652871927482156,
+            -0.6218821423963505
+          ],
+          [
+            -0.6689647288600189,
+            0.2739208012415948,
+            -0.6909801633827156
+          ],
+          [
+            0.0,
+            0.9296187311042517,
+            0.3685227466251181
+          ]
+        ],
+        "vertical_fov_deg": 49.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_robotview",
+        "parent_body": "robot0_base",
+        "local_position_m": [
+          1.0,
+          0.0,
+          0.4
+        ],
+        "local_quaternion_wxyz": [
+          0.653097855479257,
+          0.27104094002271223,
+          0.27104094002271223,
+          0.653097855479257
+        ],
+        "world_position_m": [
+          0.24,
+          0.0,
+          1.312
+        ],
+        "world_rotation_matrix": [
+          [
+            0.0,
+            -0.706147235326418,
+            0.7080650267036611
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7080650267036611,
+            0.706147235326418
+          ]
+        ],
+        "vertical_fov_deg": 45.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_eye_in_hand",
+        "parent_body": "robot0_right_hand",
+        "local_position_m": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "local_quaternion_wxyz": [
+          0.0,
+          0.7071067811865475,
+          0.7071067811865475,
+          0.0
+        ],
+        "world_position_m": [
+          -0.4500000017344034,
+          -0.049999999933420324,
+          1.596999999044903
+        ],
+        "world_rotation_matrix": [
+          [
+            -0.9999999999999979,
+            3.6277579638563283e-10,
+            -1.5315863823701212e-08
+          ],
+          [
+            -3.627758223997692e-10,
+            -0.9999999999999981,
+            1.6985092492778888e-09
+          ],
+          [
+            -1.5315863823085035e-08,
+            1.6985092548341135e-09,
+            0.9999999999999979
+          ]
+        ],
+        "vertical_fov_deg": 75.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      }
+    ],
+    "joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7",
+      "gripper0_right_finger_joint1",
+      "gripper0_right_finger_joint2"
+    ],
+    "free_bodies": [],
+    "actuator_control_ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        0.0,
+        0.04
+      ],
+      [
+        -0.04,
+        0.0
+      ]
+    ]
+  },
+  "packing_station": {
+    "units": {
+      "length": "m",
+      "mass": "kg",
+      "time": "s",
+      "angles": "rad"
+    },
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "nq": 9,
+    "nv": 9,
+    "nu": 9,
+    "cameras": [
+      {
+        "name": "overview",
+        "parent_body": "world",
+        "local_position_m": [
+          2.5,
+          -3.1,
+          2.3
+        ],
+        "local_quaternion_wxyz": [
+          0.7615792912581543,
+          0.5720492248699217,
+          0.18291279134727437,
+          0.24351504720242195
+        ],
+        "world_position_m": [
+          2.5,
+          -3.1,
+          2.3
+        ],
+        "world_rotation_matrix": [
+          [
+            0.8144866650951015,
+            -0.16164179310022894,
+            0.5572103759852315
+          ],
+          [
+            0.580182275136237,
+            0.2269202122234481,
+            -0.7822376524447064
+          ],
+          [
+            0.0,
+            0.9604057205201396,
+            0.2786051901745406
+          ]
+        ],
+        "vertical_fov_deg": 50.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "task_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          1.45,
+          -1.8,
+          1.85
+        ],
+        "local_quaternion_wxyz": [
+          0.7784856030266948,
+          0.5322942117715908,
+          0.1877290992934326,
+          0.2745556833742487
+        ],
+        "world_position_m": [
+          1.45,
+          -1.8,
+          1.85
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7787539240107516,
+            -0.22762106760203973,
+            0.5845776042764246
+          ],
+          [
+            0.6273295193419933,
+            0.2825640976827203,
+            -0.7256825785857708
+          ],
+          [
+            0.0,
+            0.9318509431687332,
+            0.3628413147858748
+          ]
+        ],
+        "vertical_fov_deg": 53.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "side_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "local_quaternion_wxyz": [
+          0.7397710384250547,
+          0.5337796585816842,
+          -0.2397023358148673,
+          -0.3322060760986072
+        ],
+        "world_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "world_rotation_matrix": [
+          [
+            0.664363826416126,
+            0.23561640582817456,
+            -0.7092993835147022
+          ],
+          [
+            -0.7474093297181429,
+            0.2094367981751742,
+            -0.6304883198128319
+          ],
+          [
+            0.0,
+            0.9490106094637427,
+            0.31524413257863454
+          ]
+        ],
+        "vertical_fov_deg": 55.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "material_detail",
+        "parent_body": "world",
+        "local_position_m": [
+          0.95,
+          -0.65,
+          1.55
+        ],
+        "local_quaternion_wxyz": [
+          0.8236361201713744,
+          0.5346605311254973,
+          0.10296621532500227,
+          0.1586178316183004
+        ],
+        "world_position_m": [
+          0.95,
+          -0.65,
+          1.55
+        ],
+        "world_rotation_matrix": [
+          [
+            0.9284766839887074,
+            -0.15118280810089052,
+            0.33922677639606075
+          ],
+          [
+            0.37139069359548266,
+            0.37795699989861914,
+            -0.8480668953203522
+          ],
+          [
+            0.0,
+            0.9133960065395316,
+            0.4070721499164926
+          ]
+        ],
+        "vertical_fov_deg": 52.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_robotview",
+        "parent_body": "robot0_base",
+        "local_position_m": [
+          1.0,
+          0.0,
+          0.4
+        ],
+        "local_quaternion_wxyz": [
+          0.653097855479257,
+          0.27104094002271223,
+          0.27104094002271223,
+          0.653097855479257
+        ],
+        "world_position_m": [
+          0.24,
+          0.0,
+          1.312
+        ],
+        "world_rotation_matrix": [
+          [
+            0.0,
+            -0.706147235326418,
+            0.7080650267036611
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7080650267036611,
+            0.706147235326418
+          ]
+        ],
+        "vertical_fov_deg": 45.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_eye_in_hand",
+        "parent_body": "robot0_right_hand",
+        "local_position_m": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "local_quaternion_wxyz": [
+          0.0,
+          0.7071067811865475,
+          0.7071067811865475,
+          0.0
+        ],
+        "world_position_m": [
+          -0.4500000017344034,
+          -0.049999999933420324,
+          1.596999999044903
+        ],
+        "world_rotation_matrix": [
+          [
+            -0.9999999999999979,
+            3.6277579638563283e-10,
+            -1.5315863823701212e-08
+          ],
+          [
+            -3.627758223997692e-10,
+            -0.9999999999999981,
+            1.6985092492778888e-09
+          ],
+          [
+            -1.5315863823085035e-08,
+            1.6985092548341135e-09,
+            0.9999999999999979
+          ]
+        ],
+        "vertical_fov_deg": 75.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      }
+    ],
+    "joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7",
+      "gripper0_right_finger_joint1",
+      "gripper0_right_finger_joint2"
+    ],
+    "free_bodies": [],
+    "actuator_control_ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        0.0,
+        0.04
+      ],
+      [
+        -0.04,
+        0.0
+      ]
+    ]
+  },
+  "packing_station_flat": {
+    "units": {
+      "length": "m",
+      "mass": "kg",
+      "time": "s",
+      "angles": "rad"
+    },
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "nq": 9,
+    "nv": 9,
+    "nu": 9,
+    "cameras": [
+      {
+        "name": "overview",
+        "parent_body": "world",
+        "local_position_m": [
+          2.5,
+          -3.1,
+          2.3
+        ],
+        "local_quaternion_wxyz": [
+          0.7615792912581543,
+          0.5720492248699217,
+          0.18291279134727437,
+          0.24351504720242195
+        ],
+        "world_position_m": [
+          2.5,
+          -3.1,
+          2.3
+        ],
+        "world_rotation_matrix": [
+          [
+            0.8144866650951015,
+            -0.16164179310022894,
+            0.5572103759852315
+          ],
+          [
+            0.580182275136237,
+            0.2269202122234481,
+            -0.7822376524447064
+          ],
+          [
+            0.0,
+            0.9604057205201396,
+            0.2786051901745406
+          ]
+        ],
+        "vertical_fov_deg": 50.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "task_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          1.45,
+          -1.8,
+          1.85
+        ],
+        "local_quaternion_wxyz": [
+          0.7784856030266948,
+          0.5322942117715908,
+          0.1877290992934326,
+          0.2745556833742487
+        ],
+        "world_position_m": [
+          1.45,
+          -1.8,
+          1.85
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7787539240107516,
+            -0.22762106760203973,
+            0.5845776042764246
+          ],
+          [
+            0.6273295193419933,
+            0.2825640976827203,
+            -0.7256825785857708
+          ],
+          [
+            0.0,
+            0.9318509431687332,
+            0.3628413147858748
+          ]
+        ],
+        "vertical_fov_deg": 53.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "side_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "local_quaternion_wxyz": [
+          0.7397710384250547,
+          0.5337796585816842,
+          -0.2397023358148673,
+          -0.3322060760986072
+        ],
+        "world_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "world_rotation_matrix": [
+          [
+            0.664363826416126,
+            0.23561640582817456,
+            -0.7092993835147022
+          ],
+          [
+            -0.7474093297181429,
+            0.2094367981751742,
+            -0.6304883198128319
+          ],
+          [
+            0.0,
+            0.9490106094637427,
+            0.31524413257863454
+          ]
+        ],
+        "vertical_fov_deg": 55.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "material_detail",
+        "parent_body": "world",
+        "local_position_m": [
+          0.95,
+          -0.65,
+          1.55
+        ],
+        "local_quaternion_wxyz": [
+          0.8236361201713744,
+          0.5346605311254973,
+          0.10296621532500227,
+          0.1586178316183004
+        ],
+        "world_position_m": [
+          0.95,
+          -0.65,
+          1.55
+        ],
+        "world_rotation_matrix": [
+          [
+            0.9284766839887074,
+            -0.15118280810089052,
+            0.33922677639606075
+          ],
+          [
+            0.37139069359548266,
+            0.37795699989861914,
+            -0.8480668953203522
+          ],
+          [
+            0.0,
+            0.9133960065395316,
+            0.4070721499164926
+          ]
+        ],
+        "vertical_fov_deg": 52.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_robotview",
+        "parent_body": "robot0_base",
+        "local_position_m": [
+          1.0,
+          0.0,
+          0.4
+        ],
+        "local_quaternion_wxyz": [
+          0.653097855479257,
+          0.27104094002271223,
+          0.27104094002271223,
+          0.653097855479257
+        ],
+        "world_position_m": [
+          0.24,
+          0.0,
+          1.312
+        ],
+        "world_rotation_matrix": [
+          [
+            0.0,
+            -0.706147235326418,
+            0.7080650267036611
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7080650267036611,
+            0.706147235326418
+          ]
+        ],
+        "vertical_fov_deg": 45.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_eye_in_hand",
+        "parent_body": "robot0_right_hand",
+        "local_position_m": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "local_quaternion_wxyz": [
+          0.0,
+          0.7071067811865475,
+          0.7071067811865475,
+          0.0
+        ],
+        "world_position_m": [
+          -0.4500000017344034,
+          -0.049999999933420324,
+          1.596999999044903
+        ],
+        "world_rotation_matrix": [
+          [
+            -0.9999999999999979,
+            3.6277579638563283e-10,
+            -1.5315863823701212e-08
+          ],
+          [
+            -3.627758223997692e-10,
+            -0.9999999999999981,
+            1.6985092492778888e-09
+          ],
+          [
+            -1.5315863823085035e-08,
+            1.6985092548341135e-09,
+            0.9999999999999979
+          ]
+        ],
+        "vertical_fov_deg": 75.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      }
+    ],
+    "joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7",
+      "gripper0_right_finger_joint1",
+      "gripper0_right_finger_joint2"
+    ],
+    "free_bodies": [],
+    "actuator_control_ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        0.0,
+        0.04
+      ],
+      [
+        -0.04,
+        0.0
+      ]
+    ]
+  },
+  "repair_workbench": {
+    "units": {
+      "length": "m",
+      "mass": "kg",
+      "time": "s",
+      "angles": "rad"
+    },
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "nq": 9,
+    "nv": 9,
+    "nu": 9,
+    "cameras": [
+      {
+        "name": "overview",
+        "parent_body": "world",
+        "local_position_m": [
+          2.5,
+          -3.1,
+          2.3
+        ],
+        "local_quaternion_wxyz": [
+          0.7615792912581543,
+          0.5720492248699217,
+          0.18291279134727437,
+          0.24351504720242195
+        ],
+        "world_position_m": [
+          2.5,
+          -3.1,
+          2.3
+        ],
+        "world_rotation_matrix": [
+          [
+            0.8144866650951015,
+            -0.16164179310022894,
+            0.5572103759852315
+          ],
+          [
+            0.580182275136237,
+            0.2269202122234481,
+            -0.7822376524447064
+          ],
+          [
+            0.0,
+            0.9604057205201396,
+            0.2786051901745406
+          ]
+        ],
+        "vertical_fov_deg": 46.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "task_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          1.45,
+          -1.8,
+          1.85
+        ],
+        "local_quaternion_wxyz": [
+          0.7784856030266948,
+          0.5322942117715908,
+          0.1877290992934326,
+          0.2745556833742487
+        ],
+        "world_position_m": [
+          1.45,
+          -1.8,
+          1.85
+        ],
+        "world_rotation_matrix": [
+          [
+            0.7787539240107516,
+            -0.22762106760203973,
+            0.5845776042764246
+          ],
+          [
+            0.6273295193419933,
+            0.2825640976827203,
+            -0.7256825785857708
+          ],
+          [
+            0.0,
+            0.9318509431687332,
+            0.3628413147858748
+          ]
+        ],
+        "vertical_fov_deg": 53.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "side_camera",
+        "parent_body": "world",
+        "local_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "local_quaternion_wxyz": [
+          0.7397710384250547,
+          0.5337796585816842,
+          -0.2397023358148673,
+          -0.3322060760986072
+        ],
+        "world_position_m": [
+          -1.8,
+          -1.6,
+          1.8
+        ],
+        "world_rotation_matrix": [
+          [
+            0.664363826416126,
+            0.23561640582817456,
+            -0.7092993835147022
+          ],
+          [
+            -0.7474093297181429,
+            0.2094367981751742,
+            -0.6304883198128319
+          ],
+          [
+            0.0,
+            0.9490106094637427,
+            0.31524413257863454
+          ]
+        ],
+        "vertical_fov_deg": 55.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_robotview",
+        "parent_body": "robot0_base",
+        "local_position_m": [
+          1.0,
+          0.0,
+          0.4
+        ],
+        "local_quaternion_wxyz": [
+          0.653097855479257,
+          0.27104094002271223,
+          0.27104094002271223,
+          0.653097855479257
+        ],
+        "world_position_m": [
+          0.24,
+          0.0,
+          1.312
+        ],
+        "world_rotation_matrix": [
+          [
+            0.0,
+            -0.706147235326418,
+            0.7080650267036611
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.7080650267036611,
+            0.706147235326418
+          ]
+        ],
+        "vertical_fov_deg": 45.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      },
+      {
+        "name": "robot0_eye_in_hand",
+        "parent_body": "robot0_right_hand",
+        "local_position_m": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "local_quaternion_wxyz": [
+          0.0,
+          0.7071067811865475,
+          0.7071067811865475,
+          0.0
+        ],
+        "world_position_m": [
+          -0.4500000017344034,
+          -0.049999999933420324,
+          1.596999999044903
+        ],
+        "world_rotation_matrix": [
+          [
+            -0.9999999999999979,
+            3.6277579638563283e-10,
+            -1.5315863823701212e-08
+          ],
+          [
+            -3.627758223997692e-10,
+            -0.9999999999999981,
+            1.6985092492778888e-09
+          ],
+          [
+            -1.5315863823085035e-08,
+            1.6985092548341135e-09,
+            0.9999999999999979
+          ]
+        ],
+        "vertical_fov_deg": 75.0,
+        "intrinsics_note": "Pixel focal length fy = image_height / (2*tan(fovy/2)); choose output resolution in Renderer."
+      }
+    ],
+    "joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7",
+      "gripper0_right_finger_joint1",
+      "gripper0_right_finger_joint2"
+    ],
+    "free_bodies": [],
+    "actuator_control_ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        0.0,
+        0.04
+      ],
+      [
+        -0.04,
+        0.0
+      ]
+    ]
+  }
+}
