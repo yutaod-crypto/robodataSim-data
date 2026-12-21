@@ -23,3 +23,5 @@ For a clone, install Git LFS and run `git lfs pull --include="docs/scene_studies
 The size-specific racks are designed for a 172 mm large bowl and a 120 mm small bowl. A separate upright staging holder helps the plate grasp. See `fit_checks.json` for geometric checks, and the included audit JSON files for the recorded demonstration. Pictures showing an oversized bowl in the wrong rack are fit diagnostics, not successful task examples.
 
 The older selected scene and previously published datasets are not replaced by this media upload. [Reusable background package](../shared_backgrounds_v1/README.md).
+
+All four uploaded MP4s were downloaded again from GitHub LFS and matched the local SHA-256 checksums. See `REMOTE_DOWNLOAD_VERIFICATION.json`.
