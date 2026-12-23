@@ -100,6 +100,8 @@ cam('clamps',(2.02,-.68,1.64),(1.04,1.41,1.39),51)
 cam('lathe',(-.12,.07,1.78),(-1.12,1.44,1.61),48)
 w.find("geom[@name='task_worktop_top']").set('material','wc_pine')
 exec((p/'station.py').read_text())
+from apply_finishes import apply
+apply(r)
 E.indent(r);r.write(p/'workshop.xml')
 m=mj.MjModel.from_xml_path(str(p/'workshop.xml'));d=mj.MjData(m)
 for n,q in json.loads((p/'robot_initial.json').read_text()).items():d.joint(n).qpos[0]=q

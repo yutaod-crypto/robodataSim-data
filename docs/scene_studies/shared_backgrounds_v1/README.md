@@ -11,6 +11,8 @@ Four primary layouts with additional variants. These are working MuJoCo scenes w
 
 Optional layouts: `kitchen_dining.xml` and `home_storage.xml`. Kitchen variants without cutting boards are also included. The robot, fixtures and authored geometry are in the XML; mesh and texture assets are bundled using relative paths. No original workstation paths are required.
 
+[Eight workshop task scenes with reset states and loading code](workshop-corner-v4/tasks/README.md)
+
 For Workshop v4, enter `workshop-corner-v4/` and follow its [setup and coordinate conversion notes](workshop-corner-v4/README.md). The wall-facing robot uses a rotated frame. The instructions below cover the top-level XML files.
 
 ## Download and view

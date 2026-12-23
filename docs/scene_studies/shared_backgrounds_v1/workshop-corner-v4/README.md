@@ -1,5 +1,7 @@
 # Workshop corner v4
 
+[Eight workshop task scenes and reset states](tasks/README.md) · [Detailed lathe](lathe.jpg)
+
 ![Wall-facing Panda with clear worktop](overview.jpg)
 
 [Worktop](bench.jpg) · [Finish tins](finishes.jpg) · [Clamps](tools.jpg) · [Camera gallery for local viewing](index.html)
@@ -25,3 +27,7 @@ The workcell rotates 90 degrees about Z and shifts 80 mm toward negative Y. For 
 station.py adds fixed dressing on the work surfaces. The cans, mat, brush and screwdriver have partial collision proxies. Small hardware and the square are visual details. The entire robot worktop is clear. Finish tins, brush, screwdriver, mat, square and washers sit on the rear workstations. Validation includes a 1,000-step sphere test, 1,271 surface probes and a bounding-box check across the tabletop. Robot trajectories are untested.
 
 Poly Haven textures include wood_table_worn, wood_cabinet_worn_long, rough_wood and rubber_tiles. The matching JSON files in assets record sources and licenses. MuJoCo uses the color scans and scalar material settings.
+
+## Workshop finish update
+
+The stationary wood lathe has cast housings, a chuck, a shaped ash spindle, a tool rest and a handwheel. The configuration draws on [bench lathe references](https://rikontools.com/product/model-70-105-10-x-18-mini-lathe/). The nameplate and grain textures are original. The builder applies finishes.xml through apply_finishes.py. Keep the original simplified collision proxies for the machinery. The workshop task snapshots use their own task coordinate frames and decorative backgrounds.
